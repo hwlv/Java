@@ -5,11 +5,17 @@ import java.util.Map;
 
 /**
  * Converts text to the NATO phonetic alphabet.
+  * 翻译：Converts text to the NATO phonetic alphabet.
  * Examples:
+  * 翻译：Examples:
  * "ABC" -> "Alpha Bravo Charlie"
+  * 翻译："ABC" -> "Alpha Bravo Charlie"
  * "Hello" -> "Hotel Echo Lima Lima Oscar"
+  * 翻译："Hello" -> "Hotel Echo Lima Lima Oscar"
  * "123" -> "One Two Three"
+  * 翻译："123" -> "One Two Three"
  * "A1B2C3" -> "Alpha One Bravo Two Charlie Three"
+  * 翻译："A1B2C3" -> "Alpha One Bravo Two Charlie Three"
  *
  * @author Hardvan
  */
@@ -60,13 +66,21 @@ public final class PhoneticAlphabetConverter {
 
     /**
      * Converts text to the NATO phonetic alphabet.
+      * 翻译：Converts text to the NATO phonetic alphabet.
      * Steps:
+      * 翻译：Steps:
      * 1. Convert the text to uppercase.
+      * 翻译：1. Convert the text to uppercase.
      * 2. Iterate over each character in the text.
+      * 翻译：2. Iterate over each character in the text.
      * 3. Get the phonetic equivalent of the character from the map.
+      * 翻译：3. Get the phonetic equivalent of the character from the map.
      * 4. Append the phonetic equivalent to the result.
+      * 翻译：4. Append the phonetic equivalent to the result.
      * 5. Append a space to separate the phonetic equivalents.
+      * 翻译：5. Append a space to separate the phonetic equivalents.
      * 6. Return the result.
+      * 翻译：6. Return the result.
      *
      * @param text the text to convert
      * @return the NATO phonetic alphabet

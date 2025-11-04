@@ -7,8 +7,11 @@ import java.util.Scanner;
 
 /**
  * Class for converting from "any" base to "any" other base, when "any" means
+  * 翻译：Class for converting from "any" base to "any" other base, when "any" means
  * from 2-36. Works by going from base 1 to decimal to base 2. Includes
+  * 翻译：from 2-36. Works by going from base 1 to decimal to base 2. Includes
  * auxiliary method for determining whether a number is valid for a given base.
+  * auxiliary 方法 for determining whether a number is valid for a given base.
  *
  * @author Michael Rolland
  * @version 2017.10.10
@@ -19,6 +22,7 @@ public final class AnyBaseToAnyBase {
 
     /**
      * Smallest and largest base you want to accept as valid input
+      * 翻译：Smallest and largest base you want to accept as valid input
      */
     static final int MINIMUM_BASE = 2;
 
@@ -61,6 +65,7 @@ public final class AnyBaseToAnyBase {
 
     /**
      * Checks if a number (as a String) is valid for a given base.
+      * 翻译：Checks if a number (as a String) is valid for a given base.
      */
     public static boolean validForBase(String n, int base) {
         char[] validDigits = {
@@ -122,7 +127,9 @@ public final class AnyBaseToAnyBase {
 
     /**
      * Method to convert any integer from base b1 to base b2. Works by
+      * 翻译：Method to convert any integer from base b1 to base b2. Works by
      * converting from b1 to decimal, then decimal to b2.
+      * 翻译：converting from b1 to decimal, then decimal to b2.
      *
      * @param n The integer to be converted.
      * @param b1 Beginning base.
@@ -144,7 +151,7 @@ public final class AnyBaseToAnyBase {
             // if it is a non-number, convert it to a decimal value >9 and store it in charB2
             if (charB1 >= 'A' && charB1 <= 'Z') {
                 charB2 = 10 + (charB1 - 'A');
-            } // Else, store the integer value in charB2
+            } // Else, store the integer value in charB2 // 翻译：Else, store the integer value in charB2
             else {
                 charB2 = charB1 - '0';
             }
@@ -168,7 +175,7 @@ public final class AnyBaseToAnyBase {
             // the left side of the new number.
             if (decimalValue % b2 < 10) {
                 output.insert(0, decimalValue % b2);
-            } // If the remainder is >= 10, add a character with the
+            } // If the remainder is >= 10, add a character with the // 翻译：If the remainder is >= 10, add a character with the
             // corresponding value to the new number. (A = 10, B = 11, C = 12, ...)
             else {
                 output.insert(0, (char) ((decimalValue % b2) + 55));

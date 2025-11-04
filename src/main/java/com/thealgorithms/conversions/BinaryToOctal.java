@@ -10,6 +10,7 @@ public final class BinaryToOctal {
 
     /**
      * This method converts a binary number to an octal number.
+      * 此方法 converts a binary number to an octal number.
      *
      * @param binary The binary number
      * @return The octal number
@@ -37,7 +38,7 @@ public final class BinaryToOctal {
                 bitValueMultiplier *= BINARY_BASE;
             }
             octal.insert(0, octalDigit);
-            bitValueMultiplier = 1; // Reset multiplier for the next group
+            bitValueMultiplier = 1; // Reset multiplier for the next group // 翻译：Reset multiplier for the next group
         }
 
         return octal.toString();

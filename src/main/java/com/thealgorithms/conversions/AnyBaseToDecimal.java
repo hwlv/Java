@@ -12,6 +12,7 @@ public final class AnyBaseToDecimal {
 
     /**
      * Convert any radix to a decimal number.
+      * 翻译：Convert any radix to a decimal number.
      *
      * @param input the string to be converted
      * @param radix the radix (base) of the input string
@@ -35,6 +36,7 @@ public final class AnyBaseToDecimal {
 
     /**
      * Convert a character to its integer value.
+      * 翻译：Convert a character to its integer value.
      *
      * @param character the character to be converted
      * @return the integer value represented by the character

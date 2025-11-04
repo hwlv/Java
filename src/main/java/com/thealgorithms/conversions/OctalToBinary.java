@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * A utility class to convert an octal (base-8) number into its binary (base-2) representation.
+  * A utility 类 to convert an octal (base-8) number into its binary (base-2) representation.
  *
  * <p>This class provides methods to:
  * <ul>
@@ -28,6 +29,7 @@ public final class OctalToBinary {
 
     /**
      * Converts an octal number to its binary representation.
+      * 翻译：Converts an octal number to its binary representation.
      *
      * <p>Each octal digit is individually converted to its 3-bit binary equivalent, and the binary
      * digits are concatenated to form the final binary number.</p>
@@ -54,6 +56,7 @@ public final class OctalToBinary {
 
     /**
      * Converts a single octal digit (0-7) to its binary equivalent.
+      * 翻译：Converts a single octal digit (0-7) to its binary equivalent.
      *
      * <p>For example:
      * <ul>

@@ -11,13 +11,19 @@ import java.util.TreeSet;
 
 /**
  * A class providing algorithms to compute the convex hull of a set of points
+  * A 类 providing 算法s to compute the convex hull of a set of points
  * using brute-force and recursive methods.
+  * using brute-force and recursive 方法s.
  *
  * Convex hull: The smallest convex polygon that contains all the given points.
+  * 翻译：Convex hull: The smallest convex polygon that contains all the given points.
  *
  * Algorithms provided:
+  * 翻译：Algorithms provided:
  * 1. Brute-Force Method
+  * 翻译：1. Brute-Force Method
  * 2. Recursive (Divide-and-Conquer) Method
+  * 翻译：2. Recursive (Divide-and-Conquer) Method
  *
  * @author Hardvan
  */
@@ -28,9 +34,9 @@ public final class ConvexHull {
     private static boolean checkPointOrientation(Point i, Point j, Point k) {
         int detK = Point.orientation(i, j, k);
         if (detK > 0) {
-            return true; // pointsLeftOfIJ
+            return true; // pointsLeftOfIJ // 翻译：pointsLeftOfIJ
         } else if (detK < 0) {
-            return false; // pointsRightOfIJ
+            return false; // pointsRightOfIJ // 翻译：pointsRightOfIJ
         } else {
             return k.compareTo(i) >= 0 && k.compareTo(j) <= 0;
         }
@@ -63,7 +69,9 @@ public final class ConvexHull {
 
     /**
      * Computes the convex hull using a recursive divide-and-conquer approach.
+      * 翻译：Computes the convex hull using a recursive divide-and-conquer approach.
      * Returns points in counter-clockwise order starting from the bottom-most, left-most point.
+      * 翻译：Returns points in counter-clockwise order starting from the bottom-most, left-most point.
      *
      * @param points the input points
      * @return the convex hull points in counter-clockwise order
@@ -129,7 +137,9 @@ public final class ConvexHull {
 
     /**
      * Sorts convex hull points in counter-clockwise order starting from
+      * 翻译：Sorts convex hull points in counter-clockwise order starting from
      * the bottom-most, left-most point.
+      * 翻译：the bottom-most, left-most point.
      *
      * @param hullPoints the unsorted convex hull points
      * @return the points sorted in counter-clockwise order
@@ -198,6 +208,7 @@ public final class ConvexHull {
 
     /**
      * Computes the squared distance between two points to avoid floating point operations.
+      * 翻译：Computes the squared distance between two points to avoid floating point operations.
      */
     private static long distanceSquared(Point p1, Point p2) {
         long dx = (long) p1.x() - p2.x();

@@ -39,7 +39,7 @@ public final class MinimizingLateness {
         for (Job job : jobs) {
             job.startTime = startTime;
             startTime += job.processingTime;
-            job.lateness = Math.max(0, startTime - job.deadline); // if the job finishes before deadline the lateness is 0
+            job.lateness = Math.max(0, startTime - job.deadline); // if the job finishes before deadline the lateness is 0 // 翻译：if the job finishes before deadline the lateness is 0
         }
     }
 }

@@ -5,13 +5,19 @@ import java.util.Map;
 
 /**
  * Converts text to Morse code and vice-versa.
+  * 翻译：Converts text to Morse code and vice-versa.
  * Text to Morse code: Each letter is separated by a space and each word is separated by a pipe (|).
+  * 翻译：Text to Morse code: Each letter is separated by a space and each word is separated by a pipe (|).
  * Example: "HELLO WORLD" -> ".... . .-.. .-.. --- | .-- --- .-. .-.. -.."
+  * 翻译：Example: "HELLO WORLD" -> ".... . .-.. .-.. --- | .-- --- .-. .-.. -.."
  *
  * Morse code to text: Each letter is separated by a space and each word is separated by a pipe (|).
+  * 翻译：Morse code to text: Each letter is separated by a space and each word is separated by a pipe (|).
  * Example: ".... . .-.. .-.. --- | .-- --- .-. .-.. -.." -> "HELLO WORLD"
+  * 翻译：Example: ".... . .-.. .-.. --- | .-- --- .-. .-.. -.." -> "HELLO WORLD"
  *
  * Applications: Used in radio communications and algorithmic challenges.
+  * Applications: Used in radio communications and 算法ic challenges.
  *
  * @author Hardvan
  */
@@ -56,7 +62,9 @@ public final class MorseCodeConverter {
 
     /**
      * Converts text to Morse code.
+      * 翻译：Converts text to Morse code.
      * Each letter is separated by a space and each word is separated by a pipe (|).
+      * 翻译：Each letter is separated by a space and each word is separated by a pipe (|).
      *
      * @param text The text to convert to Morse code.
      * @return The Morse code representation of the text.
@@ -77,7 +85,9 @@ public final class MorseCodeConverter {
 
     /**
      * Converts Morse code to text.
+      * 翻译：Converts Morse code to text.
      * Each letter is separated by a space and each word is separated by a pipe (|).
+      * 翻译：Each letter is separated by a space and each word is separated by a pipe (|).
      *
      * @param morse The Morse code to convert to text.
      * @return The text representation of the Morse code.

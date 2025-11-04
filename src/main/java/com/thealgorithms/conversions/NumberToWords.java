@@ -34,8 +34,8 @@ public final class NumberToWords {
 
         // Split the number into whole and fractional parts
         BigDecimal[] parts = number.abs().divideAndRemainder(BigDecimal.ONE);
-        BigDecimal wholePart = parts[0]; // Keep whole part as BigDecimal
-        String fractionalPartStr = parts[1].compareTo(BigDecimal.ZERO) > 0 ? parts[1].toPlainString().substring(2) : ""; // Get fractional part only if it exists
+        BigDecimal wholePart = parts[0]; // Keep whole part as BigDecimal // 翻译：Keep whole part as BigDecimal
+        String fractionalPartStr = parts[1].compareTo(BigDecimal.ZERO) > 0 ? parts[1].toPlainString().substring(2) : ""; // Get fractional part only if it exists // 翻译：Get fractional part only if it exists
 
         // Convert whole part to words
         StringBuilder result = new StringBuilder();
@@ -77,7 +77,7 @@ public final class NumberToWords {
                 words.insert(0, chunkWords + " ");
             }
 
-            number = divisionResult[0]; // Continue with the remaining part
+            number = divisionResult[0]; // Continue with the remaining part // 翻译：Continue with the remaining part
             power++;
         }
 

@@ -6,15 +6,22 @@ import java.util.List;
 
 /**
  * Base64 is a group of binary-to-text encoding schemes that represent binary data
+  * 翻译：Base64 is a group of binary-to-text encoding schemes that represent binary data
  * in an ASCII string format by translating it into a radix-64 representation.
+  * in an ASCII 字符串 format by translating it into a radix-64 representation.
  * Each base64 digit represents exactly 6 bits of data.
+  * 翻译：Each base64 digit represents exactly 6 bits of data.
  *
  * Base64 encoding is commonly used when there is a need to encode binary data
+  * 翻译：Base64 encoding is commonly used when there is a need to encode binary data
  * that needs to be stored and transferred over media that are designed to deal
+  * 翻译：that needs to be stored and transferred over media that are designed to deal
  * with textual data.
+  * 翻译：with textual data.
  *
  * Wikipedia Reference: https://en.wikipedia.org/wiki/Base64
  * Author: Nithin U.
+  * 作者: Nithin U.
  * Github: https://github.com/NithinU2802
  */
 
@@ -29,6 +36,7 @@ public final class Base64 {
 
     /**
      * Encodes the given byte array to a Base64 encoded string.
+      * Encodes the given byte 数组 to a Base64 encoded 字符串.
      *
      * @param input the byte array to encode
      * @return the Base64 encoded string
@@ -83,6 +91,7 @@ public final class Base64 {
 
     /**
      * Encodes the given string to a Base64 encoded string using UTF-8 encoding.
+      * Encodes the given 字符串 to a Base64 encoded 字符串 using UTF-8 encoding.
      *
      * @param input the string to encode
      * @return the Base64 encoded string
@@ -98,6 +107,7 @@ public final class Base64 {
 
     /**
      * Decodes the given Base64 encoded string to a byte array.
+      * Decodes the given Base64 encoded 字符串 to a byte 数组.
      *
      * @param input the Base64 encoded string to decode
      * @return the decoded byte array
@@ -157,6 +167,7 @@ public final class Base64 {
 
     /**
      * Decodes the given Base64 encoded string to a string using UTF-8 encoding.
+      * Decodes the given Base64 encoded 字符串 to a 字符串 using UTF-8 encoding.
      *
      * @param input the Base64 encoded string to decode
      * @return the decoded string
@@ -173,6 +184,7 @@ public final class Base64 {
 
     /**
      * Gets the numeric value of a Base64 character.
+      * 翻译：Gets the numeric value of a Base64 character.
      *
      * @param c the Base64 character
      * @return the numeric value (0-63)

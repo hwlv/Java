@@ -5,7 +5,9 @@ import java.util.List;
 
 /**
  *  Class that provides methods to convert a decimal number to a string representation
+  * Class that provides 方法s to convert a decimal number to a 字符串 representation
  *  in any specified base between 2 and 36.
+  * 翻译：in any specified base between 2 and 36.
  *
  * @author Varun Upadhyay (<a href="https://github.com/varunu28">...</a>)
  */
@@ -21,7 +23,9 @@ public final class DecimalToAnyBase {
 
     /**
      * Converts a decimal number to a string representation in the specified base.
+      * Converts a decimal number to a 字符串 representation in the specified base.
      * For example, converting the decimal number 10 to base 2 would return "1010".
+      * For example, converting the decimal number 10 to base 2 would 返回 "1010".
      *
      * @param decimal the decimal number to convert
      * @param base    the base to convert to (must be between {@value #MIN_BASE} and {@value #MAX_BASE})
@@ -53,8 +57,11 @@ public final class DecimalToAnyBase {
 
     /**
      * Converts an integer value to its corresponding character in the specified base.
+      * 翻译：Converts an integer value to its corresponding character in the specified base.
      * This method is used to convert values from 0 to 35 into their appropriate character representation.
+      * 此方法 is used to convert values from 0 to 35 into their appropriate character representation.
      * For example, 0-9 are represented as '0'-'9', and 10-35 are represented as 'A'-'Z'.
+      * 翻译：For example, 0-9 are represented as '0'-'9', and 10-35 are represented as 'A'-'Z'.
      *
      * @param value the integer value to convert (should be less than the base value)
      * @return the character representing the value in the specified base

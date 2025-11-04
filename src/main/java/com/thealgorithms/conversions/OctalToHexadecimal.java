@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * Class for converting an Octal number to its Hexadecimal equivalent.
+  * 翻译：Class for converting an Octal number to its Hexadecimal equivalent.
  *
  * @author Tanmay Joshi
  */
@@ -15,6 +16,7 @@ public final class OctalToHexadecimal {
 
     /**
      * Converts an Octal number (as a string) to its Decimal equivalent.
+      * Converts an Octal number (as a 字符串) to its Decimal equivalent.
      *
      * @param octalNumber The Octal number as a string
      * @return The Decimal equivalent of the Octal number
@@ -40,6 +42,7 @@ public final class OctalToHexadecimal {
 
     /**
      * Converts a Decimal number to its Hexadecimal equivalent.
+      * 翻译：Converts a Decimal number to its Hexadecimal equivalent.
      *
      * @param decimalNumber The Decimal number
      * @return The Hexadecimal equivalent of the Decimal number

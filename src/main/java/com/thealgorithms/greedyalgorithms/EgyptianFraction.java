@@ -5,9 +5,13 @@ import java.util.List;
 
 /**
  * Class to represent a fraction as a sum of unique unit fractions.
+  * 翻译：Class to represent a fraction as a sum of unique unit fractions.
  * Example:
+  * 翻译：Example:
  * 2/3 = 1/2 + 1/6
+  * 翻译：2/3 = 1/2 + 1/6
  * 3/10 = 1/4 + 1/20
+  * 翻译：3/10 = 1/4 + 1/20
  *
  * @author Hardvan
  */
@@ -17,6 +21,7 @@ public final class EgyptianFraction {
 
     /**
      * Calculates the Egyptian Fraction representation of a given fraction.
+      * 翻译：Calculates the Egyptian Fraction representation of a given fraction.
      *
      * @param numerator   the numerator of the fraction
      * @param denominator the denominator of the fraction

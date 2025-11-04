@@ -16,7 +16,9 @@ import java.util.TreeSet;
 
 /**
  * Implementation of the Bentley–Ottmann algorithm for finding all intersection
+  * Implementation of the Bentley–Ottmann 算法 for finding all intersection
  * points among a set of line segments in O((n + k) log n) time.
+  * 翻译：points among a set of line segments in O((n + k) log n) time.
  *
  * <p>Uses a sweep-line approach with an event queue and status structure to
  * efficiently detect intersections in 2D plane geometry.</p>
@@ -34,11 +36,12 @@ public final class BentleyOttmann {
 
     /**
      * Represents a line segment with two endpoints.
+      * 翻译：Represents a line segment with two endpoints.
      */
     public static class Segment {
         final Point2D.Double p1;
         final Point2D.Double p2;
-        final int id; // Unique identifier for each segment
+        final int id; // Unique identifier for each segment // 翻译：Unique identifier for each segment
 
         Segment(Point2D.Double p1, Point2D.Double p2) {
             this.p1 = p1;
@@ -50,6 +53,7 @@ public final class BentleyOttmann {
 
         /**
          * Computes the y-coordinate of this segment at a given x value.
+          * 翻译：Computes the y-coordinate of this segment at a given x value.
          */
         double getY(double x) {
             if (Math.abs(p2.x - p1.x) < EPS) {
@@ -76,16 +80,18 @@ public final class BentleyOttmann {
 
     /**
      * Event types for the sweep line algorithm.
+      * Event types for the sweep line 算法.
      */
     private enum EventType { START, END, INTERSECTION }
 
     /**
      * Represents an event in the event queue.
+      * Represents an event in the event 队列.
      */
     private static class Event implements Comparable<Event> {
         final Point2D.Double point;
         final EventType type;
-        final Set<Segment> segments; // Segments involved in this event
+        final Set<Segment> segments; // Segments involved in this event // 翻译：Segments involved in this event
 
         Event(Point2D.Double point, EventType type) {
             this.point = point;
@@ -127,7 +133,9 @@ public final class BentleyOttmann {
 
     /**
      * Comparator for segments in the status structure (sweep line).
+      * 翻译：Comparator for segments in the status structure (sweep line).
      * Orders segments by their y-coordinate at the current sweep line position.
+      * 翻译：Orders segments by their y-coordinate at the current sweep line position.
      */
     private static final class StatusComparator implements Comparator<Segment> {
         @Override
@@ -150,9 +158,11 @@ public final class BentleyOttmann {
 
     /**
      * Finds all intersection points among a set of line segments.
+      * 翻译：Finds all intersection points among a set of line segments.
      *
      * <p>An intersection point is reported when two or more segments cross or touch.
      * For overlapping segments, only actual crossing/touching points are reported,
+      * 翻译：For overlapping segments, only actual crossing/touching points are reported,
      * not all points along the overlap.</p>
      *
      * @param segments list of line segments represented as pairs of points
@@ -164,7 +174,7 @@ public final class BentleyOttmann {
             throw new IllegalArgumentException("Segment list must not be null");
         }
 
-        Segment.segmentCounter = 0; // Reset counter
+        Segment.segmentCounter = 0; // Reset counter // 翻译：Reset counter
         Set<Point2D.Double> intersections = new HashSet<>();
         PriorityQueue<Event> eventQueue = new PriorityQueue<>();
         TreeSet<Segment> status = new TreeSet<>(new StatusComparator());
@@ -230,9 +240,9 @@ public final class BentleyOttmann {
         }
 
         // Categorize segments
-        Set<Segment> upperSegs = new HashSet<>(); // Segments starting at p
-        Set<Segment> lowerSegs = new HashSet<>(); // Segments ending at p
-        Set<Segment> containingSegs = new HashSet<>(); // Segments containing p in interior
+        Set<Segment> upperSegs = new HashSet<>(); // Segments starting at p // 翻译：Segments starting at p
+        Set<Segment> lowerSegs = new HashSet<>(); // Segments ending at p // 翻译：Segments ending at p
+        Set<Segment> containingSegs = new HashSet<>(); // Segments containing p in interior // 翻译：Segments containing p in interior
 
         for (Segment s : segmentsAtPoint) {
             if (pointsEqual(s.leftPoint(), p)) {

@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * Converts any Hexadecimal Number to Octal
+  * 翻译：Converts any Hexadecimal Number to Octal
  *
  * @author Tanmay Joshi
  */
@@ -11,6 +12,7 @@ public final class HexToOct {
 
     /**
      * Converts a Hexadecimal number to a Decimal number.
+      * 翻译：Converts a Hexadecimal number to a Decimal number.
      *
      * @param hex The Hexadecimal number as a String.
      * @return The Decimal equivalent as an integer.
@@ -31,6 +33,7 @@ public final class HexToOct {
 
     /**
      * Converts a Decimal number to an Octal number.
+      * 翻译：Converts a Decimal number to an Octal number.
      *
      * @param decimal The Decimal number as an integer.
      * @return The Octal equivalent as an integer.
@@ -51,6 +54,7 @@ public final class HexToOct {
 
     /**
      * Converts a Hexadecimal number to an Octal number.
+      * 翻译：Converts a Hexadecimal number to an Octal number.
      *
      * @param hex The Hexadecimal number as a String.
      * @return The Octal equivalent as an integer.

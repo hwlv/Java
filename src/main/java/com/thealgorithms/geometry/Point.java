@@ -32,13 +32,13 @@ public record Point(int x, int y) implements Comparable<Point> {
             int dy2 = p2.y - y;
 
             if (dy1 >= 0 && dy2 < 0) {
-                return -1; // p1 above p2
+                return -1; // p1 above p2 // 翻译：p1 above p2
             } else if (dy2 >= 0 && dy1 < 0) {
-                return 1; // p1 below p2
-            } else if (dy1 == 0 && dy2 == 0) { // Collinear and horizontal
+                return 1; // p1 below p2 // 翻译：p1 below p2
+            } else if (dy1 == 0 && dy2 == 0) { // Collinear and horizontal // 翻译：Collinear and horizontal
                 return Integer.compare(dx2, dx1);
             } else {
-                return -orientation(Point.this, p1, p2); // Compare orientation
+                return -orientation(Point.this, p1, p2); // Compare orientation // 翻译：Compare orientation
             }
         }
     }

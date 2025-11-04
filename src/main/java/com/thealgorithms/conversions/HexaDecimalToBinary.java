@@ -2,17 +2,22 @@ package com.thealgorithms.conversions;
 
 /**
  * Utility class for converting hexadecimal numbers to binary representation.
+  * Utility 类 for converting hexadecimal numbers to binary representation.
  * <p>
  * A hexadecimal number consists of digits from {@code [0-9]} and {@code [A-F]} (case-insensitive),
+  * 翻译：A hexadecimal number consists of digits from {@code [0-9]} and {@code [A-F]} (case-insensitive),
  * while binary representation uses only {@code [0, 1]}.
+  * 翻译：while binary representation uses only {@code [0, 1]}.
  * <p>
  * This class provides methods to:
+  * This 类 provides 方法s to:
  * <ul>
  *   <li>Convert a hexadecimal string to its binary string equivalent.</li>
  *   <li>Ensure the binary output is padded to 8 bits (1 byte).</li>
  * </ul>
  * <p>
  * Example:
+  * 翻译：Example:
  * <ul>
  *   <li>{@code "A1"} → {@code "10100001"}</li>
  *   <li>{@code "1"} → {@code "00000001"}</li>
@@ -24,8 +29,11 @@ public class HexaDecimalToBinary {
 
     /**
      * Converts a hexadecimal string to its binary string equivalent.
+      * Converts a hexadecimal 字符串 to its binary 字符串 equivalent.
      * The binary output is padded to a minimum of 8 bits (1 byte).
+      * 翻译：The binary output is padded to a minimum of 8 bits (1 byte).
      * Steps:
+      * 翻译：Steps:
      * <ol>
      *     <li>Convert the hexadecimal string to an integer.</li>
      *     <li>Convert the integer to a binary string.</li>
@@ -45,7 +53,9 @@ public class HexaDecimalToBinary {
 
     /**
      * Pads the binary string to ensure it is at least 8 bits long.
+      * Pads the binary 字符串 to ensure it is at least 8 bits long.
      * If the binary string is shorter than 8 bits, it adds leading zeros.
+      * If the binary 字符串 is shorter than 8 bits, it adds leading zeros.
      *
      * @param binNum the binary string to pad
      * @return the padded binary string with a minimum length of 8

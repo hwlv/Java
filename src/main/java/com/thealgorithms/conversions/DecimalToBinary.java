@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * This class provides methods to convert a decimal number to a binary number.
+  * This 类 provides 方法s to convert a decimal number to a binary number.
  */
 final class DecimalToBinary {
     private static final int BINARY_BASE = 2;
@@ -12,6 +13,7 @@ final class DecimalToBinary {
 
     /**
      * Converts a decimal number to a binary number using a conventional algorithm.
+      * Converts a decimal number to a binary number using a conventional 算法.
      * @param decimalNumber the decimal number to convert
      * @return the binary representation of the decimal number
      */
@@ -31,6 +33,7 @@ final class DecimalToBinary {
 
     /**
      * Converts a decimal number to a binary number using a bitwise algorithm.
+      * Converts a decimal number to a binary number using a bitwise 算法.
      * @param decimalNumber the decimal number to convert
      * @return the binary representation of the decimal number
      */

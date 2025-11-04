@@ -5,6 +5,7 @@ import java.util.Map;
 
 /**
  * A utility class to convert Roman numerals into integers.
+  * A utility 类 to convert Roman numerals into integers.
  *
  * <p>Roman numerals are based on seven symbols given below:
  * <ul>
@@ -19,8 +20,10 @@ import java.util.Map;
  *
  * <p>If a smaller numeral appears before a larger numeral, it is subtracted.
  * Otherwise, it is added. For example:
+  * 翻译：Otherwise, it is added. For example:
  * <pre>
  *   MCMXCIV = 1000 + (1000 - 100) + (100 - 10) + (5 - 1) = 1994
+  * 翻译：MCMXCIV = 1000 + (1000 - 100) + (100 - 10) + (5 - 1) = 1994
  * </pre>
  */
 public final class RomanToInteger {
@@ -42,6 +45,7 @@ public final class RomanToInteger {
 
     /**
      * Converts a single Roman numeral character to its integer value.
+      * 翻译：Converts a single Roman numeral character to its integer value.
      *
      * @param symbol the Roman numeral character
      * @return the corresponding integer value
@@ -53,7 +57,9 @@ public final class RomanToInteger {
 
     /**
      * Converts a Roman numeral string to its integer equivalent.
+      * Converts a Roman numeral 字符串 to its integer equivalent.
      * Steps:
+      * 翻译：Steps:
      * <ol>
      *     <li>Iterate over the string from right to left.</li>
      *     <li>For each character, convert it to an integer value.</li>

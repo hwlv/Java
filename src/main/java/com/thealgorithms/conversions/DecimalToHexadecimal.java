@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * This class provides a method to convert a decimal number to a hexadecimal string.
+  * This 类 provides a 方法 to convert a decimal number to a hexadecimal 字符串.
  */
 final class DecimalToHexadecimal {
     private static final int SIZE_OF_INT_IN_HALF_BYTES = 8;
@@ -14,6 +15,7 @@ final class DecimalToHexadecimal {
 
     /**
      * Converts a decimal number to a hexadecimal string.
+      * Converts a decimal number to a hexadecimal 字符串.
      * @param decimal the decimal number to convert
      * @return the hexadecimal representation of the decimal number
      */

@@ -7,6 +7,7 @@ public final class MedianOfTwoSortedArrays {
 
     /**
      * Finds the median of two sorted arrays in logarithmic time.
+      * Finds the median of two sorted 数组s in logarithmic time.
      *
      * @param nums1 the first sorted array
      * @param nums2 the second sorted array
@@ -15,7 +16,7 @@ public final class MedianOfTwoSortedArrays {
      */
     public static double findMedianSortedArrays(int[] nums1, int[] nums2) {
         if (nums1.length > nums2.length) {
-            return findMedianSortedArrays(nums2, nums1); // Ensure nums1 is the smaller array
+            return findMedianSortedArrays(nums2, nums1); // Ensure nums1 is the smaller array // Ensure nums1 is the smaller 数组
         }
 
         int m = nums1.length;
@@ -23,8 +24,8 @@ public final class MedianOfTwoSortedArrays {
         int low = 0;
         int high = m;
         while (low <= high) {
-            int partition1 = (low + high) / 2; // Partition in the first array
-            int partition2 = (m + n + 1) / 2 - partition1; // Partition in the second array
+            int partition1 = (low + high) / 2; // Partition in the first array // Partition in the first 数组
+            int partition2 = (m + n + 1) / 2 - partition1; // Partition in the second array // Partition in the second 数组
 
             int maxLeft1 = (partition1 == 0) ? Integer.MIN_VALUE : nums1[partition1 - 1];
             int minRight1 = (partition1 == m) ? Integer.MAX_VALUE : nums1[partition1];

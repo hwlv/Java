@@ -2,28 +2,35 @@ package com.thealgorithms.divideandconquer;
 
 /**
  * For a set of points in a coordinates system (10000 maximum), ClosestPair
+  * 翻译：For a set of points in a coordinates system (10000 maximum), ClosestPair
  * class calculates the two closest points.
+  * 类 计算s the two closest points.
  */
 public final class ClosestPair {
 
     /**
      * Number of points
+      * 翻译：Number of points
      */
     int numberPoints;
     /**
      * Input data, maximum 10000.
+      * 翻译：Input data, maximum 10000.
      */
     Location[] array;
     /**
      * Minimum point coordinate.
+      * 翻译：Minimum point coordinate.
      */
     Location point1 = null;
     /**
      * Minimum point coordinate.
+      * 翻译：Minimum point coordinate.
      */
     Location point2 = null;
     /**
      * Minimum point length.
+      * 翻译：Minimum point length.
      */
     private static double minNum = Double.MAX_VALUE;
 
@@ -37,11 +44,13 @@ public final class ClosestPair {
 
     /**
      * secondCount
+      * 翻译：secondCount
      */
     private static int secondCount = 0;
 
     /**
      * Constructor.
+      * 翻译：Constructor.
      */
     ClosestPair(int points) {
         numberPoints = points;
@@ -50,6 +59,7 @@ public final class ClosestPair {
 
     /**
      * Location class is an auxiliary type to keep points coordinates.
+      * Location 类 is an auxiliary type to keep points coordinates.
      */
     public static class Location {
 
@@ -60,7 +70,7 @@ public final class ClosestPair {
          * @param xpar (IN Parameter) x coordinate <br>
          * @param ypar (IN Parameter) y coordinate <br>
          */
-        Location(final double xpar, final double ypar) { // Save x, y coordinates
+        Location(final double xpar, final double ypar) { // Save x, y coordinates // 翻译：Save x, y coordinates
             this.x = xpar;
             this.y = ypar;
         }
@@ -76,6 +86,7 @@ public final class ClosestPair {
 
     /**
      * xPartition function: arrange x-axis.
+      * xPartition 函数: arrange x-axis.
      *
      * @param a (IN Parameter) array of points <br>
      * @param first (IN Parameter) first point <br>
@@ -83,26 +94,27 @@ public final class ClosestPair {
      * @return pivot index
      */
     public int xPartition(final Location[] a, final int first, final int last) {
-        Location pivot = a[last]; // pivot
+        Location pivot = a[last]; // pivot // 翻译：pivot
         int i = first - 1;
-        Location temp; // Temporarily store value for position transformation
+        Location temp; // Temporarily store value for position transformation // Temporarily store value for position 转换ation
         for (int j = first; j <= last - 1; j++) {
-            if (a[j].x <= pivot.x) { // Less than or less than pivot
+            if (a[j].x <= pivot.x) { // Less than or less than pivot // 翻译：Less than or less than pivot
                 i++;
-                temp = a[i]; // array[i] <-> array[j]
+                temp = a[i]; // array[i] <-> array[j] // 数组[i] <-> 数组[j]
                 a[i] = a[j];
                 a[j] = temp;
             }
         }
         i++;
-        temp = a[i]; // array[pivot] <-> array[i]
+        temp = a[i]; // array[pivot] <-> array[i] // 数组[pivot] <-> 数组[i]
         a[i] = a[last];
         a[last] = temp;
-        return i; // pivot index
+        return i; // pivot index // 翻译：pivot index
     }
 
     /**
      * yPartition function: arrange y-axis.
+      * yPartition 函数: arrange y-axis.
      *
      * @param a (IN Parameter) array of points <br>
      * @param first (IN Parameter) first point <br>
@@ -110,22 +122,22 @@ public final class ClosestPair {
      * @return pivot index
      */
     public int yPartition(final Location[] a, final int first, final int last) {
-        Location pivot = a[last]; // pivot
+        Location pivot = a[last]; // pivot // 翻译：pivot
         int i = first - 1;
-        Location temp; // Temporarily store value for position transformation
+        Location temp; // Temporarily store value for position transformation // Temporarily store value for position 转换ation
         for (int j = first; j <= last - 1; j++) {
-            if (a[j].y <= pivot.y) { // Less than or less than pivot
+            if (a[j].y <= pivot.y) { // Less than or less than pivot // 翻译：Less than or less than pivot
                 i++;
-                temp = a[i]; // array[i] <-> array[j]
+                temp = a[i]; // array[i] <-> array[j] // 数组[i] <-> 数组[j]
                 a[i] = a[j];
                 a[j] = temp;
             }
         }
         i++;
-        temp = a[i]; // array[pivot] <-> array[i]
+        temp = a[i]; // array[pivot] <-> array[i] // 数组[pivot] <-> 数组[i]
         a[i] = a[last];
         a[last] = temp;
-        return i; // pivot index
+        return i; // pivot index // 翻译：pivot index
     }
 
     /**
@@ -137,9 +149,9 @@ public final class ClosestPair {
      */
     public void xQuickSort(final Location[] a, final int first, final int last) {
         if (first < last) {
-            int q = xPartition(a, first, last); // pivot
-            xQuickSort(a, first, q - 1); // Left
-            xQuickSort(a, q + 1, last); // Right
+            int q = xPartition(a, first, last); // pivot // 翻译：pivot
+            xQuickSort(a, first, q - 1); // Left // 翻译：Left
+            xQuickSort(a, q + 1, last); // Right // 翻译：Right
         }
     }
 
@@ -152,14 +164,15 @@ public final class ClosestPair {
      */
     public void yQuickSort(final Location[] a, final int first, final int last) {
         if (first < last) {
-            int q = yPartition(a, first, last); // pivot
-            yQuickSort(a, first, q - 1); // Left
-            yQuickSort(a, q + 1, last); // Right
+            int q = yPartition(a, first, last); // pivot // 翻译：pivot
+            yQuickSort(a, first, q - 1); // Left // 翻译：Left
+            yQuickSort(a, q + 1, last); // Right // 翻译：Right
         }
     }
 
     /**
      * closestPair function: find closest pair.
+      * closestPair 函数: find closest pair.
      *
      * @param a (IN Parameter) array stored before divide <br>
      * @param indexNum (IN Parameter) number coordinates divideArray <br>
@@ -167,12 +180,12 @@ public final class ClosestPair {
      */
     public double closestPair(final Location[] a, final int indexNum) {
         Location[] divideArray = new Location[indexNum];
-        System.arraycopy(a, 0, divideArray, 0, indexNum); // Copy previous array
-        int divideX = indexNum / 2; // Intermediate value for divide
-        Location[] leftArray = new Location[divideX]; // divide - left array
+        System.arraycopy(a, 0, divideArray, 0, indexNum); // Copy previous array // Copy previous 数组
+        int divideX = indexNum / 2; // Intermediate value for divide // 翻译：Intermediate value for divide
+        Location[] leftArray = new Location[divideX]; // divide - left array // divide - left 数组
         // divide-right array
         Location[] rightArray = new Location[indexNum - divideX];
-        if (indexNum <= 3) { // If the number of coordinates is 3 or less
+        if (indexNum <= 3) { // If the number of coordinates is 3 or less // 翻译：If the number of coordinates is 3 or less
             return bruteForce(divideArray);
         }
         // divide-left array
@@ -180,11 +193,11 @@ public final class ClosestPair {
         // divide-right array
         System.arraycopy(divideArray, divideX, rightArray, 0, indexNum - divideX);
 
-        double minLeftArea; // Minimum length of left array
-        double minRightArea; // Minimum length of right array
-        double minValue; // Minimum lengt
+        double minLeftArea; // Minimum length of left array // Minimum length of left 数组
+        double minRightArea; // Minimum length of right array // Minimum length of right 数组
+        double minValue; // Minimum lengt // 翻译：Minimum lengt
 
-        minLeftArea = closestPair(leftArray, divideX); // recursive closestPair
+        minLeftArea = closestPair(leftArray, divideX); // recursive closestPair // 翻译：recursive closestPair
         minRightArea = closestPair(rightArray, indexNum - divideX);
         // window size (= minimum length)
         minValue = Math.min(minLeftArea, minRightArea);
@@ -194,7 +207,7 @@ public final class ClosestPair {
         for (int i = 0; i < indexNum; i++) {
             double xGap = Math.abs(divideArray[divideX].x - divideArray[i].x);
             if (xGap < minValue) {
-                ClosestPair.setSecondCount(secondCount + 1); // size of the array
+                ClosestPair.setSecondCount(secondCount + 1); // size of the array // size of the 数组
             } else {
                 if (divideArray[i].x > divideArray[divideX].x) {
                     break;
@@ -206,8 +219,8 @@ public final class ClosestPair {
         int k = 0;
         for (int i = 0; i < indexNum; i++) {
             double xGap = Math.abs(divideArray[divideX].x - divideArray[i].x);
-            if (xGap < minValue) { // if it's inside a window
-                firstWindow[k] = divideArray[i]; // put in an array
+            if (xGap < minValue) { // if it's inside a window // 翻译：if it's inside a window
+                firstWindow[k] = divideArray[i]; // put in an array // put in an 数组
                 k++;
             } else {
                 if (divideArray[i].x > divideArray[divideX].x) {
@@ -215,7 +228,7 @@ public final class ClosestPair {
                 }
             }
         }
-        yQuickSort(firstWindow, 0, secondCount - 1); // Sort by y coordinates
+        yQuickSort(firstWindow, 0, secondCount - 1); // Sort by y coordinates // 翻译：Sort by y coordinates
         /* Coordinates in Window */
         double length;
         // size comparison within window
@@ -247,15 +260,16 @@ public final class ClosestPair {
 
     /**
      * bruteForce function: When the number of coordinates is less than 3.
+      * bruteForce 函数: When the number of coordinates is less than 3.
      *
      * @param arrayParam (IN Parameter) array stored before divide <br>
      * @return <br>
      */
     public double bruteForce(final Location[] arrayParam) {
-        double minValue = Double.MAX_VALUE; // minimum distance
+        double minValue = Double.MAX_VALUE; // minimum distance // 翻译：minimum distance
         double length;
-        double xGap; // Difference between x coordinates
-        double yGap; // Difference between y coordinates
+        double xGap; // Difference between x coordinates // 翻译：Difference between x coordinates
+        double yGap; // Difference between y coordinates // 翻译：Difference between y coordinates
         double result = 0;
 
         if (arrayParam.length == 2) {
@@ -297,11 +311,12 @@ public final class ClosestPair {
             }
             result = minValue;
         }
-        return result; // If only one point returns 0.
+        return result; // If only one point returns 0. // If only one point 返回s 0.
     }
 
     /**
      * main function: execute class.
+      * main 函数: execute 类.
      *
      * @param args (IN Parameter) <br>
      */
@@ -327,9 +342,9 @@ public final class ClosestPair {
             System.out.println("x: " + cp.array[i].x + ", y: " + cp.array[i].y);
         }
 
-        cp.xQuickSort(cp.array, 0, cp.array.length - 1); // Sorting by x value
+        cp.xQuickSort(cp.array, 0, cp.array.length - 1); // Sorting by x value // 翻译：Sorting by x value
 
-        double result; // minimum distance
+        double result; // minimum distance // 翻译：minimum distance
 
         result = cp.closestPair(cp.array, cp.array.length);
         // ClosestPair start

@@ -2,9 +2,12 @@ package com.thealgorithms.conversions;
 
 /**
  * A utility class for converting numbers from any base to any other base.
+  * A utility 类 for converting numbers from any base to any other base.
  *
  * This class provides a method to convert a source number from a given base
+  * This 类 provides a 方法 to convert a source number from a given base
  * to a destination number in another base. Valid bases range from 2 to 10.
+  * 翻译：to a destination number in another base. Valid bases range from 2 to 10.
  */
 public final class AnytoAny {
     private AnytoAny() {
@@ -12,6 +15,7 @@ public final class AnytoAny {
 
     /**
      * Converts a number from a source base to a destination base.
+      * 翻译：Converts a number from a source base to a destination base.
      *
      * @param sourceNumber The number in the source base (as an integer).
      * @param sourceBase The base of the source number (between 2 and 10).
@@ -30,6 +34,7 @@ public final class AnytoAny {
 
     /**
      * Converts a number from a given base to its decimal representation (base 10).
+      * 翻译：Converts a number from a given base to its decimal representation (base 10).
      *
      * @param number The number in the original base.
      * @param base The base of the given number.
@@ -49,6 +54,7 @@ public final class AnytoAny {
 
     /**
      * Converts a decimal (base 10) number to a specified base.
+      * 翻译：Converts a decimal (base 10) number to a specified base.
      *
      * @param decimal The decimal number to convert.
      * @param base The destination base for conversion.

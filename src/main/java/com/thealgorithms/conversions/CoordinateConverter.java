@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * A utility class to convert between Cartesian and Polar coordinate systems.
+  * A utility 类 to convert between Cartesian and Polar coordinate systems.
  *
  * <p>This class provides methods to perform the following conversions:
  * <ul>
@@ -19,6 +20,7 @@ public final class CoordinateConverter {
 
     /**
      * Converts Cartesian coordinates to Polar coordinates.
+      * 翻译：Converts Cartesian coordinates to Polar coordinates.
      *
      * @param x the x-coordinate in the Cartesian system; must be a finite number
      * @param y the y-coordinate in the Cartesian system; must be a finite number
@@ -36,6 +38,7 @@ public final class CoordinateConverter {
 
     /**
      * Converts Polar coordinates to Cartesian coordinates.
+      * 翻译：Converts Polar coordinates to Cartesian coordinates.
      *
      * @param r the radius in the Polar system; must be non-negative
      * @param thetaDegrees the angle (theta) in degrees in the Polar system; must be a finite number

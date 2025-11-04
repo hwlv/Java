@@ -4,15 +4,19 @@ import java.util.Map;
 
 /**
  * A utility class to convert integers to their English word representation.
+  * A utility 类 to convert integers to their English word representation.
  *
  * <p>The class supports conversion of numbers from 0 to 2,147,483,647
  * (the maximum value of a 32-bit signed integer). It divides the number
+  * 翻译：(the maximum value of a 32-bit signed integer). It divides the number
  * into groups of three digits (thousands, millions, billions, etc.) and
+  * 翻译：into groups of three digits (thousands, millions, billions, etc.) and
  * translates each group into words.</p>
  *
  * <h2>Example Usage</h2>
  * <pre>
  *   IntegerToEnglish.integerToEnglishWords(12345);
+  * 翻译：IntegerToEnglish.integerToEnglishWords(12345);
  *   // Output: "Twelve Thousand Three Hundred Forty Five"
  * </pre>
  *
@@ -35,6 +39,7 @@ public final class IntegerToEnglish {
 
     /**
      * Converts numbers less than 1000 into English words.
+      * 翻译：Converts numbers less than 1000 into English words.
      *
      * @param number the integer value (0-999) to convert
      * @return the English word representation of the input number
@@ -71,6 +76,7 @@ public final class IntegerToEnglish {
 
     /**
      * Converts a non-negative integer to its English word representation.
+      * 翻译：Converts a non-negative integer to its English word representation.
      *
      * @param number the integer to convert (0-2,147,483,647)
      * @return the English word representation of the input number

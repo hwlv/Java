@@ -1,13 +1,19 @@
 package com.thealgorithms.geometry;
 /**
  * This Class implements the Haversine formula to calculate the distance between two points on a sphere (like Earth) from their latitudes and longitudes.
+  * This Class implements the Haversine formula to 计算 the distance between two points on a sphere (like Earth) from their latitudes and longitudes.
  *
  * The Haversine formula is used in navigation and mapping to find the great-circle distance,
+  * 翻译：The Haversine formula is used in navigation and mapping to find the great-circle distance,
  * which is the shortest distance between two points along the surface of a sphere. It is often
+  * 翻译：which is the shortest distance between two points along the surface of a sphere. It is often
  * used to calculate the "as the crow flies" distance between two geographical locations.
+  * used to 计算 the "as the crow flies" distance between two geo图ical locations.
  *
  * The formula is reliable for all distances, including small ones, and avoids issues with
+  * 翻译：The formula is reliable for all distances, including small ones, and avoids issues with
  * numerical instability that can affect other methods.
+  * numerical instability that can affect other 方法s.
  *
  * @see "https://en.wikipedia.org/wiki/Haversine_formula" - Wikipedia
  */
@@ -18,13 +24,16 @@ public final class Haversine {
 
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      */
     private Haversine() {
     }
 
     /**
      * Calculates the great-circle distance between two points on the earth
+      * 翻译：Calculates the great-circle distance between two points on the earth
      * (specified in decimal degrees).
+      * 翻译：(specified in decimal degrees).
      *
      * @param lat1 Latitude of the first point in decimal degrees.
      * @param lon1 Longitude of the first point in decimal degrees.

@@ -2,21 +2,31 @@ package com.thealgorithms.divideandconquer;
 
 /**
  * A utility class for counting the number of inversions in an array.
+  * A utility 类 for counting the number of in版本s in an 数组.
  * <p>
  * An inversion is a pair (i, j) such that i < j and arr[i] > arr[j].
+  * An in版本 is a pair (i, j) such that i < j and arr[i] > arr[j].
  * This class implements a divide-and-conquer approach, similar to merge sort,
+  * This 类 implements a divide-and-conquer approach, similar to merge sort,
  * to count the number of inversions efficiently.
+  * to count the number of in版本s efficiently.
  * <p>
  * Time Complexity: O(n log n)
+  * 翻译：Time Complexity: O(n log n)
  * Space Complexity: O(n) (due to temporary arrays during merge step)
+  * Space Complexity: O(n) (due to temporary 数组s during merge step)
  *
  * <p>Applications:
  * - Used in algorithms related to sorting and permutation analysis.
+  * - Used in 算法s related to 排序 and permutation analysis.
  * - Helps in determining how far an array is from being sorted.
+  * - Helps in determining how far an 数组 is from being sorted.
  * - Applicable in bioinformatics and signal processing.
+  * - Applicable in bioinformatics and signal 处理ing.
  *
  * <p>This class cannot be instantiated, as it is intended to provide
  * only static utility methods.
+  * only static utility 方法s.
  *
  * @author Hardvan
  */
@@ -26,6 +36,7 @@ public final class CountingInversions {
 
     /**
      * Counts the number of inversions in the given array.
+      * Counts the number of in版本s in the given 数组.
      *
      * @param arr The input array of integers.
      * @return The total number of inversions in the array.
@@ -36,7 +47,9 @@ public final class CountingInversions {
 
     /**
      * Recursively divides the array into two halves, sorts them, and counts
+      * Recursively divides the 数组 into two halves, 排序 them, and counts
      * the number of inversions. Uses a modified merge sort approach.
+      * the number of in版本s. Uses a modified merge sort approach.
      *
      * @param arr  The input array.
      * @param left The starting index of the current segment.
@@ -59,8 +72,11 @@ public final class CountingInversions {
 
     /**
      * Merges two sorted subarrays and counts the cross-inversions between them.
+      * Merges two sorted sub数组s and counts the cross-in版本s between them.
      * A cross-inversion occurs when an element from the right subarray is
+      * A cross-in版本 occurs when an element from the right sub数组 is
      * smaller than an element from the left subarray.
+      * smaller than an element from the left sub数组.
      *
      * @param arr The input array.
      * @param left The starting index of the first subarray.

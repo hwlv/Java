@@ -6,10 +6,14 @@ import java.util.Arrays;
 
 /**
  * A utility class for converting between IPv6 and IPv4 addresses.
+  * A utility 类 for converting between IPv6 and IPv4 addresses.
  *
  * - Converts IPv4 to IPv6-mapped IPv6 address.
+  * 翻译：- Converts IPv4 to IPv6-mapped IPv6 address.
  * - Extracts IPv4 address from IPv6-mapped IPv6.
+  * 翻译：- Extracts IPv4 address from IPv6-mapped IPv6.
  * - Handles exceptions for invalid inputs.
+  * - Handles 异常s for invalid inputs.
  *
  * @author Hardvan
  */
@@ -19,7 +23,9 @@ public final class IPv6Converter {
 
     /**
      * Converts an IPv4 address (e.g., "192.0.2.128") to an IPv6-mapped IPv6 address.
+      * 翻译：Converts an IPv4 address (e.g., "192.0.2.128") to an IPv6-mapped IPv6 address.
      * Example: IPv4 "192.0.2.128" -> IPv6 "::ffff:192.0.2.128"
+      * 翻译：Example: IPv4 "192.0.2.128" -> IPv6 "::ffff:192.0.2.128"
      *
      * @param ipv4Address The IPv4 address in string format.
      * @return The corresponding IPv6-mapped IPv6 address.
@@ -53,7 +59,9 @@ public final class IPv6Converter {
 
     /**
      * Extracts the IPv4 address from an IPv6-mapped IPv6 address.
+      * 翻译：Extracts the IPv4 address from an IPv6-mapped IPv6 address.
      * Example: IPv6 "::ffff:192.0.2.128" -> IPv4 "192.0.2.128"
+      * 翻译：Example: IPv6 "::ffff:192.0.2.128" -> IPv4 "192.0.2.128"
      *
      * @param ipv6Address The IPv6 address in string format.
      * @return The extracted IPv4 address.
@@ -75,7 +83,9 @@ public final class IPv6Converter {
 
     /**
      * Helper function to check if the given byte array represents
+      * Helper 函数 to check if the given byte 数组 represents
      * an IPv6-mapped IPv4 address (prefix 0:0:0:0:0:ffff).
+      * 翻译：an IPv6-mapped IPv4 address (prefix 0:0:0:0:0:ffff).
      *
      * @param ipv6Bytes Byte array representation of the IPv6 address.
      * @return True if the address is IPv6-mapped IPv4, otherwise false.

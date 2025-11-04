@@ -7,19 +7,24 @@ import org.apache.commons.lang3.tuple.Pair;
 
 /**
  * A utility class to perform unit conversions between different measurement systems.
+  * A utility 类 to perform unit con版本s between different measurement systems.
  *
  * <p>Currently, the class supports temperature conversions between several scales:
  * Celsius, Fahrenheit, Kelvin, Réaumur, Delisle, and Rankine.
+  * 翻译：Celsius, Fahrenheit, Kelvin, Réaumur, Delisle, and Rankine.
  *
  * <h2>Example Usage</h2>
  * <pre>
  *   double result = UnitConversions.TEMPERATURE.convert("Celsius", "Fahrenheit", 100.0);
+  * double result = UnitCon版本s.TEMPERATURE.convert("Celsius", "Fahrenheit", 100.0);
  *   // Output: 212.0 (Celsius to Fahrenheit conversion of 100°C)
  * </pre>
  *
  * <p>This class makes use of an {@link UnitsConverter} that handles the conversion logic
  * based on predefined affine transformations. These transformations include scaling factors
+  * based on predefined affine 转换ations. These 转换ations include scaling factors
  * and offsets for temperature conversions.
+  * and offsets for temperature con版本s.
  *
  * <h2>Temperature Scales Supported</h2>
  * <ul>
@@ -37,7 +42,9 @@ public final class UnitConversions {
 
     /**
      * A preconfigured instance of {@link UnitsConverter} for temperature conversions.
+      * A preconfigured instance of {@link UnitsConverter} for temperature con版本s.
      * The converter handles conversions between the following temperature units:
+      * The converter handles con版本s between the following temperature units:
      * <ul>
      *   <li>Kelvin to Celsius</li>
      *   <li>Celsius to Fahrenheit</li>

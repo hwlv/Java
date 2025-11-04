@@ -5,6 +5,7 @@ import java.util.Map;
 
 /**
  * A utility class to convert between different units of time.
+  * A utility 类 to convert between different units of time.
  *
  * <p>This class supports conversions between the following units:
  * <ul>
@@ -19,6 +20,7 @@ import java.util.Map;
  *
  * <p>The conversion is based on predefined constants in seconds.
  * Results are rounded to three decimal places for consistency.
+  * 翻译：Results are rounded to three decimal places for consistency.
  *
  * <p>This class is final and cannot be instantiated.
  *
@@ -32,6 +34,7 @@ public final class TimeConverter {
 
     /**
      * Supported time units with their equivalent in seconds.
+      * 翻译：Supported time units with their equivalent in seconds.
      */
     private enum TimeUnit {
         SECONDS(1.0),
@@ -39,8 +42,8 @@ public final class TimeConverter {
         HOURS(3600.0),
         DAYS(86400.0),
         WEEKS(604800.0),
-        MONTHS(2629800.0), // 30.44 days
-        YEARS(31557600.0); // 365.25 days
+        MONTHS(2629800.0), // 30.44 days // 翻译：30.44 days
+        YEARS(31557600.0); // 365.25 days // 翻译：365.25 days
 
         private final double seconds;
 
@@ -62,6 +65,7 @@ public final class TimeConverter {
 
     /**
      * Converts a time value from one unit to another.
+      * 翻译：Converts a time value from one unit to another.
      *
      * @param timeValue the numeric value of time to convert; must be non-negative
      * @param unitFrom the unit of the input value (e.g., "minutes", "hours")

@@ -6,8 +6,11 @@ import java.util.List;
 
 /**
  * Class to represent the Midpoint Circle Algorithm.
+  * 翻译：Class to represent the Midpoint Circle Algorithm.
  * This algorithm calculates points on the circumference of a circle
+  * This 算法 计算s points on the circumference of a circle
  * using integer arithmetic for efficient computation.
+  * 翻译：using integer arithmetic for efficient computation.
  */
 public final class MidpointCircle {
 
@@ -17,6 +20,7 @@ public final class MidpointCircle {
 
     /**
      * Generates points on the circumference of a circle using the midpoint circle algorithm.
+      * Generates points on the circumference of a circle using the midpoint circle 算法.
      *
      * @param centerX The x-coordinate of the circle's center.
      * @param centerY The y-coordinate of the circle's center.
@@ -64,6 +68,7 @@ public final class MidpointCircle {
 
     /**
      * Adds the symmetric points in all octants of the circle based on the current x and y values.
+      * 翻译：Adds the symmetric points in all octants of the circle based on the current x and y values.
      *
      * @param points  The list to which symmetric points will be added.
      * @param centerX The x-coordinate of the circle's center.

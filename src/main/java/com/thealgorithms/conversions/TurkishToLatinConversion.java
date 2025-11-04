@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * Converts turkish character to latin character
+  * 翻译：Converts turkish character to latin character
  *
  * @author Özgün Gökşenli
  */
@@ -11,10 +12,15 @@ public final class TurkishToLatinConversion {
 
     /**
      * This method converts a turkish character to latin character.
+      * 此方法 converts a turkish character to latin character.
      * Steps:
+      * 翻译：Steps:
      * 1. Define turkish characters and their corresponding latin characters
+      * 翻译：1. Define turkish characters and their corresponding latin characters
      * 2. Replace all turkish characters with their corresponding latin characters
+      * 翻译：2. Replace all turkish characters with their corresponding latin characters
      * 3. Return the converted string
+      * 3. Return the converted 字符串
      *
      * @param param String paramter
      * @return String

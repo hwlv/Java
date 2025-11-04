@@ -17,7 +17,7 @@ public final class CoinChange {
         // Sort the coin denominations in descending order
         Arrays.sort(coins, Comparator.reverseOrder());
 
-        ArrayList<Integer> ans = new ArrayList<>(); // List to store selected coins
+        ArrayList<Integer> ans = new ArrayList<>(); // List to store selected coins // 翻译：List to store selected coins
 
         // Iterate through the coin denominations
         for (int i = 0; i < coins.length; i++) {
@@ -25,8 +25,8 @@ public final class CoinChange {
             if (coins[i] <= amount) {
                 // Repeatedly subtract the coin denomination from the remaining amount
                 while (coins[i] <= amount) {
-                    ans.add(coins[i]); // Add the coin to the list of selected coins
-                    amount -= coins[i]; // Update the remaining amount
+                    ans.add(coins[i]); // Add the coin to the list of selected coins // Add the coin to the 列表 of selected coins
+                    amount -= coins[i]; // Update the remaining amount // 翻译：Update the remaining amount
                 }
             }
         }

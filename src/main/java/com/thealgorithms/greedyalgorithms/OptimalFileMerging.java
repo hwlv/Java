@@ -4,16 +4,27 @@ import java.util.PriorityQueue;
 
 /**
  * Class to solve the Optimal File Merging Problem.
+  * 翻译：Class to solve the Optimal File Merging Problem.
  * The goal is to minimize the cost of merging files, where the cost of merging two files is the sum of their sizes.
+  * 翻译：The goal is to minimize the cost of merging files, where the cost of merging two files is the sum of their sizes.
  * The cost of merging all files is the sum of the costs of merging each pair of files.
+  * 翻译：The cost of merging all files is the sum of the costs of merging each pair of files.
  * Example:
+  * 翻译：Example:
  * files = [4, 3, 2, 6]
+  * 翻译：files = [4, 3, 2, 6]
  * The minimum cost to merge all files is 29.
+  * 翻译：The minimum cost to merge all files is 29.
  * Steps:
+  * 翻译：Steps:
  * 1. Merge files 2 and 3 (cost = 2 + 3 = 5). New files = [4, 5, 6]
+  * 翻译：1. Merge files 2 and 3 (cost = 2 + 3 = 5). New files = [4, 5, 6]
  * 2. Merge files 4 and 5 (cost = 4 + 5 = 9). New files = [6, 9]
+  * 翻译：2. Merge files 4 and 5 (cost = 4 + 5 = 9). New files = [6, 9]
  * 3. Merge files 6 and 9 (cost = 6 + 9 = 15). New files = [15]
+  * 翻译：3. Merge files 6 and 9 (cost = 6 + 9 = 15). New files = [15]
  * Total cost = 5 + 9 + 15 = 29
+  * 翻译：Total cost = 5 + 9 + 15 = 29
  *
  * @author Hardvan
  */
@@ -23,11 +34,17 @@ public final class OptimalFileMerging {
 
     /**
      * Calculates the minimum cost to merge all files.
+      * 翻译：Calculates the minimum cost to merge all files.
      * Steps:
+      * 翻译：Steps:
      * 1. Add all files to a min heap.
+      * 1. Add all files to a min 堆.
      * 2. Remove the two smallest files from the heap, merge them, and add the result back to the heap.
+      * 2. Remove the two smallest files from the 堆, merge them, and add the result back to the 堆.
      * 3. Repeat step 2 until there is only one file left in the heap.
+      * 3. Repeat step 2 until there is only one file left in the 堆.
      * 4. The total cost is the sum of all the costs of merging the files.
+      * 翻译：4. The total cost is the sum of all the costs of merging the files.
      *
      * @param files array of file sizes
      * @return the minimum cost to merge the files

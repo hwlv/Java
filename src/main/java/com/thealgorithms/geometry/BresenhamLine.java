@@ -6,8 +6,11 @@ import java.util.List;
 
 /**
  * The {@code BresenhamLine} class implements the Bresenham's line algorithm,
+  * The {@code BresenhamLine} 类 implements the Bresenham's line 算法,
  * which is an efficient way to determine the points of a straight line
+  * 翻译：which is an efficient way to determine the points of a straight line
  * between two given points in a 2D space.
+  * 翻译：between two given points in a 2D space.
  *
  * <p>This algorithm uses integer arithmetic to calculate the points,
  * making it suitable for rasterization in computer graphics.</p>
@@ -22,6 +25,7 @@ public final class BresenhamLine {
 
     /**
      * Finds the list of points that form a straight line between two endpoints.
+      * Finds the 列表 of points that form a straight line between two endpoints.
      *
      * @param x0 the x-coordinate of the starting point
      * @param y0 the y-coordinate of the starting point
@@ -33,19 +37,19 @@ public final class BresenhamLine {
         List<Point> line = new ArrayList<>();
 
         // Calculate differences and steps for each axis
-        int dx = Math.abs(x1 - x0); // Change in x
-        int dy = Math.abs(y1 - y0); // Change in y
-        int sx = (x0 < x1) ? 1 : -1; // Step in x direction
-        int sy = (y0 < y1) ? 1 : -1; // Step in y direction
-        int err = dx - dy; // Initial error term
+        int dx = Math.abs(x1 - x0); // Change in x // 翻译：Change in x
+        int dy = Math.abs(y1 - y0); // Change in y // 翻译：Change in y
+        int sx = (x0 < x1) ? 1 : -1; // Step in x direction // 翻译：Step in x direction
+        int sy = (y0 < y1) ? 1 : -1; // Step in y direction // 翻译：Step in y direction
+        int err = dx - dy; // Initial error term // 翻译：Initial error term
 
         // Loop until we reach the endpoint
         while (true) {
-            line.add(new Point(x0, y0)); // Add current point to the line
+            line.add(new Point(x0, y0)); // Add current point to the line // 翻译：Add current point to the line
 
             // Check if we've reached the endpoint
             if (x0 == x1 && y0 == y1) {
-                break; // Exit loop if endpoint is reached
+                break; // Exit loop if endpoint is reached // 翻译：Exit loop if endpoint is reached
             }
 
             // Calculate error term doubled for decision making
@@ -53,17 +57,17 @@ public final class BresenhamLine {
 
             // Adjust x coordinate if necessary
             if (e2 > -dy) {
-                err -= dy; // Update error term
-                x0 += sx; // Move to next point in x direction
+                err -= dy; // Update error term // 翻译：Update error term
+                x0 += sx; // Move to next point in x direction // 翻译：Move to next point in x direction
             }
 
             // Adjust y coordinate if necessary
             if (e2 < dx) {
-                err += dx; // Update error term
-                y0 += sy; // Move to next point in y direction
+                err += dx; // Update error term // 翻译：Update error term
+                y0 += sy; // Move to next point in y direction // 翻译：Move to next point in y direction
             }
         }
 
-        return line; // Return the list of points forming the line
+        return line; // Return the list of points forming the line // Return the 列表 of points forming the line
     }
 }

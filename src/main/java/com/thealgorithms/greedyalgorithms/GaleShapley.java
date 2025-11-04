@@ -6,6 +6,7 @@ import java.util.Map;
 
 /**
  * Implementation of the Gale-Shapley Algorithm for Stable Matching.
+  * 翻译：Implementation of the Gale-Shapley Algorithm for Stable Matching.
  * Problem link: https://en.wikipedia.org/wiki/Stable_marriage_problem
  */
 public final class GaleShapley {
@@ -15,6 +16,7 @@ public final class GaleShapley {
 
     /**
      * Function to find stable matches between men and women.
+      * 翻译：Function to find stable matches between men and women.
      *
      * @param womenPrefs A map containing women's preferences where each key is a woman and the value is an array of men in order of preference.
      * @param menPrefs   A map containing men's preferences where each key is a man and the value is an array of women in order of preference.
@@ -27,12 +29,12 @@ public final class GaleShapley {
 
         // While there are free men
         while (!freeMen.isEmpty()) {
-            String man = freeMen.poll(); // Get the first free man
-            LinkedList<String> manPref = menPrefs.get(man); // Get the preferences of the man
+            String man = freeMen.poll(); // Get the first free man // 翻译：Get the first free man
+            LinkedList<String> manPref = menPrefs.get(man); // Get the preferences of the man // 翻译：Get the preferences of the man
 
             // Check if manPref is null or empty
             if (manPref == null || manPref.isEmpty()) {
-                continue; // Skip if no preferences
+                continue; // Skip if no preferences // 翻译：Skip if no preferences
             }
 
             // Propose to the first woman in the man's preference list
@@ -48,18 +50,18 @@ public final class GaleShapley {
 
                 // Check if womanPrefList is null
                 if (womanPrefList == null) {
-                    continue; // Skip if no preferences for the woman
+                    continue; // Skip if no preferences for the woman // 翻译：Skip if no preferences for the woman
                 }
 
                 if (womanPrefList.indexOf(man) < womanPrefList.indexOf(fiance)) {
                     engagements.put(woman, man);
-                    freeMen.add(fiance); // Previous fiance becomes free
+                    freeMen.add(fiance); // Previous fiance becomes free // 翻译：Previous fiance becomes free
                 } else {
                     // Woman rejects the new proposal, the man remains free
                     freeMen.add(man);
                 }
             }
         }
-        return engagements; // Return the stable matches
+        return engagements; // Return the stable matches // 翻译：Return the stable matches
     }
 }

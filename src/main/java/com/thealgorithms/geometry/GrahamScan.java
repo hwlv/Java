@@ -6,11 +6,16 @@ import java.util.Stack;
 
 /**
  * A Java program that computes the convex hull using the Graham Scan algorithm.
+  * A Java program that computes the convex hull using the Graham Scan 算法.
  * The time complexity is O(n) in the best case and O(n log(n)) in the worst case.
+  * The 时间复杂度 is O(n) in the best case and O(n log(n)) in the worst case.
  * The space complexity is O(n).
+  * The 空间复杂度 is O(n).
  * This algorithm is applicable only to integral coordinates.
+  * This 算法 is applicable only to integral coordinates.
  *
  * References:
+  * 翻译：References:
  * https://github.com/TheAlgorithms/C-Plus-Plus/blob/master/geometry/graham_scan_algorithm.cpp
  * https://github.com/TheAlgorithms/C-Plus-Plus/blob/master/geometry/graham_scan_functions.hpp
  * https://algs4.cs.princeton.edu/99hull/GrahamScan.java.html

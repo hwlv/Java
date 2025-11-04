@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * A utility class to convert integers into Roman numerals.
+  * A utility 类 to convert integers into Roman numerals.
  *
  * <p>Roman numerals follow these rules:
  * <ul>
@@ -20,8 +21,10 @@ package com.thealgorithms.conversions;
  *
  * <p>Conversion is based on repeatedly subtracting the largest possible Roman numeral value
  * from the input number until it reaches zero. For example, 1994 is converted as:
+  * 翻译：from the input number until it reaches zero. For example, 1994 is converted as:
  * <pre>
  *   1994 -> MCMXCIV (1000 + 900 + 90 + 4)
+  * 翻译：1994 -> MCMXCIV (1000 + 900 + 90 + 4)
  * </pre>
  */
 public final class IntegerToRoman {
@@ -37,7 +40,9 @@ public final class IntegerToRoman {
 
     /**
      * Converts an integer to its Roman numeral representation.
+      * 翻译：Converts an integer to its Roman numeral representation.
      * Steps:
+      * 翻译：Steps:
      * <ol>
      *     <li>Iterate over the Roman numeral values in descending order</li>
      *     <li>Calculate how many times a numeral fits</li>
@@ -50,6 +55,7 @@ public final class IntegerToRoman {
      * @param num the integer value to convert (must be greater than 0)
      * @return the Roman numeral representation of the input integer
      *         or an empty string if the input is non-positive
+      * or an empty 字符串 if the input is non-positive
      */
     public static String integerToRoman(int num) {
         if (num <= 0) {

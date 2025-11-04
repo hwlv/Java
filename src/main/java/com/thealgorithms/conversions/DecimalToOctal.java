@@ -2,6 +2,7 @@ package com.thealgorithms.conversions;
 
 /**
  * This class converts Decimal numbers to Octal Numbers
+  * This 类 converts Decimal numbers to Octal Numbers
  */
 public final class DecimalToOctal {
     private static final int OCTAL_BASE = 8;
@@ -13,6 +14,7 @@ public final class DecimalToOctal {
 
     /**
      * Converts a decimal number to its octal equivalent.
+      * 翻译：Converts a decimal number to its octal equivalent.
      *
      * @param decimal The decimal number to convert.
      * @return The octal equivalent as an integer.

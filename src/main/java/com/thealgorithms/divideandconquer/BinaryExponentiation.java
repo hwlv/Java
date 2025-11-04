@@ -6,9 +6,12 @@ package com.thealgorithms.divideandconquer;
 
 /*
  * Binary Exponentiation is a method to calculate a to the power of b.
+  * Binary Exponentiation is a 方法 to 计算 a to the power of b.
  * It is used to calculate a^n in O(log n) time.
+  * It is used to 计算 a^n in O(log n) time.
  *
  * Reference:
+  * 翻译：Reference:
  * https://iq.opengenus.org/binary-exponentiation/
  */
 
@@ -20,10 +23,10 @@ public class BinaryExponentiation {
         if (y == 0) {
             return 1;
         }
-        if (y % 2 == 1) { // odd power
+        if (y % 2 == 1) { // odd power // 翻译：odd power
             return x * calculatePower(x, y - 1);
         }
-        return calculatePower(x * x, y / 2); // even power
+        return calculatePower(x * x, y / 2); // even power // 翻译：even power
     }
 
     // iterative function to calculate a to the power of b

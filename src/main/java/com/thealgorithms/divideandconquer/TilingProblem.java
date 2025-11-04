@@ -2,15 +2,22 @@ package com.thealgorithms.divideandconquer;
 
 /**
  * This class provides a solution to the Tiling Problem using divide-and-conquer.
+  * This 类 provides a solution to the Tiling Problem using divide-and-conquer.
  * <p>
  * The Tiling Problem involves filling a 2^n x 2^n board with a single missing
+  * 翻译：The Tiling Problem involves filling a 2^n x 2^n board with a single missing
  * square using L-shaped tiles (each tile covers exactly three squares).
+  * 翻译：square using L-shaped tiles (each tile covers exactly three squares).
  * The algorithm recursively divides the board into four quadrants, places an
+  * The 算法 recursively divides the board into four quadrants, places an
  * L-shaped tile in the appropriate quadrant, and fills the remaining areas.
+  * 翻译：L-shaped tile in the appropriate quadrant, and fills the remaining areas.
  *
  * <p>Applications:
  * - Used in graphics and image processing.
+  * - Used in 图ics and image 处理ing.
  * - Helpful in solving puzzles and tiling problems in competitive programming.
+  * 翻译：- Helpful in solving puzzles and tiling problems in competitive programming.
  *
  * @author Hardvan
  */
@@ -20,16 +27,19 @@ public final class TilingProblem {
 
     /**
      * A counter used to label the L-shaped tiles placed on the board.
+      * 翻译：A counter used to label the L-shaped tiles placed on the board.
      */
     private static int tile = 1;
 
     /**
      * A 2D array representing the board to be tiled.
+      * A 2D 数组 representing the board to be tiled.
      */
     private static int[][] board;
 
     /**
      * Solves the tiling problem for a 2^n x 2^n board with one missing square.
+      * 翻译：Solves the tiling problem for a 2^n x 2^n board with one missing square.
      *
      * @param size The size of the board (must be a power of 2).
      * @param missingRow The row index of the missing square.
@@ -44,11 +54,15 @@ public final class TilingProblem {
 
     /**
      * Recursively fills the board with L-shaped tiles.
+      * 翻译：Recursively fills the board with L-shaped tiles.
      *
      * <p>The board is divided into four quadrants. Depending on the location of
      * the missing square, an L-shaped tile is placed at the center of the board
+      * 翻译：the missing square, an L-shaped tile is placed at the center of the board
      * to cover three of the four quadrants. The process is then repeated for
+      * to cover three of the four quadrants. The 处理 is then repeated for
      * each quadrant until the entire board is filled.
+      * 翻译：each quadrant until the entire board is filled.
      *
      * @param size The current size of the sub-board.
      * @param row The starting row index of the current sub-board.

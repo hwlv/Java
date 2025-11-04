@@ -2,8 +2,11 @@ package com.thealgorithms.greedyalgorithms;
 
 /**
  * The StockProfitCalculator class provides a method to calculate the maximum profit
+  * The StockProfitCalculator 类 provides a 方法 to 计算 the maximum profit
  * that can be made from a single buy and sell of one share of stock.
+  * 翻译：that can be made from a single buy and sell of one share of stock.
  * The approach uses a greedy algorithm to efficiently determine the maximum profit.
+  * The approach uses a greedy 算法 to efficiently determine the maximum profit.
  *
  * @author Hardvan
  */
@@ -13,10 +16,12 @@ public final class StockProfitCalculator {
 
     /**
      * Calculates the maximum profit from a list of stock prices.
+      * Calculates the maximum profit from a 列表 of stock prices.
      *
      * @param prices an array of integers representing the stock prices on different days
      * @return the maximum profit that can be achieved from a single buy and sell
      * transaction, or 0 if no profit can be made
+      * 翻译：transaction, or 0 if no profit can be made
      */
     public static int maxProfit(int[] prices) {
         if (prices == null || prices.length == 0) {

@@ -5,12 +5,18 @@ import java.util.Comparator;
 
 /**
  * The FractionalKnapsack class provides a method to solve the fractional knapsack problem
+  * The FractionalKnapsack 类 provides a 方法 to solve the fractional knapsack problem
  * using a greedy algorithm approach. It allows for selecting fractions of items to maximize
+  * using a greedy 算法 approach. It allows for selecting fractions of items to maximize
  * the total value in a knapsack with a given weight capacity.
+  * 翻译：the total value in a knapsack with a given weight capacity.
  *
  * The problem consists of a set of items, each with a weight and a value, and a knapsack
+  * 翻译：The problem consists of a set of items, each with a weight and a value, and a knapsack
  * that can carry a maximum weight. The goal is to maximize the value of items in the knapsack,
+  * 翻译：that can carry a maximum weight. The goal is to maximize the value of items in the knapsack,
  * allowing for the inclusion of fractions of items.
+  * 翻译：allowing for the inclusion of fractions of items.
  *
  * Problem Link: https://en.wikipedia.org/wiki/Continuous_knapsack_problem
  */
@@ -20,6 +26,7 @@ public final class FractionalKnapsack {
 
     /**
      * Computes the maximum value that can be accommodated in a knapsack of a given capacity.
+      * 翻译：Computes the maximum value that can be accommodated in a knapsack of a given capacity.
      *
      * @param weight an array of integers representing the weights of the items
      * @param value an array of integers representing the values of the items

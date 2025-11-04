@@ -4,10 +4,12 @@ import java.util.Collections;
 
 /**
  * BinaryAddition class to perform binary addition of two binary strings.
+  * BinaryAddition 类 to perform binary addition of two binary 字符串s.
  */
 public class BinaryAddition {
     /**
      * Computes the sum of two binary characters and a carry.
+      * 翻译：Computes the sum of two binary characters and a carry.
      * @param a First binary character ('0' or '1').
      * @param b Second binary character ('0' or '1').
      * @param carry The carry from the previous operation ('0' or '1').
@@ -28,6 +30,7 @@ public class BinaryAddition {
     }
     /**
      * Computes the carry for the next higher bit from two binary characters and a carry.
+      * 翻译：Computes the carry for the next higher bit from two binary characters and a carry.
      * @param a First binary character ('0' or '1').
      * @param b Second binary character ('0' or '1').
      * @param carry The carry from the previous operation ('0' or '1').
@@ -48,6 +51,7 @@ public class BinaryAddition {
     }
     /**
      * Adds two binary strings and returns their sum as a binary string.
+      * Adds two binary 字符串s and 返回s their sum as a binary 字符串.
      * @param a First binary string.
      * @param b Second binary string.
      * @return Binary string representing the sum of the two binary inputs.

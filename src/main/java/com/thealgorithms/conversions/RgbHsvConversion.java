@@ -4,12 +4,19 @@ import java.util.Arrays;
 
 /**
  * The RGB color model is an additive color model in which red, green, and blue
+  * 翻译：The RGB color model is an additive color model in which red, green, and blue
  * light are added together in various ways to reproduce a broad array of
+  * light are added together in various ways to reproduce a broad 数组 of
  * colors. The name of the model comes from the initials of the three additive
+  * 翻译：colors. The name of the model comes from the initials of the three additive
  * primary colors, red, green, and blue. Meanwhile, the HSV representation
+  * 翻译：primary colors, red, green, and blue. Meanwhile, the HSV representation
  * models how colors appear under light. In it, colors are represented using
+  * 翻译：models how colors appear under light. In it, colors are represented using
  * three components: hue, saturation and (brightness-)value. This class provides
+  * three components: hue, saturation and (brightness-)value. This 类 provides
  * methods for converting colors from one representation to the other.
+  * 方法s for converting colors from one representation to the other.
  * (description adapted from <a href="https://en.wikipedia.org/wiki/RGB_color_model">[1]</a> and
  * <a href="https://en.wikipedia.org/wiki/HSL_and_HSV">[2]</a>).
  */
@@ -49,6 +56,7 @@ public final class RgbHsvConversion {
 
     /**
      * Conversion from the HSV-representation to the RGB-representation.
+      * Con版本 from the HSV-representation to the RGB-representation.
      *
      * @param hue Hue of the color.
      * @param saturation Saturation of the color.
@@ -78,6 +86,7 @@ public final class RgbHsvConversion {
 
     /**
      * Conversion from the RGB-representation to the HSV-representation.
+      * Con版本 from the RGB-representation to the HSV-representation.
      *
      * @param red Red-component of the color.
      * @param green Green-component of the color.

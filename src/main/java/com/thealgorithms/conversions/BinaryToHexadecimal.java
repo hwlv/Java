@@ -5,6 +5,7 @@ import java.util.Map;
 
 /**
  * Converts any Binary Number to a Hexadecimal Number
+  * 翻译：Converts any Binary Number to a Hexadecimal Number
  *
  * @author Nishita Aggarwal
  */
@@ -20,6 +21,7 @@ public final class BinaryToHexadecimal {
 
     /**
      * Converts a binary number to a hexadecimal number.
+      * 翻译：Converts a binary number to a hexadecimal number.
      *
      * @param binary The binary number to convert.
      * @return The hexadecimal representation of the binary number.
@@ -47,6 +49,7 @@ public final class BinaryToHexadecimal {
 
     /**
      * Initializes the hexadecimal map with decimal to hexadecimal mappings.
+      * 翻译：Initializes the hexadecimal map with decimal to hexadecimal mappings.
      *
      * @return The initialized map containing mappings from decimal numbers to hexadecimal digits.
      */

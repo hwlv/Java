@@ -6,8 +6,11 @@ import java.util.List;
 
 /**
  * The MidpointEllipse class implements the Midpoint Ellipse Drawing Algorithm.
+  * The MidpointEllipse 类 implements the Midpoint Ellipse Drawing Algorithm.
  * This algorithm efficiently computes the points on an ellipse by dividing it into two regions
+  * This 算法 efficiently computes the points on an ellipse by dividing it into two regions
  * and using decision parameters to determine the next point to plot.
+  * and using decision 参数eters to determine the next point to plot.
  */
 public final class MidpointEllipse {
 
@@ -17,6 +20,7 @@ public final class MidpointEllipse {
 
     /**
      * Draws an ellipse using the Midpoint Ellipse Algorithm.
+      * 翻译：Draws an ellipse using the Midpoint Ellipse Algorithm.
      *
      * @param centerX the x-coordinate of the center of the ellipse
      * @param centerY the y-coordinate of the center of the ellipse
@@ -29,7 +33,7 @@ public final class MidpointEllipse {
 
         // Handle degenerate cases with early returns
         if (a == 0 && b == 0) {
-            points.add(new int[] {centerX, centerY}); // Only the center point
+            points.add(new int[] {centerX, centerY}); // Only the center point // 翻译：Only the center point
             return points;
         }
 
@@ -38,7 +42,7 @@ public final class MidpointEllipse {
             for (int y = centerY - b; y <= centerY + b; y++) {
                 points.add(new int[] {centerX, y});
             }
-            return points; // Early return
+            return points; // Early return // Early 返回
         }
 
         if (b == 0) {
@@ -46,17 +50,18 @@ public final class MidpointEllipse {
             for (int x = centerX - a; x <= centerX + a; x++) {
                 points.add(new int[] {x, centerY});
             }
-            return points; // Early return
+            return points; // Early return // Early 返回
         }
 
         // Normal case: Non-degenerate ellipse
         computeEllipsePoints(points, centerX, centerY, a, b);
 
-        return points; // Return all calculated points of the ellipse
+        return points; // Return all calculated points of the ellipse // Return all 计算d points of the ellipse
     }
 
     /**
      * Computes points of a non-degenerate ellipse using the Midpoint Ellipse Algorithm.
+      * Computes points of a non-de生成 ellipse using the Midpoint Ellipse Algorithm.
      *
      * @param points    the list to which points will be added
      * @param centerX  the x-coordinate of the center of the ellipse
@@ -65,13 +70,13 @@ public final class MidpointEllipse {
      * @param b        the length of the semi-minor axis (vertical radius)
      */
     private static void computeEllipsePoints(Collection<int[]> points, int centerX, int centerY, int a, int b) {
-        int x = 0; // Initial x-coordinate
-        int y = b; // Initial y-coordinate
+        int x = 0; // Initial x-coordinate // 翻译：Initial x-coordinate
+        int y = b; // Initial y-coordinate // 翻译：Initial y-coordinate
 
         // Region 1: Initial decision parameter
-        double d1 = (b * b) - (a * a * b) + (0.25 * a * a); // Decision variable for region 1
-        double dx = 2.0 * b * b * x; // Change in x
-        double dy = 2.0 * a * a * y; // Change in y
+        double d1 = (b * b) - (a * a * b) + (0.25 * a * a); // Decision variable for region 1 // 翻译：Decision variable for region 1
+        double dx = 2.0 * b * b * x; // Change in x // 翻译：Change in x
+        double dy = 2.0 * a * a * y; // Change in y // 翻译：Change in y
 
         // Region 1: When the slope is less than 1
         while (dx < dy) {
@@ -80,14 +85,14 @@ public final class MidpointEllipse {
             // Update decision parameter and variables
             if (d1 < 0) {
                 x++;
-                dx += (2 * b * b); // Update x change
-                d1 += dx + (b * b); // Update decision parameter
+                dx += (2 * b * b); // Update x change // 翻译：Update x change
+                d1 += dx + (b * b); // Update decision parameter // Update decision 参数eter
             } else {
                 x++;
                 y--;
-                dx += (2 * b * b); // Update x change
-                dy -= (2 * a * a); // Update y change
-                d1 += dx - dy + (b * b); // Update decision parameter
+                dx += (2 * b * b); // Update x change // 翻译：Update x change
+                dy -= (2 * a * a); // Update y change // 翻译：Update y change
+                d1 += dx - dy + (b * b); // Update decision parameter // Update decision 参数eter
             }
         }
 
@@ -101,20 +106,21 @@ public final class MidpointEllipse {
             // Update decision parameter and variables
             if (d2 > 0) {
                 y--;
-                dy -= (2 * a * a); // Update y change
-                d2 += (a * a) - dy; // Update decision parameter
+                dy -= (2 * a * a); // Update y change // 翻译：Update y change
+                d2 += (a * a) - dy; // Update decision parameter // Update decision 参数eter
             } else {
                 y--;
                 x++;
-                dx += (2 * b * b); // Update x change
-                dy -= (2 * a * a); // Update y change
-                d2 += dx - dy + (a * a); // Update decision parameter
+                dx += (2 * b * b); // Update x change // 翻译：Update x change
+                dy -= (2 * a * a); // Update y change // 翻译：Update y change
+                d2 += dx - dy + (a * a); // Update decision parameter // Update decision 参数eter
             }
         }
     }
 
     /**
      * Adds points for all four quadrants of the ellipse based on symmetry.
+      * 翻译：Adds points for all four quadrants of the ellipse based on symmetry.
      *
      * @param points    the list to which points will be added
      * @param centerX  the x-coordinate of the center of the ellipse

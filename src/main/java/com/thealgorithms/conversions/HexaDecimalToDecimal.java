@@ -2,15 +2,19 @@ package com.thealgorithms.conversions;
 
 /**
  * Utility class for converting a hexadecimal string to its decimal representation.
+  * Utility 类 for converting a hexadecimal 字符串 to its decimal representation.
  * <p>
  * A hexadecimal number uses the base-16 numeral system, with the following characters:
+  * 翻译：A hexadecimal number uses the base-16 numeral system, with the following characters:
  * <ul>
  *   <li>Digits: 0-9</li>
  *   <li>Letters: A-F (case-insensitive)</li>
  * </ul>
  * Each character represents a power of 16. For example:
+  * 翻译：Each character represents a power of 16. For example:
  * <pre>
  *   Hexadecimal "A1" = 10*16^1 + 1*16^0 = 161 (decimal)
+  * 翻译：Hexadecimal "A1" = 10*16^1 + 1*16^0 = 161 (decimal)
  * </pre>
  *
  * <p>This class provides a method to perform the conversion without using built-in Java utilities.</p>
@@ -21,6 +25,7 @@ public final class HexaDecimalToDecimal {
 
     /**
      * Converts a hexadecimal string to its decimal integer equivalent.
+      * Converts a hexadecimal 字符串 to its decimal integer equivalent.
      * <p>The input string is case-insensitive, and must contain valid hexadecimal characters [0-9, A-F].</p>
      *
      * @param hex the hexadecimal string to convert

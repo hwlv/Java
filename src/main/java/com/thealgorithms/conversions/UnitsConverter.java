@@ -9,14 +9,19 @@ import org.apache.commons.lang3.tuple.Pair;
 
 /**
  * A class that handles unit conversions using affine transformations.
+  * A 类 that handles unit con版本s using affine 转换ations.
  *
  * <p>The {@code UnitsConverter} allows converting values between different units using
  * pre-defined affine conversion formulas. Each conversion is represented by an
+  * pre-defined affine con版本 formulas. Each con版本 is represented by an
  * {@link AffineConverter} that defines the scaling and offset for the conversion.
+  * {@link AffineConverter} that defines the scaling and offset for the con版本.
  *
  * <p>For each unit, both direct conversions (e.g., Celsius to Fahrenheit) and inverse
  * conversions (e.g., Fahrenheit to Celsius) are generated automatically. It also computes
+  * con版本s (e.g., Fahrenheit to Celsius) are 生成d automatically. It also computes
  * transitive conversions (e.g., Celsius to Kelvin via Fahrenheit if both conversions exist).
+  * transitive con版本s (e.g., Celsius to Kelvin via Fahrenheit if both con版本s exist).
  *
  * <p>Key features include:
  * <ul>
@@ -29,12 +34,18 @@ import org.apache.commons.lang3.tuple.Pair;
  * <h2>Example Usage</h2>
  * <pre>
  * Map&lt;Pair&lt;String, String&gt;, AffineConverter&gt; basicConversions = Map.ofEntries(
+  * Map&lt;Pair&lt;String, String&gt;, AffineConverter&gt; basicCon版本s = Map.ofEntries(
  *     entry(Pair.of("Celsius", "Fahrenheit"), new AffineConverter(9.0 / 5.0, 32.0)),
+  * 翻译：entry(Pair.of("Celsius", "Fahrenheit"), new AffineConverter(9.0 / 5.0, 32.0)),
  *     entry(Pair.of("Kelvin", "Celsius"), new AffineConverter(1.0, -273.15))
+  * 翻译：entry(Pair.of("Kelvin", "Celsius"), new AffineConverter(1.0, -273.15))
  * );
+  * 翻译：);
  *
  * UnitsConverter converter = new UnitsConverter(basicConversions);
+  * UnitsConverter converter = new UnitsConverter(basicCon版本s);
  * double result = converter.convert("Celsius", "Fahrenheit", 100.0);
+  * 翻译：double result = converter.convert("Celsius", "Fahrenheit", 100.0);
  * // Output: 212.0 (Celsius to Fahrenheit conversion of 100°C)
  * </pre>
  *
@@ -107,9 +118,11 @@ public final class UnitsConverter {
 
     /**
      * Constructor for {@code UnitsConverter}.
+      * 翻译：Constructor for {@code UnitsConverter}.
      *
      * <p>Accepts a map of basic conversions and automatically generates inverse and
      * transitive conversions.
+      * transitive con版本s.
      *
      * @param basicConversions the initial set of unit conversions to add.
      */
@@ -120,6 +133,7 @@ public final class UnitsConverter {
 
     /**
      * Converts a value from one unit to another.
+      * 翻译：Converts a value from one unit to another.
      *
      * @param inputUnit the unit of the input value.
      * @param outputUnit the unit to convert the value into.
@@ -138,6 +152,7 @@ public final class UnitsConverter {
 
     /**
      * Retrieves the set of all units supported by this converter.
+      * 翻译：Retrieves the set of all units supported by this converter.
      *
      * @return a set of available units.
      */

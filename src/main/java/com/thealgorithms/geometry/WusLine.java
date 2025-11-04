@@ -6,20 +6,32 @@ import java.util.List;
 
 /**
  * The {@code WusLine} class implements Xiaolin Wu's line drawing algorithm,
+  * The {@code WusLine} 类 implements Xiaolin Wu's line drawing 算法,
  * which produces anti-aliased lines by varying pixel brightness
+  * 翻译：which produces anti-aliased lines by varying pixel brightness
  * according to the line's proximity to pixel centers.
+  * 翻译：according to the line's proximity to pixel centers.
  *
  * This implementation returns the pixel coordinates along with
+  * This implementation 返回s the pixel coordinates along with
  * their associated intensity values (in range [0.0, 1.0]), allowing
+  * 翻译：their associated intensity values (in range [0.0, 1.0]), allowing
  * rendering systems to blend accordingly.
+  * 翻译：rendering systems to blend accordingly.
  *
  * The algorithm works by:
+  * The 算法 works by:
  * - Computing a line's intersection with pixel boundaries
+  * 翻译：- Computing a line's intersection with pixel boundaries
  * - Assigning intensity values based on distance from pixel centers
+  * 翻译：- Assigning intensity values based on distance from pixel centers
  * - Drawing pairs of pixels perpendicular to the line's direction
+  * 翻译：- Drawing pairs of pixels perpendicular to the line's direction
  *
  * Reference: Xiaolin Wu, "An Efficient Antialiasing Technique",
+  * 翻译：Reference: Xiaolin Wu, "An Efficient Antialiasing Technique",
  * Computer Graphics (SIGGRAPH '91 Proceedings).
+  * 翻译：Computer Graphics (SIGGRAPH '91 Proceedings).
  *
  */
 public final class WusLine {
@@ -30,9 +42,12 @@ public final class WusLine {
 
     /**
      * Represents a pixel and its intensity for anti-aliased rendering.
+      * 翻译：Represents a pixel and its intensity for anti-aliased rendering.
      *
      * The intensity value determines how bright the pixel should be drawn,
+      * 翻译：The intensity value determines how bright the pixel should be drawn,
      * with 1.0 being fully opaque and 0.0 being fully transparent.
+      * 翻译：with 1.0 being fully opaque and 0.0 being fully transparent.
      */
     public static class Pixel {
         /** The pixel's coordinate on the screen. */
@@ -43,6 +58,7 @@ public final class WusLine {
 
         /**
          * Constructs a new Pixel with the given coordinates and intensity.
+          * 翻译：Constructs a new Pixel with the given coordinates and intensity.
          *
          * @param x the x-coordinate of the pixel
          * @param y the y-coordinate of the pixel
@@ -56,6 +72,7 @@ public final class WusLine {
 
     /**
      * Internal class to hold processed endpoint data.
+      * Internal 类 to hold 处理ed endpoint data.
      */
     private static class EndpointData {
         final int xPixel;
@@ -73,10 +90,14 @@ public final class WusLine {
 
     /**
      * Draws an anti-aliased line using Wu's algorithm.
+      * Draws an anti-aliased line using Wu's 算法.
      *
      * The algorithm produces smooth lines by drawing pairs of pixels at each
+      * The 算法 produces smooth lines by drawing pairs of pixels at each
      * x-coordinate (or y-coordinate for steep lines), with intensities based on
+      * 翻译：x-coordinate (or y-coordinate for steep lines), with intensities based on
      * the line's distance from pixel centers.
+      * 翻译：the line's distance from pixel centers.
      *
      * @param x0 the x-coordinate of the line's start point
      * @param y0 the y-coordinate of the line's start point
@@ -84,6 +105,7 @@ public final class WusLine {
      * @param y1 the y-coordinate of the line's end point
      * @return a list of {@link Pixel} objects representing the anti-aliased line,
      *         ordered from start to end
+      * 翻译：ordered from start to end
      */
     public static List<Pixel> drawLine(int x0, int y0, int x1, int y1) {
         List<Pixel> pixels = new ArrayList<>();
@@ -134,6 +156,7 @@ public final class WusLine {
 
     /**
      * Processes a line endpoint to determine its pixel coordinates and intensities.
+      * 翻译：Processes a line endpoint to determine its pixel coordinates and intensities.
      *
      * @param x the x-coordinate of the endpoint
      * @param y the y-coordinate of the endpoint
@@ -154,6 +177,7 @@ public final class WusLine {
 
     /**
      * Adds the two endpoint pixels (one above, one below the line) to the pixel list.
+      * Adds the two endpoint pixels (one above, one below the line) to the pixel 列表.
      *
      * @param pixels the list to add pixels to
      * @param endpoint the endpoint data containing coordinates and gaps
@@ -174,6 +198,7 @@ public final class WusLine {
 
     /**
      * Draws the main portion of the line between the two endpoints.
+      * 翻译：Draws the main portion of the line between the two endpoints.
      *
      * @param pixels the list to add pixels to
      * @param firstEndpoint the processed start endpoint
@@ -205,6 +230,7 @@ public final class WusLine {
 
     /**
      * Returns the fractional part of a number.
+      * 翻译：Returns the fractional part of a number.
      *
      * @param x the input number
      * @return the fractional part (always in range [0.0, 1.0))
@@ -215,6 +241,7 @@ public final class WusLine {
 
     /**
      * Returns the reverse fractional part of a number (1 - fractional part).
+      * 翻译：Returns the reverse fractional part of a number (1 - fractional part).
      *
      * @param x the input number
      * @return 1.0 minus the fractional part (always in range (0.0, 1.0])
@@ -225,6 +252,7 @@ public final class WusLine {
 
     /**
      * Rounds a number to the nearest integer.
+      * 翻译：Rounds a number to the nearest integer.
      *
      * @param x the input number
      * @return the nearest integer value as a double
