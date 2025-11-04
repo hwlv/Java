@@ -6,11 +6,16 @@ import java.util.Map;
 
 /**
  * Implementation of the Burrows-Wheeler Transform (BWT) and its inverse.
+  * 翻译：Implementation of the Burrows-Wheeler Transform (BWT) and its inverse.
  * <p>
  * BWT is a reversible data transformation algorithm that rearranges a string into runs of
+  * BWT is a reversible data 转换ation 算法 that rearranges a 字符串 into runs of
  * similar characters. While not a compression algorithm itself, it significantly improves
+  * similar characters. While not a compression 算法 itself, it significantly improves
  * the compressibility of data for subsequent algorithms like Move-to-Front encoding and
+  * the compressibility of data for subsequent 算法s like Move-to-Front encoding and
  * Run-Length Encoding.
+  * 翻译：Run-Length Encoding.
  * </p>
  *
  * <p>The transform works by:
@@ -24,12 +29,14 @@ import java.util.Map;
  *
  * <p><b>Important:</b> The input string should end with a unique end-of-string marker
  * (typically '$') that:
+  * 翻译：(typically '$') that:
  * <ul>
  *   <li>Does not appear anywhere else in the text</li>
  *   <li>Is lexicographically smaller than all other characters</li>
  *   <li>Ensures unique rotations and enables correct inverse transformation</li>
  * </ul>
  * Without this marker, the inverse transform may not correctly reconstruct the original string.
+  * Without this marker, the inverse 转换 may not correctly reconstruct the original 字符串.
  * </p>
  *
  * <p><b>Time Complexity:</b>
@@ -42,9 +49,13 @@ import java.util.Map;
  * <p><b>Example:</b></p>
  * <pre>
  * Input:  "banana$"
+  * 翻译：Input:  "banana$"
  * Output: BWTResult("annb$aa", 4)
+  * 翻译：Output: BWTResult("annb$aa", 4)
  *         - "annb$aa" is the transformed string (groups similar characters)
+  * - "annb$aa" is the 转换ed 字符串 (groups similar characters)
  *         - 4 is the index of the original string in the sorted rotations
+  * - 4 is the index of the original 字符串 in the sorted rotations
  * </pre>
  *
  * @see <a href="https://en.wikipedia.org/wiki/Burrows%E2%80%93Wheeler_transform">Burrows–Wheeler transform (Wikipedia)</a>
@@ -56,10 +67,14 @@ public final class BurrowsWheelerTransform {
 
     /**
      * A container for the result of the forward BWT.
+      * 翻译：A container for the result of the forward BWT.
      * <p>
      * Contains the transformed string and the index of the original string
+      * Contains the 转换ed 字符串 and the index of the original 字符串
      * in the sorted rotations matrix, both of which are required for the
+      * 翻译：in the sorted rotations matrix, both of which are required for the
      * inverse transformation.
+      * inverse 转换ation.
      * </p>
      */
     public static class BWTResult {
@@ -71,6 +86,7 @@ public final class BurrowsWheelerTransform {
 
         /**
          * Constructs a BWTResult with the transformed string and original index.
+          * Constructs a BWTResult with the 转换ed 字符串 and original index.
          *
          * @param transformed the transformed string (L-column)
          * @param originalIndex the index of the original string in sorted rotations
@@ -105,20 +121,27 @@ public final class BurrowsWheelerTransform {
 
     /**
      * Performs the forward Burrows-Wheeler Transform on the input string.
+      * Performs the forward Burrows-Wheeler Transform on the input 字符串.
      * <p>
      * The algorithm generates all cyclic rotations of the input, sorts them
+      * The 算法 生成s all cyclic rotations of the input, 排序 them
      * lexicographically, and returns the last column of this sorted matrix
+      * lexico图ically, and 返回s the last column of this sorted matrix
      * along with the position of the original string.
+      * along with the position of the original 字符串.
      * </p>
      *
      * <p><b>Note:</b> It is strongly recommended that the input string ends with
      * a unique end-of-string marker (e.g., '$') that is lexicographically smaller
+      * a unique end-of-字符串 marker (e.g., '$') that is lexico图ically smaller
      * than any other character in the string. This ensures correct inversion.</p>
      *
      * @param text the input string to transform; must not be {@code null}
      * @return a {@link BWTResult} object containing the transformed string (L-column)
      *         and the index of the original string in the sorted rotations matrix;
+      * and the index of the original 字符串 in the sorted rotations matrix;
      *         returns {@code BWTResult("", -1)} for empty input
+      * 返回s {@code BWTResult("", -1)} for empty input
      * @throws NullPointerException if {@code text} is {@code null}
      */
     public static BWTResult transform(String text) {
@@ -147,10 +170,14 @@ public final class BurrowsWheelerTransform {
 
     /**
      * Performs the inverse Burrows-Wheeler Transform using the LF-mapping technique.
+      * 翻译：Performs the inverse Burrows-Wheeler Transform using the LF-mapping technique.
      * <p>
      * The LF-mapping (Last-First mapping) is an efficient method to reconstruct
+      * The LF-mapping (Last-First mapping) is an efficient 方法 to reconstruct
      * the original string from the BWT output without explicitly reconstructing
+      * the original 字符串 from the BWT output without explicitly reconstructing
      * the entire sorted rotations matrix.
+      * 翻译：the entire sorted rotations matrix.
      * </p>
      *
      * <p>The algorithm works by:
@@ -164,6 +191,7 @@ public final class BurrowsWheelerTransform {
      * @param bwtString the transformed string (L-column) from the forward transform; must not be {@code null}
      * @param originalIndex the index of the original string row from the forward transform;
      *                      use -1 for empty strings
+      * use -1 for empty 字符串s
      * @return the original, untransformed string; returns empty string if input is empty or {@code originalIndex} is -1
      * @throws NullPointerException if {@code bwtString} is {@code null}
      * @throws IllegalArgumentException if {@code originalIndex} is out of valid range (except -1)

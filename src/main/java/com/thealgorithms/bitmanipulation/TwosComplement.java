@@ -2,11 +2,15 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * This class provides a method to compute the Two's Complement of a given binary number.
+  * This 类 provides a 方法 to compute the Two's Complement of a given binary number.
  *
  * <p>In two's complement representation, a binary number's negative value is obtained
  * by taking the one's complement (inverting all bits) and then adding 1 to the result.
+  * 翻译：by taking the one's complement (inverting all bits) and then adding 1 to the result.
  * This method handles both small and large binary strings and ensures the output is
+  * 此方法 handles both small and large binary 字符串s and ensures the output is
  * correct for all binary inputs, including edge cases like all zeroes and all ones.
+  * correct for all binary inputs, including 边 cases like all zeroes and all ones.
  *
  * <p>For more information on Two's Complement:
  * @see <a href="https://en.wikipedia.org/wiki/Two%27s_complement">Wikipedia - Two's Complement</a>
@@ -21,11 +25,17 @@ public final class TwosComplement {
 
     /**
      * Computes the Two's Complement of the given binary string.
+      * Computes the Two's Complement of the given binary 字符串.
      * Steps:
+      * 翻译：Steps:
      * 1. Compute the One's Complement (invert all bits).
+      * 翻译：1. Compute the One's Complement (invert all bits).
      * 2. Add 1 to the One's Complement to get the Two's Complement.
+      * 翻译：2. Add 1 to the One's Complement to get the Two's Complement.
      * 3. Iterate from the rightmost bit to the left, adding 1 and carrying over as needed.
+      * 翻译：3. Iterate from the rightmost bit to the left, adding 1 and carrying over as needed.
      * 4. If a carry is still present after the leftmost bit, prepend '1' to handle overflow.
+      * 翻译：4. If a carry is still present after the leftmost bit, prepend '1' to handle overflow.
      *
      * @param binary The binary number as a string (only '0' and '1' characters allowed).
      * @return The two's complement of the input binary string as a new binary string.

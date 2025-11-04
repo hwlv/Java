@@ -2,8 +2,10 @@ package com.thealgorithms.audiofilters;
 
 /**
  * N-Order IIR Filter Assumes inputs are normalized to [-1, 1]
+  * 翻译：N-Order IIR Filter Assumes inputs are normalized to [-1, 1]
  *
  * Based on the difference equation from
+  * 翻译：Based on the difference equation from
  * <a href="https://en.wikipedia.org/wiki/Infinite_impulse_response">Wikipedia link</a>
  */
 public class IIRFilter {
@@ -16,6 +18,7 @@ public class IIRFilter {
 
     /**
      * Construct an IIR Filter
+      * 翻译：Construct an IIR Filter
      *
      * @param order the filter's order
      * @throws IllegalArgumentException if order is zero or less
@@ -39,11 +42,13 @@ public class IIRFilter {
 
     /**
      * Set coefficients
+      * 翻译：Set coefficients
      *
      * @param aCoeffs Denominator coefficients
      * @param bCoeffs Numerator coefficients
      * @throws IllegalArgumentException if {@code aCoeffs} or {@code bCoeffs} is
      * not of size {@code order}, or if {@code aCoeffs[0]} is 0.0
+      * 翻译：not of size {@code order}, or if {@code aCoeffs[0]} is 0.0
      */
     public void setCoeffs(double[] aCoeffs, double[] bCoeffs) throws IllegalArgumentException {
         if (aCoeffs.length != order) {
@@ -66,6 +71,7 @@ public class IIRFilter {
 
     /**
      * Process a single sample
+      * 翻译：Process a single sample
      *
      * @param sample the sample to process
      * @return the processed sample

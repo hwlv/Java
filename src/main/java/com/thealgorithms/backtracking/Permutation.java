@@ -5,6 +5,7 @@ import java.util.List;
 
 /**
  * Finds all permutations of given array
+  * Finds all permutations of given 数组
  * @author Alan Piao (<a href="https://github.com/cpiao3">Git-Alan Piao</a>)
  */
 public final class Permutation {
@@ -13,6 +14,7 @@ public final class Permutation {
 
     /**
      * Find all permutations of given array using backtracking
+      * Find all permutations of given 数组 using 回溯
      * @param arr the array.
      * @param <T> the type of elements in the array.
      * @return a list of all permutations.
@@ -26,6 +28,7 @@ public final class Permutation {
 
     /**
      * Backtrack all possible orders of a given array
+      * Backtrack all possible orders of a given 数组
      * @param arr the array.
      * @param index the starting index.
      * @param result the list contains all permutations.
@@ -44,6 +47,7 @@ public final class Permutation {
 
     /**
      * Swap two element for a given array
+      * Swap two element for a given 数组
      * @param a first index
      * @param b second index
      * @param arr the array.

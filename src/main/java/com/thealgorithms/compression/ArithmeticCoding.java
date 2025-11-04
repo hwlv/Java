@@ -10,29 +10,42 @@ import java.util.Map;
 
 /**
  * An implementation of the Arithmetic Coding algorithm.
+  * An implementation of the Arithmetic Coding 算法.
  *
  * <p>
  * Arithmetic coding is a form of entropy encoding used in lossless data
+  * 翻译：Arithmetic coding is a form of entropy encoding used in lossless data
  * compression. It encodes an entire message into a single number, a fraction n
+  * 翻译：compression. It encodes an entire message into a single number, a fraction n
  * where (0.0 <= n < 1.0). Unlike Huffman coding, which assigns a specific
+  * 翻译：where (0.0 <= n < 1.0). Unlike Huffman coding, which assigns a specific
  * bit sequence to each symbol, arithmetic coding represents the message as a
+  * 翻译：bit sequence to each symbol, arithmetic coding represents the message as a
  * sub-interval of the [0, 1) interval.
+  * 翻译：sub-interval of the [0, 1) interval.
  * </p>
  *
  * <p>
  * This implementation uses BigDecimal for precision to handle the shrinking
+  * 翻译：This implementation uses BigDecimal for precision to handle the shrinking
  * intervals, making it suitable for educational purposes to demonstrate the
+  * 翻译：intervals, making it suitable for educational purposes to demonstrate the
  * core logic.
+  * 翻译：core logic.
  * </p>
  *
  * <p>
  * Time Complexity: O(n*m) for compression and decompression where n is the
+  * 翻译：Time Complexity: O(n*m) for compression and decompression where n is the
  * length of the input and m is the number of unique symbols, due to the need
+  * 翻译：length of the input and m is the number of unique symbols, due to the need
  * to calculate symbol probabilities.
+  * to 计算 symbol probabilities.
  * </p>
  *
  * <p>
  * References:
+  * 翻译：References:
  * <ul>
  * <li><a href="https://en.wikipedia.org/wiki/Arithmetic_coding">Wikipedia:
  * Arithmetic coding</a></li>
@@ -46,6 +59,7 @@ public final class ArithmeticCoding {
 
     /**
      * Compresses a string using the Arithmetic Coding algorithm.
+      * Compresses a 字符串 using the Arithmetic Coding 算法.
      *
      * @param uncompressed The string to be compressed.
      * @return The compressed representation as a BigDecimal number.
@@ -69,11 +83,12 @@ public final class ArithmeticCoding {
             low = low.add(range.multiply(sym.low()));
         }
 
-        return low; // Return the lower bound of the final interval
+        return low; // Return the lower bound of the final interval // 翻译：Return the lower bound of the final interval
     }
 
     /**
      * Decompresses a BigDecimal number back into the original string.
+      * Decompresses a BigDecimal number back into the original 字符串.
      *
      * @param compressed       The compressed BigDecimal number.
      * @param length           The length of the original uncompressed string.
@@ -119,11 +134,14 @@ public final class ArithmeticCoding {
 
     /**
      * Calculates the frequency and probability range for each character in the
+      * 翻译：Calculates the frequency and probability range for each character in the
      * input string in a deterministic order.
+      * input 字符串 in a deterministic order.
      *
      * @param text The input string.
      * @return A map from each character to a Symbol object containing its
      * probability range.
+      * 翻译：probability range.
      */
     public static Map<Character, Symbol> calculateProbabilities(String text) {
         Map<Character, Integer> frequencies = new HashMap<>();
@@ -151,6 +169,7 @@ public final class ArithmeticCoding {
 
     /**
      * Helper class to store the probability range [low, high) for a symbol.
+      * Helper 类 to store the probability range [low, high) for a symbol.
      */
     public record Symbol(BigDecimal low, BigDecimal high) {
     }

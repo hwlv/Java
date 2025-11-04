@@ -6,21 +6,36 @@ import java.util.List;
 
 /**
  * A class to solve a crossword puzzle using backtracking.
+  * A 类 to solve a crossword puzzle using 回溯.
  * Example:
+  * 翻译：Example:
  * Input:
+  * 翻译：Input:
  *  puzzle = {
+  * 翻译：puzzle = {
  *      {' ', ' ', ' '},
+  * 翻译：{' ', ' ', ' '},
  *      {' ', ' ', ' '},
+  * 翻译：{' ', ' ', ' '},
  *      {' ', ' ', ' '}
+  * 翻译：{' ', ' ', ' '}
  *  }
+  * 翻译：}
  *  words = List.of("cat", "dog")
+  * 翻译：words = List.of("cat", "dog")
  *
  * Output:
+  * 翻译：Output:
  *  {
+  * 翻译：{
  *      {'c', 'a', 't'},
+  * 翻译：{'c', 'a', 't'},
  *      {' ', ' ', ' '},
+  * 翻译：{' ', ' ', ' '},
  *      {'d', 'o', 'g'}
+  * 翻译：{'d', 'o', 'g'}
  *  }
+  * 翻译：}
  */
 public final class CrosswordSolver {
     private CrosswordSolver() {
@@ -28,6 +43,7 @@ public final class CrosswordSolver {
 
     /**
      * Checks if a word can be placed at the specified position in the crossword.
+      * 翻译：Checks if a word can be placed at the specified position in the crossword.
      *
      * @param puzzle   The crossword puzzle represented as a 2D char array.
      * @param word     The word to be placed.
@@ -53,6 +69,7 @@ public final class CrosswordSolver {
 
     /**
      * Places a word at the specified position in the crossword.
+      * 翻译：Places a word at the specified position in the crossword.
      *
      * @param puzzle   The crossword puzzle represented as a 2D char array.
      * @param word     The word to be placed.
@@ -72,6 +89,7 @@ public final class CrosswordSolver {
 
     /**
      * Removes a word from the specified position in the crossword.
+      * 翻译：Removes a word from the specified position in the crossword.
      *
      * @param puzzle   The crossword puzzle represented as a 2D char array.
      * @param word     The word to be removed.
@@ -91,6 +109,7 @@ public final class CrosswordSolver {
 
     /**
      * Solves the crossword puzzle using backtracking.
+      * Solves the crossword puzzle using 回溯.
      *
      * @param puzzle The crossword puzzle represented as a 2D char array.
      * @param words  The list of words to be placed.

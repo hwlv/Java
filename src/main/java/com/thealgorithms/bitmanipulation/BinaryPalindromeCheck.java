@@ -2,10 +2,14 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * This class contains a method to check if the binary representation of a number is a palindrome.
+  * This 类 contains a 方法 to check if the binary representation of a number is a palindrome.
  * <p>
  *     A binary palindrome is a number whose binary representation is the same when read from left to right and right to left.
+  * 翻译：A binary palindrome is a number whose binary representation is the same when read from left to right and right to left.
  *     For example, the number 9 has a binary representation of 1001, which is a palindrome.
+  * 翻译：For example, the number 9 has a binary representation of 1001, which is a palindrome.
  *     The number 10 has a binary representation of 1010, which is not a palindrome.
+  * 翻译：The number 10 has a binary representation of 1010, which is not a palindrome.
  * </p>
  *
  * @author Hardvan
@@ -16,6 +20,7 @@ public final class BinaryPalindromeCheck {
 
     /**
      * Checks if the binary representation of a number is a palindrome.
+      * 翻译：Checks if the binary representation of a number is a palindrome.
      *
      * @param x The number to check.
      * @return True if the binary representation is a palindrome, otherwise false.
@@ -27,6 +32,7 @@ public final class BinaryPalindromeCheck {
 
     /**
      * Helper function to reverse all the bits of an integer.
+      * Helper 函数 to reverse all the bits of an integer.
      *
      * @param x The number to reverse the bits of.
      * @return The number with reversed bits.

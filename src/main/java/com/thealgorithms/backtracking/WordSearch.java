@@ -2,37 +2,64 @@ package com.thealgorithms.backtracking;
 
 /**
  * Word Search Problem
+  * 翻译：Word Search Problem
  *
  * This class solves the word search problem where given an m x n grid of characters (board)
+  * This 类 solves the word search problem where given an m x n grid of characters (board)
  * and a target word, the task is to check if the word exists in the grid.
+  * 翻译：and a target word, the task is to check if the word exists in the grid.
  * The word can be constructed from sequentially adjacent cells (horizontally or vertically),
+  * 翻译：The word can be constructed from sequentially adjacent cells (horizontally or vertically),
  * and the same cell may not be used more than once in constructing the word.
+  * 翻译：and the same cell may not be used more than once in constructing the word.
  *
  * Example:
+  * 翻译：Example:
  * - For board =
+  * 翻译：- For board =
  *     [
+  * 翻译：[
  *       ['A','B','C','E'],
+  * 翻译：['A','B','C','E'],
  *       ['S','F','C','S'],
+  * 翻译：['S','F','C','S'],
  *       ['A','D','E','E']
+  * 翻译：['A','D','E','E']
  *     ]
+  * 翻译：]
  *   and word = "ABCCED", -> returns true
+  * and word = "ABCCED", -> 返回s true
  *   and word = "SEE",    -> returns true
+  * and word = "SEE",    -> 返回s true
  *   and word = "ABCB",   -> returns false
+  * and word = "ABCB",   -> 返回s false
  *
  * Solution:
+  * 翻译：Solution:
  * - Depth First Search (DFS) with backtracking is used to explore possible paths from any cell
+  * - Depth First Search (DFS) with 回溯 is used to explore possible paths from any cell
  *   matching the first letter of the word. DFS ensures that we search all valid paths, while
+  * 翻译：matching the first letter of the word. DFS ensures that we search all valid paths, while
  *   backtracking helps in reverting decisions when a path fails to lead to a solution.
+  * 回溯 helps in reverting decisions when a path fails to lead to a solution.
  *
  * Time Complexity: O(m * n * 3^L)
+  * 翻译：Time Complexity: O(m * n * 3^L)
  *  - m = number of rows in the board
+  * 翻译：- m = number of rows in the board
  *  - n = number of columns in the board
+  * 翻译：- n = number of columns in the board
  *  - L = length of the word
+  * 翻译：- L = length of the word
  *  - For each cell, we look at 3 possible directions (since we exclude the previously visited direction),
+  * - For each cell, we look at 3 possible directions (起始版本 we exclude the previously visited direction),
  *    and we do this for L letters.
+  * 翻译：and we do this for L letters.
  *
  * Space Complexity: O(L)
+  * 翻译：Space Complexity: O(L)
  *  - Stack space for the recursive DFS function, where L is the maximum depth of recursion (length of the word).
+  * - Stack space for the recursive DFS 函数, where L is the maximum depth of 递归 (length of the word).
  */
 public class WordSearch {
     private final int[] dx = {0, 0, 1, -1};
@@ -43,6 +70,7 @@ public class WordSearch {
 
     /**
      * Checks if the given (x, y) coordinates are valid positions in the board.
+      * 翻译：Checks if the given (x, y) coordinates are valid positions in the board.
      *
      * @param x The row index.
      * @param y The column index.
@@ -54,7 +82,9 @@ public class WordSearch {
 
     /**
      * Performs Depth First Search (DFS) from the cell (x, y)
+      * 翻译：Performs Depth First Search (DFS) from the cell (x, y)
      * to search for the next character in the word.
+      * 翻译：to search for the next character in the word.
      *
      * @param x       The current row index.
      * @param y       The current column index.
@@ -78,13 +108,15 @@ public class WordSearch {
             }
         }
 
-        visited[x][y] = false; // Backtrack
+        visited[x][y] = false; // Backtrack // 翻译：Backtrack
         return false;
     }
 
     /**
      * Main function to check if the word exists in the board. It initiates DFS from any
+      * Main 函数 to check if the word exists in the board. It initiates DFS from any
      * cell that matches the first character of the word.
+      * 翻译：cell that matches the first character of the word.
      *
      * @param board The 2D grid of characters (the board).
      * @param word  The target word to search for in the board.

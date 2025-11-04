@@ -2,18 +2,28 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * Implementation to count number of bits to be flipped to convert A to B
+  * 翻译：Implementation to count number of bits to be flipped to convert A to B
  *
  * Problem: Given two numbers A and B, count the number of bits needed to be
+  * 翻译：Problem: Given two numbers A and B, count the number of bits needed to be
  * flipped to convert A to B.
+  * 翻译：flipped to convert A to B.
  *
  * Example:
+  * 翻译：Example:
  * A = 10 (01010 in binary)
+  * 翻译：A = 10 (01010 in binary)
  * B = 20 (10100 in binary)
+  * 翻译：B = 20 (10100 in binary)
  * XOR = 30 (11110 in binary) - positions where bits differ
+  * 翻译：XOR = 30 (11110 in binary) - positions where bits differ
  * Answer: 4 bits need to be flipped
+  * 翻译：Answer: 4 bits need to be flipped
  *
  * Time Complexity: O(log n) - where n is the number of set bits
+  * 翻译：Time Complexity: O(log n) - where n is the number of set bits
  * Space Complexity: O(1)
+  * 翻译：Space Complexity: O(1)
  *
  *@author [Yash Rajput](https://github.com/the-yash-rajput)
  */
@@ -25,11 +35,16 @@ public final class CountBitsFlip {
 
     /**
      * Counts the number of bits that need to be flipped to convert a to b
+      * 翻译：Counts the number of bits that need to be flipped to convert a to b
      *
      * Algorithm:
+      * 翻译：Algorithm:
      * 1. XOR a and b to get positions where bits differ
+      * 翻译：1. XOR a and b to get positions where bits differ
      * 2. Count the number of set bits in the XOR result
+      * 翻译：2. Count the number of set bits in the XOR result
      * 3. Use Brian Kernighan's algorithm: n & (n-1) removes rightmost set bit
+      * 3. Use Brian Kernighan's 算法: n & (n-1) removes rightmost set bit
      *
      * @param a the source number
      * @param b the target number
@@ -43,7 +58,7 @@ public final class CountBitsFlip {
 
         // Count set bits using Brian Kernighan's algorithm
         while (xorResult != 0) {
-            xorResult = xorResult & (xorResult - 1); // Remove rightmost set bit
+            xorResult = xorResult & (xorResult - 1); // Remove rightmost set bit // 翻译：Remove rightmost set bit
             count++;
         }
 
@@ -52,6 +67,7 @@ public final class CountBitsFlip {
 
     /**
      * Alternative implementation using Long.bitCount().
+      * 翻译：Alternative implementation using Long.bitCount().
      *
      * @param a the source number
      * @param b the target number

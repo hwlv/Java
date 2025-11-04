@@ -2,18 +2,23 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * This class provides methods to convert between BCD (Binary-Coded Decimal) and decimal numbers.
+  * This 类 provides 方法s to convert between BCD (Binary-Coded Decimal) and decimal numbers.
  *
  * BCD is a class of binary encodings of decimal numbers where each decimal digit is represented by a fixed number of binary digits, usually four or eight.
+  * BCD is a 类 of binary encodings of decimal numbers where each decimal digit is represented by a fixed number of binary digits, usually four or eight.
  *
  * For more information, refer to the
+  * 翻译：For more information, refer to the
  * <a href="https://en.wikipedia.org/wiki/Binary-coded_decimal">Binary-Coded Decimal</a> Wikipedia page.
  *
  * <b>Example usage:</b>
  * <pre>
  * int decimal = BcdConversion.bcdToDecimal(0x1234);
+  * int decimal = BcdCon版本.bcdToDecimal(0x1234);
  * System.out.println("BCD 0x1234 to decimal: " + decimal); // Output: 1234
  *
  * int bcd = BcdConversion.decimalToBcd(1234);
+  * int bcd = BcdCon版本.decimalToBcd(1234);
  * System.out.println("Decimal 1234 to BCD: " + Integer.toHexString(bcd)); // Output: 0x1234
  * </pre>
  */
@@ -23,6 +28,7 @@ public final class BcdConversion {
 
     /**
      * Converts a BCD (Binary-Coded Decimal) number to a decimal number.
+      * 翻译：Converts a BCD (Binary-Coded Decimal) number to a decimal number.
      * <p>Steps:
      * <p>1. Validate the BCD number to ensure all digits are between 0 and 9.
      * <p>2. Extract the last 4 bits (one BCD digit) from the BCD number.
@@ -53,6 +59,7 @@ public final class BcdConversion {
 
     /**
      * Converts a decimal number to BCD (Binary-Coded Decimal).
+      * 翻译：Converts a decimal number to BCD (Binary-Coded Decimal).
      * <p>Steps:
      * <p>1. Check if the decimal number is within the valid range for BCD (0 to 9999).
      * <p>2. Extract the last decimal digit from the decimal number.

@@ -2,14 +2,19 @@ package com.thealgorithms.compression;
 
 /**
  * An implementation of the Run-Length Encoding (RLE) algorithm.
+  * An implementation of the Run-Length Encoding (RLE) 算法.
  *
  * <p>Run-Length Encoding is a simple form of lossless data compression in which
  * runs of data (sequences in which the same data value occurs in many
+  * 翻译：runs of data (sequences in which the same data value occurs in many
  * consecutive data elements) are stored as a single data value and count,
+  * 翻译：consecutive data elements) are stored as a single data value and count,
  * rather than as the original run.
+  * 翻译：rather than as the original run.
  *
  * <p>This implementation provides methods for both compressing and decompressing
  * a string. For example:
+  * a 字符串. For example:
  * <ul>
  * <li>Compressing "AAAABBBCCDAA" results in "4A3B2C1D2A".</li>
  * <li>Decompressing "4A3B2C1D2A" results in "AAAABBBCCDAA".</li>
@@ -17,6 +22,7 @@ package com.thealgorithms.compression;
  *
  * <p>Time Complexity: O(n) for both compression and decompression, where n is the
  * length of the input string.
+  * length of the input 字符串.
  *
  * <p>References:
  * <ul>
@@ -27,12 +33,14 @@ public final class RunLengthEncoding {
 
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      */
     private RunLengthEncoding() {
     }
 
     /**
      * Compresses a string using the Run-Length Encoding algorithm.
+      * Compresses a 字符串 using the Run-Length Encoding 算法.
      *
      * @param text The string to be compressed. Must not be null.
      * @return The compressed string. Returns an empty string if the input is empty.
@@ -50,7 +58,7 @@ public final class RunLengthEncoding {
             if (i == text.length() - 1 || text.charAt(i) != text.charAt(i + 1)) {
                 compressed.append(count);
                 compressed.append(text.charAt(i));
-                count = 1; // Reset count for the new character
+                count = 1; // Reset count for the new character // 翻译：Reset count for the new character
             } else {
                 count++;
             }
@@ -60,6 +68,7 @@ public final class RunLengthEncoding {
 
     /**
      * Decompresses a string that was compressed using the Run-Length Encoding algorithm.
+      * Decompresses a 字符串 that was compressed using the Run-Length Encoding 算法.
      *
      * @param compressedText The compressed string. Must not be null.
      * @return The original, uncompressed string.
@@ -79,7 +88,7 @@ public final class RunLengthEncoding {
             } else {
                 // Append the character 'count' times
                 decompressed.append(String.valueOf(ch).repeat(Math.max(0, count)));
-                count = 0; // Reset count for the next sequence
+                count = 0; // Reset count for the next sequence // 翻译：Reset count for the next sequence
             }
         }
         return decompressed.toString();

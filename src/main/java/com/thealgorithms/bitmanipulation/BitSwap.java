@@ -2,7 +2,9 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * Utility class for performing bit-swapping operations on integers.
+  * Utility 类 for performing bit-交换ping operations on integers.
  * This class cannot be instantiated.
+  * This 类 cannot be instantiated.
  */
 public final class BitSwap {
     private BitSwap() {
@@ -10,6 +12,7 @@ public final class BitSwap {
 
     /**
      * Swaps two bits at specified positions in an integer.
+      * 翻译：Swaps two bits at specified positions in an integer.
      *
      * @param data The input integer whose bits need to be swapped
      * @param posA The position of the first bit (0-based, from least significant)

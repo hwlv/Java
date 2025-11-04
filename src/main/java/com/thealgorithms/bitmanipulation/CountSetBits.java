@@ -4,7 +4,9 @@ public class CountSetBits {
 
     /**
      * The below algorithm is called as Brian Kernighan's algorithm
+      * The below 算法 is called as Brian Kernighan's 算法
      * We can use Brian Kernighan’s algorithm to improve the above naive algorithm’s performance.
+      * We can use Brian Kernighan’s 算法 to improve the above naive 算法’s performance.
      The idea is to only consider the set bits of an integer by turning off its rightmost set bit
      (after counting it), so the next iteration of the loop considers the next rightmost bit.
 
@@ -51,11 +53,15 @@ public class CountSetBits {
 
     /**
      * This approach takes O(1) running time to count the set bits, but requires a pre-processing.
+      * This approach takes O(1) running time to count the set bits, but requires a pre-处理ing.
      *
      * So, we divide our 32-bit input into 8-bit chunks, with four chunks. We have 8 bits in each chunk.
+      * 翻译：So, we divide our 32-bit input into 8-bit chunks, with four chunks. We have 8 bits in each chunk.
      *
      * Then the range is from 0-255 (0 to 2^7).
+      * 翻译：Then the range is from 0-255 (0 to 2^7).
      * So, we may need to count set bits from 0 to 255 in individual chunks.
+      * 翻译：So, we may need to count set bits from 0 to 255 in individual chunks.
      *
      * @param num takes a long number
      * @return the count of set bits in the binary equivalent
@@ -65,7 +71,7 @@ public class CountSetBits {
         table[0] = 0;
 
         for (int i = 1; i < 256; i++) {
-            table[i] = (i & 1) + table[i >> 1]; // i >> 1 equals to i/2
+            table[i] = (i & 1) + table[i >> 1]; // i >> 1 equals to i/2 // 翻译：i >> 1 equals to i/2
         }
 
         int res = 0;

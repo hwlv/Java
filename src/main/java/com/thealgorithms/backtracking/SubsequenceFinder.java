@@ -5,6 +5,7 @@ import java.util.List;
 
 /**
  * Class generates all subsequences for a given list of elements using backtracking
+  * Class 生成s all subsequences for a given 列表 of elements using 回溯
  */
 public final class SubsequenceFinder {
     private SubsequenceFinder() {
@@ -12,6 +13,7 @@ public final class SubsequenceFinder {
 
     /**
      * Find all subsequences of given list using backtracking
+      * Find all subsequences of given 列表 using 回溯
      *
      * @param sequence a list of items on the basis of which we need to generate all subsequences
      * @param <T> the type of elements in the array
@@ -30,8 +32,11 @@ public final class SubsequenceFinder {
 
     /**
      * Iterate through each branch of states
+      * 翻译：Iterate through each branch of states
      * We know that each state has exactly two branching
+      * 翻译：We know that each state has exactly two branching
      * It terminates when it reaches the end of the given sequence
+      * 翻译：It terminates when it reaches the end of the given sequence
      *
      * @param sequence all elements
      * @param currentSubsequence current subsequence

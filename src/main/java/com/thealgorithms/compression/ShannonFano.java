@@ -9,12 +9,17 @@ import java.util.stream.Collectors;
 
 /**
  * An implementation of the Shannon-Fano algorithm for generating prefix codes.
+  * An implementation of the Shannon-Fano 算法 for generating prefix codes.
  *
  * <p>Shannon-Fano coding is an entropy encoding technique for lossless data
  * compression. It assigns variable-length codes to symbols based on their
+  * 翻译：compression. It assigns variable-length codes to symbols based on their
  * frequencies of occurrence. It is a precursor to Huffman coding and works by
+  * 翻译：frequencies of occurrence. It is a precursor to Huffman coding and works by
  * recursively partitioning a sorted list of symbols into two sub-lists with
+  * recursively partitioning a sorted 列表 of symbols into two sub-列表s with
  * nearly equal total frequencies.
+  * 翻译：nearly equal total frequencies.
  *
  * <p>The algorithm works as follows:
  * <ol>
@@ -29,7 +34,9 @@ import java.util.stream.Collectors;
  *
  * <p>Time Complexity: O(n^2) in this implementation due to the partitioning logic,
  * or O(n log n) if a more optimized partitioning strategy is used.
+  * 翻译：or O(n log n) if a more optimized partitioning strategy is used.
  * Sorting takes O(n log n), where n is the number of unique symbols.
+  * 翻译：Sorting takes O(n log n), where n is the number of unique symbols.
  *
  * <p>References:
  * <ul>
@@ -40,13 +47,16 @@ public final class ShannonFano {
 
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      */
     private ShannonFano() {
     }
 
     /**
      * A private inner class to represent a symbol and its frequency.
+      * A private inner 类 to represent a symbol and its frequency.
      * Implements Comparable to allow sorting based on frequency.
+      * Implements Comparable to allow 排序 based on frequency.
      */
     private static class Symbol implements Comparable<Symbol> {
         final char character;
@@ -60,12 +70,13 @@ public final class ShannonFano {
 
         @Override
         public int compareTo(Symbol other) {
-            return Integer.compare(other.frequency, this.frequency); // Sort descending
+            return Integer.compare(other.frequency, this.frequency); // Sort descending // 翻译：Sort descending
         }
     }
 
     /**
      * Generates Shannon-Fano codes for the symbols in a given text.
+      * 翻译：Generates Shannon-Fano codes for the symbols in a given text.
      *
      * @param text The input string for which to generate codes. Must not be null.
      * @return A map where keys are characters and values are their corresponding Shannon-Fano codes.
@@ -99,7 +110,9 @@ public final class ShannonFano {
 
     /**
      * Recursively builds the Shannon-Fano code tree by partitioning the list of symbols.
+      * Recursively builds the Shannon-Fano code 树 by partitioning the 列表 of symbols.
      * Uses index-based approach to avoid sublist creation issues.
+      * Uses index-based approach to avoid sub列表 creation issues.
      *
      * @param symbols The sorted list of symbols to be processed.
      * @param start   The start index of the current partition.
@@ -124,8 +137,11 @@ public final class ShannonFano {
 
     /**
      * Finds the index that splits the range into two parts with the most balanced frequency sums.
+      * 翻译：Finds the index that splits the range into two parts with the most balanced frequency sums.
      * This method tries every possible split point and returns the index that minimizes the
+      * 此方法 tries every possible split point and 返回s the index that minimizes the
      * absolute difference between the two partition sums.
+      * 翻译：absolute difference between the two partition sums.
      *
      * @param symbols The sorted list of symbols.
      * @param start   The start index of the range.

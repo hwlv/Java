@@ -2,10 +2,13 @@ package com.thealgorithms.audiofilters;
 
 /**
  * Exponential Moving Average (EMA) Filter for smoothing audio signals.
+  * 翻译：Exponential Moving Average (EMA) Filter for smoothing audio signals.
  *
  * <p>This filter applies an exponential moving average to a sequence of audio
  * signal values, making it useful for smoothing out rapid fluctuations.
+  * 翻译：signal values, making it useful for smoothing out rapid fluctuations.
  * The smoothing factor (alpha) controls the degree of smoothing.
+  * 翻译：The smoothing factor (alpha) controls the degree of smoothing.
  *
  * <p>Based on the definition from
  * <a href="https://en.wikipedia.org/wiki/Moving_average">Wikipedia link</a>.
@@ -15,6 +18,7 @@ public class EMAFilter {
     private double emaValue;
     /**
      * Constructs an EMA filter with a given smoothing factor.
+      * 翻译：Constructs an EMA filter with a given smoothing factor.
      *
      * @param alpha Smoothing factor (0 < alpha <= 1)
      * @throws IllegalArgumentException if alpha is not in (0, 1]
@@ -28,6 +32,7 @@ public class EMAFilter {
     }
     /**
      * Applies the EMA filter to an audio signal array.
+      * Applies the EMA filter to an audio signal 数组.
      *
      * @param audioSignal Array of audio samples to process
      * @return Array of processed (smoothed) samples

@@ -5,7 +5,9 @@ import java.util.List;
 
 /**
  * This class provides methods to find all combinations of integers from 0 to n-1
+  * This 类 provides 方法s to find all combinations of integers from 0 to n-1
  * of a specified length k using backtracking.
+  * of a specified length k using 回溯.
  */
 public final class ArrayCombination {
     private ArrayCombination() {
@@ -13,6 +15,7 @@ public final class ArrayCombination {
 
     /**
      * Generates all possible combinations of length k from the integers 0 to n-1.
+      * 翻译：Generates all possible combinations of length k from the integers 0 to n-1.
      *
      * @param n The total number of elements (0 to n-1).
      * @param k The desired length of each combination.
@@ -31,6 +34,7 @@ public final class ArrayCombination {
 
     /**
      * A helper method that uses backtracking to find combinations.
+      * A helper 方法 that uses 回溯 to find combinations.
      *
      * @param combinations The list to store all valid combinations found.
      * @param current The current combination being built.
@@ -48,7 +52,7 @@ public final class ArrayCombination {
         for (int i = start; i < n; i++) {
             current.add(i);
             combine(combinations, current, i + 1, n, k);
-            current.remove(current.size() - 1); // Backtrack
+            current.remove(current.size() - 1); // Backtrack // 翻译：Backtrack
         }
     }
 }

@@ -4,6 +4,7 @@ import java.util.List;
 
 /**
  * Implements various Boolean algebra gates (AND, OR, NOT, XOR, NAND, NOR)
+  * 翻译：Implements various Boolean algebra gates (AND, OR, NOT, XOR, NAND, NOR)
  */
 public final class BooleanAlgebraGates {
 
@@ -13,10 +14,12 @@ public final class BooleanAlgebraGates {
 
     /**
      * Represents a Boolean gate that takes multiple inputs and returns a result.
+      * Represents a Boolean gate that takes multiple inputs and 返回s a result.
      */
     interface BooleanGate {
         /**
          * Evaluates the gate with the given inputs.
+          * 翻译：Evaluates the gate with the given inputs.
          *
          * @param inputs The input values for the gate.
          * @return The result of the evaluation.
@@ -26,7 +29,9 @@ public final class BooleanAlgebraGates {
 
     /**
      * AND Gate implementation.
+      * 翻译：AND Gate implementation.
      * Returns true if all inputs are true; otherwise, false.
+      * 翻译：Returns true if all inputs are true; otherwise, false.
      */
     static class ANDGate implements BooleanGate {
         @Override
@@ -42,7 +47,9 @@ public final class BooleanAlgebraGates {
 
     /**
      * OR Gate implementation.
+      * 翻译：OR Gate implementation.
      * Returns true if at least one input is true; otherwise, false.
+      * 翻译：Returns true if at least one input is true; otherwise, false.
      */
     static class ORGate implements BooleanGate {
         @Override
@@ -58,11 +65,14 @@ public final class BooleanAlgebraGates {
 
     /**
      * NOT Gate implementation (Unary operation).
+      * 翻译：NOT Gate implementation (Unary operation).
      * Negates a single input value.
+      * 翻译：Negates a single input value.
      */
     static class NOTGate {
         /**
          * Evaluates the negation of the input.
+          * 翻译：Evaluates the negation of the input.
          *
          * @param input The input value to be negated.
          * @return The negated value.
@@ -74,7 +84,9 @@ public final class BooleanAlgebraGates {
 
     /**
      * XOR Gate implementation.
+      * 翻译：XOR Gate implementation.
      * Returns true if an odd number of inputs are true; otherwise, false.
+      * 翻译：Returns true if an odd number of inputs are true; otherwise, false.
      */
     static class XORGate implements BooleanGate {
         @Override
@@ -89,23 +101,27 @@ public final class BooleanAlgebraGates {
 
     /**
      * NAND Gate implementation.
+      * 翻译：NAND Gate implementation.
      * Returns true if at least one input is false; otherwise, false.
+      * 翻译：Returns true if at least one input is false; otherwise, false.
      */
     static class NANDGate implements BooleanGate {
         @Override
         public boolean evaluate(List<Boolean> inputs) {
-            return !new ANDGate().evaluate(inputs); // Equivalent to negation of AND
+            return !new ANDGate().evaluate(inputs); // Equivalent to negation of AND // 翻译：Equivalent to negation of AND
         }
     }
 
     /**
      * NOR Gate implementation.
+      * 翻译：NOR Gate implementation.
      * Returns true if all inputs are false; otherwise, false.
+      * 翻译：Returns true if all inputs are false; otherwise, false.
      */
     static class NORGate implements BooleanGate {
         @Override
         public boolean evaluate(List<Boolean> inputs) {
-            return !new ORGate().evaluate(inputs); // Equivalent to negation of OR
+            return !new ORGate().evaluate(inputs); // Equivalent to negation of OR // 翻译：Equivalent to negation of OR
         }
     }
 }

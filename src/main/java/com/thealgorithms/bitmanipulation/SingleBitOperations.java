@@ -2,19 +2,30 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * A utility class for performing single-bit operations on integers.
+  * A utility 类 for performing single-bit operations on integers.
  * These operations include flipping, setting, clearing, and getting
+  * 翻译：These operations include flipping, setting, clearing, and getting
  * individual bits at specified positions.
+  * 翻译：individual bits at specified positions.
  *
  * Bit positions are zero-indexed (i.e., the least significant bit is at position 0).
+  * 翻译：Bit positions are zero-indexed (i.e., the least significant bit is at position 0).
  * These methods leverage bitwise operations for optimal performance.
+  * These 方法s leverage bitwise operations for optimal performance.
  *
  * Examples:
+  * 翻译：Examples:
  * - `flipBit(3, 1)` flips the bit at index 1 in binary `11` (result: `1`).
+  * 翻译：- `flipBit(3, 1)` flips the bit at index 1 in binary `11` (result: `1`).
  * - `setBit(4, 0)` sets the bit at index 0 in `100` (result: `101` or 5).
+  * 翻译：- `setBit(4, 0)` sets the bit at index 0 in `100` (result: `101` or 5).
  * - `clearBit(7, 1)` clears the bit at index 1 in `111` (result: `101` or 5).
+  * 翻译：- `clearBit(7, 1)` clears the bit at index 1 in `111` (result: `101` or 5).
  * - `getBit(6, 0)` checks if the least significant bit is set (result: `0`).
+  * 翻译：- `getBit(6, 0)` checks if the least significant bit is set (result: `0`).
  *
  * Time Complexity: O(1) for all operations.
+  * 翻译：Time Complexity: O(1) for all operations.
  *
  * Author: lukasb1b (https://github.com/lukasb1b)
  */
@@ -24,6 +35,7 @@ public final class SingleBitOperations {
 
     /**
      * Flips (toggles) the bit at the specified position.
+      * 翻译：Flips (toggles) the bit at the specified position.
      *
      * @param num the input number
      * @param bit the position of the bit to flip (0-indexed)
@@ -35,6 +47,7 @@ public final class SingleBitOperations {
 
     /**
      * Sets the bit at the specified position to 1.
+      * 翻译：Sets the bit at the specified position to 1.
      *
      * @param num the input number
      * @param bit the position of the bit to set (0-indexed)
@@ -46,6 +59,7 @@ public final class SingleBitOperations {
 
     /**
      * Clears the bit at the specified position (sets it to 0).
+      * 翻译：Clears the bit at the specified position (sets it to 0).
      *
      * @param num the input number
      * @param bit the position of the bit to clear (0-indexed)
@@ -57,6 +71,7 @@ public final class SingleBitOperations {
 
     /**
      * Gets the bit value (0 or 1) at the specified position.
+      * 翻译：Gets the bit value (0 or 1) at the specified position.
      *
      * @param num the input number
      * @param bit the position of the bit to retrieve (0-indexed)

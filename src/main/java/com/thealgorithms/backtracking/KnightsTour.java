@@ -6,15 +6,23 @@ import java.util.List;
 
 /**
  * The KnightsTour class solves the Knight's Tour problem using backtracking.
+  * The KnightsTour 类 solves the Knight's Tour problem using 回溯.
  *
  * Problem Statement:
+  * 翻译：Problem Statement:
  * Given an N*N board with a knight placed on the first block, the knight must
+  * 翻译：Given an N*N board with a knight placed on the first block, the knight must
  * move according to chess rules and visit each square on the board exactly once.
+  * 翻译：move according to chess rules and visit each square on the board exactly once.
  * The class outputs the sequence of moves for the knight.
+  * The 类 outputs the sequence of moves for the knight.
  *
  * Example:
+  * 翻译：Example:
  * Input: N = 8 (8x8 chess board)
+  * 翻译：Input: N = 8 (8x8 chess board)
  * Output: The sequence of numbers representing the order in which the knight visits each square.
+  * 翻译：Output: The sequence of numbers representing the order in which the knight visits each square.
  */
 public final class KnightsTour {
     private KnightsTour() {
@@ -43,8 +51,11 @@ public final class KnightsTour {
 
     /**
      * Resets the chess board to its initial state.
+      * 翻译：Resets the chess board to its initial state.
      * Initializes the grid with boundary cells marked as -1 and internal cells as 0.
+      * 翻译：Initializes the grid with boundary cells marked as -1 and internal cells as 0.
      * Sets the total number of cells the knight needs to visit.
+      * 翻译：Sets the total number of cells the knight needs to visit.
      */
     public static void resetBoard() {
         grid = new int[BASE][BASE];
@@ -52,7 +63,7 @@ public final class KnightsTour {
         for (int r = 0; r < BASE; r++) {
             for (int c = 0; c < BASE; c++) {
                 if (r < 2 || r > BASE - 3 || c < 2 || c > BASE - 3) {
-                    grid[r][c] = -1; // Mark boundary cells
+                    grid[r][c] = -1; // Mark boundary cells // 翻译：Mark boundary cells
                 }
             }
         }
@@ -60,6 +71,7 @@ public final class KnightsTour {
 
     /**
      * Recursive method to solve the Knight's Tour problem.
+      * Recursive 方法 to solve the Knight's Tour problem.
      *
      * @param row   The current row of the knight
      * @param column The current column of the knight
@@ -87,7 +99,7 @@ public final class KnightsTour {
             if (!orphanDetected(count, nextRow, nextCol) && solve(nextRow, nextCol, count + 1)) {
                 return true;
             }
-            grid[nextRow][nextCol] = 0; // Backtrack
+            grid[nextRow][nextCol] = 0; // Backtrack // 翻译：Backtrack
         }
 
         return false;
@@ -95,11 +107,13 @@ public final class KnightsTour {
 
     /**
      * Returns a list of valid neighboring cells where the knight can move.
+      * Returns a 列表 of valid neighboring cells where the knight can move.
      *
      * @param row   The current row of the knight
      * @param column The current column of the knight
      * @return A list of arrays representing valid moves, where each array contains:
      *         {nextRow, nextCol, numberOfPossibleNextMoves}
+      * 翻译：{nextRow, nextCol, numberOfPossibleNextMoves}
      */
     static List<int[]> neighbors(int row, int column) {
         List<int[]> neighbour = new ArrayList<>();
@@ -117,6 +131,7 @@ public final class KnightsTour {
 
     /**
      * Counts the number of possible valid moves for a knight from a given position.
+      * 翻译：Counts the number of possible valid moves for a knight from a given position.
      *
      * @param row    The row of the current position
      * @param column The column of the current position
@@ -136,6 +151,7 @@ public final class KnightsTour {
 
     /**
      * Detects if moving to a given position will create an orphan (a position with no further valid moves).
+      * 翻译：Detects if moving to a given position will create an orphan (a position with no further valid moves).
      *
      * @param count   The current move number
      * @param row     The row of the current position

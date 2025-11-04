@@ -8,6 +8,7 @@ import java.util.TreeSet;
 
 /**
  * Finds all permutations of given array
+  * Finds all permutations of given 数组
  * @author Alan Piao (<a href="https://github.com/cpiao3">git-Alan Piao</a>)
  */
 public final class Combination {
@@ -16,6 +17,7 @@ public final class Combination {
 
     /**
      * Find all combinations of given array using backtracking
+      * Find all combinations of given 数组 using 回溯
      * @param arr the array.
      * @param n length of combination
      * @param <T> the type of elements in the array.
@@ -39,6 +41,7 @@ public final class Combination {
 
     /**
      * Backtrack all possible combinations of a given array
+      * Backtrack all possible combinations of a given 数组
      * @param arr the array.
      * @param n length of the combination
      * @param index the starting index.

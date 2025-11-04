@@ -2,6 +2,7 @@ package com.thealgorithms.backtracking;
 
 /**
  * Java program for Flood fill algorithm.
+  * Java program for Flood fill 算法.
  * @author Akshay Dubey (<a href="https://github.com/itsAkshayDubey">Git-Akshay Dubey</a>)
  */
 public final class FloodFill {
@@ -10,6 +11,7 @@ public final class FloodFill {
 
     /**
      * Get the color at the given coordinates of a 2D image
+      * 翻译：Get the color at the given coordinates of a 2D image
      *
      * @param image The image to be filled
      * @param x The x co-ordinate of which color is to be obtained
@@ -22,6 +24,7 @@ public final class FloodFill {
 
     /**
      * Put the color at the given coordinates of a 2D image
+      * 翻译：Put the color at the given coordinates of a 2D image
      *
      * @param image The image to be filled
      * @param x The x co-ordinate at which color is to be filled
@@ -33,6 +36,7 @@ public final class FloodFill {
 
     /**
      * Fill the 2D image with new color
+      * 翻译：Fill the 2D image with new color
      *
      * @param image The image to be filled
      * @param x The x co-ordinate at which color is to be filled

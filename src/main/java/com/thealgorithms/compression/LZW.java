@@ -7,17 +7,24 @@ import java.util.Map;
 
 /**
  * An implementation of the Lempel-Ziv-Welch (LZW) algorithm.
+  * An implementation of the Lempel-Ziv-Welch (LZW) 算法.
  *
  * <p>
  * LZW is a universal lossless data compression algorithm created by Abraham
+  * LZW is a universal lossless data compression 算法 created by Abraham
  * Lempel, Jacob Ziv, and Terry Welch. It works by building a dictionary of
+  * 翻译：Lempel, Jacob Ziv, and Terry Welch. It works by building a dictionary of
  * strings encountered during compression and replacing occurrences of those
+  * 字符串s encountered during compression and replacing occurrences of those
  * strings with a shorter code.
+  * 字符串s with a shorter code.
  * </p>
  *
  * <p>
  * This implementation handles standard ASCII characters and provides methods for
+  * This implementation handles standard ASCII characters and provides 方法s for
  * both compression and decompression.
+  * 翻译：both compression and decompression.
  * <ul>
  * <li>Compressing "TOBEORNOTTOBEORTOBEORNOT" results in a list of integer
  * codes.</li>
@@ -28,11 +35,14 @@ import java.util.Map;
  *
  * <p>
  * Time Complexity: O(n) for both compression and decompression, where n is the
+  * 翻译：Time Complexity: O(n) for both compression and decompression, where n is the
  * length of the input string.
+  * length of the input 字符串.
  * </p>
  *
  * <p>
  * References:
+  * 翻译：References:
  * <ul>
  * <li><a href="https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Welch">Wikipedia:
  * Lempel–Ziv–Welch</a></li>
@@ -43,16 +53,19 @@ public final class LZW {
 
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      */
     private LZW() {
     }
 
     /**
      * Compresses a string using the LZW algorithm.
+      * Compresses a 字符串 using the LZW 算法.
      *
      * @param uncompressed The string to be compressed. Can be null.
      * @return A list of integers representing the compressed data. Returns an empty
      * list if the input is null or empty.
+      * 列表 if the input is null or empty.
      */
     public static List<Integer> compress(String uncompressed) {
         if (uncompressed == null || uncompressed.isEmpty()) {
@@ -90,11 +103,14 @@ public final class LZW {
 
     /**
      * Decompresses a list of integers back into a string using the LZW algorithm.
+      * Decompresses a 列表 of integers back into a 字符串 using the LZW 算法.
      *
      * @param compressed A list of integers representing the compressed data. Can be
      *                   null.
+      * 翻译：null.
      * @return The original, uncompressed string. Returns an empty string if the
      * input is null or empty.
+      * 翻译：input is null or empty.
      */
     public static String decompress(List<Integer> compressed) {
         if (compressed == null || compressed.isEmpty()) {

@@ -2,11 +2,17 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * CountLeadingZeros class contains a method to count the number of leading zeros in the binary representation of a number.
+  * CountLeadingZeros 类 contains a 方法 to count the number of leading zeros in the binary representation of a number.
  * The number of leading zeros is the number of zeros before the leftmost 1 bit.
+  * 翻译：The number of leading zeros is the number of zeros before the leftmost 1 bit.
  * For example, the number 5 has 29 leading zeros in its 32-bit binary representation.
+  * 翻译：For example, the number 5 has 29 leading zeros in its 32-bit binary representation.
  * The number 0 has 32 leading zeros.
+  * 翻译：The number 0 has 32 leading zeros.
  * The number 1 has 31 leading zeros.
+  * 翻译：The number 1 has 31 leading zeros.
  * The number -1 has no leading zeros.
+  * 翻译：The number -1 has no leading zeros.
  *
  * @author Hardvan
  */
@@ -16,8 +22,11 @@ public final class CountLeadingZeros {
 
     /**
      * Counts the number of leading zeros in the binary representation of a number.
+      * 翻译：Counts the number of leading zeros in the binary representation of a number.
      * Method: Keep shifting the mask to the right until the leftmost bit is 1.
+      * 翻译：Method: Keep shifting the mask to the right until the leftmost bit is 1.
      * The number of shifts is the number of leading zeros.
+      * 翻译：The number of shifts is the number of leading zeros.
      *
      * @param num The input number.
      * @return The number of leading zeros.

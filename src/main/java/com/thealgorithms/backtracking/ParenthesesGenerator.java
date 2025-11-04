@@ -5,6 +5,7 @@ import java.util.List;
 
 /**
  * This class generates all valid combinations of parentheses for a given number of pairs using backtracking.
+  * This 类 生成s all valid combinations of parentheses for a given number of pairs using 回溯.
  */
 public final class ParenthesesGenerator {
     private ParenthesesGenerator() {
@@ -12,6 +13,7 @@ public final class ParenthesesGenerator {
 
     /**
      * Generates all valid combinations of parentheses for a given number of pairs.
+      * 翻译：Generates all valid combinations of parentheses for a given number of pairs.
      *
      * @param n The number of pairs of parentheses.
      * @return A list of strings representing valid combinations of parentheses.
@@ -28,6 +30,7 @@ public final class ParenthesesGenerator {
 
     /**
      * Helper function for generating all valid combinations of parentheses recursively.
+      * Helper 函数 for generating all valid combinations of parentheses recursively.
      *
      * @param result  The list to store valid combinations.
      * @param current The current combination being formed.

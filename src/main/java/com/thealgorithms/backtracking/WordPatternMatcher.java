@@ -5,19 +5,30 @@ import java.util.Map;
 
 /**
  * Class to determine if a pattern matches a string using backtracking.
+  * Class to determine if a pattern matches a 字符串 using 回溯.
  *
  * Example:
+  * 翻译：Example:
  * Pattern: "abab"
+  * 翻译：Pattern: "abab"
  * Input String: "JavaPythonJavaPython"
+  * 翻译：Input String: "JavaPythonJavaPython"
  * Output: true
+  * 翻译：Output: true
  *
  * Pattern: "aaaa"
+  * 翻译：Pattern: "aaaa"
  * Input String: "JavaJavaJavaJava"
+  * 翻译：Input String: "JavaJavaJavaJava"
  * Output: true
+  * 翻译：Output: true
  *
  * Pattern: "aabb"
+  * 翻译：Pattern: "aabb"
  * Input String: "JavaPythonPythonJava"
+  * 翻译：Input String: "JavaPythonPythonJava"
  * Output: false
+  * 翻译：Output: false
  */
 public final class WordPatternMatcher {
     private WordPatternMatcher() {
@@ -25,6 +36,7 @@ public final class WordPatternMatcher {
 
     /**
      * Determines if the given pattern matches the input string using backtracking.
+      * Determines if the given pattern matches the input 字符串 using 回溯.
      *
      * @param pattern The pattern to match.
      * @param inputString The string to match against the pattern.
@@ -38,6 +50,7 @@ public final class WordPatternMatcher {
 
     /**
      * Backtracking helper function to check if the pattern matches the string.
+      * Backtracking helper 函数 to check if the pattern matches the 字符串.
      *
      * @param pattern The pattern string.
      * @param inputString The string to match against the pattern.

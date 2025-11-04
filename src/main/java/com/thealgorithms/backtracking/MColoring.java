@@ -8,27 +8,33 @@ import java.util.Set;
 
 /**
  * Node class represents a graph node. Each node is associated with a color
+  * Node 类 represents a 图 节点. Each 节点 is associated with a color
  * (initially 1) and contains a set of edges representing its adjacent nodes.
+  * (initially 1) and contains a set of 边s representing its adjacent 节点s.
  *
  * @author Bama Charan Chhandogi (https://github.com/BamaCharanChhandogi)
  */
 class Node {
-    int color = 1; // Initial color for each node
-    Set<Integer> edges = new HashSet<Integer>(); // Set of edges representing adjacent nodes
+    int color = 1; // Initial color for each node // Initial color for each 节点
+    Set<Integer> edges = new HashSet<Integer>(); // Set of edges representing adjacent nodes // Set of 边s representing adjacent 节点s
 }
 
 /**
  * MColoring class solves the M-Coloring problem where the goal is to determine
+  * MColoring 类 solves the M-Coloring problem where the goal is to determine
  * if it's possible to color a graph using at most M colors such that no two
+  * if it's possible to color a 图 using at most M colors such that no two
  * adjacent nodes have the same color.
+  * adjacent 节点s have the same color.
  */
 public final class MColoring {
 
     private MColoring() {
-    } // Prevent instantiation of utility class
+    } // Prevent instantiation of utility class // Prevent instantiation of utility 类
 
     /**
      * Determines whether it is possible to color the graph using at most M colors.
+      * Determines whether it is possible to color the 图 using at most M colors.
      *
      * @param nodes List of nodes representing the graph.
      * @param n     The total number of nodes in the graph.
@@ -40,7 +46,7 @@ public final class MColoring {
         // Visited array keeps track of whether each node has been processed.
         ArrayList<Integer> visited = new ArrayList<Integer>();
         for (int i = 0; i < n + 1; i++) {
-            visited.add(0); // Initialize all nodes as unvisited (0)
+            visited.add(0); // Initialize all nodes as unvisited (0) // Initialize all 节点s as unvisited (0)
         }
 
         // The number of colors used so far (initially set to 1, since all nodes
@@ -51,7 +57,7 @@ public final class MColoring {
         // graph is disconnected.
         for (int sv = 1; sv <= n; sv++) {
             if (visited.get(sv) > 0) {
-                continue; // Skip nodes that are already visited
+                continue; // Skip nodes that are already visited // Skip 节点s that are already visited
             }
 
             // If the node is unvisited, mark it as visited and add it to the queue for BFS.
@@ -61,7 +67,7 @@ public final class MColoring {
 
             // Perform BFS to process all nodes and their adjacent nodes
             while (q.size() != 0) {
-                int top = q.peek(); // Get the current node from the queue
+                int top = q.peek(); // Get the current node from the queue // Get the current 节点 from the 队列
                 q.remove();
 
                 // Check all adjacent nodes of the current node
@@ -91,6 +97,6 @@ public final class MColoring {
             }
         }
 
-        return true; // Possible to color the entire graph with M or fewer colors.
+        return true; // Possible to color the entire graph with M or fewer colors. // Possible to color the entire 图 with M or fewer colors.
     }
 }

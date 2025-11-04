@@ -2,8 +2,11 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * This class provides a method to compute the remainder
+  * This 类 provides a 方法 to compute the remainder
  * of a number when divided by a power of two (2^n)
+  * 翻译：of a number when divided by a power of two (2^n)
  * without using division or modulo operations.
+  * 翻译：without using division or modulo operations.
  *
  * @author Hardvan
  */
@@ -13,6 +16,7 @@ public final class ModuloPowerOfTwo {
 
     /**
      * Computes the remainder of a given integer when divided by 2^n.
+      * 翻译：Computes the remainder of a given integer when divided by 2^n.
      *
      * @param x the input number
      * @param n the exponent (power of two)

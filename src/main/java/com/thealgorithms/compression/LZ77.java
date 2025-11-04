@@ -5,22 +5,32 @@ import java.util.List;
 
 /**
  * An implementation of the Lempel-Ziv 77 (LZ77) compression algorithm.
+  * An implementation of the Lempel-Ziv 77 (LZ77) compression 算法.
  * <p>
  * LZ77 is a lossless data compression algorithm that works by finding repeated
+  * LZ77 is a lossless data compression 算法 that works by finding repeated
  * occurrences of data in a sliding window. It replaces subsequent occurrences
+  * 翻译：occurrences of data in a sliding window. It replaces subsequent occurrences
  * with references (offset, length) to the first occurrence within the window.
+  * 翻译：with references (offset, length) to the first occurrence within the window.
  * </p>
  * <p>
  * This implementation uses a simple sliding window and lookahead buffer approach.
+  * 翻译：This implementation uses a simple sliding window and lookahead buffer approach.
  * Output format is a sequence of tuples (offset, length, next_character).
+  * 翻译：Output format is a sequence of tuples (offset, length, next_character).
  * </p>
  * <p>
  * Time Complexity: O(n*W) in this naive implementation, where n is the input length
+  * 翻译：Time Complexity: O(n*W) in this naive implementation, where n is the input length
  * and W is the window size, due to the search for the longest match. More advanced
+  * 翻译：and W is the window size, due to the search for the longest match. More advanced
  * data structures (like suffix trees) can improve this.
+  * data structures (like suffix 树s) can improve this.
  * </p>
  * <p>
  * References:
+  * 翻译：References:
  * <ul>
  * <li><a href="https://en.wikipedia.org/wiki/LZ77_and_LZ78#LZ77">Wikipedia: LZ77</a></li>
  * </ul>
@@ -36,14 +46,18 @@ public final class LZ77 {
 
     /**
      * Represents a token in the LZ77 compressed output.
+      * 翻译：Represents a token in the LZ77 compressed output.
      * Stores the offset back into the window, the length of the match,
+      * 翻译：Stores the offset back into the window, the length of the match,
      * and the next character after the match (or END_OF_STREAM if at end).
+      * 翻译：and the next character after the match (or END_OF_STREAM if at end).
      */
     public record Token(int offset, int length, char nextChar) {
     }
 
     /**
      * Compresses the input text using the LZ77 algorithm.
+      * Compresses the input text using the LZ77 算法.
      *
      * @param text The input string to compress. Must not be null.
      * @param windowSize The size of the sliding window (search buffer). Must be positive.
@@ -97,7 +111,7 @@ public final class LZ77 {
                 // If this match is longer than the best found so far
                 if (currentMatchLength > bestMatchLength) {
                     bestMatchLength = currentMatchLength;
-                    bestMatchDistance = currentPosition - i; // Calculate offset from current position
+                    bestMatchDistance = currentPosition - i; // Calculate offset from current position // 翻译：Calculate offset from current position
                 }
             }
 
@@ -125,6 +139,7 @@ public final class LZ77 {
 
     /**
      * Compresses the input text using the LZ77 algorithm with default buffer sizes.
+      * Compresses the input text using the LZ77 算法 with default buffer sizes.
      *
      * @param text The input string to compress. Must not be null.
      * @return A list of {@link Token} objects representing the compressed data.
@@ -135,6 +150,7 @@ public final class LZ77 {
 
     /**
      * Decompresses a list of LZ77 tokens back into the original string.
+      * Decompresses a 列表 of LZ77 tokens back into the original 字符串.
      *
      * @param compressedData The list of {@link Token} objects. Must not be null.
      * @return The original, uncompressed string.

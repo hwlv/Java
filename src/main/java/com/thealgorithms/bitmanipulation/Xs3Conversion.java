@@ -2,18 +2,23 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * This class provides methods to convert between XS-3 (Excess-3) and binary.
+  * This 类 provides 方法s to convert between XS-3 (Excess-3) and binary.
  *
  * Excess-3, also called XS-3, is a binary-coded decimal (BCD) code in which each decimal digit is represented by its corresponding 4-bit binary value plus 3.
+  * 翻译：Excess-3, also called XS-3, is a binary-coded decimal (BCD) code in which each decimal digit is represented by its corresponding 4-bit binary value plus 3.
  *
  * For more information, refer to the
+  * 翻译：For more information, refer to the
  * <a href="https://en.wikipedia.org/wiki/Excess-3">Excess-3</a> Wikipedia page.
  *
  * <b>Example usage:</b>
  * <pre>
  * int binary = Xs3Conversion.xs3ToBinary(0x4567);
+  * int binary = Xs3Con版本.xs3ToBinary(0x4567);
  * System.out.println("XS-3 0x4567 to binary: " + binary); // Output: 1234
  *
  * int xs3 = Xs3Conversion.binaryToXs3(1234);
+  * int xs3 = Xs3Con版本.binaryToXs3(1234);
  * System.out.println("Binary 1234 to XS-3: " + Integer.toHexString(xs3)); // Output: 0x4567
  * </pre>
  */
@@ -22,6 +27,7 @@ public final class Xs3Conversion {
     }
     /**
      * Converts an XS-3 (Excess-3) number to binary.
+      * 翻译：Converts an XS-3 (Excess-3) number to binary.
      *
      * @param xs3 The XS-3 number.
      * @return The corresponding binary number.
@@ -30,16 +36,17 @@ public final class Xs3Conversion {
         int binary = 0;
         int multiplier = 1;
         while (xs3 > 0) {
-            int digit = (xs3 & 0xF) - 3; // Extract the last 4 bits (one XS-3 digit) and subtract 3
+            int digit = (xs3 & 0xF) - 3; // Extract the last 4 bits (one XS-3 digit) and subtract 3 // 翻译：Extract the last 4 bits (one XS-3 digit) and subtract 3
             binary += digit * multiplier;
             multiplier *= 10;
-            xs3 >>= 4; // Shift right by 4 bits to process the next XS-3 digit
+            xs3 >>= 4; // Shift right by 4 bits to process the next XS-3 digit // Shift right by 4 bits to 处理 the next XS-3 digit
         }
         return binary;
     }
 
     /**
      * Converts a binary number to XS-3 (Excess-3).
+      * 翻译：Converts a binary number to XS-3 (Excess-3).
      *
      * @param binary The binary number.
      * @return The corresponding XS-3 number.
@@ -48,9 +55,9 @@ public final class Xs3Conversion {
         int xs3 = 0;
         int shift = 0;
         while (binary > 0) {
-            int digit = (binary % 10) + 3; // Extract the last decimal digit and add 3
-            xs3 |= (digit << (shift * 4)); // Shift the digit to the correct XS-3 position
-            binary /= 10; // Remove the last decimal digit
+            int digit = (binary % 10) + 3; // Extract the last decimal digit and add 3 // 翻译：Extract the last decimal digit and add 3
+            xs3 |= (digit << (shift * 4)); // Shift the digit to the correct XS-3 position // 翻译：Shift the digit to the correct XS-3 position
+            binary /= 10; // Remove the last decimal digit // 翻译：Remove the last decimal digit
             shift++;
         }
         return xs3;

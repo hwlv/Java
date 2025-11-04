@@ -2,9 +2,11 @@ package com.thealgorithms.bitmanipulation;
 
 /**
  * A utility class to find the Nth bit of a given number.
+  * A utility 类 to find the Nth bit of a given number.
  *
  * <p>This class provides a method to extract the value of the Nth bit (either 0 or 1)
  * from the binary representation of a given integer.
+  * 翻译：from the binary representation of a given integer.
  *
  * <p>Example:
  * <pre>{@code
@@ -17,9 +19,11 @@ public final class FindNthBit {
 
     /**
      * Private constructor to prevent instantiation.
+      * 翻译：Private constructor to prevent instantiation.
      *
      * <p>This is a utility class, and it should not be instantiated.
      * Attempting to instantiate this class will throw an UnsupportedOperationException.
+      * Attempting to instantiate this 类 will throw an UnsupportedOperationException.
      */
     private FindNthBit() {
         throw new UnsupportedOperationException("Utility class");
@@ -27,9 +31,11 @@ public final class FindNthBit {
 
     /**
      * Finds the value of the Nth bit of the given number.
+      * 翻译：Finds the value of the Nth bit of the given number.
      *
      * <p>This method uses bitwise operations to extract the Nth bit from the
      * binary representation of the given integer.
+      * 翻译：binary representation of the given integer.
      *
      * @param num the integer number whose Nth bit is to be found
      * @param n   the bit position (1-based) to retrieve
