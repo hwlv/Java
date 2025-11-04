@@ -1,6 +1,7 @@
 package com.thealgorithms.devutils.nodes;
 
 /**
+ *
  * Base class for any node implementation which contains a generic type
  * variable.
  *
@@ -13,21 +14,24 @@ package com.thealgorithms.devutils.nodes;
 public abstract class Node<E> {
 
     /**
-     * Generic type data stored in the Node.
-     */
+ *
+ * Generic type data stored in the Node.
+ */
     private E data;
 
     /**
-     * Empty constructor.
-     */
+ *
+ * Empty constructor.
+ */
     public Node() {
     }
 
     /**
-     * Initializes the Nodes' data.
-     *
-     * @param data Value to which data will be initialized.
-     */
+ *
+ * Initializes the Nodes' data.
+ *
+ * @param data Value to which data will be initialized.
+ */
     public Node(E data) {
         this.data = data;
     }
