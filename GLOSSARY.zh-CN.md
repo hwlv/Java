@@ -1,0 +1,186 @@
+# Glossary for Simplified Chinese Translation
+
+## Algorithmic Terms
+- algorithm: 算法
+- sort: 排序
+- search: 搜索
+- data structure: 数据结构
+- array: 数组
+- list: 列表
+- tree: 树
+- graph: 图
+- node: 节点
+- edge: 边
+- vertex: 顶点
+- heap: 堆
+- stack: 栈
+- queue: 队列
+- hash table: 哈希表
+- linked list: 链表
+- binary tree: 二叉树
+- binary search tree: 二叉搜索树
+- graph traversal: 图遍历
+- depth-first search: 深度优先搜索
+- breadth-first search: 广度优先搜索
+- dynamic programming: 动态规划
+- greedy algorithm: 贪心算法
+- divide and conquer: 分治
+- recursion: 递归
+- iteration: 迭代
+- time complexity: 时间复杂度
+- space complexity: 空间复杂度
+- Big O notation: 大O表示法
+- comparison: 比较
+- swap: 交换
+- merge: 合并
+- partition: 分区
+- pivot: 基准
+- median: 中位数
+- minimum: 最小值
+- maximum: 最大值
+- average: 平均值
+- element: 元素
+- index: 索引
+- key: 键
+- value: 值
+- pair: 键值对
+- map: 映射
+- set: 集合
+- subset: 子集
+- permutation: 排列
+- combination: 组合
+- factorial: 阶乘
+- fibonacci: 斐波那契
+- prime number: 质数
+- palindrome: 回文
+- anagram: 变位词
+- string: 字符串
+- character: 字符
+- substring: 子字符串
+- pattern: 模式
+- regular expression: 正则表达式
+
+## Common Verbs
+- implement: 实现
+- sort: 排序
+- search: 搜索
+- find: 查找
+- insert: 插入
+- delete: 删除
+- update: 更新
+- remove: 移除
+- add: 添加
+- create: 创建
+- initialize: 初始化
+- compare: 比较
+- swap: 交换
+- merge: 合并
+- split: 分割
+- reverse: 反转
+- rotate: 旋转
+- validate: 验证
+- check: 检查
+- test: 测试
+- optimize: 优化
+- improve: 改进
+- calculate: 计算
+- compute: 计算
+- generate: 生成
+- return: 返回
+- get: 获取
+- set: 设置
+
+## Common Nouns
+- method: 方法
+- function: 函数
+- class: 类
+- interface: 接口
+- variable: 变量
+- parameter: 参数
+- argument: 参数
+- field: 字段
+- property: 属性
+- object: 对象
+- instance: 实例
+- type: 类型
+- generic: 泛型
+- collection: 集合
+- framework: 框架
+- library: 库
+- utility: 工具
+- helper: 辅助
+- exception: 异常
+- error: 错误
+- bug: 缺陷
+- fix: 修复
+- feature: 特性
+- requirement: 需求
+- specification: 规范
+- documentation: 文档
+- comment: 注释
+- Javadoc: Javadoc文档
+
+## Common Adjectives
+- efficient: 高效的
+- optimal: 最优的
+- fast: 快速的
+- slow: 慢的
+- simple: 简单的
+- complex: 复杂的
+- easy: 容易的
+- difficult: 困难的
+- correct: 正确的
+- incorrect: 不正确的
+- valid: 有效的
+- invalid: 无效的
+- empty: 空的
+- full: 满的
+- sorted: 已排序的
+- unsorted: 未排序的
+- ascending: 升序的
+- descending: 降序的
+- positive: 正的
+- negative: 负的
+- even: 偶数的
+- odd: 奇数的
+- unique: 唯一的
+- duplicate: 重复的
+- null: 空值的
+- non-null: 非空的
+
+## Common Phrases
+- time complexity: 时间复杂度
+- space complexity: 空间复杂度
+- worst case: 最坏情况
+- best case: 最好情况
+- average case: 平均情况
+- edge case: 边界情况
+- corner case: 特殊情况
+- base case: 基本情况
+- recursive case: 递归情况
+- input validation: 输入验证
+- error handling: 错误处理
+- null check: 空值检查
+- boundary condition: 边界条件
+- in-place: 原地
+- stable: 稳定的
+- unstable: 不稳定的
+- linear time: 线性时间
+- logarithmic time: 对数时间
+- quadratic time: 平方时间
+- constant space: 常数空间
+- linear space: 线性空间
+
+## Testing Terms
+- test case: 测试用例
+- unit test: 单元测试
+- integration test: 集成测试
+- assertion: 断言
+- expected result: 期望结果
+- actual result: 实际结果
+- test coverage: 测试覆盖率
+- mock: 模拟
+- stub: 存根
+- fixture: 测试夹具
+- setup: 设置
+- teardown: 清理
