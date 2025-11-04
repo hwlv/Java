@@ -1,20 +1,21 @@
 package com.thealgorithms.physics;
 
 /**
+ *
  * Models a damped harmonic oscillator, capturing the behavior of a mass-spring-damper system.
  *
  * <p>The system is defined by the second-order differential equation:
- *     x'' + 2 * gamma * x' + omega₀² * x = 0
+ * x'' + 2 * gamma * x' + omega₀² * x = 0
  * where:
  * <ul>
- *   <li><b>omega₀</b> is the natural (undamped) angular frequency in radians per second.</li>
- *   <li><b>gamma</b> is the damping coefficient in inverse seconds.</li>
+ * <li><b>omega₀</b> is the natural (undamped) angular frequency in radians per second.</li>
+ * <li><b>gamma</b> is the damping coefficient in inverse seconds.</li>
  * </ul>
  *
  * <p>This implementation provides:
  * <ul>
- *   <li>An analytical solution for the underdamped case (γ < ω₀).</li>
- *   <li>A numerical integrator based on the explicit Euler method for simulation purposes.</li>
+ * <li>An analytical solution for the underdamped case (γ < ω₀).</li>
+ * <li>A numerical integrator based on the explicit Euler method for simulation purposes.</li>
  * </ul>
  *
  * <p><strong>Usage Example:</strong>
@@ -28,10 +29,14 @@ package com.thealgorithms.physics;
  */
 public final class DampedOscillator {
 
-    /** Natural (undamped) angular frequency (rad/s). */
+    /**
+ * Natural (undamped) angular frequency (rad/s).
+ */
     private final double omega0;
 
-    /** Damping coefficient (s⁻¹). */
+    /**
+ * Damping coefficient (s⁻¹).
+ */
     private final double gamma;
 
     private DampedOscillator() {
@@ -39,12 +44,13 @@ public final class DampedOscillator {
     }
 
     /**
-     * Constructs a damped oscillator model.
-     *
-     * @param omega0 the natural frequency (rad/s), must be positive
-     * @param gamma  the damping coefficient (s⁻¹), must be non-negative
-     * @throws IllegalArgumentException if parameters are invalid
-     */
+ *
+ * Constructs a damped oscillator model.
+ *
+ * @param omega0 the natural frequency (rad/s), must be positive
+ * @param gamma  the damping coefficient (s⁻¹), must be non-negative
+ * @throws IllegalArgumentException if parameters are invalid
+ */
     public DampedOscillator(double omega0, double gamma) {
         if (omega0 <= 0) {
             throw new IllegalArgumentException("Natural frequency must be positive.");
@@ -57,28 +63,30 @@ public final class DampedOscillator {
     }
 
     /**
-     * Computes the analytical displacement of an underdamped oscillator.
-     * Formula: x(t) = A * exp(-γt) * cos(ω_d t + φ)
-     *
-     * @param amplitude the initial amplitude A
-     * @param phase     the initial phase φ (radians)
-     * @param time      the time t (seconds)
-     * @return the displacement x(t)
-     */
+ *
+ * Computes the analytical displacement of an underdamped oscillator.
+ * Formula: x(t) = A * exp(-γt) * cos(ω_d t + φ)
+ *
+ * @param amplitude the initial amplitude A
+ * @param phase     the initial phase φ (radians)
+ * @param time      the time t (seconds)
+ * @return the displacement x(t)
+ */
     public double displacementAnalytical(double amplitude, double phase, double time) {
         double omegaD = Math.sqrt(Math.max(0.0, omega0 * omega0 - gamma * gamma));
         return amplitude * Math.exp(-gamma * time) * Math.cos(omegaD * time + phase);
     }
 
     /**
-     * Performs a single integration step using the explicit Euler method.
-     * State vector format: [x, v], where v = dx/dt.
-     *
-     * @param state the current state [x, v]
-     * @param dt    the time step (seconds)
-     * @return the next state [x_next, v_next]
-     * @throws IllegalArgumentException if the state array is invalid or dt is non-positive
-     */
+ *
+ * Performs a single integration step using the explicit Euler method.
+ * State vector format: [x, v], where v = dx/dt.
+ *
+ * @param state the current state [x, v]
+ * @param dt    the time step (seconds)
+ * @return the next state [x_next, v_next]
+ * @throws IllegalArgumentException if the state array is invalid or dt is non-positive
+ */
     public double[] stepEuler(double[] state, double dt) {
         if (state == null || state.length != 2) {
             throw new IllegalArgumentException("State must be a non-null array of length 2.");
@@ -97,12 +105,16 @@ public final class DampedOscillator {
         return new double[] {xNext, vNext};
     }
 
-    /** @return the natural (undamped) angular frequency (rad/s). */
+    /**
+ * @return the natural (undamped) angular frequency (rad/s).
+ */
     public double getOmega0() {
         return omega0;
     }
 
-    /** @return the damping coefficient (s⁻¹). */
+    /**
+ * @return the damping coefficient (s⁻¹).
+ */
     public double getGamma() {
         return gamma;
     }

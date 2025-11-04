@@ -4,6 +4,7 @@ import com.thealgorithms.lineclipping.utils.Line;
 import com.thealgorithms.lineclipping.utils.Point;
 
 /**
+ *
  * @author shikarisohan
  * @since 10/4/24
  * Cohen-Sutherland Line Clipping Algorithm

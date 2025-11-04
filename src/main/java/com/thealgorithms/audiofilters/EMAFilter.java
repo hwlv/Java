@@ -1,6 +1,7 @@
 package com.thealgorithms.audiofilters;
 
 /**
+ *
  * Exponential Moving Average (EMA) Filter for smoothing audio signals.
  *
  * <p>This filter applies an exponential moving average to a sequence of audio
@@ -14,11 +15,12 @@ public class EMAFilter {
     private final double alpha;
     private double emaValue;
     /**
-     * Constructs an EMA filter with a given smoothing factor.
-     *
-     * @param alpha Smoothing factor (0 < alpha <= 1)
-     * @throws IllegalArgumentException if alpha is not in (0, 1]
-     */
+ *
+ * Constructs an EMA filter with a given smoothing factor.
+ *
+ * @param alpha Smoothing factor (0 < alpha <= 1)
+ * @throws IllegalArgumentException if alpha is not in (0, 1]
+ */
     public EMAFilter(double alpha) {
         if (alpha <= 0 || alpha > 1) {
             throw new IllegalArgumentException("Alpha must be between 0 and 1.");
@@ -27,11 +29,12 @@ public class EMAFilter {
         this.emaValue = 0.0;
     }
     /**
-     * Applies the EMA filter to an audio signal array.
-     *
-     * @param audioSignal Array of audio samples to process
-     * @return Array of processed (smoothed) samples
-     */
+ *
+ * Applies the EMA filter to an audio signal array.
+ *
+ * @param audioSignal Array of audio samples to process
+ * @return Array of processed (smoothed) samples
+ */
     public double[] apply(double[] audioSignal) {
         if (audioSignal.length == 0) {
             return new double[0];

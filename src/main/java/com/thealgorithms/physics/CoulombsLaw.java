@@ -1,6 +1,7 @@
 package com.thealgorithms.physics;
 
 /**
+ *
  * Implements Coulomb's Law for electrostatics.
  * Provides simple static methods to calculate electrostatic force and circular orbit velocity.
  *
@@ -9,27 +10,31 @@ package com.thealgorithms.physics;
  */
 public final class CoulombsLaw {
 
-    /** Coulomb's constant in N·m²/C² */
+    /**
+ * Coulomb's constant in N·m²/C²
+ */
     public static final double COULOMBS_CONSTANT = 8.9875517923e9;
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private CoulombsLaw() {
     }
 
     /**
-     * Calculates the electrostatic force vector exerted by one charge on another.
-     * The returned vector is the force *on* the second charge (q2).
-     *
-     * @param q1 Charge of the first particle (in Coulombs).
-     * @param x1 X-position of the first particle (m).
-     * @param y1 Y-position of the first particle (m).
-     * @param q2 Charge of the second particle (in Coulombs).
-     * @param x2 X-position of the second particle (m).
-     * @param y2 Y-position of the second particle (m).
-     * @return A double array `[fx, fy]` representing the force vector on the second charge.
-     */
+ *
+ * Calculates the electrostatic force vector exerted by one charge on another.
+ * The returned vector is the force *on* the second charge (q2).
+ *
+ * @param q1 Charge of the first particle (in Coulombs).
+ * @param x1 X-position of the first particle (m).
+ * @param y1 Y-position of the first particle (m).
+ * @param q2 Charge of the second particle (in Coulombs).
+ * @param x2 X-position of the second particle (m).
+ * @param y2 Y-position of the second particle (m).
+ * @return A double array `[fx, fy]` representing the force vector on the second charge.
+ */
     public static double[] calculateForceVector(double q1, double x1, double y1, double q2, double x2, double y2) {
         // Vector from 1 to 2
         double dx = x2 - x1;
@@ -56,16 +61,17 @@ public final class CoulombsLaw {
     }
 
     /**
-     * Calculates the speed required for a stable circular orbit of a charged particle
-     * around a central charge (e.g., an electron orbiting a nucleus).
-     *
-     * @param centralCharge The charge of the central body (in Coulombs).
-     * @param orbitingCharge The charge of the orbiting body (in Coulombs).
-     * @param orbitingMass The mass of the orbiting body (in kg).
-     * @param radius The radius of the orbit (in m).
-     * @return The orbital speed (in m/s).
-     * @throws IllegalArgumentException if mass or radius are not positive.
-     */
+ *
+ * Calculates the speed required for a stable circular orbit of a charged particle
+ * around a central charge (e.g., an electron orbiting a nucleus).
+ *
+ * @param centralCharge The charge of the central body (in Coulombs).
+ * @param orbitingCharge The charge of the orbiting body (in Coulombs).
+ * @param orbitingMass The mass of the orbiting body (in kg).
+ * @param radius The radius of the orbit (in m).
+ * @return The orbital speed (in m/s).
+ * @throws IllegalArgumentException if mass or radius are not positive.
+ */
     public static double calculateCircularOrbitVelocity(double centralCharge, double orbitingCharge, double orbitingMass, double radius) {
         if (orbitingMass <= 0 || radius <= 0) {
             throw new IllegalArgumentException("Orbiting mass and radius must be positive.");

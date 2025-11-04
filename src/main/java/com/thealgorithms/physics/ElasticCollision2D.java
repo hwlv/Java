@@ -1,6 +1,7 @@
 package com.thealgorithms.physics;
 
 /**
+ *
  * 2D Elastic collision between two circular bodies
  * Based on principles of conservation of momentum and kinetic energy.
  *
@@ -31,11 +32,12 @@ public final class ElasticCollision2D {
     }
 
     /**
-     * Resolve instantaneous elastic collision between two circular bodies.
-     *
-     * @param a first body
-     * @param b second body
-     */
+ *
+ * Resolve instantaneous elastic collision between two circular bodies.
+ *
+ * @param a first body
+ * @param b second body
+ */
     public static void resolveCollision(Body a, Body b) {
         double dx = b.x - a.x;
         double dy = b.y - a.y;

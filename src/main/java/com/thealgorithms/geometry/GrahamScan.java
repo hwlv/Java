@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.Stack;
 
 /**
+ *
  * A Java program that computes the convex hull using the Graham Scan algorithm.
  * The time complexity is O(n) in the best case and O(n log(n)) in the worst case.
  * The space complexity is O(n).
@@ -60,8 +61,9 @@ public class GrahamScan {
     }
 
     /**
-     * @return An iterable collection of points representing the convex hull.
-     */
+ *
+ * @return An iterable collection of points representing the convex hull.
+ */
     public Iterable<Point> hull() {
         return new ArrayList<>(hull);
     }

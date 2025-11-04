@@ -15,6 +15,7 @@ import java.util.SortedSet;
 import java.util.TreeSet;
 
 /**
+ *
  * Implementation of the Bentley–Ottmann algorithm for finding all intersection
  * points among a set of line segments in O((n + k) log n) time.
  *
@@ -22,7 +23,7 @@ import java.util.TreeSet;
  * efficiently detect intersections in 2D plane geometry.</p>
  *
  * @see <a href="https://en.wikipedia.org/wiki/Bentley%E2%80%93Ottmann_algorithm">
- *      Bentley–Ottmann algorithm</a>
+ * Bentley–Ottmann algorithm</a>
  */
 public final class BentleyOttmann {
 
@@ -33,8 +34,9 @@ public final class BentleyOttmann {
     private static double currentSweepX;
 
     /**
-     * Represents a line segment with two endpoints.
-     */
+ *
+ * Represents a line segment with two endpoints.
+ */
     public static class Segment {
         final Point2D.Double p1;
         final Point2D.Double p2;
@@ -49,8 +51,9 @@ public final class BentleyOttmann {
         private static int segmentCounter = 0;
 
         /**
-         * Computes the y-coordinate of this segment at a given x value.
-         */
+ *
+ * Computes the y-coordinate of this segment at a given x value.
+ */
         double getY(double x) {
             if (Math.abs(p2.x - p1.x) < EPS) {
                 // Vertical segment: return midpoint y
@@ -75,13 +78,15 @@ public final class BentleyOttmann {
     }
 
     /**
-     * Event types for the sweep line algorithm.
-     */
+ *
+ * Event types for the sweep line algorithm.
+ */
     private enum EventType { START, END, INTERSECTION }
 
     /**
-     * Represents an event in the event queue.
-     */
+ *
+ * Represents an event in the event queue.
+ */
     private static class Event implements Comparable<Event> {
         final Point2D.Double point;
         final EventType type;
@@ -126,9 +131,10 @@ public final class BentleyOttmann {
     }
 
     /**
-     * Comparator for segments in the status structure (sweep line).
-     * Orders segments by their y-coordinate at the current sweep line position.
-     */
+ *
+ * Comparator for segments in the status structure (sweep line).
+ * Orders segments by their y-coordinate at the current sweep line position.
+ */
     private static final class StatusComparator implements Comparator<Segment> {
         @Override
         public int compare(Segment s1, Segment s2) {
@@ -149,16 +155,17 @@ public final class BentleyOttmann {
     }
 
     /**
-     * Finds all intersection points among a set of line segments.
-     *
-     * <p>An intersection point is reported when two or more segments cross or touch.
-     * For overlapping segments, only actual crossing/touching points are reported,
-     * not all points along the overlap.</p>
-     *
-     * @param segments list of line segments represented as pairs of points
-     * @return a set of intersection points where segments meet or cross
-     * @throws IllegalArgumentException if the list is null or contains null points
-     */
+ *
+ * Finds all intersection points among a set of line segments.
+ *
+ * <p>An intersection point is reported when two or more segments cross or touch.
+ * For overlapping segments, only actual crossing/touching points are reported,
+ * not all points along the overlap.</p>
+ *
+ * @param segments list of line segments represented as pairs of points
+ * @return a set of intersection points where segments meet or cross
+ * @throws IllegalArgumentException if the list is null or contains null points
+ */
     public static Set<Point2D.Double> findIntersections(List<Segment> segments) {
         if (segments == null) {
             throw new IllegalArgumentException("Segment list must not be null");

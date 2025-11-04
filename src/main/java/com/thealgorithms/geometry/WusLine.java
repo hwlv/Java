@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * The {@code WusLine} class implements Xiaolin Wu's line drawing algorithm,
  * which produces anti-aliased lines by varying pixel brightness
  * according to the line's proximity to pixel centers.
@@ -29,25 +30,31 @@ public final class WusLine {
     }
 
     /**
-     * Represents a pixel and its intensity for anti-aliased rendering.
-     *
-     * The intensity value determines how bright the pixel should be drawn,
-     * with 1.0 being fully opaque and 0.0 being fully transparent.
-     */
+ *
+ * Represents a pixel and its intensity for anti-aliased rendering.
+ *
+ * The intensity value determines how bright the pixel should be drawn,
+ * with 1.0 being fully opaque and 0.0 being fully transparent.
+ */
     public static class Pixel {
-        /** The pixel's coordinate on the screen. */
+        /**
+ * The pixel's coordinate on the screen.
+ */
         public final Point point;
 
-        /** The pixel's intensity value, clamped to the range [0.0, 1.0]. */
+        /**
+ * The pixel's intensity value, clamped to the range [0.0, 1.0].
+ */
         public final double intensity;
 
         /**
-         * Constructs a new Pixel with the given coordinates and intensity.
-         *
-         * @param x the x-coordinate of the pixel
-         * @param y the y-coordinate of the pixel
-         * @param intensity the brightness/opacity of the pixel, will be clamped to [0.0, 1.0]
-         */
+ *
+ * Constructs a new Pixel with the given coordinates and intensity.
+ *
+ * @param x the x-coordinate of the pixel
+ * @param y the y-coordinate of the pixel
+ * @param intensity the brightness/opacity of the pixel, will be clamped to [0.0, 1.0]
+ */
         public Pixel(int x, int y, double intensity) {
             this.point = new Point(x, y);
             this.intensity = Math.clamp(intensity, 0.0, 1.0);
@@ -55,8 +62,9 @@ public final class WusLine {
     }
 
     /**
-     * Internal class to hold processed endpoint data.
-     */
+ *
+ * Internal class to hold processed endpoint data.
+ */
     private static class EndpointData {
         final int xPixel;
         final int yPixel;
@@ -72,19 +80,20 @@ public final class WusLine {
     }
 
     /**
-     * Draws an anti-aliased line using Wu's algorithm.
-     *
-     * The algorithm produces smooth lines by drawing pairs of pixels at each
-     * x-coordinate (or y-coordinate for steep lines), with intensities based on
-     * the line's distance from pixel centers.
-     *
-     * @param x0 the x-coordinate of the line's start point
-     * @param y0 the y-coordinate of the line's start point
-     * @param x1 the x-coordinate of the line's end point
-     * @param y1 the y-coordinate of the line's end point
-     * @return a list of {@link Pixel} objects representing the anti-aliased line,
-     *         ordered from start to end
-     */
+ *
+ * Draws an anti-aliased line using Wu's algorithm.
+ *
+ * The algorithm produces smooth lines by drawing pairs of pixels at each
+ * x-coordinate (or y-coordinate for steep lines), with intensities based on
+ * the line's distance from pixel centers.
+ *
+ * @param x0 the x-coordinate of the line's start point
+ * @param y0 the y-coordinate of the line's start point
+ * @param x1 the x-coordinate of the line's end point
+ * @param y1 the y-coordinate of the line's end point
+ * @return a list of {@link Pixel} objects representing the anti-aliased line,
+ * ordered from start to end
+ */
     public static List<Pixel> drawLine(int x0, int y0, int x1, int y1) {
         List<Pixel> pixels = new ArrayList<>();
 
@@ -133,14 +142,15 @@ public final class WusLine {
     }
 
     /**
-     * Processes a line endpoint to determine its pixel coordinates and intensities.
-     *
-     * @param x the x-coordinate of the endpoint
-     * @param y the y-coordinate of the endpoint
-     * @param gradient the slope of the line
-     * @param isStart true if this is the start endpoint, false if it's the end
-     * @return an {@link EndpointData} object containing processed endpoint information
-     */
+ *
+ * Processes a line endpoint to determine its pixel coordinates and intensities.
+ *
+ * @param x the x-coordinate of the endpoint
+ * @param y the y-coordinate of the endpoint
+ * @param gradient the slope of the line
+ * @param isStart true if this is the start endpoint, false if it's the end
+ * @return an {@link EndpointData} object containing processed endpoint information
+ */
     private static EndpointData processEndpoint(double x, double y, double gradient, boolean isStart) {
         double xEnd = round(x);
         double yEnd = y + gradient * (xEnd - x);
@@ -153,12 +163,13 @@ public final class WusLine {
     }
 
     /**
-     * Adds the two endpoint pixels (one above, one below the line) to the pixel list.
-     *
-     * @param pixels the list to add pixels to
-     * @param endpoint the endpoint data containing coordinates and gaps
-     * @param steep true if the line is steep (coordinates should be swapped)
-     */
+ *
+ * Adds the two endpoint pixels (one above, one below the line) to the pixel list.
+ *
+ * @param pixels the list to add pixels to
+ * @param endpoint the endpoint data containing coordinates and gaps
+ * @param steep true if the line is steep (coordinates should be swapped)
+ */
     private static void addEndpointPixels(List<Pixel> pixels, EndpointData endpoint, boolean steep) {
         double fractionalY = fpart(endpoint.yEnd);
         double complementFractionalY = rfpart(endpoint.yEnd);
@@ -173,14 +184,15 @@ public final class WusLine {
     }
 
     /**
-     * Draws the main portion of the line between the two endpoints.
-     *
-     * @param pixels the list to add pixels to
-     * @param firstEndpoint the processed start endpoint
-     * @param secondEndpoint the processed end endpoint
-     * @param gradient the slope of the line
-     * @param steep true if the line is steep (coordinates should be swapped)
-     */
+ *
+ * Draws the main portion of the line between the two endpoints.
+ *
+ * @param pixels the list to add pixels to
+ * @param firstEndpoint the processed start endpoint
+ * @param secondEndpoint the processed end endpoint
+ * @param gradient the slope of the line
+ * @param steep true if the line is steep (coordinates should be swapped)
+ */
     private static void drawMainLine(List<Pixel> pixels, EndpointData firstEndpoint, EndpointData secondEndpoint, double gradient, boolean steep) {
         // Start y-intersection after the first endpoint
         double intersectionY = firstEndpoint.yEnd + gradient;
@@ -204,31 +216,34 @@ public final class WusLine {
     }
 
     /**
-     * Returns the fractional part of a number.
-     *
-     * @param x the input number
-     * @return the fractional part (always in range [0.0, 1.0))
-     */
+ *
+ * Returns the fractional part of a number.
+ *
+ * @param x the input number
+ * @return the fractional part (always in range [0.0, 1.0))
+ */
     private static double fpart(double x) {
         return x - Math.floor(x);
     }
 
     /**
-     * Returns the reverse fractional part of a number (1 - fractional part).
-     *
-     * @param x the input number
-     * @return 1.0 minus the fractional part (always in range (0.0, 1.0])
-     */
+ *
+ * Returns the reverse fractional part of a number (1 - fractional part).
+ *
+ * @param x the input number
+ * @return 1.0 minus the fractional part (always in range (0.0, 1.0])
+ */
     private static double rfpart(double x) {
         return 1.0 - fpart(x);
     }
 
     /**
-     * Rounds a number to the nearest integer.
-     *
-     * @param x the input number
-     * @return the nearest integer value as a double
-     */
+ *
+ * Rounds a number to the nearest integer.
+ *
+ * @param x the input number
+ * @return the nearest integer value as a double
+ */
     private static double round(double x) {
         return Math.floor(x + 0.5);
     }

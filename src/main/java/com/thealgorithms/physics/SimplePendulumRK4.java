@@ -1,6 +1,7 @@
 package com.thealgorithms.physics;
 
 /**
+ *
  * Simulates a simple pendulum using the Runge-Kutta 4th order method.
  * The pendulum is modeled with the nonlinear differential equation.
  *
@@ -16,11 +17,12 @@ public final class SimplePendulumRK4 {
     private final double g; // acceleration due to gravity (m/s^2)
 
     /**
-     * Constructs a simple pendulum simulator.
-     *
-     * @param length the length of the pendulum in meters
-     * @param g the acceleration due to gravity in m/s^2
-     */
+ *
+ * Constructs a simple pendulum simulator.
+ *
+ * @param length the length of the pendulum in meters
+ * @param g the acceleration due to gravity in m/s^2
+ */
     public SimplePendulumRK4(double length, double g) {
         if (length <= 0) {
             throw new IllegalArgumentException("Length must be positive");
@@ -33,12 +35,13 @@ public final class SimplePendulumRK4 {
     }
 
     /**
-     * Computes the derivatives of the state vector.
-     * State: [theta, omega] where theta is angle and omega is angular velocity.
-     *
-     * @param state the current state [theta, omega]
-     * @return the derivatives [dtheta/dt, domega/dt]
-     */
+ *
+ * Computes the derivatives of the state vector.
+ * State: [theta, omega] where theta is angle and omega is angular velocity.
+ *
+ * @param state the current state [theta, omega]
+ * @return the derivatives [dtheta/dt, domega/dt]
+ */
     private double[] derivatives(double[] state) {
         double theta = state[0];
         double omega = state[1];
@@ -48,12 +51,13 @@ public final class SimplePendulumRK4 {
     }
 
     /**
-     * Performs one time step using the RK4 method.
-     *
-     * @param state the current state [theta, omega]
-     * @param dt the time step size
-     * @return the new state after time dt
-     */
+ *
+ * Performs one time step using the RK4 method.
+ *
+ * @param state the current state [theta, omega]
+ * @param dt the time step size
+ * @return the new state after time dt
+ */
     public double[] stepRK4(double[] state, double dt) {
         if (state == null || state.length != 2) {
             throw new IllegalArgumentException("State must be array of length 2");
@@ -80,13 +84,14 @@ public final class SimplePendulumRK4 {
     }
 
     /**
-     * Simulates the pendulum for a given duration.
-     *
-     * @param initialState the initial state [theta, omega]
-     * @param dt the time step size
-     * @param steps the number of steps to simulate
-     * @return array of states at each step
-     */
+ *
+ * Simulates the pendulum for a given duration.
+ *
+ * @param initialState the initial state [theta, omega]
+ * @param dt the time step size
+ * @param steps the number of steps to simulate
+ * @return array of states at each step
+ */
     public double[][] simulate(double[] initialState, double dt, int steps) {
         double[][] trajectory = new double[steps + 1][2];
         trajectory[0] = initialState.clone();
@@ -101,13 +106,14 @@ public final class SimplePendulumRK4 {
     }
 
     /**
-     * Calculates the total energy of the pendulum.
-     * E = (1/2) * m * L^2 * omega^2 + m * g * L * (1 - cos(theta))
-     * We use m = 1 for simplicity.
-     *
-     * @param state the current state [theta, omega]
-     * @return the total energy
-     */
+ *
+ * Calculates the total energy of the pendulum.
+ * E = (1/2) * m * L^2 * omega^2 + m * g * L * (1 - cos(theta))
+ * We use m = 1 for simplicity.
+ *
+ * @param state the current state [theta, omega]
+ * @return the total energy
+ */
     public double calculateEnergy(double[] state) {
         double theta = state[0];
         double omega = state[1];

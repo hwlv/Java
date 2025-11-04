@@ -1,5 +1,6 @@
 package com.thealgorithms.geometry;
 /**
+ *
  * This Class implements the Haversine formula to calculate the distance between two points on a sphere (like Earth) from their latitudes and longitudes.
  *
  * The Haversine formula is used in navigation and mapping to find the great-circle distance,
@@ -17,21 +18,23 @@ public final class Haversine {
     private static final double EARTH_RADIUS_KM = 6371.0;
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private Haversine() {
     }
 
     /**
-     * Calculates the great-circle distance between two points on the earth
-     * (specified in decimal degrees).
-     *
-     * @param lat1 Latitude of the first point in decimal degrees.
-     * @param lon1 Longitude of the first point in decimal degrees.
-     * @param lat2 Latitude of the second point in decimal degrees.
-     * @param lon2 Longitude of the second point in decimal degrees.
-     * @return The distance between the two points in kilometers.
-     */
+ *
+ * Calculates the great-circle distance between two points on the earth
+ * (specified in decimal degrees).
+ *
+ * @param lat1 Latitude of the first point in decimal degrees.
+ * @param lon1 Longitude of the first point in decimal degrees.
+ * @param lat2 Latitude of the second point in decimal degrees.
+ * @param lon2 Longitude of the second point in decimal degrees.
+ * @return The distance between the two points in kilometers.
+ */
     public static double haversine(double lat1, double lon1, double lat2, double lon2) {
         // Convert latitude and longitude from degrees to radians
         double dLat = Math.toRadians(lat2 - lat1);

@@ -5,6 +5,8 @@ import java.io.IOException;
 import java.io.InputStream;
 
 /**
+ *
+ *
  * Mimics the actions of the Original buffered reader
  * implements other actions, such as peek(n) to lookahead,
  * block() to read a chunk of size {BUFFER SIZE}
@@ -16,17 +18,21 @@ public class BufferedReader {
     private static final int DEFAULT_BUFFER_SIZE = 5;
 
     /**
-     * The maximum number of bytes the buffer can hold.
-     * Value is changed when encountered Eof to not
-     * cause overflow read of 0 bytes
-     */
+ *
+ *
+ * The maximum number of bytes the buffer can hold.
+ * Value is changed when encountered Eof to not
+ * cause overflow read of 0 bytes
+ */
 
     private int bufferSize;
     private final byte[] buffer;
 
     /**
-     * posRead -> indicates the next byte to read
-     */
+ *
+ *
+ * posRead -> indicates the next byte to read
+ */
     private int posRead = 0;
     private int bufferPos = 0;
 
@@ -53,8 +59,10 @@ public class BufferedReader {
     }
 
     /**
-     * Reads a single byte from the stream
-     */
+ *
+ *
+ * Reads a single byte from the stream
+ */
     public int read() throws IOException {
         if (needsRefill()) {
             if (foundEof) {
@@ -68,8 +76,10 @@ public class BufferedReader {
     }
 
     /**
-     * Number of bytes not yet been read
-     */
+ *
+ *
+ * Number of bytes not yet been read
+ */
 
     public int available() throws IOException {
         int available = input.available();
@@ -82,16 +92,20 @@ public class BufferedReader {
     }
 
     /**
-     * Returns the next character
-     */
+ *
+ *
+ * Returns the next character
+ */
 
     public int peek() throws IOException {
         return peek(1);
     }
 
     /**
-     * Peeks and returns a value located at next {n}
-     */
+ *
+ *
+ * Peeks and returns a value located at next {n}
+ */
 
     public int peek(int n) throws IOException {
         int available = available();
@@ -107,11 +121,13 @@ public class BufferedReader {
     }
 
     /**
-     * Removes the already read bytes from the buffer
-     * in-order to make space for new bytes to be filled up.
-     * <p>
-     * This may also do the job to read first time data (the whole buffer is empty)
-     */
+ *
+ *
+ * Removes the already read bytes from the buffer
+ * in-order to make space for new bytes to be filled up.
+ * <p>
+ * This may also do the job to read first time data (the whole buffer is empty)
+ */
 
     private void pushRefreshData() throws IOException {
         for (int i = posRead, j = 0; i < bufferSize; i++, j++) {
@@ -127,12 +143,14 @@ public class BufferedReader {
     }
 
     /**
-     * Reads one complete block of size {bufferSize}
-     * if found eof, the total length of an array will
-     * be that of what's available
-     *
-     * @return a completed block
-     */
+ *
+ *
+ * Reads one complete block of size {bufferSize}
+ * if found eof, the total length of an array will
+ * be that of what's available
+ *
+ * @return a completed block
+ */
     public byte[] readBlock() throws IOException {
         pushRefreshData();
 

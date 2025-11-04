@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * The {@code BresenhamLine} class implements the Bresenham's line algorithm,
  * which is an efficient way to determine the points of a straight line
  * between two given points in a 2D space.
@@ -21,14 +22,15 @@ public final class BresenhamLine {
     }
 
     /**
-     * Finds the list of points that form a straight line between two endpoints.
-     *
-     * @param x0 the x-coordinate of the starting point
-     * @param y0 the y-coordinate of the starting point
-     * @param x1 the x-coordinate of the ending point
-     * @param y1 the y-coordinate of the ending point
-     * @return a {@code List<Point>} containing all points on the line
-     */
+ *
+ * Finds the list of points that form a straight line between two endpoints.
+ *
+ * @param x0 the x-coordinate of the starting point
+ * @param y0 the y-coordinate of the starting point
+ * @param x1 the x-coordinate of the ending point
+ * @param y1 the y-coordinate of the ending point
+ * @return a {@code List<Point>} containing all points on the line
+ */
     public static List<Point> findLine(int x0, int y0, int x1, int y1) {
         List<Point> line = new ArrayList<>();
 

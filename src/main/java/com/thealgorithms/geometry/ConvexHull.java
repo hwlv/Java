@@ -10,6 +10,7 @@ import java.util.Set;
 import java.util.TreeSet;
 
 /**
+ *
  * A class providing algorithms to compute the convex hull of a set of points
  * using brute-force and recursive methods.
  *
@@ -62,12 +63,13 @@ public final class ConvexHull {
     }
 
     /**
-     * Computes the convex hull using a recursive divide-and-conquer approach.
-     * Returns points in counter-clockwise order starting from the bottom-most, left-most point.
-     *
-     * @param points the input points
-     * @return the convex hull points in counter-clockwise order
-     */
+ *
+ * Computes the convex hull using a recursive divide-and-conquer approach.
+ * Returns points in counter-clockwise order starting from the bottom-most, left-most point.
+ *
+ * @param points the input points
+ * @return the convex hull points in counter-clockwise order
+ */
     public static List<Point> convexHullRecursive(List<Point> points) {
         if (points.size() < 3) {
             List<Point> result = new ArrayList<>(points);
@@ -128,12 +130,13 @@ public final class ConvexHull {
     }
 
     /**
-     * Sorts convex hull points in counter-clockwise order starting from
-     * the bottom-most, left-most point.
-     *
-     * @param hullPoints the unsorted convex hull points
-     * @return the points sorted in counter-clockwise order
-     */
+ *
+ * Sorts convex hull points in counter-clockwise order starting from
+ * the bottom-most, left-most point.
+ *
+ * @param hullPoints the unsorted convex hull points
+ * @return the points sorted in counter-clockwise order
+ */
     private static List<Point> sortCounterClockwise(List<Point> hullPoints) {
         if (hullPoints.size() <= 2) {
             Collections.sort(hullPoints);
@@ -197,8 +200,9 @@ public final class ConvexHull {
     }
 
     /**
-     * Computes the squared distance between two points to avoid floating point operations.
-     */
+ *
+ * Computes the squared distance between two points to avoid floating point operations.
+ */
     private static long distanceSquared(Point p1, Point p2) {
         long dx = (long) p1.x() - p2.x();
         long dy = (long) p1.y() - p2.y();

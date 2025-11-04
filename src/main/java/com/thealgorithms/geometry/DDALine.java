@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * The {@code DDALine} class implements the Digital Differential Analyzer (DDA)
  * line drawing algorithm. It computes points along a line between two given
  * endpoints using floating-point arithmetic.
@@ -21,14 +22,15 @@ public final class DDALine {
     }
 
     /**
-     * Finds the list of points forming a line between two endpoints using DDA.
-     *
-     * @param x0 the x-coordinate of the starting point
-     * @param y0 the y-coordinate of the starting point
-     * @param x1 the x-coordinate of the ending point
-     * @param y1 the y-coordinate of the ending point
-     * @return an unmodifiable {@code List<Point>} containing all points on the line
-     */
+ *
+ * Finds the list of points forming a line between two endpoints using DDA.
+ *
+ * @param x0 the x-coordinate of the starting point
+ * @param y0 the y-coordinate of the starting point
+ * @param x1 the x-coordinate of the ending point
+ * @param y1 the y-coordinate of the ending point
+ * @return an unmodifiable {@code List<Point>} containing all points on the line
+ */
     public static List<Point> findLine(int x0, int y0, int x1, int y1) {
         int dx = x1 - x0;
         int dy = y1 - y0;
