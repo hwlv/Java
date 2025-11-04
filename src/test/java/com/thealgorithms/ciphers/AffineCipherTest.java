@@ -10,7 +10,7 @@ public class AffineCipherTest {
     public void testEncryptMessage() {
         String plaintext = "AFFINE CIPHER";
         char[] msg = plaintext.toCharArray();
-        String expectedCiphertext = "UBBAHK CAPJKX"; // Expected ciphertext after encryption
+        String expectedCiphertext = "UBBAHK CAPJKX"; // Expected ciphertext after encryption // 翻译：Expected ciphertext after encryption
 
         String actualCiphertext = AffineCipher.encryptMessage(msg);
         assertEquals(expectedCiphertext, actualCiphertext, "The encryption result should match the expected ciphertext.");

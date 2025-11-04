@@ -18,13 +18,13 @@ public class NQueensTest {
 
     @Test
     public void testNQueens2() {
-        List<List<String>> expected = new ArrayList<>(); // No solution exists
+        List<List<String>> expected = new ArrayList<>(); // No solution exists // 翻译：No solution exists
         assertEquals(expected, NQueens.getNQueensArrangements(2));
     }
 
     @Test
     public void testNQueens3() {
-        List<List<String>> expected = new ArrayList<>(); // No solution exists
+        List<List<String>> expected = new ArrayList<>(); // No solution exists // 翻译：No solution exists
         assertEquals(expected, NQueens.getNQueensArrangements(3));
     }
 
@@ -38,12 +38,12 @@ public class NQueensTest {
     public void testNQueens5() {
         // Only the number of solutions is tested for larger N due to the complexity of checking each board configuration
         List<List<String>> result = NQueens.getNQueensArrangements(5);
-        assertEquals(10, result.size()); // 5x5 board has 10 solutions
+        assertEquals(10, result.size()); // 5x5 board has 10 solutions // 翻译：5x5 board has 10 solutions
     }
 
     @Test
     public void testNQueens6() {
         List<List<String>> result = NQueens.getNQueensArrangements(6);
-        assertEquals(4, result.size()); // 6x6 board has 4 solutions
+        assertEquals(4, result.size()); // 6x6 board has 4 solutions // 翻译：6x6 board has 4 solutions
     }
 }

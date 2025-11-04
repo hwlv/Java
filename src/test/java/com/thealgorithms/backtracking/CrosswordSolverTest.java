@@ -40,8 +40,11 @@ public class CrosswordSolverTest {
 
         /* Solved crossword:
          * c d c
+          * 翻译：c d c
          * a o a
+          * 翻译：a o a
          * t g r
+          * 翻译：t g r
          */
 
         assertEquals('c', puzzle[0][0]);
@@ -60,7 +63,7 @@ public class CrosswordSolverTest {
     @Test
     public void testNoSolution() {
         char[][] puzzle = {{' ', ' ', ' '}, {' ', ' ', ' '}, {' ', ' ', ' '}};
-        List<String> words = Arrays.asList("cat", "dog", "elephant"); // 'elephant' is too long for the grid
+        List<String> words = Arrays.asList("cat", "dog", "elephant"); // 'elephant' is too long for the grid // 翻译：'elephant' is too long for the grid
         assertFalse(CrosswordSolver.solveCrossword(puzzle, words));
     }
 }

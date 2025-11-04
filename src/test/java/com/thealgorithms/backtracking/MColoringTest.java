@@ -15,7 +15,7 @@ class MColoringTest {
     void testGraphColoring1() {
         int n = 4;
         int[][] graph = {{0, 1, 1, 1}, {1, 0, 1, 0}, {1, 1, 0, 1}, {1, 0, 1, 0}};
-        int m = 3; // Number of colors
+        int m = 3; // Number of colors // 翻译：Number of colors
 
         assertTrue(MColoring.isColoringPossible(createGraph(graph), n, m));
     }
@@ -24,7 +24,7 @@ class MColoringTest {
     void testGraphColoring2() {
         int n = 5;
         int[][] graph = {{0, 1, 1, 1, 0}, {1, 0, 0, 1, 0}, {1, 0, 0, 1, 1}, {1, 1, 1, 0, 1}, {0, 0, 1, 1, 0}};
-        int m = 2; // Number of colors
+        int m = 2; // Number of colors // 翻译：Number of colors
 
         assertFalse(MColoring.isColoringPossible(createGraph(graph), n, m));
     }
@@ -33,7 +33,7 @@ class MColoringTest {
     void testGraphColoring3() {
         int n = 3;
         int[][] graph = {{0, 1, 1}, {1, 0, 1}, {1, 1, 0}};
-        int m = 2; // Number of colors
+        int m = 2; // Number of colors // 翻译：Number of colors
 
         assertFalse(MColoring.isColoringPossible(createGraph(graph), n, m));
     }
@@ -46,7 +46,7 @@ class MColoringTest {
         }
 
         for (int i = 0; i < n; i++) {
-            for (int j = i + 1; j < n; j++) { // Use j = i + 1 to avoid setting edges twice
+            for (int j = i + 1; j < n; j++) { // Use j = i + 1 to avoid setting edges twice // Use j = i + 1 to avoid setting 边s twice
                 if (graph[i][j] > 0) {
                     nodes.get(i + 1).edges.add(j + 1);
                     nodes.get(j + 1).edges.add(i + 1);

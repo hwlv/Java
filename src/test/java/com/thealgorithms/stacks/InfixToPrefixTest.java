@@ -30,15 +30,15 @@ public class InfixToPrefixTest {
     }
 
     private static Stream<Arguments> provideValidExpressions() {
-        return Stream.of(Arguments.of("3+2", "+32"), // Simple addition
-            Arguments.of("1+(2+3)", "+1+23"), // Parentheses
-            Arguments.of("(3+4)*5-6", "-*+3456"), // Nested operations
-            Arguments.of("a+b*c", "+a*bc"), // Multiplication precedence
-            Arguments.of("a+b*c/d", "+a/*bcd"), // Division precedence
-            Arguments.of("a+b*c-d", "-+a*bcd"), // Subtraction precedence
-            Arguments.of("a+b*c/d-e", "-+a/*bcde"), // Mixed precedence
-            Arguments.of("a+b*(c-d)", "+a*b-cd"), // Parentheses precedence
-            Arguments.of("a+b*(c-d)/e", "+a/*b-cde") // Mixed precedence with parentheses
+        return Stream.of(Arguments.of("3+2", "+32"), // Simple addition // 翻译：Simple addition
+            Arguments.of("1+(2+3)", "+1+23"), // Parentheses // 翻译：Parentheses
+            Arguments.of("(3+4)*5-6", "-*+3456"), // Nested operations // 翻译：Nested operations
+            Arguments.of("a+b*c", "+a*bc"), // Multiplication precedence // 翻译：Multiplication precedence
+            Arguments.of("a+b*c/d", "+a/*bcd"), // Division precedence // 翻译：Division precedence
+            Arguments.of("a+b*c-d", "-+a*bcd"), // Subtraction precedence // 翻译：Subtraction precedence
+            Arguments.of("a+b*c/d-e", "-+a/*bcde"), // Mixed precedence // 翻译：Mixed precedence
+            Arguments.of("a+b*(c-d)", "+a*b-cd"), // Parentheses precedence // 翻译：Parentheses precedence
+            Arguments.of("a+b*(c-d)/e", "+a/*b-cde") // Mixed precedence with parentheses // 翻译：Mixed precedence with parentheses
         );
     }
 }

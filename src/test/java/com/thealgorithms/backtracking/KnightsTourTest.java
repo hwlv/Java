@@ -31,13 +31,13 @@ public class KnightsTourTest {
     @Test
     void testCountNeighbors() {
         // Manually place a knight at (3, 3) and mark nearby cells to test counting
-        KnightsTour.grid[3][3] = 1; // Knight is here
-        KnightsTour.grid[5][4] = -1; // Block one potential move
+        KnightsTour.grid[3][3] = 1; // Knight is here // 翻译：Knight is here
+        KnightsTour.grid[5][4] = -1; // Block one potential move // 翻译：Block one potential move
 
         int neighborCount = KnightsTour.countNeighbors(3, 3);
         assertEquals(3, neighborCount, "Knight at (3, 3) should have 3 neighbors (one blocked)");
 
-        KnightsTour.grid[4][1] = -1; // Block another move
+        KnightsTour.grid[4][1] = -1; // Block another move // 翻译：Block another move
         neighborCount = KnightsTour.countNeighbors(3, 3);
         assertEquals(3, neighborCount, "Knight at (3, 3) should have 3 neighbors (two blocked)");
     }
@@ -52,7 +52,7 @@ public class KnightsTourTest {
     @Test
     void testSolveSuccessful() {
         // Test if the solve method works for a successful knight's tour
-        KnightsTour.grid[2][2] = 1; // Start the knight at (2, 2)
+        KnightsTour.grid[2][2] = 1; // Start the knight at (2, 2) // 翻译：Start the knight at (2, 2)
         boolean result = KnightsTour.solve(2, 2, 2);
         assertTrue(result, "solve() should successfully complete a Knight's tour");
     }

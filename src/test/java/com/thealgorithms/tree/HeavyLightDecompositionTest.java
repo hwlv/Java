@@ -13,6 +13,7 @@ class HeavyLightDecompositionTest {
 
     /**
      * Initializes the test environment with a predefined tree structure and values.
+      * Initializes the test environment with a predefined 树 structure and values.
      */
     @BeforeEach
     void setUp() {
@@ -26,6 +27,7 @@ class HeavyLightDecompositionTest {
 
     /**
      * Verifies that the tree initializes successfully without errors.
+      * Verifies that the 树 初始化s successfully without errors.
      */
     @Test
     void testBasicTreeInitialization() {
@@ -34,6 +36,7 @@ class HeavyLightDecompositionTest {
 
     /**
      * Tests the maximum value query in the path between nodes.
+      * Tests the maximum value query in the path between 节点s.
      */
     @Test
     void testQueryMaxInPath() {
@@ -43,6 +46,7 @@ class HeavyLightDecompositionTest {
 
     /**
      * Tests updating a node's value and ensuring it is reflected in queries.
+      * Tests updating a 节点's value and ensuring it is reflected in queries.
      */
     @Test
     void testUpdateNodeValue() {
@@ -52,6 +56,7 @@ class HeavyLightDecompositionTest {
 
     /**
      * Tests the maximum value query in a skewed tree structure.
+      * Tests the maximum value query in a skewed 树 structure.
      */
     @Test
     void testSkewedTreeMaxQuery() {
@@ -60,6 +65,7 @@ class HeavyLightDecompositionTest {
 
     /**
      * Ensures query handles cases where u is a deeper node correctly.
+      * Ensures query handles cases where u is a deeper 节点 correctly.
      */
     @Test
     void testDepthSwapInPathQuery() {

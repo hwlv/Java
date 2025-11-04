@@ -13,7 +13,7 @@ class PermutationCipherTest {
     void testBasicEncryption() {
         // given
         String plaintext = "HELLO";
-        int[] key = {3, 1, 2}; // Move 3rd position to 1st, 1st to 2nd, 2nd to 3rd
+        int[] key = {3, 1, 2}; // Move 3rd position to 1st, 1st to 2nd, 2nd to 3rd // 翻译：Move 3rd position to 1st, 1st to 2nd, 2nd to 3rd
 
         // when
         String encrypted = cipher.encrypt(plaintext, key);
@@ -49,21 +49,21 @@ class PermutationCipherTest {
         String decrypted = cipher.decrypt(encrypted, key);
 
         // then
-        assertEquals("THISISATESTMESSAGE", decrypted); // Spaces are removed during encryption
+        assertEquals("THISISATESTMESSAGE", decrypted); // Spaces are removed during encryption // 翻译：Spaces are removed during encryption
     }
 
     @Test
     void testSingleCharacterKey() {
         // given
         String plaintext = "ABCDEF";
-        int[] key = {1}; // Identity permutation
+        int[] key = {1}; // Identity permutation // 翻译：Identity permutation
 
         // when
         String encrypted = cipher.encrypt(plaintext, key);
         String decrypted = cipher.decrypt(encrypted, key);
 
         // then
-        assertEquals("ABCDEF", encrypted); // Should remain unchanged
+        assertEquals("ABCDEF", encrypted); // Should remain unchanged // 翻译：Should remain unchanged
         assertEquals("ABCDEF", decrypted);
     }
 
@@ -71,7 +71,7 @@ class PermutationCipherTest {
     void testLargerKey() {
         // given
         String plaintext = "PERMUTATION";
-        int[] key = {5, 3, 1, 4, 2}; // 5-character permutation
+        int[] key = {5, 3, 1, 4, 2}; // 5-character permutation // 翻译：5-character permutation
 
         // when
         String encrypted = cipher.encrypt(plaintext, key);
@@ -84,7 +84,7 @@ class PermutationCipherTest {
     @Test
     void testExactBlockSize() {
         // given
-        String plaintext = "ABCDEF"; // Length 6, divisible by key length 3
+        String plaintext = "ABCDEF"; // Length 6, divisible by key length 3 // 翻译：Length 6, divisible by key length 3
         int[] key = {2, 3, 1};
 
         // when
@@ -136,7 +136,7 @@ class PermutationCipherTest {
         String decrypted = cipher.decrypt(encrypted, key);
 
         // then
-        assertEquals("ABCDEF", decrypted); // Spaces should be removed
+        assertEquals("ABCDEF", decrypted); // Spaces should be removed // 翻译：Spaces should be removed
     }
 
     @Test
@@ -150,7 +150,7 @@ class PermutationCipherTest {
         String decrypted = cipher.decrypt(encrypted, key);
 
         // then
-        assertEquals("HELLOWORLD", decrypted); // Should be converted to uppercase
+        assertEquals("HELLOWORLD", decrypted); // Should be converted to uppercase // 翻译：Should be converted to uppercase
     }
 
     @Test
@@ -179,7 +179,7 @@ class PermutationCipherTest {
     void testInvalidKeyOutOfRange() {
         // given
         String plaintext = "HELLO";
-        int[] key = {1, 2, 4}; // 4 is out of range for key length 3
+        int[] key = {1, 2, 4}; // 4 is out of range for key length 3 // 翻译：4 is out of range for key length 3
 
         // when & then
         assertThrows(IllegalArgumentException.class, () -> cipher.encrypt(plaintext, key));
@@ -190,7 +190,7 @@ class PermutationCipherTest {
     void testInvalidKeyZero() {
         // given
         String plaintext = "HELLO";
-        int[] key = {0, 1, 2}; // 0 is invalid (should be 1-based)
+        int[] key = {0, 1, 2}; // 0 is invalid (should be 1-based) // 翻译：0 is invalid (should be 1-based)
 
         // when & then
         assertThrows(IllegalArgumentException.class, () -> cipher.encrypt(plaintext, key));
@@ -201,7 +201,7 @@ class PermutationCipherTest {
     void testInvalidKeyDuplicate() {
         // given
         String plaintext = "HELLO";
-        int[] key = {1, 2, 2}; // Duplicate position
+        int[] key = {1, 2, 2}; // Duplicate position // 翻译：Duplicate position
 
         // when & then
         assertThrows(IllegalArgumentException.class, () -> cipher.encrypt(plaintext, key));
@@ -212,7 +212,7 @@ class PermutationCipherTest {
     void testInvalidKeyMissingPosition() {
         // given
         String plaintext = "HELLO";
-        int[] key = {1, 3}; // Missing position 2
+        int[] key = {1, 3}; // Missing position 2 // 翻译：Missing position 2
 
         // when & then
         assertThrows(IllegalArgumentException.class, () -> cipher.encrypt(plaintext, key));
@@ -223,14 +223,14 @@ class PermutationCipherTest {
     void testReverseKey() {
         // given
         String plaintext = "ABCD";
-        int[] key = {4, 3, 2, 1}; // Reverse order
+        int[] key = {4, 3, 2, 1}; // Reverse order // 翻译：Reverse order
 
         // when
         String encrypted = cipher.encrypt(plaintext, key);
         String decrypted = cipher.decrypt(encrypted, key);
 
         // then
-        assertEquals("DCBA", encrypted); // Should be reversed
+        assertEquals("DCBA", encrypted); // Should be reversed // 翻译：Should be reversed
         assertEquals("ABCD", decrypted);
     }
 
@@ -279,14 +279,14 @@ class PermutationCipherTest {
     void testIdentityPermutation() {
         // given
         String plaintext = "IDENTITY";
-        int[] key = {1, 2, 3, 4}; // Identity permutation
+        int[] key = {1, 2, 3, 4}; // Identity permutation // 翻译：Identity permutation
 
         // when
         String encrypted = cipher.encrypt(plaintext, key);
         String decrypted = cipher.decrypt(encrypted, key);
 
         // then
-        assertEquals("IDENTITY", encrypted); // Should remain unchanged
+        assertEquals("IDENTITY", encrypted); // Should remain unchanged // 翻译：Should remain unchanged
         assertEquals("IDENTITY", decrypted);
     }
 
@@ -300,7 +300,7 @@ class PermutationCipherTest {
         String decrypted = cipher.decrypt(ciphertext, key);
 
         // then
-        assertEquals("", decrypted); // Should return empty string directly
+        assertEquals("", decrypted); // Should return empty string directly // Should 返回 empty 字符串 directly
     }
 
     @Test
@@ -308,8 +308,8 @@ class PermutationCipherTest {
         // given - Test to cover line 139 (block length != key length case)
         // This is a defensive case where permuteBlock might receive a block shorter than key
         // We can test this by manually creating a scenario with malformed ciphertext
-        String malformedCiphertext = "AB"; // Length 2, but key length is 3
-        int[] key = {3, 1, 2}; // Key length is 3
+        String malformedCiphertext = "AB"; // Length 2, but key length is 3 // 翻译：Length 2, but key length is 3
+        int[] key = {3, 1, 2}; // Key length is 3 // 翻译：Key length is 3
 
         // when - This should trigger the padding logic in permuteBlock during decryption
         String decrypted = cipher.decrypt(malformedCiphertext, key);

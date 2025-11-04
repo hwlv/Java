@@ -47,9 +47,9 @@ class DuplicateBracketsTest {
     }
 
     static Stream<Arguments> provideInputsThatShouldReturnFalse() {
-        return Stream.of(Arguments.of("( )"), // whitespace inside brackets
-            Arguments.of("abc + def"), // no brackets
-            Arguments.of("(a + (b * c)) - (d / e)") // complex, but no duplicates
+        return Stream.of(Arguments.of("( )"), // whitespace inside brackets // 翻译：whitespace inside brackets
+            Arguments.of("abc + def"), // no brackets // 翻译：no brackets
+            Arguments.of("(a + (b * c)) - (d / e)") // complex, but no duplicates // 翻译：complex, but no duplicates
         );
     }
 }

@@ -20,7 +20,7 @@ public class A5CipherTest {
 
     @Test
     void testEncryptWithValidInput() {
-        BitSet plainText = BitSet.valueOf(new long[] {0b1100110011001100L}); // Example plaintext
+        BitSet plainText = BitSet.valueOf(new long[] {0b1100110011001100L}); // Example plaintext // 翻译：Example plaintext
         BitSet encrypted = a5Cipher.encrypt(plainText);
 
         // The expected result depends on the key stream generated.
@@ -31,7 +31,7 @@ public class A5CipherTest {
 
     @Test
     void testEncryptAllOnesInput() {
-        BitSet plainText = BitSet.valueOf(new long[] {0b1111111111111111L}); // All ones
+        BitSet plainText = BitSet.valueOf(new long[] {0b1111111111111111L}); // All ones // 翻译：All ones
         BitSet encrypted = a5Cipher.encrypt(plainText);
 
         // Similar to testEncryptWithValidInput, ensure that output isn't the same as input
@@ -40,7 +40,7 @@ public class A5CipherTest {
 
     @Test
     void testEncryptAllZerosInput() {
-        BitSet plainText = new BitSet(); // All zeros
+        BitSet plainText = new BitSet(); // All zeros // 翻译：All zeros
         BitSet encrypted = a5Cipher.encrypt(plainText);
 
         // Check that the encrypted output is not the same

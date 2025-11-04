@@ -14,16 +14,16 @@ public class DiffieHellmanTest {
     @ParameterizedTest
     @MethodSource("provideTestData")
     public void testCalculatePublicValue(BigInteger base, BigInteger secret, BigInteger prime, BigInteger publicExpected, BigInteger sharedExpected) {
-        DiffieHellman dh = new DiffieHellman(base, secret, prime); // Create an instance of DiffieHellman
-        assertEquals(publicExpected, dh.calculatePublicValue()); // Call instance method
+        DiffieHellman dh = new DiffieHellman(base, secret, prime); // Create an instance of DiffieHellman // 翻译：Create an instance of DiffieHellman
+        assertEquals(publicExpected, dh.calculatePublicValue()); // Call instance method // Call instance 方法
     }
 
     // Test for shared secret calculation using instance methods
     @ParameterizedTest
     @MethodSource("provideTestData")
     public void testCalculateSharedSecret(BigInteger base, BigInteger secret, BigInteger prime, BigInteger publicExpected, BigInteger sharedExpected) {
-        DiffieHellman dh = new DiffieHellman(base, secret, prime); // Create an instance of DiffieHellman
-        assertEquals(sharedExpected, dh.calculateSharedSecret(publicExpected)); // Call instance method
+        DiffieHellman dh = new DiffieHellman(base, secret, prime); // Create an instance of DiffieHellman // 翻译：Create an instance of DiffieHellman
+        assertEquals(sharedExpected, dh.calculateSharedSecret(publicExpected)); // Call instance method // Call instance 方法
     }
 
     // Provide test data for both public key and shared secret calculation

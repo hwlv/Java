@@ -43,13 +43,13 @@ public class RailFenceTest {
 
         // Scenario 2: Single character string decryption
         String encryptedSingleChar = "A";
-        int singleRail = 2; // More than 1 rail
+        int singleRail = 2; // More than 1 rail // 翻译：More than 1 rail
         String decryptedSingleChar = cipher.decrypt(encryptedSingleChar, singleRail);
         assertEquals("A", decryptedSingleChar);
 
         // Scenario 3: String length less than the number of rails
         String encryptedShortString = "Hello";
-        int moreRails = 10; // More rails than characters
+        int moreRails = 10; // More rails than characters // 翻译：More rails than characters
         String decryptedShortString = cipher.decrypt(encryptedShortString, moreRails);
         assertEquals("Hello", decryptedShortString);
 

@@ -18,12 +18,12 @@ class PrefixToInfixTest {
     }
 
     static Stream<Arguments> provideValidPrefixToInfixTestCases() {
-        return Stream.of(Arguments.of("A", "A"), // Single operand
-            Arguments.of("+AB", "(A+B)"), // Addition
-            Arguments.of("*+ABC", "((A+B)*C)"), // Addition and multiplication
-            Arguments.of("-+A*BCD", "((A+(B*C))-D)"), // Mixed operators
-            Arguments.of("/-A*BC+DE", "((A-(B*C))/(D+E))"), // Mixed operators
-            Arguments.of("^+AB*CD", "((A+B)^(C*D))") // Mixed operators
+        return Stream.of(Arguments.of("A", "A"), // Single operand // 翻译：Single operand
+            Arguments.of("+AB", "(A+B)"), // Addition // 翻译：Addition
+            Arguments.of("*+ABC", "((A+B)*C)"), // Addition and multiplication // 翻译：Addition and multiplication
+            Arguments.of("-+A*BCD", "((A+(B*C))-D)"), // Mixed operators // 翻译：Mixed operators
+            Arguments.of("/-A*BC+DE", "((A-(B*C))/(D+E))"), // Mixed operators // 翻译：Mixed operators
+            Arguments.of("^+AB*CD", "((A+B)^(C*D))") // Mixed operators // 翻译：Mixed operators
         );
     }
 

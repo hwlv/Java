@@ -19,7 +19,7 @@ public class SortStackTest {
     @Test
     public void testSortEmptyStack() {
         SortStack.sortStack(stack);
-        assertTrue(stack.isEmpty()); // An empty stack should remain empty
+        assertTrue(stack.isEmpty()); // An empty stack should remain empty // An empty 栈 should remain empty
     }
 
     @Test
@@ -27,7 +27,7 @@ public class SortStackTest {
         stack.push(10);
         SortStack.sortStack(stack);
         assertEquals(1, stack.size());
-        assertEquals(10, (int) stack.peek()); // Single element should remain unchanged
+        assertEquals(10, (int) stack.peek()); // Single element should remain unchanged // 翻译：Single element should remain unchanged
     }
 
     @Test
