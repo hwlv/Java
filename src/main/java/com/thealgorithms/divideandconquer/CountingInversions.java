@@ -1,6 +1,7 @@
 package com.thealgorithms.divideandconquer;
 
 /**
+ *
  * A utility class for counting the number of inversions in an array.
  * <p>
  * An inversion is a pair (i, j) such that i < j and arr[i] > arr[j].
@@ -25,24 +26,26 @@ public final class CountingInversions {
     }
 
     /**
-     * Counts the number of inversions in the given array.
-     *
-     * @param arr The input array of integers.
-     * @return The total number of inversions in the array.
-     */
+ *
+ * Counts the number of inversions in the given array.
+ *
+ * @param arr The input array of integers.
+ * @return The total number of inversions in the array.
+ */
     public static int countInversions(int[] arr) {
         return mergeSortAndCount(arr, 0, arr.length - 1);
     }
 
     /**
-     * Recursively divides the array into two halves, sorts them, and counts
-     * the number of inversions. Uses a modified merge sort approach.
-     *
-     * @param arr  The input array.
-     * @param left The starting index of the current segment.
-     * @param right The ending index of the current segment.
-     * @return The number of inversions within the segment [left, right].
-     */
+ *
+ * Recursively divides the array into two halves, sorts them, and counts
+ * the number of inversions. Uses a modified merge sort approach.
+ *
+ * @param arr  The input array.
+ * @param left The starting index of the current segment.
+ * @param right The ending index of the current segment.
+ * @return The number of inversions within the segment [left, right].
+ */
     private static int mergeSortAndCount(int[] arr, int left, int right) {
         if (left >= right) {
             return 0;
@@ -58,16 +61,17 @@ public final class CountingInversions {
     }
 
     /**
-     * Merges two sorted subarrays and counts the cross-inversions between them.
-     * A cross-inversion occurs when an element from the right subarray is
-     * smaller than an element from the left subarray.
-     *
-     * @param arr The input array.
-     * @param left The starting index of the first subarray.
-     * @param mid The ending index of the first subarray and midpoint of the segment.
-     * @param right The ending index of the second subarray.
-     * @return The number of cross-inversions between the two subarrays.
-     */
+ *
+ * Merges two sorted subarrays and counts the cross-inversions between them.
+ * A cross-inversion occurs when an element from the right subarray is
+ * smaller than an element from the left subarray.
+ *
+ * @param arr The input array.
+ * @param left The starting index of the first subarray.
+ * @param mid The ending index of the first subarray and midpoint of the segment.
+ * @param right The ending index of the second subarray.
+ * @return The number of cross-inversions between the two subarrays.
+ */
     private static int mergeAndCount(int[] arr, int left, int mid, int right) {
         int[] leftArr = new int[mid - left + 1];
         int[] rightArr = new int[right - mid];

@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * The {@code KnapsackZeroOne} provides Recursive solution for the 0/1 Knapsack
  * problem. Solves by exploring all combinations of items using recursion. No
  * memoization or dynamic programming optimizations are applied.
@@ -17,16 +18,17 @@ public final class KnapsackZeroOne {
     }
 
     /**
-     * Solves the 0/1 Knapsack problem using recursion.
-     *
-     * @param values   the array containing values of the items
-     * @param weights  the array containing weights of the items
-     * @param capacity the total capacity of the knapsack
-     * @param n        the number of items
-     * @return the maximum total value achievable within the given weight limit
-     * @throws IllegalArgumentException if input arrays are null, empty, or
-     *     lengths mismatch
-     */
+ *
+ * Solves the 0/1 Knapsack problem using recursion.
+ *
+ * @param values   the array containing values of the items
+ * @param weights  the array containing weights of the items
+ * @param capacity the total capacity of the knapsack
+ * @param n        the number of items
+ * @return the maximum total value achievable within the given weight limit
+ * @throws IllegalArgumentException if input arrays are null, empty, or
+ * lengths mismatch
+ */
     public static int compute(final int[] values, final int[] weights, final int capacity, final int n) {
         if (values == null || weights == null) {
             throw new IllegalArgumentException("Input arrays cannot be null.");

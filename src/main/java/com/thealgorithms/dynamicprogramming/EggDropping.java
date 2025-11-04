@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * DynamicProgramming solution for the Egg Dropping Puzzle
  */
 public final class EggDropping {

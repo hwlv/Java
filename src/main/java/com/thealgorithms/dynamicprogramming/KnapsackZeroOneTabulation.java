@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * Tabulation (Bottom-Up) Solution for 0-1 Knapsack Problem.
  * This method uses dynamic programming to build up a solution iteratively,
  * filling a 2-D array where each entry dp[i][w] represents the maximum value
@@ -25,14 +26,15 @@ public final class KnapsackZeroOneTabulation {
     }
 
     /**
-     * Solves the 0-1 Knapsack problem using the bottom-up tabulation technique.
-     * @param values the values of the items
-     * @param weights the weights of the items
-     * @param capacity the total capacity of the knapsack
-     * @param itemCount the number of items
-     * @return the maximum value that can be put in the knapsack
-     * @throws IllegalArgumentException if input arrays are null, of different lengths,or if capacity or itemCount is invalid
-     */
+ *
+ * Solves the 0-1 Knapsack problem using the bottom-up tabulation technique.
+ * @param values the values of the items
+ * @param weights the weights of the items
+ * @param capacity the total capacity of the knapsack
+ * @param itemCount the number of items
+ * @return the maximum value that can be put in the knapsack
+ * @throws IllegalArgumentException if input arrays are null, of different lengths,or if capacity or itemCount is invalid
+ */
     public static int compute(final int[] values, final int[] weights, final int capacity, final int itemCount) {
         if (values == null || weights == null) {
             throw new IllegalArgumentException("Values and weights arrays must not be null.");

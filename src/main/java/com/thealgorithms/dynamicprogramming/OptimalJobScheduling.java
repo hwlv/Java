@@ -1,9 +1,10 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * This class refers to the Optimal Job Scheduling problem with the following constrains:
- *  - precedence relation between the processes
- *  - machine pair dependent transportation delays
+ * - precedence relation between the processes
+ * - machine pair dependent transportation delays
  *
  * https://en.wikipedia.org/wiki/Optimal_job_scheduling
  *
@@ -18,13 +19,14 @@ public class OptimalJobScheduling {
     private final int[][] cost;
 
     /**
-     * Constructor of the class.
-     * @param numberProcesses ,refers to the number of precedent processes(N)
-     * @param numberMachines ,refers to the number of different machines in our disposal(M)
-     * @param run , N*M matrix refers to the cost of running each process to each machine
-     * @param transfer ,M*M symmetric matrix refers to the transportation delay for each pair of
-     *     machines
-     */
+ *
+ * Constructor of the class.
+ * @param numberProcesses ,refers to the number of precedent processes(N)
+ * @param numberMachines ,refers to the number of different machines in our disposal(M)
+ * @param run , N*M matrix refers to the cost of running each process to each machine
+ * @param transfer ,M*M symmetric matrix refers to the transportation delay for each pair of
+ * machines
+ */
     public OptimalJobScheduling(int numberProcesses, int numberMachines, int[][] run, int[][] transfer) {
         this.numberProcesses = numberProcesses;
         this.numberMachines = numberMachines;
@@ -34,16 +36,18 @@ public class OptimalJobScheduling {
     }
 
     /**
-     * Function which computes the cost of process scheduling to a number of VMs.
-     */
+ *
+ * Function which computes the cost of process scheduling to a number of VMs.
+ */
     public void execute() {
         this.calculateCost();
         this.showResults();
     }
 
     /**
-     * Function which computes the cost of running each Process to each and every Machine
-     */
+ *
+ * Function which computes the cost of running each Process to each and every Machine
+ */
     private void calculateCost() {
 
         for (int i = 0; i < numberProcesses; i++) { // for each Process
@@ -56,17 +60,18 @@ public class OptimalJobScheduling {
     }
 
     /**
-     * Function which returns the minimum cost of running a certain Process to a certain Machine.In
-     * order for the Machine to execute the Process ,he requires the output of the previously
-     * executed Process, which may have been executed to the same Machine or some other.If the
-     * previous Process has been executed to another Machine,we have to transfer her result, which
-     * means extra cost for transferring the data from one Machine to another(if the previous
-     * Process has been executed to the same Machine, there is no transport cost).
-     *
-     * @param process ,refers to the Process
-     * @param machine ,refers to the Machine
-     * @return the minimum cost of executing the process to the certain machine.
-     */
+ *
+ * Function which returns the minimum cost of running a certain Process to a certain Machine.In
+ * order for the Machine to execute the Process ,he requires the output of the previously
+ * executed Process, which may have been executed to the same Machine or some other.If the
+ * previous Process has been executed to another Machine,we have to transfer her result, which
+ * means extra cost for transferring the data from one Machine to another(if the previous
+ * Process has been executed to the same Machine, there is no transport cost).
+ *
+ * @param process ,refers to the Process
+ * @param machine ,refers to the Machine
+ * @return the minimum cost of executing the process to the certain machine.
+ */
     private int runningCost(int process, int machine) {
 
         if (process == 0) { // refers to the first process,which does not require for a previous one
@@ -87,11 +92,12 @@ public class OptimalJobScheduling {
     }
 
     /**
-     * Function used in order to return the minimum Cost.
-     * @param costArr ,an Array of size M which refers to the costs of executing a Process to each
-     *     Machine
-     * @return the minimum cost
-     */
+ *
+ * Function used in order to return the minimum Cost.
+ * @param costArr ,an Array of size M which refers to the costs of executing a Process to each
+ * Machine
+ * @return the minimum cost
+ */
     private int findMin(int[] costArr) {
 
         int min = 0;
@@ -106,8 +112,9 @@ public class OptimalJobScheduling {
     }
 
     /**
-     * Method used in order to present the overall costs.
-     */
+ *
+ * Method used in order to present the overall costs.
+ */
     private void showResults() {
 
         for (int i = 0; i < numberProcesses; i++) {
@@ -123,8 +130,9 @@ public class OptimalJobScheduling {
     }
 
     /**
-     * Getter for the running Cost of i process on j machine.
-     */
+ *
+ * Getter for the running Cost of i process on j machine.
+ */
     public int getCost(int process, int machine) {
         return cost[process][machine];
     }

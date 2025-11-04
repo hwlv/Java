@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * The Needleman–Wunsch algorithm performs global sequence alignment between two strings.
  * It computes the optimal alignment score using dynamic programming,
  * given a scoring scheme for matches, mismatches, and gaps.
@@ -15,15 +16,16 @@ public final class NeedlemanWunsch {
     }
 
     /**
-     * Computes the Needleman–Wunsch global alignment score between two strings.
-     *
-     * @param s1 the first string
-     * @param s2 the second string
-     * @param matchScore score for a character match
-     * @param mismatchPenalty penalty for a mismatch (should be negative)
-     * @param gapPenalty penalty for inserting a gap (should be negative)
-     * @return the optimal alignment score
-     */
+ *
+ * Computes the Needleman–Wunsch global alignment score between two strings.
+ *
+ * @param s1 the first string
+ * @param s2 the second string
+ * @param matchScore score for a character match
+ * @param mismatchPenalty penalty for a mismatch (should be negative)
+ * @param gapPenalty penalty for inserting a gap (should be negative)
+ * @return the optimal alignment score
+ */
     public static int align(String s1, String s2, int matchScore, int mismatchPenalty, int gapPenalty) {
         if (s1 == null || s2 == null) {
             throw new IllegalArgumentException("Input strings must not be null.");

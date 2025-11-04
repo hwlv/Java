@@ -2,13 +2,14 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  *
+ *
  * Author: Janmesh Singh
  * Github: https://github.com/janmeshjs
-
+ *
  * Problem Statement: To determine if the pattern matches the text.
  * The pattern can include two special wildcard characters:
- *       ' ? ': Matches any single character.
- *       ' * ': Matches zero or more of any character sequence.
+ * ' ? ': Matches any single character.
+ * ' * ': Matches zero or more of any character sequence.
  *
  * Use DP to return True if the pattern matches the entire text and False otherwise
  *

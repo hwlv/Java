@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * This class provides a solution to the "All Construct" problem.
  *
  * The problem is to determine all the ways a target string can be constructed
@@ -17,18 +18,19 @@ public final class AllConstruct {
     }
 
     /**
-     * Finds all possible ways to construct the target string using substrings
-     * from the given word bank.
-     * Time Complexity: O(n * m * k), where n = length of the target,
-     * m = number of words in wordBank, and k = average length of a word.
-     *
-     * Space Complexity: O(n * m) due to the size of the table storing combinations.
-     *
-     * @param target   The target string to construct.
-     * @param wordBank An iterable collection of substrings that can be used to construct the target.
-     * @return A list of lists, where each inner list represents one possible
-     *         way of constructing the target string using the given word bank.
-     */
+ *
+ * Finds all possible ways to construct the target string using substrings
+ * from the given word bank.
+ * Time Complexity: O(n * m * k), where n = length of the target,
+ * m = number of words in wordBank, and k = average length of a word.
+ *
+ * Space Complexity: O(n * m) due to the size of the table storing combinations.
+ *
+ * @param target   The target string to construct.
+ * @param wordBank An iterable collection of substrings that can be used to construct the target.
+ * @return A list of lists, where each inner list represents one possible
+ * way of constructing the target string using the given word bank.
+ */
     public static List<List<String>> allConstruct(String target, Iterable<String> wordBank) {
         List<List<List<String>>> table = new ArrayList<>(target.length() + 1);
 

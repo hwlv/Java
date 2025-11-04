@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * @author Afrizal Fikri (https://github.com/icalF)
  */
 public final class LongestIncreasingSubsequence {
@@ -53,8 +54,9 @@ public final class LongestIncreasingSubsequence {
     }
 
     /**
-     * @author Alon Firestein (https://github.com/alonfirestein)
-     */
+ *
+ * @author Alon Firestein (https://github.com/alonfirestein)
+ */
     // A function for finding the length of the LIS algorithm in O(nlogn) complexity.
     public static int findLISLen(int[] a) {
         final int size = a.length;

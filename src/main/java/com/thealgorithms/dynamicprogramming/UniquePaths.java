@@ -3,6 +3,7 @@ package com.thealgorithms.dynamicprogramming;
 import java.util.Arrays;
 
 /**
+ *
  * Author: Siddhant Swarup Mallick
  * Github: https://github.com/siddhant2002
  * <p>
@@ -22,14 +23,15 @@ public final class UniquePaths {
     }
 
     /**
-     * Calculates the number of unique paths using a 1D dynamic programming array.
-     * Time complexity O(n*m)
-     * Space complexity O(min(n,m))
-     *
-     * @param m The number of rows in the grid.
-     * @param n The number of columns in the grid.
-     * @return The number of unique paths.
-     */
+ *
+ * Calculates the number of unique paths using a 1D dynamic programming array.
+ * Time complexity O(n*m)
+ * Space complexity O(min(n,m))
+ *
+ * @param m The number of rows in the grid.
+ * @param n The number of columns in the grid.
+ * @return The number of unique paths.
+ */
     public static int uniquePaths(final int m, final int n) {
         if (m > n) {
             return uniquePaths(n, m); // Recursive call to handle n > m cases
@@ -45,14 +47,15 @@ public final class UniquePaths {
     }
 
     /**
-     * Calculates the number of unique paths using a 2D dynamic programming array.
-     * Time complexity O(n*m)
-     * Space complexity O(n*m)
-     *
-     * @param m The number of rows in the grid.
-     * @param n The number of columns in the grid.
-     * @return The number of unique paths.
-     */
+ *
+ * Calculates the number of unique paths using a 2D dynamic programming array.
+ * Time complexity O(n*m)
+ * Space complexity O(n*m)
+ *
+ * @param m The number of rows in the grid.
+ * @param n The number of columns in the grid.
+ * @return The number of unique paths.
+ */
     public static int uniquePaths2(final int m, final int n) {
         int[][] dp = new int[m][n]; // Create a 2D array to store unique paths for each cell
         for (int i = 0; i < m; i++) {

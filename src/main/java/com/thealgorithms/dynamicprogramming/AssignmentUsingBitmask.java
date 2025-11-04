@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
+ *
  * The AssignmentUsingBitmask class is used to calculate the total number of ways
  * tasks can be distributed among people, given specific constraints on who can perform which tasks.
  * The approach uses bitmasking and dynamic programming to efficiently solve the problem.
@@ -19,11 +20,12 @@ public final class AssignmentUsingBitmask {
     private final int finalMask;
 
     /**
-     * Constructor for the AssignmentUsingBitmask class.
-     *
-     * @param taskPerformed a list of lists, where each inner list contains the tasks that a person can perform.
-     * @param total        the total number of tasks.
-     */
+ *
+ * Constructor for the AssignmentUsingBitmask class.
+ *
+ * @param taskPerformed a list of lists, where each inner list contains the tasks that a person can perform.
+ * @param total        the total number of tasks.
+ */
     public AssignmentUsingBitmask(List<List<Integer>> taskPerformed, int total) {
         this.totalTasks = total;
         this.dp = new int[1 << taskPerformed.size()][total + 1];
@@ -48,12 +50,13 @@ public final class AssignmentUsingBitmask {
     }
 
     /**
-     * Counts the ways to assign tasks until the given task number with the specified mask.
-     *
-     * @param mask     the bitmask representing the current state of assignments.
-     * @param taskNo   the current task number being processed.
-     * @return the number of ways to assign tasks.
-     */
+ *
+ * Counts the ways to assign tasks until the given task number with the specified mask.
+ *
+ * @param mask     the bitmask representing the current state of assignments.
+ * @param taskNo   the current task number being processed.
+ * @return the number of ways to assign tasks.
+ */
     private int countWaysUntil(int mask, int taskNo) {
         if (mask == finalMask) {
             return 1;
@@ -81,10 +84,11 @@ public final class AssignmentUsingBitmask {
     }
 
     /**
-     * Counts the total number of ways to distribute tasks among persons.
-     *
-     * @return the total number of ways to distribute tasks.
-     */
+ *
+ * Counts the total number of ways to distribute tasks among persons.
+ *
+ * @return the total number of ways to distribute tasks.
+ */
     public int countNoOfWays() {
         return countWaysUntil(0, 1);
     }

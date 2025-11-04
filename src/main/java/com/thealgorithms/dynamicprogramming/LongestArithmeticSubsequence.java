@@ -8,14 +8,15 @@ final class LongestArithmeticSubsequence {
     }
 
     /**
-     * Returns the length of the longest arithmetic subsequence in the given array.
-     *
-     * A sequence seq is arithmetic if seq[i + 1] - seq[i] are all the same value
-     * (for 0 <= i < seq.length - 1).
-     *
-     * @param nums the input array of integers
-     * @return the length of the longest arithmetic subsequence
-     */
+ *
+ * Returns the length of the longest arithmetic subsequence in the given array.
+ *
+ * A sequence seq is arithmetic if seq[i + 1] - seq[i] are all the same value
+ * (for 0 <= i < seq.length - 1).
+ *
+ * @param nums the input array of integers
+ * @return the length of the longest arithmetic subsequence
+ */
     public static int getLongestArithmeticSubsequenceLength(int[] nums) {
         if (nums == null) {
             throw new IllegalArgumentException("Input array cannot be null");

@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 import java.util.Arrays;
 /**
+ *
  * @author Md Asif Joardar
  *
  * Description: The partition problem is a classic problem in computer science
@@ -20,12 +21,13 @@ public final class PartitionProblem {
     }
 
     /**
-     * Test if a set of integers can be partitioned into two subsets such that the sum of elements
-     * in each subset is the same.
-     *
-     * @param nums the array contains integers.
-     * @return {@code true} if two subset exists, otherwise {@code false}.
-     */
+ *
+ * Test if a set of integers can be partitioned into two subsets such that the sum of elements
+ * in each subset is the same.
+ *
+ * @param nums the array contains integers.
+ * @return {@code true} if two subset exists, otherwise {@code false}.
+ */
     public static boolean partition(int[] nums) {
         // calculate the sum of all the elements in the array
         int sum = Arrays.stream(nums).sum();

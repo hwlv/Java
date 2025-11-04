@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * DiceThrower - Generates all possible dice roll combinations that sum to a target
  *
  * This algorithm uses recursive backtracking to find all combinations of dice rolls
@@ -25,11 +26,12 @@ public final class DiceThrower {
     }
 
     /**
-     * Returns all possible dice roll combinations that sum to the target
-     *
-     * @param target the target sum to achieve with dice rolls
-     * @return list of all possible combinations as strings
-     */
+ *
+ * Returns all possible dice roll combinations that sum to the target
+ *
+ * @param target the target sum to achieve with dice rolls
+ * @return list of all possible combinations as strings
+ */
     public static List<String> getDiceCombinations(int target) {
         if (target < 0) {
             throw new IllegalArgumentException("Target must be non-negative");
@@ -38,10 +40,11 @@ public final class DiceThrower {
     }
 
     /**
-     * Prints all possible dice roll combinations that sum to the target
-     *
-     * @param target the target sum to achieve with dice rolls
-     */
+ *
+ * Prints all possible dice roll combinations that sum to the target
+ *
+ * @param target the target sum to achieve with dice rolls
+ */
     public static void printDiceCombinations(int target) {
         if (target < 0) {
             throw new IllegalArgumentException("Target must be non-negative");
@@ -50,12 +53,13 @@ public final class DiceThrower {
     }
 
     /**
-     * Recursive helper method to generate all combinations
-     *
-     * @param current the current combination being built
-     * @param remaining the remaining sum needed
-     * @return list of all combinations from this state
-     */
+ *
+ * Recursive helper method to generate all combinations
+ *
+ * @param current the current combination being built
+ * @param remaining the remaining sum needed
+ * @return list of all combinations from this state
+ */
     private static List<String> generateCombinations(String current, int remaining) {
         List<String> combinations = new ArrayList<>();
 
@@ -75,11 +79,12 @@ public final class DiceThrower {
     }
 
     /**
-     * Recursive helper method to print all combinations
-     *
-     * @param current the current combination being built
-     * @param remaining the remaining sum needed
-     */
+ *
+ * Recursive helper method to print all combinations
+ *
+ * @param current the current combination being built
+ * @param remaining the remaining sum needed
+ */
     private static void printCombinations(String current, int remaining) {
         // Base case: if remaining sum is 0, we found a valid combination
         if (remaining == 0) {
@@ -94,10 +99,11 @@ public final class DiceThrower {
     }
 
     /**
-     * Demo method to show usage
-     *
-     * @param args command line arguments
-     */
+ *
+ * Demo method to show usage
+ *
+ * @param args command line arguments
+ */
     public static void main(String[] args) {
         int target = 4;
 

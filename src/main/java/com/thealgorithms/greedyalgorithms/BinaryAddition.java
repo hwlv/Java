@@ -3,16 +3,18 @@ package com.thealgorithms.greedyalgorithms;
 import java.util.Collections;
 
 /**
+ *
  * BinaryAddition class to perform binary addition of two binary strings.
  */
 public class BinaryAddition {
     /**
-     * Computes the sum of two binary characters and a carry.
-     * @param a First binary character ('0' or '1').
-     * @param b Second binary character ('0' or '1').
-     * @param carry The carry from the previous operation ('0' or '1').
-     * @return The sum as a binary character ('0' or '1').
-     */
+ *
+ * Computes the sum of two binary characters and a carry.
+ * @param a First binary character ('0' or '1').
+ * @param b Second binary character ('0' or '1').
+ * @param carry The carry from the previous operation ('0' or '1').
+ * @return The sum as a binary character ('0' or '1').
+ */
     public char sum(char a, char b, char carry) {
         int count = 0;
         if (a == '1') {
@@ -27,12 +29,13 @@ public class BinaryAddition {
         return count % 2 == 0 ? '0' : '1';
     }
     /**
-     * Computes the carry for the next higher bit from two binary characters and a carry.
-     * @param a First binary character ('0' or '1').
-     * @param b Second binary character ('0' or '1').
-     * @param carry The carry from the previous operation ('0' or '1').
-     * @return The carry for the next bit ('0' or '1').
-     */
+ *
+ * Computes the carry for the next higher bit from two binary characters and a carry.
+ * @param a First binary character ('0' or '1').
+ * @param b Second binary character ('0' or '1').
+ * @param carry The carry from the previous operation ('0' or '1').
+ * @return The carry for the next bit ('0' or '1').
+ */
     public char carry(char a, char b, char carry) {
         int count = 0;
         if (a == '1') {
@@ -47,11 +50,12 @@ public class BinaryAddition {
         return count >= 2 ? '1' : '0';
     }
     /**
-     * Adds two binary strings and returns their sum as a binary string.
-     * @param a First binary string.
-     * @param b Second binary string.
-     * @return Binary string representing the sum of the two binary inputs.
-     */
+ *
+ * Adds two binary strings and returns their sum as a binary string.
+ * @param a First binary string.
+ * @param b Second binary string.
+ * @return Binary string representing the sum of the two binary inputs.
+ */
     public String addBinary(String a, String b) {
         // Padding the shorter string with leading zeros
         int maxLength = Math.max(a.length(), b.length());

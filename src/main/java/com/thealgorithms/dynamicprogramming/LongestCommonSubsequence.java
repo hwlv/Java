@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * This class implements the Longest Common Subsequence (LCS) problem.
  * The LCS of two sequences is the longest sequence that appears in both
  * sequences
@@ -14,12 +15,13 @@ final class LongestCommonSubsequence {
     }
 
     /**
-     * Returns the Longest Common Subsequence (LCS) of two given strings.
-     *
-     * @param str1 The first string.
-     * @param str2 The second string.
-     * @return The LCS of the two strings, or null if one of the strings is null.
-     */
+ *
+ * Returns the Longest Common Subsequence (LCS) of two given strings.
+ *
+ * @param str1 The first string.
+ * @param str2 The second string.
+ * @return The LCS of the two strings, or null if one of the strings is null.
+ */
     public static String getLCS(String str1, String str2) {
         // If either string is null, return null as LCS can't be computed.
         if (str1 == null || str2 == null) {
@@ -64,14 +66,15 @@ final class LongestCommonSubsequence {
     }
 
     /**
-     * Reconstructs the LCS string from the LCS matrix.
-     *
-     * @param str1      The first string.
-     * @param str2      The second string.
-     * @param lcsMatrix The matrix storing the lengths of LCSs
-     *                  of substrings of str1 and str2.
-     * @return The LCS string.
-     */
+ *
+ * Reconstructs the LCS string from the LCS matrix.
+ *
+ * @param str1      The first string.
+ * @param str2      The second string.
+ * @param lcsMatrix The matrix storing the lengths of LCSs
+ * of substrings of str1 and str2.
+ * @return The LCS string.
+ */
     public static String lcsString(String str1, String str2, int[][] lcsMatrix) {
         StringBuilder lcs = new StringBuilder(); // Hold the LCS characters.
         int i = str1.length(); // Start from the end of str1.

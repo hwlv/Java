@@ -1,6 +1,7 @@
 package com.thealgorithms.backtracking;
 
 /**
+ *
  * This class contains methods to solve a maze using recursive backtracking.
  * The maze is represented as a 2D array where walls, paths, and visited/dead
  * ends are marked with different integers.
@@ -14,12 +15,13 @@ public final class MazeRecursion {
     }
 
     /**
-     * This method solves the maze using the "down -> right -> up -> left"
-     * movement strategy.
-     *
-     * @param map The 2D array representing the maze (walls, paths, etc.)
-     * @return The solved maze with paths marked, or null if no solution exists.
-     */
+ *
+ * This method solves the maze using the "down -> right -> up -> left"
+ * movement strategy.
+ *
+ * @param map The 2D array representing the maze (walls, paths, etc.)
+ * @return The solved maze with paths marked, or null if no solution exists.
+ */
     public static int[][] solveMazeUsingFirstStrategy(int[][] map) {
         if (setWay(map, 1, 1)) {
             return map;
@@ -28,12 +30,13 @@ public final class MazeRecursion {
     }
 
     /**
-     * This method solves the maze using the "up -> right -> down -> left"
-     * movement strategy.
-     *
-     * @param map The 2D array representing the maze (walls, paths, etc.)
-     * @return The solved maze with paths marked, or null if no solution exists.
-     */
+ *
+ * This method solves the maze using the "up -> right -> down -> left"
+ * movement strategy.
+ *
+ * @param map The 2D array representing the maze (walls, paths, etc.)
+ * @return The solved maze with paths marked, or null if no solution exists.
+ */
     public static int[][] solveMazeUsingSecondStrategy(int[][] map) {
         if (setWay2(map, 1, 1)) {
             return map;
@@ -42,14 +45,15 @@ public final class MazeRecursion {
     }
 
     /**
-     * Attempts to find a path through the maze using a "down -> right -> up -> left"
-     * movement strategy. The path is marked with '2' for valid paths and '3' for dead ends.
-     *
-     * @param map The 2D array representing the maze (walls, paths, etc.)
-     * @param i   The current x-coordinate of the ball (row index)
-     * @param j   The current y-coordinate of the ball (column index)
-     * @return True if a path is found to (6,5), otherwise false
-     */
+ *
+ * Attempts to find a path through the maze using a "down -> right -> up -> left"
+ * movement strategy. The path is marked with '2' for valid paths and '3' for dead ends.
+ *
+ * @param map The 2D array representing the maze (walls, paths, etc.)
+ * @param i   The current x-coordinate of the ball (row index)
+ * @param j   The current y-coordinate of the ball (column index)
+ * @return True if a path is found to (6,5), otherwise false
+ */
     private static boolean setWay(int[][] map, int i, int j) {
         if (map[6][5] == 2) {
             return true;
@@ -84,14 +88,15 @@ public final class MazeRecursion {
     }
 
     /**
-     * Attempts to find a path through the maze using an alternative movement
-     * strategy "up -> right -> down -> left".
-     *
-     * @param map The 2D array representing the maze (walls, paths, etc.)
-     * @param i   The current x-coordinate of the ball (row index)
-     * @param j   The current y-coordinate of the ball (column index)
-     * @return True if a path is found to (6,5), otherwise false
-     */
+ *
+ * Attempts to find a path through the maze using an alternative movement
+ * strategy "up -> right -> down -> left".
+ *
+ * @param map The 2D array representing the maze (walls, paths, etc.)
+ * @param i   The current x-coordinate of the ball (row index)
+ * @param j   The current y-coordinate of the ball (column index)
+ * @return True if a path is found to (6,5), otherwise false
+ */
     private static boolean setWay2(int[][] map, int i, int j) {
         if (map[6][5] == 2) {
             return true;

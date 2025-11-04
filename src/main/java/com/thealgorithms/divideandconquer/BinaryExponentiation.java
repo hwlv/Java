@@ -5,25 +5,27 @@ package com.thealgorithms.divideandconquer;
 // Reference Link: https://en.wikipedia.org/wiki/Exponentiation_by_squaring
 
 /*
- * Binary Exponentiation is a method to calculate a to the power of b.
- * It is used to calculate a^n in O(log n) time.
- *
- * Reference:
- * https://iq.opengenus.org/binary-exponentiation/
+ * *
+ * * Binary Exponentiation is a method to calculate a to the power of b.
+ * * It is used to calculate a^n in O(log n) time.
+ * *
+ * * Reference:
+ * * https://iq.opengenus.org/binary-exponentiation/
+ * *
  */
 
 public class BinaryExponentiation {
 
     // recursive function to calculate a to the power of b
     public static long calculatePower(long x, long y) {
-        // Base Case
+        // Base Case / 基本情况
         if (y == 0) {
             return 1;
         }
-        if (y % 2 == 1) { // odd power
+        if (y % 2 == 1) { // odd power / 奇数的 power
             return x * calculatePower(x, y - 1);
         }
-        return calculatePower(x * x, y / 2); // even power
+        return calculatePower(x * x, y / 2); // even power / 偶数的 power
     }
 
     // iterative function to calculate a to the power of b

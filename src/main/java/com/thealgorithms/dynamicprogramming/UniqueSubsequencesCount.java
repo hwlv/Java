@@ -5,6 +5,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 /**
+ *
  * Utility class to find the number of unique subsequences that can be
  * produced from a given string.
  *
@@ -17,25 +18,27 @@ import java.util.Set;
 public final class UniqueSubsequencesCount {
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     * This class should only be used in a static context.
-     *
-     * @throws UnsupportedOperationException if attempted to instantiate.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ * This class should only be used in a static context.
+ *
+ * @throws UnsupportedOperationException if attempted to instantiate.
+ */
     private UniqueSubsequencesCount() {
         throw new UnsupportedOperationException("Utility class");
     }
 
     /**
-     * Finds the number of unique subsequences that can be generated from
-     * the given string.
-     *
-     * <p> This method initializes a dynamic programming (DP) array and invokes
-     * the recursive helper function to compute the subsequence count.</p>
-     *
-     * @param str the input string from which subsequences are generated
-     * @return the total count of unique subsequences
-     */
+ *
+ * Finds the number of unique subsequences that can be generated from
+ * the given string.
+ *
+ * <p> This method initializes a dynamic programming (DP) array and invokes
+ * the recursive helper function to compute the subsequence count.</p>
+ *
+ * @param str the input string from which subsequences are generated
+ * @return the total count of unique subsequences
+ */
     public static int countSubseq(String str) {
 
         // DP array initialized to store intermediate results
@@ -47,18 +50,19 @@ public final class UniqueSubsequencesCount {
     }
 
     /**
-     * Recursive helper function to count the number of unique subsequences
-     * starting from the given index.
-     *
-     * <p> Uses a HashSet to avoid counting duplicate characters within
-     * a single subsequence.</p>
-     *
-     * @param st the input string
-     * @param idx the current index from which to calculate subsequences
-     * @param dp dynamic programming array used to memoize results
-     * @return the total number of unique subsequences starting from the
-     *         current index
-     */
+ *
+ * Recursive helper function to count the number of unique subsequences
+ * starting from the given index.
+ *
+ * <p> Uses a HashSet to avoid counting duplicate characters within
+ * a single subsequence.</p>
+ *
+ * @param st the input string
+ * @param idx the current index from which to calculate subsequences
+ * @param dp dynamic programming array used to memoize results
+ * @return the total number of unique subsequences starting from the
+ * current index
+ */
     public static int countSubsequences(String st, int idx, int[] dp) {
 
         // Base case: when index exceeds the string length

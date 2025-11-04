@@ -1,30 +1,36 @@
 package com.thealgorithms.divideandconquer;
 
 /**
+ *
  * For a set of points in a coordinates system (10000 maximum), ClosestPair
  * class calculates the two closest points.
  */
 public final class ClosestPair {
 
     /**
-     * Number of points
-     */
+ *
+ * Number of points
+ */
     int numberPoints;
     /**
-     * Input data, maximum 10000.
-     */
+ *
+ * Input data, maximum 10000.
+ */
     Location[] array;
     /**
-     * Minimum point coordinate.
-     */
+ *
+ * Minimum point coordinate.
+ */
     Location point1 = null;
     /**
-     * Minimum point coordinate.
-     */
+ *
+ * Minimum point coordinate.
+ */
     Location point2 = null;
     /**
-     * Minimum point length.
-     */
+ *
+ * Minimum point length.
+ */
     private static double minNum = Double.MAX_VALUE;
 
     public static void setMinNum(double minNum) {
@@ -36,30 +42,34 @@ public final class ClosestPair {
     }
 
     /**
-     * secondCount
-     */
+ *
+ * secondCount
+ */
     private static int secondCount = 0;
 
     /**
-     * Constructor.
-     */
+ *
+ * Constructor.
+ */
     ClosestPair(int points) {
         numberPoints = points;
         array = new Location[numberPoints];
     }
 
     /**
-     * Location class is an auxiliary type to keep points coordinates.
-     */
+ *
+ * Location class is an auxiliary type to keep points coordinates.
+ */
     public static class Location {
 
         double x;
         double y;
 
         /**
-         * @param xpar (IN Parameter) x coordinate <br>
-         * @param ypar (IN Parameter) y coordinate <br>
-         */
+ *
+ * @param xpar (IN Parameter) x coordinate <br>
+ * @param ypar (IN Parameter) y coordinate <br>
+ */
         Location(final double xpar, final double ypar) { // Save x, y coordinates
             this.x = xpar;
             this.y = ypar;
@@ -75,15 +85,17 @@ public final class ClosestPair {
     }
 
     /**
-     * xPartition function: arrange x-axis.
-     *
-     * @param a (IN Parameter) array of points <br>
-     * @param first (IN Parameter) first point <br>
-     * @param last (IN Parameter) last point <br>
-     * @return pivot index
-     */
+ *
+ * xPartition function: arrange x-axis.
+ *
+ * @param a (IN Parameter) array of points <br>
+ * @param first (IN Parameter) first point <br>
+ * @param last (IN Parameter) last point <br>
+ * @return pivot index
+ * @返回 基准 索引
+ */
     public int xPartition(final Location[] a, final int first, final int last) {
-        Location pivot = a[last]; // pivot
+        Location pivot = a[last]; // pivot / 基准
         int i = first - 1;
         Location temp; // Temporarily store value for position transformation
         for (int j = first; j <= last - 1; j++) {
@@ -98,19 +110,21 @@ public final class ClosestPair {
         temp = a[i]; // array[pivot] <-> array[i]
         a[i] = a[last];
         a[last] = temp;
-        return i; // pivot index
+        return i; // pivot index / 基准 索引
     }
 
     /**
-     * yPartition function: arrange y-axis.
-     *
-     * @param a (IN Parameter) array of points <br>
-     * @param first (IN Parameter) first point <br>
-     * @param last (IN Parameter) last point <br>
-     * @return pivot index
-     */
+ *
+ * yPartition function: arrange y-axis.
+ *
+ * @param a (IN Parameter) array of points <br>
+ * @param first (IN Parameter) first point <br>
+ * @param last (IN Parameter) last point <br>
+ * @return pivot index
+ * @返回 基准 索引
+ */
     public int yPartition(final Location[] a, final int first, final int last) {
-        Location pivot = a[last]; // pivot
+        Location pivot = a[last]; // pivot / 基准
         int i = first - 1;
         Location temp; // Temporarily store value for position transformation
         for (int j = first; j <= last - 1; j++) {
@@ -125,46 +139,49 @@ public final class ClosestPair {
         temp = a[i]; // array[pivot] <-> array[i]
         a[i] = a[last];
         a[last] = temp;
-        return i; // pivot index
+        return i; // pivot index / 基准 索引
     }
 
     /**
-     * xQuickSort function: //x-axis Quick Sorting.
-     *
-     * @param a (IN Parameter) array of points <br>
-     * @param first (IN Parameter) first point <br>
-     * @param last (IN Parameter) last point <br>
-     */
+ *
+ * xQuickSort function: //x-axis Quick Sorting.
+ *
+ * @param a (IN Parameter) array of points <br>
+ * @param first (IN Parameter) first point <br>
+ * @param last (IN Parameter) last point <br>
+ */
     public void xQuickSort(final Location[] a, final int first, final int last) {
         if (first < last) {
-            int q = xPartition(a, first, last); // pivot
+            int q = xPartition(a, first, last); // pivot / 基准
             xQuickSort(a, first, q - 1); // Left
             xQuickSort(a, q + 1, last); // Right
         }
     }
 
     /**
-     * yQuickSort function: //y-axis Quick Sorting.
-     *
-     * @param a (IN Parameter) array of points <br>
-     * @param first (IN Parameter) first point <br>
-     * @param last (IN Parameter) last point <br>
-     */
+ *
+ * yQuickSort function: //y-axis Quick Sorting.
+ *
+ * @param a (IN Parameter) array of points <br>
+ * @param first (IN Parameter) first point <br>
+ * @param last (IN Parameter) last point <br>
+ */
     public void yQuickSort(final Location[] a, final int first, final int last) {
         if (first < last) {
-            int q = yPartition(a, first, last); // pivot
+            int q = yPartition(a, first, last); // pivot / 基准
             yQuickSort(a, first, q - 1); // Left
             yQuickSort(a, q + 1, last); // Right
         }
     }
 
     /**
-     * closestPair function: find closest pair.
-     *
-     * @param a (IN Parameter) array stored before divide <br>
-     * @param indexNum (IN Parameter) number coordinates divideArray <br>
-     * @return minimum distance <br>
-     */
+ *
+ * closestPair function: find closest pair.
+ *
+ * @param a (IN Parameter) array stored before divide <br>
+ * @param indexNum (IN Parameter) number coordinates divideArray <br>
+ * @return minimum distance <br>
+ */
     public double closestPair(final Location[] a, final int indexNum) {
         Location[] divideArray = new Location[indexNum];
         System.arraycopy(a, 0, divideArray, 0, indexNum); // Copy previous array
@@ -216,7 +233,9 @@ public final class ClosestPair {
             }
         }
         yQuickSort(firstWindow, 0, secondCount - 1); // Sort by y coordinates
-        /* Coordinates in Window */
+        /*
+ * * Coordinates in Window *
+ */
         double length;
         // size comparison within window
         for (int i = 0; i < secondCount - 1; i++) {
@@ -246,11 +265,12 @@ public final class ClosestPair {
     }
 
     /**
-     * bruteForce function: When the number of coordinates is less than 3.
-     *
-     * @param arrayParam (IN Parameter) array stored before divide <br>
-     * @return <br>
-     */
+ *
+ * bruteForce function: When the number of coordinates is less than 3.
+ *
+ * @param arrayParam (IN Parameter) array stored before divide <br>
+ * @return <br>
+ */
     public double bruteForce(final Location[] arrayParam) {
         double minValue = Double.MAX_VALUE; // minimum distance
         double length;
@@ -301,10 +321,11 @@ public final class ClosestPair {
     }
 
     /**
-     * main function: execute class.
-     *
-     * @param args (IN Parameter) <br>
-     */
+ *
+ * main function: execute class.
+ *
+ * @param args (IN Parameter) <br>
+ */
     public static void main(final String[] args) {
         // Input data consists of one x-coordinate and one y-coordinate
         ClosestPair cp = new ClosestPair(12);

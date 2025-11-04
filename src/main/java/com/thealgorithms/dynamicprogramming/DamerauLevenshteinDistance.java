@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * Implementation of the full Damerau–Levenshtein distance algorithm.
  *
  * This algorithm calculates the minimum number of operations required
@@ -23,13 +24,14 @@ public final class DamerauLevenshteinDistance {
     }
 
     /**
-     * Computes the full Damerau–Levenshtein distance between two strings.
-     *
-     * @param s1 the first string
-     * @param s2 the second string
-     * @return the minimum edit distance between the two strings
-     * @throws IllegalArgumentException if either input string is null
-     */
+ *
+ * Computes the full Damerau–Levenshtein distance between two strings.
+ *
+ * @param s1 the first string
+ * @param s2 the second string
+ * @return the minimum edit distance between the two strings
+ * @throws IllegalArgumentException if either input string is null
+ */
     public static int distance(String s1, String s2) {
         validateInputs(s1, s2);
 
@@ -45,12 +47,13 @@ public final class DamerauLevenshteinDistance {
     }
 
     /**
-     * Validates that both input strings are not null.
-     *
-     * @param s1 the first string to validate
-     * @param s2 the second string to validate
-     * @throws IllegalArgumentException if either string is null
-     */
+ *
+ * Validates that both input strings are not null.
+ *
+ * @param s1 the first string to validate
+ * @param s2 the second string to validate
+ * @throws IllegalArgumentException if either string is null
+ */
     private static void validateInputs(String s1, String s2) {
         if (s1 == null || s2 == null) {
             throw new IllegalArgumentException("Input strings must not be null.");
@@ -58,16 +61,17 @@ public final class DamerauLevenshteinDistance {
     }
 
     /**
-     * Builds a character map containing all unique characters from both strings.
-     * Each character is initialized with a position value of 0.
-     *
-     * This map is used to track the last occurrence position of each character
-     * during the distance computation, which is essential for handling transpositions.
-     *
-     * @param s1 the first string
-     * @param s2 the second string
-     * @return a map containing all unique characters from both strings, initialized to 0
-     */
+ *
+ * Builds a character map containing all unique characters from both strings.
+ * Each character is initialized with a position value of 0.
+ *
+ * This map is used to track the last occurrence position of each character
+ * during the distance computation, which is essential for handling transpositions.
+ *
+ * @param s1 the first string
+ * @param s2 the second string
+ * @return a map containing all unique characters from both strings, initialized to 0
+ */
     private static Map<Character, Integer> buildCharacterMap(String s1, String s2) {
         Map<Character, Integer> charMap = new HashMap<>();
         for (char c : s1.toCharArray()) {
@@ -80,20 +84,21 @@ public final class DamerauLevenshteinDistance {
     }
 
     /**
-     * Initializes the dynamic programming table for the algorithm.
-     *
-     * The table has dimensions (n+2) x (m+2) where n and m are the lengths
-     * of the input strings. The extra rows and columns are used to handle
-     * the transposition operation correctly.
-     *
-     * The first row and column are initialized with the maximum possible distance,
-     * while the second row and column represent the base case of transforming
-     * from an empty string.
-     *
-     * @param n the length of the first string
-     * @param m the length of the second string
-     * @return an initialized DP table ready for computation
-     */
+ *
+ * Initializes the dynamic programming table for the algorithm.
+ *
+ * The table has dimensions (n+2) x (m+2) where n and m are the lengths
+ * of the input strings. The extra rows and columns are used to handle
+ * the transposition operation correctly.
+ *
+ * The first row and column are initialized with the maximum possible distance,
+ * while the second row and column represent the base case of transforming
+ * from an empty string.
+ *
+ * @param n the length of the first string
+ * @param m the length of the second string
+ * @return an initialized DP table ready for computation
+ */
     private static int[][] initializeTable(int n, int m) {
         int maxDist = n + m;
         int[][] dp = new int[n + 2][m + 2];
@@ -114,21 +119,22 @@ public final class DamerauLevenshteinDistance {
     }
 
     /**
-     * Fills the dynamic programming table by computing the minimum edit distance
-     * for each substring pair.
-     *
-     * This method implements the core algorithm logic, iterating through both strings
-     * and computing the minimum cost of transforming substrings. It considers all
-     * four operations: insertion, deletion, substitution, and transposition.
-     *
-     * The character position map is updated as we progress through the first string
-     * to enable efficient transposition cost calculation.
-     *
-     * @param s1 the first string
-     * @param s2 the second string
-     * @param dp the dynamic programming table to fill
-     * @param charLastPosition map tracking the last position of each character in s1
-     */
+ *
+ * Fills the dynamic programming table by computing the minimum edit distance
+ * for each substring pair.
+ *
+ * This method implements the core algorithm logic, iterating through both strings
+ * and computing the minimum cost of transforming substrings. It considers all
+ * four operations: insertion, deletion, substitution, and transposition.
+ *
+ * The character position map is updated as we progress through the first string
+ * to enable efficient transposition cost calculation.
+ *
+ * @param s1 the first string
+ * @param s2 the second string
+ * @param dp the dynamic programming table to fill
+ * @param charLastPosition map tracking the last position of each character in s1
+ */
     private static void fillTable(String s1, String s2, int[][] dp, Map<Character, Integer> charLastPosition) {
         int n = s1.length();
         int m = s2.length();
@@ -155,25 +161,26 @@ public final class DamerauLevenshteinDistance {
     }
 
     /**
-     * Computes the minimum cost among all possible operations at the current position.
-     *
-     * This method evaluates four possible operations:
-     * 1. Substitution: replace character at position i with character at position j
-     * 2. Insertion: insert character from s2 at position j
-     * 3. Deletion: delete character from s1 at position i
-     * 4. Transposition: swap characters that have been seen before
-     *
-     * The transposition cost accounts for the gap between the current position
-     * and the last position where matching characters were found.
-     *
-     * @param dp the dynamic programming table
-     * @param i the current position in the first string (1-indexed in the DP table)
-     * @param j the current position in the second string (1-indexed in the DP table)
-     * @param lastMatchRow the row index where the current character of s2 last appeared in s1
-     * @param lastMatchCol the column index where the current character of s1 last matched in s2
-     * @param cost the substitution cost (0 if characters match, 1 otherwise)
-     * @return the minimum cost among all operations
-     */
+ *
+ * Computes the minimum cost among all possible operations at the current position.
+ *
+ * This method evaluates four possible operations:
+ * 1. Substitution: replace character at position i with character at position j
+ * 2. Insertion: insert character from s2 at position j
+ * 3. Deletion: delete character from s1 at position i
+ * 4. Transposition: swap characters that have been seen before
+ *
+ * The transposition cost accounts for the gap between the current position
+ * and the last position where matching characters were found.
+ *
+ * @param dp the dynamic programming table
+ * @param i the current position in the first string (1-indexed in the DP table)
+ * @param j the current position in the second string (1-indexed in the DP table)
+ * @param lastMatchRow the row index where the current character of s2 last appeared in s1
+ * @param lastMatchCol the column index where the current character of s1 last matched in s2
+ * @param cost the substitution cost (0 if characters match, 1 otherwise)
+ * @return the minimum cost among all operations
+ */
     private static int computeMinimumCost(int[][] dp, int i, int j, int lastMatchRow, int lastMatchCol, int cost) {
         int substitution = dp[i][j] + cost;
         int insertion = dp[i + 1][j] + 1;

@@ -5,12 +5,13 @@ public final class BoardPath {
     }
 
     /**
-     * Recursive solution without memoization
-     *
-     * @param start - the current position
-     * @param end   - the target position
-     * @return the number of ways to reach the end from the start
-     */
+ *
+ * Recursive solution without memoization
+ *
+ * @param start - the current position
+ * @param end   - the target position
+ * @return the number of ways to reach the end from the start
+ */
     public static int bpR(int start, int end) {
         if (start == end) {
             return 1;
@@ -25,13 +26,14 @@ public final class BoardPath {
     }
 
     /**
-     * Recursive solution with memoization
-     *
-     * @param curr - the current position
-     * @param end  - the target position
-     * @param strg - memoization array
-     * @return the number of ways to reach the end from the start
-     */
+ *
+ * Recursive solution with memoization
+ *
+ * @param curr - the current position
+ * @param end  - the target position
+ * @param strg - memoization array
+ * @return the number of ways to reach the end from the start
+ */
     public static int bpRS(int curr, int end, int[] strg) {
         if (curr == end) {
             return 1;
@@ -50,13 +52,14 @@ public final class BoardPath {
     }
 
     /**
-     * Iterative solution with tabulation
-     *
-     * @param curr - the current position (always starts from 0)
-     * @param end  - the target position
-     * @param strg - memoization array
-     * @return the number of ways to reach the end from the start
-     */
+ *
+ * Iterative solution with tabulation
+ *
+ * @param curr - the current position (always starts from 0)
+ * @param end  - the target position
+ * @param strg - memoization array
+ * @return the number of ways to reach the end from the start
+ */
     public static int bpIS(int curr, int end, int[] strg) {
         strg[end] = 1;
         for (int i = end - 1; i >= 0; i--) {

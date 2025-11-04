@@ -3,6 +3,7 @@ package com.thealgorithms.dynamicprogramming;
 import java.util.Arrays;
 
 /**
+ *
  * A Dynamic Programming based solution for the 0-1 Knapsack problem.
  * This class provides a method, `knapSack`, that calculates the maximum value that can be
  * obtained from a given set of items with weights and values, while not exceeding a
@@ -28,14 +29,15 @@ public final class Knapsack {
     }
 
     /**
-     * Solves the 0-1 Knapsack problem using Dynamic Programming.
-     *
-     * @param weightCapacity The maximum weight capacity of the knapsack.
-     * @param weights        An array of item weights.
-     * @param values         An array of item values.
-     * @return The maximum value that can be obtained without exceeding the weight capacity.
-     * @throws IllegalArgumentException If the input arrays are null or have different lengths.
-     */
+ *
+ * Solves the 0-1 Knapsack problem using Dynamic Programming.
+ *
+ * @param weightCapacity The maximum weight capacity of the knapsack.
+ * @param weights        An array of item weights.
+ * @param values         An array of item values.
+ * @return The maximum value that can be obtained without exceeding the weight capacity.
+ * @throws IllegalArgumentException If the input arrays are null or have different lengths.
+ */
     public static int knapSack(final int weightCapacity, final int[] weights, final int[] values) throws IllegalArgumentException {
         throwIfInvalidInput(weightCapacity, weights, values);
 

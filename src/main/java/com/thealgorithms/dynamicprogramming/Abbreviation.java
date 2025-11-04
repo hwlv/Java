@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * A class that provides a solution to the abbreviation problem.
  *
  * Problem: Given two strings, `a` and `b`, determine if string `a` can be
@@ -17,17 +18,18 @@ public final class Abbreviation {
     }
 
     /**
-     * Determines if string `a` can be transformed into string `b` by capitalizing
-     * some of its lowercase letters and deleting the rest.
-     *
-     * @param a The input string which may contain both uppercase and lowercase letters.
-     * @param b The target string containing only uppercase letters.
-     * @return {@code true} if string `a` can be transformed into string `b`,
-     *         {@code false} otherwise.
-     *
-     * Time Complexity: O(n * m) where n = length of string `a` and m = length of string `b`.
-     * Space Complexity: O(n * m) due to the dynamic programming table.
-     */
+ *
+ * Determines if string `a` can be transformed into string `b` by capitalizing
+ * some of its lowercase letters and deleting the rest.
+ *
+ * @param a The input string which may contain both uppercase and lowercase letters.
+ * @param b The target string containing only uppercase letters.
+ * @return {@code true} if string `a` can be transformed into string `b`,
+ * {@code false} otherwise.
+ *
+ * Time Complexity: O(n * m) where n = length of string `a` and m = length of string `b`.
+ * Space Complexity: O(n * m) due to the dynamic programming table.
+ */
     public static boolean abbr(String a, String b) {
         int n = a.length();
         int m = b.length();

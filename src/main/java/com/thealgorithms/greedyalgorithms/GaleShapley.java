@@ -5,6 +5,7 @@ import java.util.LinkedList;
 import java.util.Map;
 
 /**
+ *
  * Implementation of the Gale-Shapley Algorithm for Stable Matching.
  * Problem link: https://en.wikipedia.org/wiki/Stable_marriage_problem
  */
@@ -14,12 +15,13 @@ public final class GaleShapley {
     }
 
     /**
-     * Function to find stable matches between men and women.
-     *
-     * @param womenPrefs A map containing women's preferences where each key is a woman and the value is an array of men in order of preference.
-     * @param menPrefs   A map containing men's preferences where each key is a man and the value is an array of women in order of preference.
-     * @return A map containing stable matches where the key is a woman and the value is her matched man.
-     */
+ *
+ * Function to find stable matches between men and women.
+ *
+ * @param womenPrefs A map containing women's preferences where each key is a woman and the value is an array of men in order of preference.
+ * @param menPrefs   A map containing men's preferences where each key is a man and the value is an array of women in order of preference.
+ * @return A map containing stable matches where the key is a woman and the value is her matched man.
+ */
     public static Map<String, String> stableMatch(Map<String, LinkedList<String>> womenPrefs, Map<String, LinkedList<String>> menPrefs) {
         // Initialize all men as free
         Map<String, String> engagements = new HashMap<>();

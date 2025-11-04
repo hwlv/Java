@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
+ *
  * Problem Statement:
  * Given an array of intervals where intervals[i] = [starti, endi].
  *
@@ -15,29 +16,31 @@ import java.util.List;
 public final class MergeIntervals {
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private MergeIntervals() {
     }
 
     /**
-     * Merges overlapping intervals from the given array of intervals.
-     *
-     * The method sorts the intervals by their start time, then iterates through the
-     * sorted intervals
-     * and merges overlapping intervals. If an interval overlaps with the last
-     * merged interval,
-     * it updates the end time of the last merged interval. Otherwise, it adds the
-     * interval as a new entry.
-     *
-     * @param intervals A 2D array representing intervals where each element is an
-     *                  interval [starti, endi].
-     * @return A 2D array of merged intervals where no intervals overlap.
-     *
-     *         Example:
-     *         Input: {{1, 3}, {2, 6}, {8, 10}, {15, 18}}
-     *         Output: {{1, 6}, {8, 10}, {15, 18}}
-     */
+ *
+ * Merges overlapping intervals from the given array of intervals.
+ *
+ * The method sorts the intervals by their start time, then iterates through the
+ * sorted intervals
+ * and merges overlapping intervals. If an interval overlaps with the last
+ * merged interval,
+ * it updates the end time of the last merged interval. Otherwise, it adds the
+ * interval as a new entry.
+ *
+ * @param intervals A 2D array representing intervals where each element is an
+ * interval [starti, endi].
+ * @return A 2D array of merged intervals where no intervals overlap.
+ *
+ * Example:
+ * Input: {{1, 3}, {2, 6}, {8, 10}, {15, 18}}
+ * Output: {{1, 6}, {8, 10}, {15, 18}}
+ */
     public static int[][] merge(int[][] intervals) {
         // Sort the intervals by their start time (ascending order)
         Arrays.sort(intervals, (a, b) -> Integer.compare(a[0], b[0]));

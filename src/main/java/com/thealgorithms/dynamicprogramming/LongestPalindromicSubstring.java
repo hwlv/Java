@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * Class for finding the longest palindromic substring within a given string.
  * <p>
  * A palindromic substring is a sequence of characters that reads the same backward as forward.

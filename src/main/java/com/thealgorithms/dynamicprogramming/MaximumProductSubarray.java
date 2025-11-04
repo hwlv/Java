@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * The MaximumProductSubarray class implements the algorithm to find the
  * maximum product of a contiguous subarray within a given array of integers.
  *
@@ -21,13 +22,15 @@ public final class MaximumProductSubarray {
     }
 
     /**
-     * Finds the maximum product of any contiguous subarray in the given array.
-     *
-     * @param nums an array of integers which may contain positive, negative,
-     *             and zero values.
-     * @return the maximum product of a contiguous subarray. Returns 0 if the
-     *         array is null or empty.
-     */
+ *
+ * Finds the maximum product of any contiguous subarray in the given array.
+ *
+ * @param nums an array of integers which may contain positive, negative,
+ * and zero values.
+ * @return the maximum product of a contiguous subarray. Returns 0 if the
+ * array is null or empty.
+ * 数组 is 空值的 or 空的.
+ */
     public static int maxProduct(int[] nums) {
         if (nums == null || nums.length == 0) {
             return 0;

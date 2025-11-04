@@ -7,6 +7,7 @@ import java.util.Queue;
 import java.util.Set;
 
 /**
+ *
  * Node class represents a graph node. Each node is associated with a color
  * (initially 1) and contains a set of edges representing its adjacent nodes.
  *
@@ -18,6 +19,7 @@ class Node {
 }
 
 /**
+ *
  * MColoring class solves the M-Coloring problem where the goal is to determine
  * if it's possible to color a graph using at most M colors such that no two
  * adjacent nodes have the same color.
@@ -28,13 +30,14 @@ public final class MColoring {
     } // Prevent instantiation of utility class
 
     /**
-     * Determines whether it is possible to color the graph using at most M colors.
-     *
-     * @param nodes List of nodes representing the graph.
-     * @param n     The total number of nodes in the graph.
-     * @param m     The maximum number of allowed colors.
-     * @return true if the graph can be colored using M colors, false otherwise.
-     */
+ *
+ * Determines whether it is possible to color the graph using at most M colors.
+ *
+ * @param nodes List of nodes representing the graph.
+ * @param n     The total number of nodes in the graph.
+ * @param m     The maximum number of allowed colors.
+ * @return true if the graph can be colored using M colors, false otherwise.
+ */
     static boolean isColoringPossible(ArrayList<Node> nodes, int n, int m) {
 
         // Visited array keeps track of whether each node has been processed.

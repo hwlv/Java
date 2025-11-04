@@ -6,13 +6,14 @@ public final class MedianOfTwoSortedArrays {
     }
 
     /**
-     * Finds the median of two sorted arrays in logarithmic time.
-     *
-     * @param nums1 the first sorted array
-     * @param nums2 the second sorted array
-     * @return the median of the combined sorted array
-     * @throws IllegalArgumentException if the input arrays are not sorted
-     */
+ *
+ * Finds the median of two sorted arrays in logarithmic time.
+ *
+ * @param nums1 the first sorted array
+ * @param nums2 the second sorted array
+ * @return the median of the combined sorted array
+ * @throws IllegalArgumentException if the input arrays are not sorted
+ */
     public static double findMedianSortedArrays(int[] nums1, int[] nums2) {
         if (nums1.length > nums2.length) {
             return findMedianSortedArrays(nums2, nums1); // Ensure nums1 is the smaller array

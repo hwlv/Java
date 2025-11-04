@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * Provides functionality to solve the Palindrome Partitioning II problem, which involves finding
  * the minimum number of partitions needed to divide a given string into palindromic substrings.
  *
@@ -13,8 +14,8 @@ package com.thealgorithms.dynamicprogramming;
  * <p>
  * Example:
  * <ul>
- *     <li>Input: "nitik" => Output: 2 (Partitioning: "n | iti | k")</li>
- *     <li>Input: "ababbbabbababa" => Output: 3 (Partitioning: "aba | b | bbabb | ababa")</li>
+ * <li>Input: "nitik" => Output: 2 (Partitioning: "n | iti | k")</li>
+ * <li>Input: "ababbbabbababa" => Output: 3 (Partitioning: "aba | b | bbabb | ababa")</li>
  * </ul>
  * </p>
  *
@@ -27,11 +28,13 @@ public final class PalindromicPartitioning {
 
     public static int minimalPartitions(String word) {
         int len = word.length();
-        /* We Make two arrays to create a bottom-up solution.
-           minCuts[i] = Minimum number of cuts needed for palindrome partitioning of substring
-           word[0..i] isPalindrome[i][j] = true if substring str[i..j] is palindrome Base Condition:
-           C[i] is 0 if P[0][i]= true
-         */
+        /*
+ * * We Make two arrays to create a bottom-up solution.
+ * minCuts[i] = Minimum number of cuts needed for palindrome partitioning of substring
+ * word[0..i] isPalindrome[i][j] = true if substring str[i..j] is palindrome Base Condition:
+ * C[i] is 0 if P[0][i]= true
+ * *
+ */
         int[] minCuts = new int[len];
         boolean[][] isPalindrome = new boolean[len][len];
 
@@ -44,8 +47,10 @@ public final class PalindromicPartitioning {
             isPalindrome[i][i] = true;
         }
 
-        /* subLen is substring length. Build the solution in bottom up manner by considering all
-         * substrings of length starting from 2 to n. */
+        /*
+ * * subLen is substring length. Build the solution in bottom up manner by considering all
+ * * substrings of length starting from 2 to n. *
+ */
         for (subLen = 2; subLen <= len; subLen++) {
             // For substring of length subLen, set different possible starting indexes
             for (i = 0; i < len - subLen + 1; i++) {

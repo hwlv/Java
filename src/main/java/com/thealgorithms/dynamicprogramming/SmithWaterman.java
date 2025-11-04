@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * Smith–Waterman algorithm for local sequence alignment.
  * Finds the highest scoring local alignment between substrings of two sequences.
  *
@@ -14,15 +15,16 @@ public final class SmithWaterman {
     }
 
     /**
-     * Computes the Smith–Waterman local alignment score between two strings.
-     *
-     * @param s1 first string
-     * @param s2 second string
-     * @param matchScore score for a match
-     * @param mismatchPenalty penalty for mismatch (negative)
-     * @param gapPenalty penalty for insertion/deletion (negative)
-     * @return the maximum local alignment score
-     */
+ *
+ * Computes the Smith–Waterman local alignment score between two strings.
+ *
+ * @param s1 first string
+ * @param s2 second string
+ * @param matchScore score for a match
+ * @param mismatchPenalty penalty for mismatch (negative)
+ * @param gapPenalty penalty for insertion/deletion (negative)
+ * @return the maximum local alignment score
+ */
     public static int align(String s1, String s2, int matchScore, int mismatchPenalty, int gapPenalty) {
         if (s1 == null || s2 == null) {
             throw new IllegalArgumentException("Input strings must not be null.");

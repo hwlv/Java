@@ -3,6 +3,7 @@ package com.thealgorithms.greedyalgorithms;
 import java.util.Arrays;
 
 /**
+ *
  * Class to solve the Bandwidth Allocation Problem.
  * The goal is to maximize the value gained by allocating bandwidth to users.
  * Example:
@@ -18,19 +19,20 @@ public final class BandwidthAllocation {
     }
 
     /**
-     * Allocates bandwidth to maximize value.
-     * Steps:
-     * 1. Calculate the ratio of value/demand for each user.
-     * 2. Sort the users in descending order of the ratio.
-     * 3. Allocate bandwidth to users in order of the sorted list.
-     * 4. If the bandwidth is not enough to allocate the full demand of a user, allocate a fraction of the demand.
-     * 5. Return the maximum value achievable.
-     *
-     * @param bandwidth total available bandwidth to allocate
-     * @param users     array of user demands
-     * @param values    array of values associated with each user's demand
-     * @return the maximum value achievable
-     */
+ *
+ * Allocates bandwidth to maximize value.
+ * Steps:
+ * 1. Calculate the ratio of value/demand for each user.
+ * 2. Sort the users in descending order of the ratio.
+ * 3. Allocate bandwidth to users in order of the sorted list.
+ * 4. If the bandwidth is not enough to allocate the full demand of a user, allocate a fraction of the demand.
+ * 5. Return the maximum value achievable.
+ *
+ * @param bandwidth total available bandwidth to allocate
+ * @param users     array of user demands
+ * @param values    array of values associated with each user's demand
+ * @return the maximum value achievable
+ */
     public static int maxValue(int bandwidth, int[] users, int[] values) {
         int n = users.length;
         double[][] ratio = new double[n][2]; // {index, ratio}

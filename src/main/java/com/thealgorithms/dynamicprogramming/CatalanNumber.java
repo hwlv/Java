@@ -2,6 +2,7 @@ package com.thealgorithms.dynamicprogramming;
 
 import java.util.Scanner;
 /**
+ *
  * This file contains an implementation of finding the nth CATALAN NUMBER using
  * dynamic programming : <a href="https://en.wikipedia.org/wiki/Catalan_number">Wikipedia</a>
  *
@@ -14,14 +15,15 @@ public final class CatalanNumber {
     }
 
     /**
-     * This method finds the nth Catalan number
-     *
-     * @param n input n which determines the nth Catalan number n should be less
-     * than equal to 50 as 50th Catalan number is 6,533,841,209,031,609,592 for
-     * n > 50, BigInteger class should be used instead long
-     *
-     * @return catalanArray[n] the nth Catalan number
-     */
+ *
+ * This method finds the nth Catalan number
+ *
+ * @param n input n which determines the nth Catalan number n should be less
+ * than equal to 50 as 50th Catalan number is 6,533,841,209,031,609,592 for
+ * n > 50, BigInteger class should be used instead long
+ *
+ * @return catalanArray[n] the nth Catalan number
+ */
     static long findNthCatalan(int n) {
         // Array to store the results of subproblems i.e Catalan numbers from [1...n-1]
         long[] catalanArray = new long[n + 1];
@@ -31,9 +33,11 @@ public final class CatalanNumber {
         catalanArray[1] = 1;
 
         /*
-         * The Catalan numbers satisfy the recurrence relation C₀=1 and Cn = Σ
-         * (Ci * Cn-1-i), i = 0 to n-1 , n > 0
-         */
+ * *
+ * * The Catalan numbers satisfy the recurrence relation C₀=1 and Cn = Σ
+ * * (Ci * Cn-1-i), i = 0 to n-1 , n > 0
+ * *
+ */
         for (int i = 2; i <= n; i++) {
             catalanArray[i] = 0;
             for (int j = 0; j < i; j++) {

@@ -1,6 +1,7 @@
 package com.thealgorithms.dynamicprogramming;
 
 /**
+ *
  * Class that provides methods to calculate the length of the shortest
  * supersequence of two given strings. The shortest supersequence is the smallest string
  * that contains both given strings as subsequences.
@@ -10,14 +11,15 @@ final class ShortestCommonSupersequenceLength {
     }
 
     /**
-     * Finds the length of the shortest supersequence of two given strings.
-     * The shortest supersequence is defined as the smallest string that contains both
-     * given strings as subsequences.
-     *
-     * @param x The first input string.
-     * @param y The second input string.
-     * @return The length of the shortest supersequence of the two strings.
-     */
+ *
+ * Finds the length of the shortest supersequence of two given strings.
+ * The shortest supersequence is defined as the smallest string that contains both
+ * given strings as subsequences.
+ *
+ * @param x The first input string.
+ * @param y The second input string.
+ * @return The length of the shortest supersequence of the two strings.
+ */
     static int shortestSuperSequence(String x, String y) {
         int m = x.length();
         int n = y.length();
@@ -31,16 +33,17 @@ final class ShortestCommonSupersequenceLength {
     }
 
     /**
-     * Calculates the length of the longest common subsequence (LCS) between two strings.
-     * The LCS is the longest sequence that can be derived from both strings by deleting some
-     * (or none) of the characters without changing the order of the remaining characters.
-     *
-     * @param x The first input string.
-     * @param y The second input string.
-     * @param m The length of the first input string.
-     * @param n The length of the second input string.
-     * @return The length of the longest common subsequence of the two strings.
-     */
+ *
+ * Calculates the length of the longest common subsequence (LCS) between two strings.
+ * The LCS is the longest sequence that can be derived from both strings by deleting some
+ * (or none) of the characters without changing the order of the remaining characters.
+ *
+ * @param x The first input string.
+ * @param y The second input string.
+ * @param m The length of the first input string.
+ * @param n The length of the second input string.
+ * @return The length of the longest common subsequence of the two strings.
+ */
     static int lcs(String x, String y, int m, int n) {
         int[][] lN = new int[m + 1][n + 1];
         int i;
