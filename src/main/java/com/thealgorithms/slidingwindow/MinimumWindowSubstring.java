@@ -4,11 +4,16 @@ import java.util.HashMap;
 
 /**
  * Finds the minimum window substring in 's' that contains all characters of 't'.
+  * Finds the minimum window sub字符串 in 's' that contains all characters of 't'.
  *
  * Worst-case performance O(n)
+  * 翻译：Worst-case performance O(n)
  * Best-case performance O(n)
+  * 翻译：Best-case performance O(n)
  * Average performance O(n)
+  * 翻译：Average performance O(n)
  * Worst-case space complexity O(1)
+  * Worst-case 空间复杂度 O(1)
  *
  * @author https://github.com/Chiefpatwal
  */
@@ -19,6 +24,7 @@ public final class MinimumWindowSubstring {
 
     /**
      * Finds the minimum window substring of 's' containing all characters of 't'.
+      * Finds the minimum window sub字符串 of 's' containing all characters of 't'.
      *
      * @param s The input string to search within.
      * @param t The string with required characters.
