@@ -8,6 +8,7 @@ import java.util.Stack;
 
 /**
  * Finds the strongly connected components in a directed graph.
+  * Finds the strongly connected components in a directed 图.
  *
  * @param adjList The adjacency list representation of the graph.
  * @param n The number of nodes in the graph.

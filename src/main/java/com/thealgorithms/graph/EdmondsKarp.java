@@ -6,10 +6,14 @@ import java.util.Queue;
 
 /**
  * Implementation of the Edmonds–Karp algorithm for computing the maximum flow of a directed graph.
+  * Implementation of the Edmonds–Karp 算法 for computing the maximum flow of a directed 图.
  * <p>
  * The algorithm runs in O(V * E^2) time and is a specific implementation of the Ford–Fulkerson
+  * The 算法 runs in O(V * E^2) time and is a specific implementation of the Ford–Fulkerson
  * method where the augmenting paths are found using breadth-first search (BFS) to ensure the
+  * 方法 where the augmenting paths are found using breadth-first search (BFS) to ensure the
  * shortest augmenting paths (in terms of the number of edges) are used.
+  * shortest augmenting paths (in terms of the number of 边s) are used.
  * </p>
  *
  * <p>The graph is represented with a capacity matrix where {@code capacity[u][v]} denotes the
@@ -24,6 +28,7 @@ public final class EdmondsKarp {
 
     /**
      * Computes the maximum flow from {@code source} to {@code sink} in the provided capacity matrix.
+      * 翻译：Computes the maximum flow from {@code source} to {@code sink} in the provided capacity matrix.
      *
      * @param capacity the capacity matrix representing the directed graph; must be square and non-null
      * @param source the source vertex index
@@ -31,6 +36,7 @@ public final class EdmondsKarp {
      * @return the value of the maximum flow between {@code source} and {@code sink}
      * @throws IllegalArgumentException if the matrix is {@code null}, not square, contains negative
      *         capacities, or if {@code source} / {@code sink} indices are invalid
+      * 翻译：capacities, or if {@code source} / {@code sink} indices are invalid
      */
     public static int maxFlow(int[][] capacity, int source, int sink) {
         if (capacity == null || capacity.length == 0) {

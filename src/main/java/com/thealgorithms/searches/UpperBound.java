@@ -4,17 +4,25 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
  * The UpperBound method is used to return an index pointing to the first
+  * The UpperBound 方法 is used to 返回 an index pointing to the first
  * element in the range [first, last) which has a value greater than val, or the
+  * 翻译：element in the range [first, last) which has a value greater than val, or the
  * last index if no such element exists i.e. the index of the next smallest
+  * 翻译：last index if no such element exists i.e. the index of the next smallest
  * number just greater than that number. If there are multiple values that are
+  * 翻译：number just greater than that number. If there are multiple values that are
  * equal to val it returns the index of the first such value.
+  * equal to val it 返回s the index of the first such value.
  *
  * <p>
  * This is an extension of BinarySearch.
+  * 翻译：This is an extension of BinarySearch.
  *
  * <p>
  * Worst-case performance O(log n) Best-case performance O(1) Average
+  * 翻译：Worst-case performance O(log n) Best-case performance O(1) Average
  * performance O(log n) Worst-case space complexity O(1)
+  * performance O(log n) Worst-case 空间复杂度 O(1)
  *
  * @author Pratik Padalia (https://github.com/15pratik)
  * @see SearchAlgorithm
@@ -35,6 +43,7 @@ class UpperBound implements SearchAlgorithm {
 
     /**
      * This method implements the Generic Binary Search
+      * 此方法实现了 the Generic Binary Search
      *
      * @param array The array to make the binary search
      * @param key The number you are looking for

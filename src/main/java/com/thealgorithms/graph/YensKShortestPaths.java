@@ -10,6 +10,7 @@ import java.util.Set;
 
 /**
  * Yen's algorithm for finding K loopless shortest paths in a directed graph with non-negative edge weights.
+  * Yen's 算法 for finding K loopless shortest paths in a directed 图 with non-negative 边 weights.
  *
  * <p>Input is an adjacency matrix of edge weights. A value of -1 indicates no edge.
  * All existing edge weights must be non-negative. Zero-weight edges are allowed.</p>
@@ -28,6 +29,7 @@ public final class YensKShortestPaths {
 
     /**
      * Compute up to k loopless shortest paths from src to dst using Yen's algorithm.
+      * Compute up to k loopless shortest paths from src to dst using Yen's 算法.
      *
      * @param weights adjacency matrix; weights[u][v] = -1 means no edge; otherwise non-negative edge weight
      * @param src source vertex index
@@ -46,8 +48,8 @@ public final class YensKShortestPaths {
         }
 
         List<Path> shortestPaths = new ArrayList<>();
-        PriorityQueue<Path> candidates = new PriorityQueue<>(); // min-heap by cost then lexicographic nodes
-        Set<String> seen = new HashSet<>(); // deduplicate candidate paths by node sequence key
+        PriorityQueue<Path> candidates = new PriorityQueue<>(); // min-heap by cost then lexicographic nodes // min-堆 by cost then lexico图ic 节点s
+        Set<String> seen = new HashSet<>(); // deduplicate candidate paths by node sequence key // deduplicate candidate paths by 节点 sequence key
 
         Path first = dijkstra(weightsCopy, src, dst, new boolean[n]);
         if (first == null) {
@@ -69,7 +71,7 @@ public final class YensKShortestPaths {
                     if (startsWith(p.nodes, rootPath) && p.nodes.size() > i + 1) {
                         int u = p.nodes.get(i);
                         int v = p.nodes.get(i + 1);
-                        modifiedWeights[u][v] = NO_EDGE; // remove edge
+                        modifiedWeights[u][v] = NO_EDGE; // remove edge // remove 边
                     }
                 }
                 // Prevent revisiting nodes in rootPath (loopless constraint), except spurNode itself
@@ -87,7 +89,7 @@ public final class YensKShortestPaths {
                         totalNodes.add(spurPath.nodes.get(idx));
                     }
                     long rootCost = pathCost(weightsCopy, rootPath);
-                    long totalCost = rootCost + spurPath.cost; // spurPath.cost covers from spurNode to dst
+                    long totalCost = rootCost + spurPath.cost; // spurPath.cost covers from spurNode to dst // 翻译：spurPath.cost covers from spurNode to dst
                     Path candidate = new Path(totalNodes, totalCost);
                     String key = candidate.key();
                     if (seen.add(key)) {
@@ -161,7 +163,7 @@ public final class YensKShortestPaths {
             int v = nodes.get(i + 1);
             int edgeCost = weights[u][v];
             if (edgeCost < 0) {
-                return INF_COST; // invalid
+                return INF_COST; // invalid // 翻译：invalid
             }
             cost += edgeCost;
         }

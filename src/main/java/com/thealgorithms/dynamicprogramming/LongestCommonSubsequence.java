@@ -2,11 +2,16 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * This class implements the Longest Common Subsequence (LCS) problem.
+  * This 类 implements the Longest Common Subsequence (LCS) problem.
  * The LCS of two sequences is the longest sequence that appears in both
+  * 翻译：The LCS of two sequences is the longest sequence that appears in both
  * sequences
+  * 翻译：sequences
  * in the same order, but not necessarily consecutively.
+  * 翻译：in the same order, but not necessarily consecutively.
  *
  * This implementation uses dynamic programming to find the LCS of two strings.
+  * This implementation uses 动态规划 to find the LCS of two 字符串s.
  */
 final class LongestCommonSubsequence {
 
@@ -15,6 +20,7 @@ final class LongestCommonSubsequence {
 
     /**
      * Returns the Longest Common Subsequence (LCS) of two given strings.
+      * Returns the Longest Common Subsequence (LCS) of two given 字符串s.
      *
      * @param str1 The first string.
      * @param str2 The second string.
@@ -65,17 +71,19 @@ final class LongestCommonSubsequence {
 
     /**
      * Reconstructs the LCS string from the LCS matrix.
+      * Reconstructs the LCS 字符串 from the LCS matrix.
      *
      * @param str1      The first string.
      * @param str2      The second string.
      * @param lcsMatrix The matrix storing the lengths of LCSs
      *                  of substrings of str1 and str2.
+      * of sub字符串s of str1 and str2.
      * @return The LCS string.
      */
     public static String lcsString(String str1, String str2, int[][] lcsMatrix) {
-        StringBuilder lcs = new StringBuilder(); // Hold the LCS characters.
-        int i = str1.length(); // Start from the end of str1.
-        int j = str2.length(); // Start from the end of str2.
+        StringBuilder lcs = new StringBuilder(); // Hold the LCS characters. // 翻译：Hold the LCS characters.
+        int i = str1.length(); // Start from the end of str1. // 翻译：Start from the end of str1.
+        int j = str2.length(); // Start from the end of str2. // 翻译：Start from the end of str2.
 
         // Trace back through the LCS matrix to reconstruct the LCS
         while (i > 0 && j > 0) {
@@ -93,6 +101,6 @@ final class LongestCommonSubsequence {
             }
         }
 
-        return lcs.reverse().toString(); // LCS built in reverse, so reverse it back
+        return lcs.reverse().toString(); // LCS built in reverse, so reverse it back // 翻译：LCS built in reverse, so reverse it back
     }
 }

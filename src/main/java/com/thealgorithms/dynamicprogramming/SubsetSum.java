@@ -6,11 +6,13 @@ public final class SubsetSum {
 
     /**
      * Test if a set of integers contains a subset that sums to a given integer.
+      * 翻译：Test if a set of integers contains a subset that sums to a given integer.
      *
      * @param arr the array containing integers.
      * @param sum the target sum of the subset.
      * @return {@code true} if a subset exists that sums to the given value,
      *         otherwise {@code false}.
+      * 翻译：otherwise {@code false}.
      */
     public static boolean subsetSum(int[] arr, int sum) {
         int n = arr.length;

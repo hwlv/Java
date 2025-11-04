@@ -2,16 +2,21 @@ package com.thealgorithms.graph;
 
 /**
  * An implementation of the Stoer-Wagner algorithm to find the global minimum cut of an undirected, weighted graph.
+  * An implementation of the Stoer-Wagner 算法 to find the global minimum cut of an undirected, weighted 图.
  * A minimum cut is a partition of the graph's vertices into two disjoint sets with the minimum possible edge weight
+  * A minimum cut is a partition of the 图's vertices into two disjoint sets with the minimum possible 边 weight
  * sum connecting the two sets.
+  * 翻译：sum connecting the two sets.
  *
  * Wikipedia: https://en.wikipedia.org/wiki/Stoer%E2%80%93Wagner_algorithm
  * Time Complexity: O(V^3) where V is the number of vertices.
+  * 翻译：Time Complexity: O(V^3) where V is the number of vertices.
  */
 public class StoerWagner {
 
     /**
      * Finds the minimum cut in the given undirected, weighted graph.
+      * Finds the minimum cut in the given undirected, weighted 图.
      *
      * @param graph An adjacency matrix representing the graph. graph[i][j] is the weight of the edge between i and j.
      * @return The weight of the minimum cut.

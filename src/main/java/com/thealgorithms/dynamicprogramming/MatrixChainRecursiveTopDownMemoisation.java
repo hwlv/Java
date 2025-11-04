@@ -2,15 +2,20 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * The MatrixChainRecursiveTopDownMemoisation class implements the matrix-chain
+  * The MatrixChainRecursiveTopDownMemoisation 类 implements the matrix-chain
  * multiplication problem using a top-down recursive approach with memoization.
+  * 翻译：multiplication problem using a top-down recursive approach with memoization.
  *
  * <p>Given a chain of matrices A1, A2, ..., An, where matrix Ai has dimensions
  * pi-1 × pi, this algorithm finds the optimal way to fully parenthesize the
+  * pi-1 × pi, this 算法 finds the optimal way to fully parenthesize the
  * product A1A2...An in a way that minimizes the total number of scalar
+  * 翻译：product A1A2...An in a way that minimizes the total number of scalar
  * multiplications required.</p>
  *
  * <p>This implementation uses a memoization technique to store the results of
  * subproblems, which significantly reduces the number of recursive calls and
+  * 翻译：subproblems, which significantly reduces the number of recursive calls and
  * improves performance compared to a naive recursive approach.</p>
  */
 public final class MatrixChainRecursiveTopDownMemoisation {
@@ -19,12 +24,16 @@ public final class MatrixChainRecursiveTopDownMemoisation {
 
     /**
      * Calculates the minimum number of scalar multiplications needed to multiply
+      * 翻译：Calculates the minimum number of scalar multiplications needed to multiply
      * a chain of matrices.
+      * 翻译：a chain of matrices.
      *
      * @param p an array of integers representing the dimensions of the matrices.
      *          The length of the array is n + 1, where n is the number of matrices.
+      * The length of the 数组 is n + 1, where n is the number of matrices.
      * @return the minimum number of multiplications required to multiply the chain
      *         of matrices.
+      * 翻译：of matrices.
      */
     static int memoizedMatrixChain(int[] p) {
         int n = p.length;
@@ -39,7 +48,9 @@ public final class MatrixChainRecursiveTopDownMemoisation {
 
     /**
      * A recursive helper method to lookup the minimum number of multiplications
+      * A recursive helper 方法 to lookup the minimum number of multiplications
      * for multiplying matrices from index i to index j.
+      * 翻译：for multiplying matrices from index i to index j.
      *
      * @param m the memoization table storing the results of subproblems.
      * @param p an array of integers representing the dimensions of the matrices.
@@ -47,6 +58,7 @@ public final class MatrixChainRecursiveTopDownMemoisation {
      * @param j the ending index of the matrix chain.
      * @return the minimum number of multiplications needed to multiply matrices
      *         from i to j.
+      * 翻译：from i to j.
      */
     static int lookupChain(int[][] m, int[] p, int i, int j) {
         if (i == j) {

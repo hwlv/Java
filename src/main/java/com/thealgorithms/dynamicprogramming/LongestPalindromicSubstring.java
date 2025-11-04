@@ -2,9 +2,12 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Class for finding the longest palindromic substring within a given string.
+  * Class for finding the longest palindromic sub字符串 within a given 字符串.
  * <p>
  * A palindromic substring is a sequence of characters that reads the same backward as forward.
+  * A palindromic sub字符串 is a sequence of characters that reads the same backward as forward.
  * This class uses a dynamic programming approach to efficiently find the longest palindromic substring.
+  * This 类 uses a 动态规划 approach to efficiently find the longest palindromic sub字符串.
  *
  */
 public final class LongestPalindromicSubstring {

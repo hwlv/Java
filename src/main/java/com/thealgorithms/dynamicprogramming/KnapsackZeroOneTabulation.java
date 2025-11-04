@@ -2,20 +2,32 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Tabulation (Bottom-Up) Solution for 0-1 Knapsack Problem.
+  * 翻译：Tabulation (Bottom-Up) Solution for 0-1 Knapsack Problem.
  * This method uses dynamic programming to build up a solution iteratively,
+  * 此方法 uses 动态规划 to build up a solution iteratively,
  * filling a 2-D array where each entry dp[i][w] represents the maximum value
+  * filling a 2-D 数组 where each entry dp[i][w] represents the maximum value
  * achievable with the first i items and a knapsack capacity of w.
+  * 翻译：achievable with the first i items and a knapsack capacity of w.
  *
  * The tabulation approach is efficient because it avoids redundant calculations
+  * 翻译：The tabulation approach is efficient because it avoids redundant calculations
  * by solving all subproblems in advance and storing their results, ensuring
+  * 翻译：by solving all subproblems in advance and storing their results, ensuring
  * each subproblem is solved only once. This is a key technique in dynamic programming,
+  * each subproblem is solved only once. This is a key technique in 动态规划,
  * making it possible to solve problems that would otherwise be infeasible due to
+  * 翻译：making it possible to solve problems that would otherwise be infeasible due to
  * exponential time complexity in naive recursive solutions.
+  * exponential 时间复杂度 in naive recursive solutions.
  *
  * Time Complexity: O(n * W), where n is the number of items and W is the knapsack capacity.
+  * 翻译：Time Complexity: O(n * W), where n is the number of items and W is the knapsack capacity.
  * Space Complexity: O(n * W) for the DP table.
+  * 翻译：Space Complexity: O(n * W) for the DP table.
  *
  * For more information, see:
+  * 翻译：For more information, see:
  * https://en.wikipedia.org/wiki/Knapsack_problem#Dynamic_programming
  */
 public final class KnapsackZeroOneTabulation {
@@ -26,6 +38,7 @@ public final class KnapsackZeroOneTabulation {
 
     /**
      * Solves the 0-1 Knapsack problem using the bottom-up tabulation technique.
+      * 翻译：Solves the 0-1 Knapsack problem using the bottom-up tabulation technique.
      * @param values the values of the items
      * @param weights the weights of the items
      * @param capacity the total capacity of the knapsack

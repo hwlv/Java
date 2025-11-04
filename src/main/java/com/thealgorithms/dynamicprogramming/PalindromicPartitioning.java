@@ -2,16 +2,22 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Provides functionality to solve the Palindrome Partitioning II problem, which involves finding
+  * Provides 函数ality to solve the Palindrome Partitioning II problem, which involves finding
  * the minimum number of partitions needed to divide a given string into palindromic substrings.
+  * the minimum number of partitions needed to divide a given 字符串 into palindromic sub字符串s.
  *
  * <p>
  * The problem is solved using dynamic programming. The approach involves checking all possible
+  * The problem is solved using 动态规划. The approach involves checking all possible
  * substrings and determining whether they are palindromes. The minimum number of cuts required
+  * sub字符串s and determining whether they are palindromes. The minimum number of cuts required
  * for palindrome partitioning is computed in a bottom-up manner.
+  * 翻译：for palindrome partitioning is computed in a bottom-up manner.
  * </p>
  *
  * <p>
  * Example:
+  * 翻译：Example:
  * <ul>
  *     <li>Input: "nitik" => Output: 2 (Partitioning: "n | iti | k")</li>
  *     <li>Input: "ababbbabbababa" => Output: 3 (Partitioning: "aba | b | bbabb | ababa")</li>
@@ -37,7 +43,7 @@ public final class PalindromicPartitioning {
 
         int i;
         int j;
-        int subLen; // different looping variables
+        int subLen; // different looping variables // 翻译：different looping variables
 
         // Every substring of length 1 is a palindrome
         for (i = 0; i < len; i++) {
@@ -49,7 +55,7 @@ public final class PalindromicPartitioning {
         for (subLen = 2; subLen <= len; subLen++) {
             // For substring of length subLen, set different possible starting indexes
             for (i = 0; i < len - subLen + 1; i++) {
-                j = i + subLen - 1; // Ending index
+                j = i + subLen - 1; // Ending index // 翻译：Ending index
                 // If subLen is 2, then we just need to
                 // compare two characters. Else need to
                 // check two corner characters and value

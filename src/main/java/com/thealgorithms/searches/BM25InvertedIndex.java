@@ -8,20 +8,24 @@ import java.util.Objects;
 
 /**
  * Inverted Index implementation with BM25 Scoring for movie search.
+  * 翻译：Inverted Index implementation with BM25 Scoring for movie search.
  * This class supports adding movie documents and searching for terms
+  * This 类 supports adding movie documents and searching for terms
  * within those documents using the BM25 algorithm.
+  * within those documents using the BM25 算法.
  * @author Prayas Kumar (https://github.com/prayas7102)
  */
 
 class Movie {
-    int docId; // Unique identifier for the movie
-    String name; // Movie name
-    double imdbRating; // IMDb rating of the movie
-    int releaseYear; // Year the movie was released
-    String content; // Full text content (could be the description or script)
+    int docId; // Unique identifier for the movie // 翻译：Unique identifier for the movie
+    String name; // Movie name // 翻译：Movie name
+    double imdbRating; // IMDb rating of the movie // 翻译：IMDb rating of the movie
+    int releaseYear; // Year the movie was released // 翻译：Year the movie was released
+    String content; // Full text content (could be the description or script) // 翻译：Full text content (could be the description or script)
 
     /**
      * Constructor for the Movie class.
+      * Constructor for the Movie 类.
      * @param docId Unique identifier for the movie.
      * @param name Name of the movie.
      * @param imdbRating IMDb rating of the movie.
@@ -38,7 +42,9 @@ class Movie {
 
     /**
      * Get all the words from the movie's name and content.
+      * 翻译：Get all the words from the movie's name and content.
      * Converts the name and content to lowercase and splits on non-word characters.
+      * 翻译：Converts the name and content to lowercase and splits on non-word characters.
      * @return Array of words from the movie name and content.
      */
     public String[] getWords() {
@@ -53,11 +59,12 @@ class Movie {
 }
 
 class SearchResult {
-    int docId; // Unique identifier of the movie document
-    double relevanceScore; // Relevance score based on the BM25 algorithm
+    int docId; // Unique identifier of the movie document // 翻译：Unique identifier of the movie document
+    double relevanceScore; // Relevance score based on the BM25 algorithm // Relevance score based on the BM25 算法
 
     /**
      * Constructor for SearchResult class.
+      * Constructor for SearchResult 类.
      * @param docId Document ID (movie) for this search result.
      * @param relevanceScore The relevance score based on BM25 scoring.
      */
@@ -99,16 +106,18 @@ class SearchResult {
 }
 
 public final class BM25InvertedIndex {
-    private Map<String, Map<Integer, Integer>> index; // Inverted index mapping terms to document id and frequency
-    private Map<Integer, Movie> movies; // Mapping of movie document IDs to Movie objects
-    private int totalDocuments; // Total number of movies/documents
-    private double avgDocumentLength; // Average length of documents (number of words)
-    private static final double K = 1.5; // BM25 tuning parameter, controls term frequency saturation
-    private static final double B = 0.75; // BM25 tuning parameter, controls length normalization
+    private Map<String, Map<Integer, Integer>> index; // Inverted index mapping terms to document id and frequency // 翻译：Inverted index mapping terms to document id and frequency
+    private Map<Integer, Movie> movies; // Mapping of movie document IDs to Movie objects // 翻译：Mapping of movie document IDs to Movie objects
+    private int totalDocuments; // Total number of movies/documents // 翻译：Total number of movies/documents
+    private double avgDocumentLength; // Average length of documents (number of words) // 翻译：Average length of documents (number of words)
+    private static final double K = 1.5; // BM25 tuning parameter, controls term frequency saturation // BM25 tuning 参数eter, controls term frequency saturation
+    private static final double B = 0.75; // BM25 tuning parameter, controls length normalization // BM25 tuning 参数eter, controls length normalization
 
     /**
      * Constructor for BM25InvertedIndex.
+      * 翻译：Constructor for BM25InvertedIndex.
      * Initializes the inverted index and movie storage.
+      * 翻译：Initializes the inverted index and movie storage.
      */
     BM25InvertedIndex() {
         index = new HashMap<>();
@@ -119,6 +128,7 @@ public final class BM25InvertedIndex {
 
     /**
      * Add a movie to the index.
+      * 翻译：Add a movie to the index.
      * @param docId Unique identifier for the movie.
      * @param name Name of the movie.
      * @param imdbRating IMDb rating of the movie.
@@ -146,7 +156,7 @@ public final class BM25InvertedIndex {
             Map<Integer, Integer> docList = index.get(term);
             if (docList == null) {
                 docList = new HashMap<>();
-                index.put(term, docList); // Ensure docList is added to the index
+                index.put(term, docList); // Ensure docList is added to the index // 翻译：Ensure docList is added to the index
             }
             // Increment the term frequency in this document
             docList.put(docId, docList.getOrDefault(docId, 0) + 1);
@@ -159,16 +169,17 @@ public final class BM25InvertedIndex {
 
     /**
      * Search for documents containing a term using BM25 scoring.
+      * 翻译：Search for documents containing a term using BM25 scoring.
      * @param term The search term.
      * @return A list of search results sorted by relevance score.
      */
     public List<SearchResult> search(String term) {
-        term = term.toLowerCase(); // Normalize search term
+        term = term.toLowerCase(); // Normalize search term // 翻译：Normalize search term
         if (!index.containsKey(term)) {
-            return new ArrayList<>(); // Return empty list if term not found
+            return new ArrayList<>(); // Return empty list if term not found // Return empty 列表 if term not found
         }
 
-        Map<Integer, Integer> termDocs = index.get(term); // Documents containing the term
+        Map<Integer, Integer> termDocs = index.get(term); // Documents containing the term // 翻译：Documents containing the term
         List<SearchResult> results = new ArrayList<>();
 
         // Compute IDF for the search term
@@ -180,7 +191,7 @@ public final class BM25InvertedIndex {
             int termFrequency = entry.getValue();
             Movie movie = movies.get(docId);
             if (movie == null) {
-                continue; // Skip this document if movie doesn't exist
+                continue; // Skip this document if movie doesn't exist // 翻译：Skip this document if movie doesn't exist
             }
             double docLength = movie.getWords().length;
 
@@ -196,6 +207,7 @@ public final class BM25InvertedIndex {
 
     /**
      * Compute the BM25 score for a given term and document.
+      * 翻译：Compute the BM25 score for a given term and document.
      * @param termFrequency The frequency of the term in the document.
      * @param docLength The length of the document.
      * @param idf The inverse document frequency of the term.
@@ -209,7 +221,9 @@ public final class BM25InvertedIndex {
 
     /**
      * Compute the inverse document frequency (IDF) of a term.
+      * 翻译：Compute the inverse document frequency (IDF) of a term.
      * The IDF measures the importance of a term across the entire document set.
+      * 翻译：The IDF measures the importance of a term across the entire document set.
      * @param docFrequency The number of documents that contain the term.
      * @return The inverse document frequency (IDF) value.
      */

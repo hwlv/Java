@@ -2,8 +2,11 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Class that provides methods to calculate the length of the shortest
+  * Class that provides 方法s to 计算 the length of the shortest
  * supersequence of two given strings. The shortest supersequence is the smallest string
+  * supersequence of two given 字符串s. The shortest supersequence is the smallest 字符串
  * that contains both given strings as subsequences.
+  * that contains both given 字符串s as subsequences.
  */
 final class ShortestCommonSupersequenceLength {
     private ShortestCommonSupersequenceLength() {
@@ -11,8 +14,11 @@ final class ShortestCommonSupersequenceLength {
 
     /**
      * Finds the length of the shortest supersequence of two given strings.
+      * Finds the length of the shortest supersequence of two given 字符串s.
      * The shortest supersequence is defined as the smallest string that contains both
+      * The shortest supersequence is defined as the smallest 字符串 that contains both
      * given strings as subsequences.
+      * given 字符串s as subsequences.
      *
      * @param x The first input string.
      * @param y The second input string.
@@ -32,8 +38,11 @@ final class ShortestCommonSupersequenceLength {
 
     /**
      * Calculates the length of the longest common subsequence (LCS) between two strings.
+      * Calculates the length of the longest common subsequence (LCS) between two 字符串s.
      * The LCS is the longest sequence that can be derived from both strings by deleting some
+      * The LCS is the longest sequence that can be derived from both 字符串s by deleting some
      * (or none) of the characters without changing the order of the remaining characters.
+      * 翻译：(or none) of the characters without changing the order of the remaining characters.
      *
      * @param x The first input string.
      * @param y The second input string.

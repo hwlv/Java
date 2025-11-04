@@ -2,7 +2,9 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Given a string containing just the characters '(' and ')', find the length of
+  * Given a 字符串 containing just the characters '(' and ')', find the length of
  * the longest valid (well-formed) parentheses substring.
+  * the longest valid (well-formed) parentheses sub字符串.
  *
  * @author Libin Yang (https://github.com/yanglbme)
  * @since 2018/10/5

@@ -6,11 +6,15 @@ import java.util.List;
 
 /**
  * An implementation of Edmonds's algorithm (also known as the Chu–Liu/Edmonds algorithm)
+  * An implementation of Edmonds's 算法 (also known as the Chu–Liu/Edmonds 算法)
  * for finding a Minimum Spanning Arborescence (MSA).
+  * 翻译：for finding a Minimum Spanning Arborescence (MSA).
  *
  * <p>An MSA is a directed graph equivalent of a Minimum Spanning Tree. It is a tree rooted
  * at a specific vertex 'r' that reaches all other vertices, such that the sum of the
+  * at a specific 顶点 'r' that reaches all other vertices, such that the sum of the
  * weights of its edges is minimized.
+  * weights of its 边s is minimized.
  *
  * <p>The algorithm works recursively:
  * <ol>
@@ -36,6 +40,7 @@ public final class Edmonds {
 
     /**
      * Represents a directed weighted edge in the graph.
+      * Represents a directed weighted 边 in the 图.
      */
     public static class Edge {
         final int from;
@@ -44,6 +49,7 @@ public final class Edmonds {
 
         /**
          * Constructs a directed edge.
+          * Constructs a directed 边.
          *
          * @param from source vertex
          * @param to destination vertex
@@ -58,13 +64,16 @@ public final class Edmonds {
 
     /**
      * Computes the total weight of the Minimum Spanning Arborescence of a directed,
+      * 翻译：Computes the total weight of the Minimum Spanning Arborescence of a directed,
      * weighted graph from a given root.
+      * weighted 图 from a given root.
      *
      * @param numVertices the number of vertices, labeled {@code 0..numVertices-1}
      * @param edges list of directed edges in the graph
      * @param root the root vertex
      * @return the total weight of the MSA. Returns -1 if not all vertices are reachable
      *         from the root or if a valid arborescence cannot be formed.
+      * 翻译：from the root or if a valid arborescence cannot be formed.
      * @throws IllegalArgumentException if {@code numVertices <= 0} or {@code root} is out of range.
      */
     public static long findMinimumSpanningArborescence(int numVertices, List<Edge> edges, int root) {
@@ -80,6 +89,7 @@ public final class Edmonds {
 
     /**
      * Recursive helper method for finding MSA.
+      * Recursive helper 方法 for finding MSA.
      */
     private static long findMSARecursive(int n, List<Edge> edges, int root) {
         long[] minWeightEdge = new long[n];
@@ -96,7 +106,7 @@ public final class Edmonds {
         // Check if all non-root nodes are reachable
         for (int i = 0; i < n; i++) {
             if (i != root && minWeightEdge[i] == Long.MAX_VALUE) {
-                return -1; // No spanning arborescence exists
+                return -1; // No spanning arborescence exists // 翻译：No spanning arborescence exists
             }
         }
         int[] cycleId = new int[n];

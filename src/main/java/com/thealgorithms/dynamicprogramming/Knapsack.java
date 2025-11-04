@@ -4,9 +4,13 @@ import java.util.Arrays;
 
 /**
  * A Dynamic Programming based solution for the 0-1 Knapsack problem.
+  * 翻译：A Dynamic Programming based solution for the 0-1 Knapsack problem.
  * This class provides a method, `knapSack`, that calculates the maximum value that can be
+  * This 类 provides a 方法, `knapSack`, that 计算s the maximum value that can be
  * obtained from a given set of items with weights and values, while not exceeding a
+  * 翻译：obtained from a given set of items with weights and values, while not exceeding a
  * given weight capacity.
+  * 翻译：given weight capacity.
  *
  * @see <a href="https://en.wikipedia.org/?title=0-1_Knapsack_problem">0-1 Knapsack Problem </a>
  */
@@ -29,6 +33,7 @@ public final class Knapsack {
 
     /**
      * Solves the 0-1 Knapsack problem using Dynamic Programming.
+      * 翻译：Solves the 0-1 Knapsack problem using Dynamic Programming.
      *
      * @param weightCapacity The maximum weight capacity of the knapsack.
      * @param weights        An array of item weights.

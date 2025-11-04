@@ -9,13 +9,13 @@ class KMPSearch {
         // create lps[] that will hold the longest
         // prefix suffix values for pattern
         int[] lps = new int[m];
-        int j = 0; // index for pat[]
+        int j = 0; // index for pat[] // 翻译：index for pat[]
 
         // Preprocess the pattern (calculate lps[]
         // array)
         computeLPSArray(pat, m, lps);
 
-        int i = 0; // index for txt[]
+        int i = 0; // index for txt[] // 翻译：index for txt[]
         while ((n - i) >= (m - j)) {
             if (pat.charAt(j) == txt.charAt(i)) {
                 j++;
@@ -47,7 +47,7 @@ class KMPSearch {
         // length of the previous longest prefix suffix
         int len = 0;
         int i = 1;
-        lps[0] = 0; // lps[0] is always 0
+        lps[0] = 0; // lps[0] is always 0 // 翻译：lps[0] is always 0
 
         // the loop calculates lps[i] for i = 1 to m-1
         while (i < m) {
@@ -55,7 +55,7 @@ class KMPSearch {
                 len++;
                 lps[i] = len;
                 i++;
-            } else { // (pat[i] != pat[len])
+            } else { // (pat[i] != pat[len]) // 翻译：(pat[i] != pat[len])
                 // This is tricky. Consider the example.
                 // AAACAAAA and i = 7. The idea is similar
                 // to search step.
@@ -63,7 +63,7 @@ class KMPSearch {
                     len = lps[len - 1];
                     // Also, note that we do not increment
                     // i here
-                } else { // if (len == 0)
+                } else { // if (len == 0) // 翻译：if (len == 0)
                     lps[i] = len;
                     i++;
                 }

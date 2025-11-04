@@ -6,13 +6,16 @@ import java.util.Queue;
 
 /**
  * Dinic's algorithm for computing maximum flow in a directed graph.
+  * Dinic's 算法 for computing maximum flow in a directed 图.
  *
  * <p>Time complexity: O(E * V^2) in the worst case, but typically faster in practice
  * and near O(E * sqrt(V)) for unit networks.</p>
  *
  * <p>The graph is represented using a capacity matrix where capacity[u][v] is the
  * capacity of the directed edge u -> v. Capacities must be non-negative.
+  * capacity of the directed 边 u -> v. Capacities must be non-negative.
  * The algorithm builds level graphs using BFS and finds blocking flows using DFS
+  * The 算法 builds level 图s using BFS and finds blocking flows using DFS
  * with current-edge optimization.</p>
  *
  * <p>This implementation mirrors the API and validation style of
@@ -26,6 +29,7 @@ public final class Dinic {
 
     /**
      * Computes the maximum flow from source to sink using Dinic's algorithm.
+      * Computes the maximum flow from source to sink using Dinic's 算法.
      *
      * @param capacity square capacity matrix (n x n); entries must be >= 0
      * @param source source vertex index in [0, n)
@@ -33,6 +37,7 @@ public final class Dinic {
      * @return the maximum flow value
      * @throws IllegalArgumentException if the input matrix is null/non-square/has negatives or
      *     indices invalid
+      * 翻译：indices invalid
      */
     public static int maxFlow(int[][] capacity, int source, int sink) {
         if (capacity == null || capacity.length == 0) {
@@ -65,7 +70,7 @@ public final class Dinic {
         int[] level = new int[n];
         int flow = 0;
         while (bfsBuildLevelGraph(residual, source, sink, level)) {
-            int[] next = new int[n]; // current-edge optimization
+            int[] next = new int[n]; // current-edge optimization // current-边 optimization
             int pushed;
             do {
                 pushed = dfsBlocking(residual, level, next, source, sink, Integer.MAX_VALUE);

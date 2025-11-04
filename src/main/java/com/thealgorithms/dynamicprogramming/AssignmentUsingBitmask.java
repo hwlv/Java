@@ -6,8 +6,11 @@ import java.util.List;
 
 /**
  * The AssignmentUsingBitmask class is used to calculate the total number of ways
+  * The AssignmentUsingBitmask 类 is used to 计算 the total number of ways
  * tasks can be distributed among people, given specific constraints on who can perform which tasks.
+  * 翻译：tasks can be distributed among people, given specific constraints on who can perform which tasks.
  * The approach uses bitmasking and dynamic programming to efficiently solve the problem.
+  * The approach uses bitmasking and 动态规划 to efficiently solve the problem.
  *
  * @author Hardvan
  */
@@ -20,6 +23,7 @@ public final class AssignmentUsingBitmask {
 
     /**
      * Constructor for the AssignmentUsingBitmask class.
+      * Constructor for the AssignmentUsingBitmask 类.
      *
      * @param taskPerformed a list of lists, where each inner list contains the tasks that a person can perform.
      * @param total        the total number of tasks.
@@ -49,6 +53,7 @@ public final class AssignmentUsingBitmask {
 
     /**
      * Counts the ways to assign tasks until the given task number with the specified mask.
+      * 翻译：Counts the ways to assign tasks until the given task number with the specified mask.
      *
      * @param mask     the bitmask representing the current state of assignments.
      * @param taskNo   the current task number being processed.
@@ -82,6 +87,7 @@ public final class AssignmentUsingBitmask {
 
     /**
      * Counts the total number of ways to distribute tasks among persons.
+      * 翻译：Counts the total number of ways to distribute tasks among persons.
      *
      * @return the total number of ways to distribute tasks.
      */

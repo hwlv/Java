@@ -2,10 +2,14 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Smith–Waterman algorithm for local sequence alignment.
+  * Smith–Waterman 算法 for local sequence alignment.
  * Finds the highest scoring local alignment between substrings of two sequences.
+  * Finds the highest scoring local alignment between sub字符串s of two sequences.
  *
  * Time Complexity: O(n * m)
+  * 翻译：Time Complexity: O(n * m)
  * Space Complexity: O(n * m)
+  * 翻译：Space Complexity: O(n * m)
  */
 public final class SmithWaterman {
 
@@ -15,6 +19,7 @@ public final class SmithWaterman {
 
     /**
      * Computes the Smith–Waterman local alignment score between two strings.
+      * Computes the Smith–Waterman local alignment score between two 字符串s.
      *
      * @param s1 first string
      * @param s2 second string
@@ -39,10 +44,10 @@ public final class SmithWaterman {
                 int matchOrMismatch = (s1.charAt(i - 1) == s2.charAt(j - 1)) ? matchScore : mismatchPenalty;
 
                 dp[i][j] = Math.max(0,
-                    Math.max(Math.max(dp[i - 1][j - 1] + matchOrMismatch, // match/mismatch
-                                 dp[i - 1][j] + gapPenalty // deletion
+                    Math.max(Math.max(dp[i - 1][j - 1] + matchOrMismatch, // match/mismatch // 翻译：match/mismatch
+                                 dp[i - 1][j] + gapPenalty // deletion // 翻译：deletion
                                  ),
-                        dp[i][j - 1] + gapPenalty // insertion
+                        dp[i][j - 1] + gapPenalty // insertion // 插入ion
                         ));
 
                 if (dp[i][j] > maxScore) {

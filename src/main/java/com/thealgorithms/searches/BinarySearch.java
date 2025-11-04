@@ -4,11 +4,15 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
  * Binary search is one of the most popular algorithms The algorithm finds the
+  * Binary search is one of the most popular 算法s The 算法 finds the
  * position of a target value within a sorted array
+  * position of a target value within a sorted 数组
  *
  * <p>
  * Worst-case performance O(log n) Best-case performance O(1) Average
+  * 翻译：Worst-case performance O(log n) Best-case performance O(1) Average
  * performance O(log n) Worst-case space complexity O(1)
+  * performance O(log n) Worst-case 空间复杂度 O(1)
  *
  * @author Varun Upadhyay (https://github.com/varunu28)
  * @author Podshivalov Nikita (https://github.com/nikitap492)
@@ -30,6 +34,7 @@ class BinarySearch implements SearchAlgorithm {
 
     /**
      * This method implements the Generic Binary Search
+      * 此方法实现了 the Generic Binary Search
      *
      * @param array The array to make the binary search
      * @param key The number you are looking for
@@ -39,7 +44,7 @@ class BinarySearch implements SearchAlgorithm {
      */
     private <T extends Comparable<T>> int search(T[] array, T key, int left, int right) {
         if (right < left) {
-            return -1; // this means that the key not found
+            return -1; // this means that the key not found // 翻译：this means that the key not found
         }
         // find median
         int median = (left + right) >>> 1;

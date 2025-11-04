@@ -2,26 +2,43 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * The WineProblem class provides a solution to the wine selling problem.
+  * The WineProblem 类 provides a solution to the wine selling problem.
  * Given a collection of N wines with different prices, the objective is to maximize profit by selling
+  * 翻译：Given a collection of N wines with different prices, the objective is to maximize profit by selling
  * one wine each year, considering the constraint that only the leftmost or rightmost wine can be sold
+  * 翻译：one wine each year, considering the constraint that only the leftmost or rightmost wine can be sold
  * at any given time.
+  * 翻译：at any given time.
  *
  * The price of the ith wine is pi, and the selling price increases by a factor of the year in which
+  * 翻译：The price of the ith wine is pi, and the selling price increases by a factor of the year in which
  * it is sold. This class implements three approaches to solve the problem:
+  * it is sold. This 类 implements three approaches to solve the problem:
  *
  * 1. **Recursion**: A straightforward recursive method that computes the maximum profit.
+  * 1. **Recursion**: A straightforward recursive 方法 that computes the maximum profit.
  *    - Time Complexity: O(2^N)
+  * 翻译：- Time Complexity: O(2^N)
  *    - Space Complexity: O(N) due to recursive calls.
+  * 翻译：- Space Complexity: O(N) due to recursive calls.
  *
  * 2. **Top-Down Dynamic Programming (Memoization)**: This approach caches the results of subproblems
+  * 翻译：2. **Top-Down Dynamic Programming (Memoization)**: This approach caches the results of subproblems
  *    to avoid redundant computations.
+  * 翻译：to avoid redundant computations.
  *    - Time Complexity: O(N^2)
+  * 翻译：- Time Complexity: O(N^2)
  *    - Space Complexity: O(N^2) for the storage of results and O(N) for recursion stack.
+  * - Space Complexity: O(N^2) for the storage of results and O(N) for 递归 栈.
  *
  * 3. **Bottom-Up Dynamic Programming (Tabulation)**: This method builds a table iteratively to
+  * 3. **Bottom-Up Dynamic Programming (Tabulation)**: 此方法 builds a table iteratively to
  *    compute the maximum profit for all possible subproblems.
+  * 翻译：compute the maximum profit for all possible subproblems.
  *    - Time Complexity: O(N^2)
+  * 翻译：- Time Complexity: O(N^2)
  *    - Space Complexity: O(N^2) for the table.
+  * 翻译：- Space Complexity: O(N^2) for the table.
  */
 public final class WineProblem {
     private WineProblem() {
@@ -29,6 +46,7 @@ public final class WineProblem {
 
     /**
      * Calculate maximum profit using recursion.
+      * Calculate maximum profit using 递归.
      *
      * @param arr Array of wine prices.
      * @param si  Start index of the wine to consider.
@@ -50,6 +68,7 @@ public final class WineProblem {
 
     /**
      * Calculate maximum profit using top-down dynamic programming with memoization.
+      * Calculate maximum profit using top-down 动态规划 with memoization.
      *
      * @param arr  Array of wine prices.
      * @param si   Start index of the wine to consider.
@@ -78,6 +97,7 @@ public final class WineProblem {
 
     /**
      * Calculate maximum profit using bottom-up dynamic programming with tabulation.
+      * Calculate maximum profit using bottom-up 动态规划 with tabulation.
      *
      * @param arr Array of wine prices.
      * @throws IllegalArgumentException if the input array is null or empty.

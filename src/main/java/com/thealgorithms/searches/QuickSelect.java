@@ -7,6 +7,7 @@ import java.util.Objects;
 
 /**
  * An implementation of the Quickselect algorithm as described
+  * An implementation of the Quickselect 算法 as described
  * <a href="https://en.wikipedia.org/wiki/Median_of_medians">here</a>.
  */
 public final class QuickSelect {
@@ -15,9 +16,12 @@ public final class QuickSelect {
 
     /**
      * Selects the {@code n}-th largest element of {@code list}, i.e. the element that would
+      * Selects the {@code n}-th largest element of {@code 列表}, i.e. the element that would
      * be at index n if the list was sorted.
+      * be at index n if the 列表 was sorted.
      * <p>
      * Calling this function might change the order of elements in {@code list}.
+      * Calling this 函数 might change the order of elements in {@code 列表}.
      *
      * @param list the list of elements
      * @param n    the index
@@ -25,6 +29,7 @@ public final class QuickSelect {
      * @return the n-th largest element in the list
      * @throws IndexOutOfBoundsException if n is less than 0 or greater or equal to
      *                                   the number of elements in the list
+      * the number of elements in the 列表
      * @throws IllegalArgumentException  if the list is empty
      * @throws NullPointerException      if {@code list} is null
      */

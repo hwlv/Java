@@ -2,11 +2,16 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * The {@code KnapsackZeroOne} provides Recursive solution for the 0/1 Knapsack
+  * 翻译：The {@code KnapsackZeroOne} provides Recursive solution for the 0/1 Knapsack
  * problem. Solves by exploring all combinations of items using recursion. No
+  * problem. Solves by exploring all combinations of items using 递归. No
  * memoization or dynamic programming optimizations are applied.
+  * memoization or 动态规划 optimizations are applied.
  *
  * Time Complexity: O(2^n) — explores all subsets.
+  * 翻译：Time Complexity: O(2^n) — explores all subsets.
  * Space Complexity: O(n) — due to recursive call stack.
+  * Space Complexity: O(n) — due to recursive call 栈.
  *
  * Problem Reference: https://en.wikipedia.org/wiki/Knapsack_problem
  */
@@ -18,6 +23,7 @@ public final class KnapsackZeroOne {
 
     /**
      * Solves the 0/1 Knapsack problem using recursion.
+      * Solves the 0/1 Knapsack problem using 递归.
      *
      * @param values   the array containing values of the items
      * @param weights  the array containing weights of the items
@@ -26,6 +32,7 @@ public final class KnapsackZeroOne {
      * @return the maximum total value achievable within the given weight limit
      * @throws IllegalArgumentException if input arrays are null, empty, or
      *     lengths mismatch
+      * 翻译：lengths mismatch
      */
     public static int compute(final int[] values, final int[] weights, final int capacity, final int n) {
         if (values == null || weights == null) {

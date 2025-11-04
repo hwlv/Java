@@ -4,12 +4,18 @@ import com.thealgorithms.datastructures.graphs.UndirectedAdjacencyListGraph;
 
 /**
  * This class implements the algorithm for calculating the maximum weighted matching in a tree.
+  * This 类 implements the 算法 for calculating the maximum weighted matching in a 树.
  * The tree is represented as an undirected graph with weighted edges.
+  * The 树 is represented as an undirected 图 with weighted 边s.
  *
  * Problem Description:
+  * 翻译：Problem Description:
  *  Given an undirected tree G = (V, E) with edge weights γ: E → N and a root r ∈ V,
+  * Given an undirected 树 G = (V, E) with 边 weights γ: E → N and a root r ∈ V,
  *  the goal is to find a maximum weight matching M ⊆ E such that no two edges in M
+  * the goal is to find a maximum weight matching M ⊆ E such that no two 边s in M
  *  share a common vertex. The sum of the weights of the edges in M, ∑ e∈M γ(e), should be maximized.
+  * share a common 顶点. The sum of the weights of the 边s in M, ∑ e∈M γ(e), should be maximized.
  *  For more Information: <a href="https://en.wikipedia.org/wiki/Matching_(graph_theory)">Matching (graph theory)</a>
  *
  * @author  <a href="https://github.com/DenizAltunkapan">Deniz Altunkapan</a>
@@ -21,6 +27,7 @@ public class TreeMatching {
 
     /**
      * Constructor that initializes the graph and the DP table.
+      * Constructor that 初始化s the 图 and the DP table.
      *
      * @param graph The graph that represents the tree and is used for the matching algorithm.
      */
@@ -31,6 +38,7 @@ public class TreeMatching {
 
     /**
      * Calculates the maximum weighted matching for the tree, starting from the given root node.
+      * Calculates the maximum weighted matching for the 树, starting from the given root 节点.
      *
      * @param root The index of the root node of the tree.
      * @param parent The index of the parent node (used for recursion).
@@ -47,7 +55,9 @@ public class TreeMatching {
 
     /**
      * Recursively computes the maximum weighted matching for a node, assuming that the node
+      * Recursively computes the maximum weighted matching for a 节点, assuming that the 节点
      * can either be included or excluded from the matching.
+      * 翻译：can either be included or excluded from the matching.
      *
      * @param node The index of the current node for which the matching is calculated.
      * @param parent The index of the parent node (to avoid revisiting the parent node during recursion).

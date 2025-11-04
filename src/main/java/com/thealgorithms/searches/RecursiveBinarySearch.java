@@ -53,7 +53,7 @@ public class RecursiveBinarySearch<T extends Comparable<T>> extends SearchAlgori
             System.out.print("Enter the number of elements in the array: ");
             int n = sc.nextInt();
 
-            Integer[] a = new Integer[n]; // You can change the array type as needed
+            Integer[] a = new Integer[n]; // You can change the array type as needed // You can change the 数组 type as needed
 
             System.out.println("Enter the elements in sorted order:");
 

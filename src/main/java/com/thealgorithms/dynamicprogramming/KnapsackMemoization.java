@@ -4,10 +4,15 @@ import java.util.Arrays;
 
 /**
  * Recursive Solution for 0-1 knapsack with memoization
+  * 翻译：Recursive Solution for 0-1 knapsack with memoization
  * This method is basically an extension to the recursive approach so that we
+  * 此方法 is basically an extension to the recursive approach so that we
  * can overcome the problem of calculating redundant cases and thus increased
+  * 翻译：can overcome the problem of calculating redundant cases and thus increased
  * complexity. We can solve this problem by simply creating a 2-D array that can
+  * complexity. We can solve this problem by simply creating a 2-D 数组 that can
  * store a particular state (n, w) if we get it the first time.
+  * 翻译：store a particular state (n, w) if we get it the first time.
  */
 public class KnapsackMemoization {
 

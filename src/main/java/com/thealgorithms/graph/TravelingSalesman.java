@@ -7,6 +7,7 @@ import java.util.List;
 
 /**
  * This class provides solutions to the Traveling Salesman Problem (TSP) using both brute-force and dynamic programming approaches.
+  * This 类 provides solutions to the Traveling Salesman Problem (TSP) using both brute-force and 动态规划 approaches.
  * For more information, see <a href="https://en.wikipedia.org/wiki/Travelling_salesman_problem">Wikipedia</a>.
  * @author  <a href="https://github.com/DenizAltunkapan">Deniz Altunkapan</a>
  */
@@ -19,7 +20,9 @@ public final class TravelingSalesman {
 
     /**
      * Solves the Traveling Salesman Problem (TSP) using brute-force approach.
+      * 翻译：Solves the Traveling Salesman Problem (TSP) using brute-force approach.
      * This method generates all possible permutations of cities, calculates the total distance for each route, and returns the shortest distance found.
+      * 此方法 生成s all possible permutations of cities, 计算s the total distance for each route, and 返回s the shortest distance found.
      *
      * @param distanceMatrix A square matrix where element [i][j] represents the distance from city i to city j.
      * @return The shortest possible route distance visiting all cities exactly once and returning to the starting city.
@@ -52,9 +55,11 @@ public final class TravelingSalesman {
 
     /**
      * Computes the total distance of a given route.
+      * 翻译：Computes the total distance of a given route.
      *
      * @param distanceMatrix A square matrix where element [i][j] represents the
      *                       distance from city i to city j.
+      * 翻译：distance from city i to city j.
      * @param route          A list representing the order in which the cities are visited.
      * @return The total distance of the route, or Integer.MAX_VALUE if the route is invalid.
      */
@@ -73,6 +78,7 @@ public final class TravelingSalesman {
 
     /**
      * Generates all permutations of a given list of cities.
+      * Generates all permutations of a given 列表 of cities.
      *
      * @param cities A list of cities to permute.
      * @return A list of all possible permutations.
@@ -85,6 +91,7 @@ public final class TravelingSalesman {
 
     /**
      * Recursively generates permutations using backtracking.
+      * Recursively 生成s permutations using 回溯.
      *
      * @param arr     The list of cities.
      * @param k       The current index in the permutation process.
@@ -104,6 +111,7 @@ public final class TravelingSalesman {
 
     /**
      * Solves the Traveling Salesman Problem (TSP) using dynamic programming with the Held-Karp algorithm.
+      * Solves the Traveling Salesman Problem (TSP) using 动态规划 with the Held-Karp 算法.
      *
      * @param distanceMatrix A square matrix where element [i][j] represents the distance from city i to city j.
      * @return The shortest possible route distance visiting all cities exactly once and returning to the starting city.

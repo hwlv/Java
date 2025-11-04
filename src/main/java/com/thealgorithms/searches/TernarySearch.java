@@ -4,14 +4,21 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
  * A ternary search algorithm is a technique in computer science for finding the
+  * A ternary search 算法 is a technique in computer science for finding the
  * minimum or maximum of a unimodal function The algorithm determines either
+  * minimum or maximum of a unimodal 函数 The 算法 determines either
  * that the minimum or maximum cannot be in the first third of the domain or
+  * 翻译：that the minimum or maximum cannot be in the first third of the domain or
  * that it cannot be in the last third of the domain, then repeats on the
+  * 翻译：that it cannot be in the last third of the domain, then repeats on the
  * remaining third.
+  * 翻译：remaining third.
  *
  * <p>
  * Worst-case performance Θ(log3(N)) Best-case performance O(1) Average
+  * 翻译：Worst-case performance Θ(log3(N)) Best-case performance O(1) Average
  * performance Θ(log3(N)) Worst-case space complexity O(1)
+  * performance Θ(log3(N)) Worst-case 空间复杂度 O(1)
  *
  * @author Podshivalov Nikita (https://github.com/nikitap492)
  * @see SearchAlgorithm

@@ -8,16 +8,22 @@ import java.util.List;
 
 /**
  * Implementation of Hierholzer's Algorithm for finding an Eulerian Path or Circuit
+  * 翻译：Implementation of Hierholzer's Algorithm for finding an Eulerian Path or Circuit
  * in a directed graph.
+  * in a directed 图.
  *
  * <p>
  * An <b>Eulerian Circuit</b> is a path that starts and ends at the same vertex
+  * An <b>Eulerian Circuit</b> is a path that starts and ends at the same 顶点
  * and visits every edge exactly once.
+  * and visits every 边 exactly once.
  * </p>
  *
  * <p>
  * An <b>Eulerian Path</b> visits every edge exactly once but may start and end
+  * An <b>Eulerian Path</b> visits every 边 exactly once but may start and end
  * at different vertices.
+  * 翻译：at different vertices.
  * </p>
  *
  * <p>
@@ -26,6 +32,7 @@ import java.util.List;
  * 2. Check if the graph satisfies Eulerian path or circuit conditions.<br>
  * 3. Verify that all vertices with non-zero degree are weakly connected (undirected connectivity).<br>
  * 4. Use Hierholzer’s algorithm to build the path by exploring unused edges iteratively.
+  * 4. Use Hierholzer’s 算法 to build the path by exploring unused 边s iteratively.
  * </p>
  *
  * <p>
@@ -39,12 +46,14 @@ public class HierholzerEulerianPath {
 
     /**
      * Simple directed graph represented by adjacency lists.
+      * Simple directed 图 represented by adjacency 列表s.
      */
     public static class Graph {
         private final List<List<Integer>> adjacencyList;
 
         /**
          * Constructs a graph with a given number of vertices.
+          * Constructs a 图 with a given number of vertices.
          *
          * @param numNodes number of vertices
          */
@@ -57,6 +66,7 @@ public class HierholzerEulerianPath {
 
         /**
          * Adds a directed edge from vertex {@code from} to vertex {@code to}.
+          * Adds a directed 边 from 顶点 {@code from} to 顶点 {@code to}.
          *
          * @param from source vertex
          * @param to   destination vertex
@@ -67,6 +77,7 @@ public class HierholzerEulerianPath {
 
         /**
          * Returns a list of outgoing edges from the given vertex.
+          * Returns a 列表 of outgoing 边s from the given 顶点.
          *
          * @param node vertex index
          * @return list of destination vertices
@@ -77,6 +88,7 @@ public class HierholzerEulerianPath {
 
         /**
          * Returns the number of vertices in the graph.
+          * Returns the number of vertices in the 图.
          *
          * @return number of vertices
          */
@@ -89,6 +101,7 @@ public class HierholzerEulerianPath {
 
     /**
      * Creates a Hierholzer solver for the given graph.
+      * Creates a Hierholzer solver for the given 图.
      *
      * @param graph directed graph
      */
@@ -98,9 +111,11 @@ public class HierholzerEulerianPath {
 
     /**
      * Finds an Eulerian Path or Circuit using Hierholzer’s Algorithm.
+      * 翻译：Finds an Eulerian Path or Circuit using Hierholzer’s Algorithm.
      *
      * @return list of vertices representing the Eulerian Path/Circuit,
      *         or an empty list if none exists
+      * or an empty 列表 if none exists
      */
     public List<Integer> findEulerianPath() {
         int n = graph.getNumNodes();
@@ -227,7 +242,7 @@ public class HierholzerEulerianPath {
 
             if (preferredStart != -1 && path.get(0) != preferredStart) {
                 int idx = 0;
-                for (Integer node : path) { // replaced indexed loop
+                for (Integer node : path) { // replaced indexed loop // 翻译：replaced indexed loop
                     if (node == preferredStart) {
                         break;
                     }
@@ -237,14 +252,14 @@ public class HierholzerEulerianPath {
                 if (idx > 0) {
                     List<Integer> rotated = new ArrayList<>();
                     int currentIndex = 0;
-                    for (Integer node : path) { // replaced indexed loop
+                    for (Integer node : path) { // replaced indexed loop // 翻译：replaced indexed loop
                         if (currentIndex >= idx) {
                             rotated.add(node);
                         }
                         currentIndex++;
                     }
                     currentIndex = 0;
-                    for (Integer node : path) { // replaced indexed loop
+                    for (Integer node : path) { // replaced indexed loop // 翻译：replaced indexed loop
                         if (currentIndex < idx) {
                             rotated.add(node);
                         }
@@ -259,6 +274,7 @@ public class HierholzerEulerianPath {
 
     /**
      * Checks weak connectivity (undirected) among vertices that have non-zero degree.
+      * 翻译：Checks weak connectivity (undirected) among vertices that have non-zero degree.
      *
      * @param startNode node to start DFS from (must be a vertex with non-zero degree)
      * @param n number of vertices

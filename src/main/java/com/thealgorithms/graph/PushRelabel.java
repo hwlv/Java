@@ -6,12 +6,15 @@ import java.util.Queue;
 
 /**
  * Push–Relabel (Relabel-to-Front variant simplified to array scanning) for maximum flow.
+  * Push–Relabel (Relabel-to-Front variant simplified to 数组 scanning) for maximum flow.
  *
  * <p>Input graph is a capacity matrix where {@code capacity[u][v]} is the capacity of the edge
  * {@code u -> v}. Capacities must be non-negative. Vertices are indexed in {@code [0, n)}.
+  * 翻译：{@code u -> v}. Capacities must be non-negative. Vertices are indexed in {@code [0, n)}.
  *
  * <p>Time complexity: O(V^3) in the worst case for the array-based variant; typically fast in
  * practice. This implementation uses a residual network over an adjacency-matrix representation.
+  * 翻译：practice. This implementation uses a residual network over an adjacency-matrix representation.
  *
  * <p>The API mirrors {@link EdmondsKarp#maxFlow(int[][], int, int)} and {@link Dinic#maxFlow(int[][], int, int)}.
  *
@@ -24,6 +27,7 @@ public final class PushRelabel {
 
     /**
      * Computes the maximum flow from {@code source} to {@code sink} using Push–Relabel.
+      * 翻译：Computes the maximum flow from {@code source} to {@code sink} using Push–Relabel.
      *
      * @param capacity square capacity matrix (n x n); entries must be >= 0
      * @param source source vertex index in [0, n)

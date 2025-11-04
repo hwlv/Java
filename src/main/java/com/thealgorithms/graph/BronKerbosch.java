@@ -7,10 +7,13 @@ import java.util.Set;
 
 /**
  * Implementation of the Bron–Kerbosch algorithm with pivoting for enumerating all maximal cliques
+  * Implementation of the Bron–Kerbosch 算法 with pivoting for enumerating all maximal cliques
  * in an undirected graph.
+  * in an undirected 图.
  *
  * <p>The input graph is represented as an adjacency list where {@code adjacency.get(u)} returns the
  * set of vertices adjacent to {@code u}. The algorithm runs in time proportional to the number of
+  * set of vertices adjacent to {@code u}. The 算法 runs in time proportional to the number of
  * maximal cliques produced and is widely used for clique enumeration problems.</p>
  *
  * @author <a href="https://en.wikipedia.org/wiki/Bron%E2%80%93Kerbosch_algorithm">Wikipedia: Bron–Kerbosch algorithm</a>
@@ -22,11 +25,13 @@ public final class BronKerbosch {
 
     /**
      * Finds all maximal cliques of the provided graph.
+      * Finds all maximal cliques of the provided 图.
      *
      * @param adjacency adjacency list where {@code adjacency.size()} equals the number of vertices
      * @return a list containing every maximal clique, each represented as a {@link Set} of vertices
      * @throws IllegalArgumentException if the adjacency list is {@code null}, contains {@code null}
      *         entries, or references invalid vertices
+      * 翻译：entries, or references invalid vertices
      */
     public static List<Set<Integer>> findMaximalCliques(List<Set<Integer>> adjacency) {
         if (adjacency == null) {

@@ -14,9 +14,11 @@ public final class Fibonacci {
 
     /**
      * This method finds the nth fibonacci number using memoization technique
+      * 此方法 finds the nth 斐波那契 number using memoization technique
      *
      * @param n The input n for which we have to determine the fibonacci number
      * Outputs the nth fibonacci number
+      * Outputs the nth 斐波那契 number
      * @throws IllegalArgumentException if n is negative
      */
     public static int fibMemo(int n) {
@@ -40,9 +42,11 @@ public final class Fibonacci {
 
     /**
      * This method finds the nth fibonacci number using bottom up
+      * 此方法 finds the nth 斐波那契 number using bottom up
      *
      * @param n The input n for which we have to determine the fibonacci number
      * Outputs the nth fibonacci number
+      * Outputs the nth 斐波那契 number
      * @throws IllegalArgumentException if n is negative
      */
     public static int fibBotUp(int n) {
@@ -66,15 +70,21 @@ public final class Fibonacci {
 
     /**
      * This method finds the nth fibonacci number using bottom up
+      * 此方法 finds the nth 斐波那契 number using bottom up
      *
      * @param n The input n for which we have to determine the fibonacci number
      * Outputs the nth fibonacci number
+      * Outputs the nth 斐波那契 number
      * <p>
      * This is optimized version of Fibonacci Program. Without using Hashmap and
+      * This is optimized 版本 of Fibonacci Program. Without using Hashmap and
      * recursion. It saves both memory and time. Space Complexity will be O(1)
+      * 递归. It saves both memory and time. Space Complexity will be O(1)
      * Time Complexity will be O(n)
+      * 翻译：Time Complexity will be O(n)
      * <p>
      * Whereas , the above functions will take O(n) Space.
+      * Whereas , the above 函数s will take O(n) Space.
      * @throws IllegalArgumentException if n is negative
      * @author Shoaib Rayeen (https://github.com/shoaibrayeen)
      */
@@ -98,14 +108,22 @@ public final class Fibonacci {
 
     /**
      * We have only defined the nth Fibonacci number in terms of the two before it. Now, we will
+      * 翻译：We have only defined the nth Fibonacci number in terms of the two before it. Now, we will
      * look at Binet's formula to calculate the nth Fibonacci number in constant time. The Fibonacci
+      * look at Binet's formula to 计算 the nth Fibonacci number in constant time. The Fibonacci
      * terms maintain a ratio called golden ratio denoted by Φ, the Greek character pronounced
+      * 翻译：terms maintain a ratio called golden ratio denoted by Φ, the Greek character pronounced
      * ‘phi'. First, let's look at how the golden ratio is calculated: Φ = ( 1 + √5 )/2
+      * ‘phi'. First, let's look at how the golden ratio is 计算d: Φ = ( 1 + √5 )/2
      * = 1.6180339887... Now, let's look at Binet's formula: Sn = Φⁿ–(– Φ⁻ⁿ)/√5 We first calculate
+      * = 1.6180339887... Now, let's look at Binet's formula: Sn = Φⁿ–(– Φ⁻ⁿ)/√5 We first 计算
      * the squareRootof5 and phi and store them in variables. Later, we apply Binet's formula to get
+      * 翻译：the squareRootof5 and phi and store them in variables. Later, we apply Binet's formula to get
      * the required term. Time Complexity will be O(1)
+      * 翻译：the required term. Time Complexity will be O(1)
      * @param n The input n for which we have to determine the fibonacci number
      * Outputs the nth fibonacci number
+      * Outputs the nth 斐波那契 number
      * @throws IllegalArgumentException if n is negative
      */
     public static int fibBinet(int n) {

@@ -11,10 +11,14 @@ import java.util.Set;
 
 /**
  * DFS that visits a successor only when all its predecessors are already visited,
+  * 翻译：DFS that visits a successor only when all its predecessors are already visited,
  * emitting VISIT and SKIP events.
+  * 翻译：emitting VISIT and SKIP events.
  * <p>
  *     This class includes a DFS variant that visits a successor only when all of its
+  * This 类 includes a DFS variant that visits a successor only when all of its
  *     predecessors have already been visited
+  * 翻译：predecessors have already been visited
  * </p>
  * <p>Related reading:
  * <ul>
@@ -32,8 +36,8 @@ public final class PredecessorConstrainedDfs {
 
     /** An event emitted by the traversal: either a VISIT with an order, or a SKIP with a note. */
     public record TraversalEvent<T>(T node,
-        Integer order, // non-null for visit, null for skip
-        String note // non-null for skip, null for visit
+        Integer order, // non-null for visit, null for skip // 翻译：non-null for visit, null for skip
+        String note // non-null for skip, null for visit // 翻译：non-null for skip, null for visit
     ) {
         public TraversalEvent {
             Objects.requireNonNull(node);
@@ -66,8 +70,11 @@ public final class PredecessorConstrainedDfs {
 
     /**
      * DFS (recursive) that records the order of first visit starting at {@code start},
+      * 翻译：DFS (recursive) that records the order of first visit starting at {@code start},
      * but only recurses to a child when <b>all</b> its predecessors have been visited.
+      * 翻译：but only recurses to a child when <b>all</b> its predecessors have been visited.
      * If a child is encountered early (some parent unvisited), a SKIP event is recorded.
+      * 翻译：If a child is encountered early (some parent unvisited), a SKIP event is recorded.
      *
      * <p>Equivalent idea to the Python pseudo in the user's description (with successors and predecessors),
      * but implemented in Java and returning a sequence of {@link TraversalEvent}s.</p>
@@ -88,6 +95,7 @@ public final class PredecessorConstrainedDfs {
 
     /**
      * Same as {@link #dfsRecursiveOrder(Map, Object)} but with an explicit predecessors map.
+      * 翻译：Same as {@link #dfsRecursiveOrder(Map, Object)} but with an explicit predecessors map.
      */
     public static <T> List<TraversalEvent<T>> dfsRecursiveOrder(Map<T, List<T>> successors, Map<T, List<T>> predecessors, T start) {
 
@@ -98,7 +106,7 @@ public final class PredecessorConstrainedDfs {
             return List.of();
         }
         if (!successors.containsKey(start) && !appearsAnywhere(successors, start)) {
-            return List.of(); // start not present in graph
+            return List.of(); // start not present in graph // start not present in 图
         }
 
         List<TraversalEvent<T>> events = new ArrayList<>();
@@ -111,9 +119,9 @@ public final class PredecessorConstrainedDfs {
     private static <T> void dfs(T currentNode, Map<T, List<T>> successors, Map<T, List<T>> predecessors, Set<T> visited, int[] order, List<TraversalEvent<T>> result) {
 
         if (!visited.add(currentNode)) {
-            return; // already visited
+            return; // already visited // 翻译：already visited
         }
-        result.add(TraversalEvent.visit(currentNode, order[0]++)); // record visit and increment
+        result.add(TraversalEvent.visit(currentNode, order[0]++)); // record visit and increment // 翻译：record visit and increment
 
         for (T childNode : successors.getOrDefault(currentNode, List.of())) {
             if (visited.contains(childNode)) {

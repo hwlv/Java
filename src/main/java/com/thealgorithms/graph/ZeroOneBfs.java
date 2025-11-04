@@ -7,6 +7,7 @@ import java.util.List;
 
 /**
  * 0-1 BFS for shortest paths on graphs with edges weighted 0 or 1.
+  * 0-1 BFS for shortest paths on 图s with 边s weighted 0 or 1.
  *
  * <p>Time Complexity: O(V + E). Space Complexity: O(V).
  *
@@ -23,14 +24,17 @@ public final class ZeroOneBfs {
 
     /**
      * Computes shortest distances from {@code src} in a graph whose edges have weight 0 or 1.
+      * Computes shortest distances from {@code src} in a 图 whose 边s have weight 0 or 1.
      *
      * @param n the number of vertices, labeled {@code 0..n-1}
      * @param adj adjacency list; for each vertex u, {@code adj.get(u)} is a list of pairs
      *            {@code (v, w)} where {@code v} is a neighbor and {@code w} is 0 or 1
+      * 翻译：{@code (v, w)} where {@code v} is a neighbor and {@code w} is 0 or 1
      * @param src the source vertex
      * @return an array of distances; {@code Integer.MAX_VALUE} denotes unreachable
      * @throws IllegalArgumentException if {@code n < 0}, {@code src} is out of range,
      *                                  or any edge has weight other than 0 or 1
+      * or any 边 has weight other than 0 or 1
      */
     public static int[] shortestPaths(int n, List<List<int[]>> adj, int src) {
         if (n < 0 || src < 0 || src >= n) {
@@ -56,7 +60,7 @@ public final class ZeroOneBfs {
                 int v = e[0];
                 int w = e[1];
                 if (v < 0 || v >= n) {
-                    continue; // ignore bad edges
+                    continue; // ignore bad edges // ignore bad 边s
                 }
                 if (w != 0 && w != 1) {
                     throw new IllegalArgumentException("Edge weight must be 0 or 1");

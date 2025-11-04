@@ -3,14 +3,20 @@ package com.thealgorithms.dynamicprogramming;
 /**
  *
  * Author: Janmesh Singh
+  * 作者: Janmesh Singh
  * Github: https://github.com/janmeshjs
 
  * Problem Statement: To determine if the pattern matches the text.
+  * 翻译：Problem Statement: To determine if the pattern matches the text.
  * The pattern can include two special wildcard characters:
+  * 翻译：The pattern can include two special wildcard characters:
  *       ' ? ': Matches any single character.
+  * 翻译：' ? ': Matches any single character.
  *       ' * ': Matches zero or more of any character sequence.
+  * 翻译：' * ': Matches zero or more of any character sequence.
  *
  * Use DP to return True if the pattern matches the entire text and False otherwise
+  * Use DP to 返回 True if the pattern matches the entire text and False otherwise
  *
  */
 public final class WildcardMatching {

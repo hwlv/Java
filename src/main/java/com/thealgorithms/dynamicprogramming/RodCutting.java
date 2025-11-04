@@ -2,7 +2,9 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * A Dynamic Programming solution for the Rod cutting problem.
+  * 翻译：A Dynamic Programming solution for the Rod cutting problem.
  * Returns the best obtainable price for a rod of length n and price[] as prices of different pieces.
+  * 翻译：Returns the best obtainable price for a rod of length n and price[] as prices of different pieces.
  */
 public final class RodCutting {
     private RodCutting() {
@@ -10,10 +12,13 @@ public final class RodCutting {
 
     /**
      * This method calculates the maximum obtainable value for cutting a rod of length n
+      * 此方法 计算s the maximum obtainable value for cutting a rod of length n
      * into different pieces, given the prices for each possible piece length.
+      * 翻译：into different pieces, given the prices for each possible piece length.
      *
      * @param price An array representing the prices of different pieces, where price[i-1]
      *              represents the price of a piece of length i.
+      * 翻译：represents the price of a piece of length i.
      * @param n     The length of the rod to be cut.
      * @throws IllegalArgumentException if the price array is null or empty, or if n is less than 0.
      * @return The maximum obtainable value.

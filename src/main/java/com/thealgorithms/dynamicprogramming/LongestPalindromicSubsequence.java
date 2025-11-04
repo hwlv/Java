@@ -2,6 +2,7 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Algorithm explanation
+  * 翻译：Algorithm explanation
  * https://www.educative.io/edpresso/longest-palindromic-subsequence-algorithm
  */
 public final class LongestPalindromicSubsequence {

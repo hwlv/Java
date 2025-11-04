@@ -2,17 +2,24 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * A naive recursive implementation of the 0-1 Knapsack problem.
+  * 翻译：A naive recursive implementation of the 0-1 Knapsack problem.
  *
  * <p>The 0-1 Knapsack problem is a classic optimization problem where you are
  * given a set of items, each with a weight and a value, and a knapsack with a
+  * 翻译：given a set of items, each with a weight and a value, and a knapsack with a
  * fixed capacity. The goal is to determine the maximum value that can be
+  * 翻译：fixed capacity. The goal is to determine the maximum value that can be
  * obtained by selecting a subset of the items such that the total weight does
+  * 翻译：obtained by selecting a subset of the items such that the total weight does
  * not exceed the knapsack's capacity. Each item can either be included (1) or
+  * 翻译：not exceed the knapsack's capacity. Each item can either be included (1) or
  * excluded (0), hence the name "0-1" Knapsack.</p>
  *
  * <p>This class provides a brute-force recursive approach to solving the
  * problem. It evaluates all possible combinations of items to find the optimal
+  * 翻译：problem. It evaluates all possible combinations of items to find the optimal
  * solution, but this approach has exponential time complexity and is not
+  * solution, but this approach has exponential 时间复杂度 and is not
  * suitable for large input sizes.</p>
  *
  * <p><b>Time Complexity:</b> O(2^n), where n is the number of items.</p>
@@ -25,6 +32,7 @@ public final class BruteForceKnapsack {
 
     /**
      * Solves the 0-1 Knapsack problem using a recursive brute-force approach.
+      * 翻译：Solves the 0-1 Knapsack problem using a recursive brute-force approach.
      *
      * @param w   the total capacity of the knapsack
      * @param wt  an array where wt[i] represents the weight of the i-th item
@@ -34,7 +42,9 @@ public final class BruteForceKnapsack {
      *
      * <p>The function uses recursion to explore all possible subsets of items.
      * For each item, it has two choices: either include it in the knapsack
+      * 翻译：For each item, it has two choices: either include it in the knapsack
      * (if it fits) or exclude it. It returns the maximum value obtainable
+      * (if it fits) or exclude it. It 返回s the maximum value obtainable
      * through these two choices.</p>
      *
      * <p><b>Base Cases:</b>
@@ -48,6 +58,7 @@ public final class BruteForceKnapsack {
      * <ul>
      * <li>If the weight of the n-th item exceeds the current capacity, it is
      * excluded from the solution, and the function proceeds with the remaining
+      * excluded from the solution, and the 函数 proceeds with the remaining
      * items.</li>
      * <li>Otherwise, the function considers two possibilities: include the n-th
      * item or exclude it, and returns the maximum value of these two scenarios.</li>

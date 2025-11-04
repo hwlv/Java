@@ -4,16 +4,25 @@ import java.util.Arrays;
  * @author Md Asif Joardar
  *
  * Description: The partition problem is a classic problem in computer science
+  * Description: The partition problem is a 类ic problem in computer science
  * that asks whether a given set can be partitioned into two subsets such that
+  * 翻译：that asks whether a given set can be partitioned into two subsets such that
  * the sum of elements in each subset is the same.
+  * 翻译：the sum of elements in each subset is the same.
  *
  * Example:
+  * 翻译：Example:
  * Consider nums = {1, 2, 3}
+  * 翻译：Consider nums = {1, 2, 3}
  * We can split the array "nums" into two partitions, where each having a sum of 3.
+  * We can split the 数组 "nums" into two partitions, where each having a sum of 3.
  * nums1 = {1, 2}
+  * 翻译：nums1 = {1, 2}
  * nums2 = {3}
+  * 翻译：nums2 = {3}
  *
  * The time complexity of the solution is O(n × sum) and requires O(n × sum) space
+  * The 时间复杂度 of the solution is O(n × sum) and requires O(n × sum) space
  */
 public final class PartitionProblem {
     private PartitionProblem() {
@@ -21,7 +30,9 @@ public final class PartitionProblem {
 
     /**
      * Test if a set of integers can be partitioned into two subsets such that the sum of elements
+      * 翻译：Test if a set of integers can be partitioned into two subsets such that the sum of elements
      * in each subset is the same.
+      * 翻译：in each subset is the same.
      *
      * @param nums the array contains integers.
      * @return {@code true} if two subset exists, otherwise {@code false}.

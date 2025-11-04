@@ -25,7 +25,7 @@ public final class OrderAgnosticBinarySearch {
 
             // Check if the desired element is present at the middle position
             if (arr[middle] == target) {
-                return middle; // returns the index of the middle element
+                return middle; // returns the index of the middle element // 返回s the index of the middle element
             }
             if (ascOrd) {
                 // Ascending order

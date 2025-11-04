@@ -4,16 +4,21 @@ import java.util.Arrays;
 
 /**
  * Hungarian algorithm (a.k.a. Kuhn–Munkres) for the Assignment Problem.
+  * Hungarian 算法 (a.k.a. Kuhn–Munkres) for the Assignment Problem.
  *
  * <p>Given an n x m cost matrix (n tasks, m workers), finds a minimum-cost
  * one-to-one assignment. If the matrix is rectangular, the algorithm pads to a
+  * one-to-one assignment. If the matrix is rectangular, the 算法 pads to a
  * square internally. Costs must be finite non-negative integers.
+  * 翻译：square internally. Costs must be finite non-negative integers.
  *
  * <p>Time complexity: O(n^3) with n = max(rows, cols).
  *
  * <p>API returns the assignment as an array where {@code assignment[i]} is the
  * column chosen for row i (or -1 if unassigned when rows != cols), and a total
+  * 翻译：column chosen for row i (or -1 if unassigned when rows != cols), and a total
  * minimal cost.
+  * 翻译：minimal cost.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Hungarian_algorithm">Wikipedia: Hungarian algorithm</a>
  */
@@ -24,7 +29,7 @@ public final class HungarianAlgorithm {
 
     /** Result holder for the Hungarian algorithm. */
     public static final class Result {
-        public final int[] assignment; // assignment[row] = col or -1
+        public final int[] assignment; // assignment[row] = col or -1 // 翻译：assignment[row] = col or -1
         public final int minCost;
 
         public Result(int[] assignment, int minCost) {
@@ -35,6 +40,7 @@ public final class HungarianAlgorithm {
 
     /**
      * Solves the assignment problem for a non-negative cost matrix.
+      * 翻译：Solves the assignment problem for a non-negative cost matrix.
      *
      * @param cost an r x c matrix of non-negative costs
      * @return Result with row-to-column assignment and minimal total cost

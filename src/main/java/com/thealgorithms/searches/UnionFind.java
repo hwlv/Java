@@ -6,23 +6,32 @@ import java.util.List;
 
 /**
  * The Union-Find data structure, also known as Disjoint Set Union (DSU),
+  * 翻译：The Union-Find data structure, also known as Disjoint Set Union (DSU),
  * is a data structure that tracks a set of elements partitioned into
+  * 翻译：is a data structure that tracks a set of elements partitioned into
  * disjoint (non-overlapping) subsets. It supports two main operations:
+  * 翻译：disjoint (non-overlapping) subsets. It supports two main operations:
  *
  * 1. **Find**: Determine which subset a particular element is in.
+  * 翻译：1. **Find**: Determine which subset a particular element is in.
  * 2. **Union**: Join two subsets into a single subset.
+  * 翻译：2. **Union**: Join two subsets into a single subset.
  *
  * This implementation uses path compression in the `find` operation
+  * 翻译：This implementation uses path compression in the `find` operation
  * and union by rank in the `union` operation for efficiency.
+  * 翻译：and union by rank in the `union` operation for efficiency.
  */
 public class UnionFind {
 
-    private final int[] p; // Parent array
-    private final int[] r; // Rank array
+    private final int[] p; // Parent array // Parent 数组
+    private final int[] r; // Rank array // Rank 数组
 
     /**
      * Initializes a Union-Find data structure with n elements.
+      * 翻译：Initializes a Union-Find data structure with n elements.
      * Each element is its own parent initially.
+      * 翻译：Each element is its own parent initially.
      *
      * @param n the number of elements
      */
@@ -37,7 +46,9 @@ public class UnionFind {
 
     /**
      * Finds the root of the set containing the element i.
+      * 翻译：Finds the root of the set containing the element i.
      * Uses path compression to flatten the structure.
+      * 翻译：Uses path compression to flatten the structure.
      *
      * @param i the element to find
      * @return the root of the set
@@ -57,7 +68,9 @@ public class UnionFind {
 
     /**
      * Unites the sets containing elements x and y.
+      * 翻译：Unites the sets containing elements x and y.
      * Uses union by rank to attach the smaller tree under the larger tree.
+      * Uses union by rank to attach the smaller 树 under the larger 树.
      *
      * @param x the first element
      * @param y the second element
@@ -83,6 +96,7 @@ public class UnionFind {
 
     /**
      * Counts the number of disjoint sets.
+      * 翻译：Counts the number of disjoint sets.
      *
      * @return the number of disjoint sets
      */

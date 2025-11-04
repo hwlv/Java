@@ -4,15 +4,20 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
  * FibonacciSearch is a search algorithm that finds the position of a target value in
+  * FibonacciSearch is a search 算法 that finds the position of a target value in
  * a sorted array using Fibonacci numbers.
+  * a sorted 数组 using Fibonacci numbers.
  *
  * <p>
  * The time complexity for this search algorithm is O(log n).
+  * The 时间复杂度 for this search 算法 is O(log n).
  * The space complexity for this search algorithm is O(1).
+  * The 空间复杂度 for this search 算法 is O(1).
  * </p>
  *
  * <p>
  * Note: This algorithm requires that the input array be sorted.
+  * Note: This 算法 requires that the input 数组 be sorted.
  * </p>
  */
 @SuppressWarnings({"rawtypes", "unchecked"})
@@ -20,6 +25,7 @@ public class FibonacciSearch implements SearchAlgorithm {
 
     /**
      * Finds the index of the specified key in a sorted array using Fibonacci search.
+      * Finds the index of the specified key in a sorted 数组 using Fibonacci search.
      *
      * @param array The sorted array to search.
      * @param key The element to search for.

@@ -36,10 +36,10 @@ public final class LongestIncreasingSubsequence {
             // new smallest value
             if (array[i] < tail[0]) {
                 tail[0] = array[i];
-            } // array[i] extends largest subsequence
+            } // array[i] extends largest subsequence // 数组[i] extends largest subsequence
             else if (array[i] > tail[length - 1]) {
                 tail[length++] = array[i];
-            } // array[i] will become end candidate of an existing subsequence or
+            } // array[i] will become end candidate of an existing subsequence or // 数组[i] will become end candidate of an existing subsequence or
             // Throw away larger elements in all LIS, to make room for upcoming grater elements than
             // array[i]
             // (and also, array[i] would have already appeared in one of LIS, identify the location

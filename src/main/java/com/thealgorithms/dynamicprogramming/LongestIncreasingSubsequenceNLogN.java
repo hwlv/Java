@@ -2,7 +2,9 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Implementation of the Longest Increasing Subsequence (LIS) problem using
+  * 翻译：Implementation of the Longest Increasing Subsequence (LIS) problem using
  * an O(n log n) dynamic programming solution enhanced with binary search.
+  * an O(n log n) 动态规划 solution enhanced with binary search.
  *
  * @author Vusal Huseynov (https://github.com/huseynovvusal)
  */
@@ -12,8 +14,11 @@ public final class LongestIncreasingSubsequenceNLogN {
 
     /**
      * Finds the index of the smallest element in the array that is greater than
+      * Finds the index of the smallest element in the 数组 that is greater than
      * or equal to the target using binary search. The search is restricted to
+      * 翻译：or equal to the target using binary search. The search is restricted to
      * the first `size` elements of the array.
+      * the first `size` elements of the 数组.
      *
      * @param arr    The array to search in (assumed to be sorted up to `size`).
      * @param size   The number of valid elements in the array.
@@ -42,13 +47,14 @@ public final class LongestIncreasingSubsequenceNLogN {
 
     /**
      * Calculates the length of the Longest Increasing Subsequence (LIS) in the given array.
+      * Calculates the length of the Longest Increasing Subsequence (LIS) in the given 数组.
      *
      * @param arr The input array of integers.
      * @return The length of the LIS.
      */
     public static int lengthOfLIS(int[] arr) {
         if (arr == null || arr.length == 0) {
-            return 0; // Return 0 for empty or null arrays
+            return 0; // Return 0 for empty or null arrays // Return 0 for empty or null 数组s
         }
 
         // tails[i] - the smallest end element of an increasing subsequence of length i+1

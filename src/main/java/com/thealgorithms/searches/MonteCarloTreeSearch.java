@@ -7,7 +7,9 @@ import java.util.Random;
 
 /**
  * Monte Carlo Tree Search (MCTS) is a heuristic search algorithm used in
+  * Monte Carlo Tree Search (MCTS) is a heuristic search 算法 used in
  * decition taking problems especially games.
+  * 翻译：decition taking problems especially games.
  *
  * See more: https://en.wikipedia.org/wiki/Monte_Carlo_tree_search,
  * https://www.baeldung.com/java-monte-carlo-tree-search
@@ -18,8 +20,8 @@ public class MonteCarloTreeSearch {
 
         Node parent;
         ArrayList<Node> childNodes;
-        boolean isPlayersTurn; // True if it is the player's turn.
-        boolean playerWon; // True if the player won; false if the opponent won.
+        boolean isPlayersTurn; // True if it is the player's turn. // 翻译：True if it is the player's turn.
+        boolean playerWon; // True if the player won; false if the opponent won. // 翻译：True if the player won; false if the opponent won.
         int score;
         int visitCount;
 
@@ -37,11 +39,13 @@ public class MonteCarloTreeSearch {
     }
 
     static final int WIN_SCORE = 10;
-    static final int TIME_LIMIT = 500; // Time the algorithm will be running for (in milliseconds).
+    static final int TIME_LIMIT = 500; // Time the algorithm will be running for (in milliseconds). // Time the 算法 will be running for (in milliseconds).
 
     /**
      * Explores a game tree using Monte Carlo Tree Search (MCTS) and returns the
+      * Explores a game 树 using Monte Carlo Tree Search (MCTS) and 返回s the
      * most promising node.
+      * most promising 节点.
      *
      * @param rootNode Root node of the game tree.
      * @return The most promising child of the root node.
@@ -85,8 +89,10 @@ public class MonteCarloTreeSearch {
 
     /**
      * Uses UCT to find a promising child node to be explored.
+      * Uses UCT to find a promising child 节点 to be explored.
      *
      * UCT: Upper Confidence bounds applied to Trees.
+      * 翻译：UCT: Upper Confidence bounds applied to Trees.
      *
      * @param rootNode Root node of the tree.
      * @return The most promising node according to UCT.
@@ -128,7 +134,9 @@ public class MonteCarloTreeSearch {
 
     /**
      * Simulates a random play from a nodes current state and back propagates
+      * Simulates a random play from a 节点s current state and back propagates
      * the result.
+      * 翻译：the result.
      *
      * @param promisingNode Node that will be simulated.
      */

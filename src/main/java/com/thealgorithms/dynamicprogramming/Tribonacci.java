@@ -2,6 +2,7 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * The {@code Tribonacci} class provides a method to compute the n-th number in the Tribonacci sequence.
+  * The {@code Tribonacci} 类 provides a 方法 to compute the n-th number in the Tribonacci sequence.
  * N-th Tribonacci Number - https://leetcode.com/problems/n-th-tribonacci-number/description/
  */
 public final class Tribonacci {
@@ -10,6 +11,7 @@ public final class Tribonacci {
 
     /**
      * Computes the n-th Tribonacci number.
+      * 翻译：Computes the n-th Tribonacci number.
      *
      * @param n the index of the Tribonacci number to compute
      * @return the n-th Tribonacci number

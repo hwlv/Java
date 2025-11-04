@@ -2,17 +2,28 @@ package com.thealgorithms.searches;
 
 /**
  * This class provides a method to search for a target value in a 2D sorted
+  * This 类 provides a 方法 to search for a target value in a 2D sorted
  * array.
+  * 数组.
  * The search is performed using a combination of binary search on rows and
+  * 翻译：The search is performed using a combination of binary search on rows and
  * columns.
+  * 翻译：columns.
  * The 2D array must be strictly sorted in both rows and columns.
+  * The 2D 数组 must be strictly sorted in both rows and columns.
  *
  * The algorithm works by:
+  * The 算法 works by:
  * 1. Performing a binary search on the middle column of the 2D array.
+  * 1. Performing a binary search on the middle column of the 2D 数组.
  * 2. Depending on the value found, it eliminates rows above or below the middle
+  * 翻译：2. Depending on the value found, it eliminates rows above or below the middle
  * element.
+  * 翻译：element.
  * 3. After finding or eliminating rows, it further applies binary search in the
+  * 翻译：3. After finding or eliminating rows, it further applies binary search in the
  * relevant columns.
+  * 翻译：relevant columns.
  */
 public final class BinarySearch2dArray {
 
@@ -21,12 +32,15 @@ public final class BinarySearch2dArray {
 
     /**
      * Performs a binary search on a 2D sorted array to find the target value.
+      * Performs a binary search on a 2D sorted 数组 to find the target value.
      * The array must be sorted in ascending order in both rows and columns.
+      * The 数组 must be sorted in ascending order in both rows and columns.
      *
      * @param arr    The 2D array to search in.
      * @param target The value to search for.
      * @return An array containing the row and column indices of the target, or [-1,
      *         -1] if the target is not found.
+      * 翻译：-1] if the target is not found.
      */
     static int[] binarySearch(int[][] arr, int target) {
         int rowCount = arr.length;
@@ -40,7 +54,7 @@ public final class BinarySearch2dArray {
         // Set initial boundaries for binary search on rows.
         int startRow = 0;
         int endRow = rowCount - 1;
-        int midCol = colCount / 2; // Middle column index for comparison.
+        int midCol = colCount / 2; // Middle column index for comparison. // 翻译：Middle column index for comparison.
 
         // Perform binary search on rows based on the middle column.
         while (startRow < endRow - 1) {
@@ -94,6 +108,7 @@ public final class BinarySearch2dArray {
 
     /**
      * Performs a binary search on a specific row of the 2D array.
+      * Performs a binary search on a specific row of the 2D 数组.
      *
      * @param arr      The 2D array to search in.
      * @param target   The value to search for.
@@ -102,6 +117,7 @@ public final class BinarySearch2dArray {
      * @param colEnd   The ending column index for the search.
      * @return An array containing the row and column indices of the target, or [-1,
      *         -1] if the target is not found.
+      * 翻译：-1] if the target is not found.
      */
     static int[] binarySearch(int[][] arr, int target, int row, int colStart, int colEnd) {
         // Perform binary search within the specified column range.
@@ -122,6 +138,6 @@ public final class BinarySearch2dArray {
             }
         }
 
-        return new int[] {-1, -1}; // Target not found
+        return new int[] {-1, -1}; // Target not found // 翻译：Target not found
     }
 }

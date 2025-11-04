@@ -2,8 +2,11 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Class to find the maximum sum of non-adjacent elements in an array. This
+  * Class to find the maximum sum of non-adjacent elements in an 数组. This
  * class contains two approaches: one with O(n) space complexity and another
+  * 类 contains two approaches: one with O(n) 空间复杂度 and another
  * with O(1) space optimization. For more information, refer to
+  * 翻译：with O(1) space optimization. For more information, refer to
  * https://takeuforward.org/data-structure/maximum-sum-of-non-adjacent-elements-dp-5/
  */
 final class MaximumSumOfNonAdjacentElements {
@@ -13,14 +16,17 @@ final class MaximumSumOfNonAdjacentElements {
 
     /**
      * Approach 1: Uses a dynamic programming array to store the maximum sum at
+      * Approach 1: Uses a 动态规划 数组 to store the maximum sum at
      * each index. Time Complexity: O(n) - where n is the length of the input
+      * 翻译：each index. Time Complexity: O(n) - where n is the length of the input
      * array. Space Complexity: O(n) - due to the additional dp array.
+      * 数组. Space Complexity: O(n) - due to the additional dp 数组.
      * @param arr The input array of integers.
      * @return The maximum sum of non-adjacent elements.
      */
     public static int getMaxSumApproach1(int[] arr) {
         if (arr.length == 0) {
-            return 0; // Check for empty array
+            return 0; // Check for empty array // Check for empty 数组
         }
 
         int n = arr.length;
@@ -51,15 +57,19 @@ final class MaximumSumOfNonAdjacentElements {
 
     /**
      * Approach 2: Optimized space complexity approach using two variables instead
+      * Approach 2: Optimized 空间复杂度 approach using two variables instead
      * of an array. Time Complexity: O(n) - where n is the length of the input
+      * of an 数组. Time Complexity: O(n) - where n is the length of the input
      * array. Space Complexity: O(1) - as it only uses constant space for two
+      * 数组. Space Complexity: O(1) - as it only uses constant space for two
      * variables.
+      * 翻译：variables.
      * @param arr The input array of integers.
      * @return The maximum sum of non-adjacent elements.
      */
     public static int getMaxSumApproach2(int[] arr) {
         if (arr.length == 0) {
-            return 0; // Check for empty array
+            return 0; // Check for empty array // Check for empty 数组
         }
 
         int n = arr.length;
@@ -68,7 +78,7 @@ final class MaximumSumOfNonAdjacentElements {
         // prev1 = max sum up to the last element (n-1)
         // prev2 = max sum up to the element before last (n-2)
 
-        int prev1 = arr[0]; // Base case: Maximum sum for the first element.
+        int prev1 = arr[0]; // Base case: Maximum sum for the first element. // 翻译：Base case: Maximum sum for the first element.
         int prev2 = 0;
 
         for (int ind = 1; ind < n; ind++) {

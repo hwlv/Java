@@ -2,6 +2,7 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * DynamicProgramming solution for the Egg Dropping Puzzle
+  * 翻译：DynamicProgramming solution for the Egg Dropping Puzzle
  */
 public final class EggDropping {
     private EggDropping() {
@@ -14,8 +15,8 @@ public final class EggDropping {
         int x;
 
         for (int i = 1; i <= n; i++) {
-            eggFloor[i][0] = 0; // Zero trial for zero floor.
-            eggFloor[i][1] = 1; // One trial for one floor
+            eggFloor[i][0] = 0; // Zero trial for zero floor. // 翻译：Zero trial for zero floor.
+            eggFloor[i][1] = 1; // One trial for one floor // 翻译：One trial for one floor
         }
 
         // j trials for only 1 egg

@@ -7,11 +7,15 @@ import java.util.Queue;
 
 /**
  * Hopcroft–Karp algorithm for maximum bipartite matching.
+  * Hopcroft–Karp 算法 for maximum bipartite matching.
  *
  * Left part: vertices [0,nLeft-1], Right part: [0,nRight-1].
+  * 翻译：Left part: vertices [0,nLeft-1], Right part: [0,nRight-1].
  * Adjacency list: for each left vertex u, list right vertices v it connects to.
+  * Adjacency 列表: for each left 顶点 u, 列表 right vertices v it connects to.
  *
  * Time complexity: O(E * sqrt(V)).
+  * 翻译：Time complexity: O(E * sqrt(V)).
  *
  * @see <a href="https://en.wikipedia.org/wiki/Hopcroft%E2%80%93Karp_algorithm">
  *      Wikipedia: Hopcroft–Karp algorithm</a>

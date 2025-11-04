@@ -11,6 +11,7 @@ import java.util.Set;
 
 /**
  * Breadth-First Search implementation for tree/graph traversal.
+  * Breadth-First Search implementation for 树/图 traversal.
  * @author caos321
  * @co-author @manishraj27
  * @see <a href="https://en.wikipedia.org/wiki/Breadth-first_search">Breadth-first search</a>
@@ -21,6 +22,7 @@ public class BreadthFirstSearch<T> {
 
     /**
      * Performs a breadth-first search to find a node with the given value.
+      * Performs a breadth-first search to find a 节点 with the given value.
      *
      * @param root The root node to start the search from
      * @param value The value to search for
@@ -62,6 +64,7 @@ public class BreadthFirstSearch<T> {
 
     /**
      * Returns the list of nodes in the order they were visited.
+      * Returns the 列表 of 节点s in the order they were visited.
      *
      * @return List containing the visited nodes
      */

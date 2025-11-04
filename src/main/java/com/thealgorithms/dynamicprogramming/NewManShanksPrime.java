@@ -2,15 +2,20 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * The NewManShanksPrime class provides a method to determine whether the nth
+  * The NewManShanksPrime 类 provides a 方法 to determine whether the nth
  * New Man Shanks prime matches an expected answer.
+  * 翻译：New Man Shanks prime matches an expected answer.
  *
  * <p>This is based on the New Man Shanks prime sequence defined by the recurrence
  * relation:</p>
  *
  * <pre>
  * a(n) = 2 * a(n-1) + a(n-2) for n >= 2
+  * 翻译：a(n) = 2 * a(n-1) + a(n-2) for n >= 2
  * a(0) = 1
+  * 翻译：a(0) = 1
  * a(1) = 1
+  * 翻译：a(1) = 1
  * </pre>
  *
  * <p>For more information on New Man Shanks primes, please refer to the
@@ -27,12 +32,15 @@ public final class NewManShanksPrime {
 
     /**
      * Calculates the nth New Man Shanks prime and checks if it equals the
+      * 翻译：Calculates the nth New Man Shanks prime and checks if it equals the
      * expected answer.
+      * 翻译：expected answer.
      *
      * @param n the index of the New Man Shanks prime to calculate (0-based).
      * @param expectedAnswer the expected value of the nth New Man Shanks prime.
      * @return true if the calculated nth New Man Shanks prime matches the
      *         expected answer; false otherwise.
+      * 翻译：expected answer; false otherwise.
      */
     public static boolean nthManShanksPrime(int n, int expectedAnswer) {
         int[] a = new int[n + 1];

@@ -6,9 +6,13 @@ import java.util.List;
 
 /**
  * This class implements a solution for the Constrained Shortest Path Problem (CSPP).
+  * This 类 implements a solution for the Constrained Shortest Path Problem (CSPP).
  * also known as Shortest Path Problem with Resource Constraints (SPPRC).
+  * 翻译：also known as Shortest Path Problem with Resource Constraints (SPPRC).
  * The goal is to find the shortest path between two nodes while ensuring that
+  * The goal is to find the shortest path between two 节点s while ensuring that
  * the resource constraint is not exceeded.
+  * 翻译：the resource constraint is not exceeded.
  *
  * @author  <a href="https://github.com/DenizAltunkapan">Deniz Altunkapan</a>
  */
@@ -16,7 +20,9 @@ public class ConstrainedShortestPath {
 
     /**
      * Represents a graph using an adjacency list.
+      * Represents a 图 using an adjacency 列表.
      * This graph is designed for the Constrained Shortest Path Problem (CSPP).
+      * This 图 is designed for the Constrained Shortest Path Problem (CSPP).
      */
     public static class Graph {
 
@@ -31,6 +37,7 @@ public class ConstrainedShortestPath {
 
         /**
          * Adds an edge to the graph.
+          * Adds an 边 to the 图.
          * @param from the starting node
          * @param to the ending node
          * @param cost the cost of the edge
@@ -42,6 +49,7 @@ public class ConstrainedShortestPath {
 
         /**
          * Gets the edges that are adjacent to a given node.
+          * Gets the 边s that are adjacent to a given 节点.
          * @param node the node to get the edges for
          * @return the list of edges adjacent to the node
          */
@@ -51,6 +59,7 @@ public class ConstrainedShortestPath {
 
         /**
          * Gets the number of nodes in the graph.
+          * Gets the number of 节点s in the 图.
          * @return the number of nodes
          */
         public int getNumNodes() {
@@ -66,6 +75,7 @@ public class ConstrainedShortestPath {
 
     /**
      * Constructs a CSPSolver with the given graph and maximum resource constraint.
+      * Constructs a CSPSolver with the given 图 and maximum resource constraint.
      *
      * @param graph       the graph representing the problem
      * @param maxResource the maximum allowable resource
@@ -77,12 +87,15 @@ public class ConstrainedShortestPath {
 
     /**
      * Solves the CSP to find the shortest path from the start node to the target node
+      * Solves the CSP to find the shortest path from the start 节点 to the target 节点
      * without exceeding the resource constraint.
+      * 翻译：without exceeding the resource constraint.
      *
      * @param start  the starting node
      * @param target the target node
      * @return the minimum cost to reach the target node within the resource constraint,
      *         or -1 if no valid path exists
+      * 翻译：or -1 if no valid path exists
      */
     public int solve(int start, int target) {
         int numNodes = graph.getNumNodes();

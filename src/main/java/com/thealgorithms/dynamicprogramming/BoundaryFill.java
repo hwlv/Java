@@ -2,6 +2,7 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * Java program for Boundary fill algorithm.
+  * Java program for Boundary fill 算法.
  * @author Akshay Dubey (https://github.com/itsAkshayDubey)
  */
 public final class BoundaryFill {
@@ -10,6 +11,7 @@ public final class BoundaryFill {
 
     /**
      * Get the color at the given co-odrinates of a 2D image
+      * 翻译：Get the color at the given co-odrinates of a 2D image
      *
      * @param image The image to be filled
      * @param xCoordinate The x co-ordinate of which color is to be obtained
@@ -21,6 +23,7 @@ public final class BoundaryFill {
 
     /**
      * Put the color at the given co-odrinates of a 2D image
+      * 翻译：Put the color at the given co-odrinates of a 2D image
      *
      * @param image The image to be filed
      * @param xCoordinate The x co-ordinate at which color is to be filled
@@ -32,6 +35,7 @@ public final class BoundaryFill {
 
     /**
      * Fill the 2D image with new color
+      * 翻译：Fill the 2D image with new color
      *
      * @param image The image to be filed
      * @param xCoordinate The x co-ordinate at which color is to be filled

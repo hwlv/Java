@@ -33,7 +33,7 @@ public final class MinimumSumPartition {
         throwIfInvalidInput(array);
         int sum = Arrays.stream(array).sum();
         boolean[] dp = new boolean[sum / 2 + 1];
-        dp[0] = true; // Base case , don't select any element from array
+        dp[0] = true; // Base case , don't select any element from array // Base case , don't select any element from 数组
 
         // Find the closest sum of subset array that we can achieve which is closest to half of sum of full array
         int closestPartitionSum = 0;

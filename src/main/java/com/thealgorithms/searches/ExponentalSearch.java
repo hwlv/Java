@@ -5,24 +5,33 @@ import java.util.Arrays;
 
 /**
  * ExponentialSearch is an algorithm that efficiently finds the position of a target
+  * ExponentialSearch is an 算法 that efficiently finds the position of a target
  * value within a sorted array. It works by expanding the range to find the bounds
+  * value within a sorted 数组. It works by expanding the range to find the bounds
  * where the target might exist and then using binary search within that range.
+  * 翻译：where the target might exist and then using binary search within that range.
  *
  * <p>
  * Worst-case time complexity: O(log n)
+  * Worst-case 时间复杂度: O(log n)
  * Best-case time complexity: O(1) when the element is found at the first position.
+  * Best-case 时间复杂度: O(1) when the element is found at the first position.
  * Average time complexity: O(log n)
+  * Average 时间复杂度: O(log n)
  * Worst-case space complexity: O(1)
+  * Worst-case 空间复杂度: O(1)
  * </p>
  *
  * <p>
  * Note: This algorithm requires that the input array be sorted.
+  * Note: This 算法 requires that the input 数组 be sorted.
  * </p>
  */
 class ExponentialSearch implements SearchAlgorithm {
 
     /**
      * Finds the index of the specified key in a sorted array using exponential search.
+      * Finds the index of the specified key in a sorted 数组 using exponential search.
      *
      * @param array The sorted array to search.
      * @param key The element to search for.

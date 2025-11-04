@@ -6,10 +6,13 @@ import java.util.Set;
 
 /**
  * Utility class to find the number of unique subsequences that can be
+  * Utility 类 to find the number of unique subsequences that can be
  * produced from a given string.
+  * produced from a given 字符串.
  *
  * <p> This class contains static methods to compute the unique subsequence count
  * using dynamic programming and recursion. It ensures that duplicate characters
+  * using 动态规划 and 递归. It ensures that duplicate characters
  * are not counted multiple times in the subsequences.</p>
  *
  * <p> Author: https://github.com/Tuhinm2002 </p>
@@ -18,7 +21,9 @@ public final class UniqueSubsequencesCount {
 
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      * This class should only be used in a static context.
+      * This 类 should only be used in a static context.
      *
      * @throws UnsupportedOperationException if attempted to instantiate.
      */
@@ -28,7 +33,9 @@ public final class UniqueSubsequencesCount {
 
     /**
      * Finds the number of unique subsequences that can be generated from
+      * Finds the number of unique subsequences that can be 生成d from
      * the given string.
+      * the given 字符串.
      *
      * <p> This method initializes a dynamic programming (DP) array and invokes
      * the recursive helper function to compute the subsequence count.</p>
@@ -48,7 +55,9 @@ public final class UniqueSubsequencesCount {
 
     /**
      * Recursive helper function to count the number of unique subsequences
+      * Recursive helper 函数 to count the number of unique subsequences
      * starting from the given index.
+      * 翻译：starting from the given index.
      *
      * <p> Uses a HashSet to avoid counting duplicate characters within
      * a single subsequence.</p>
@@ -58,6 +67,7 @@ public final class UniqueSubsequencesCount {
      * @param dp dynamic programming array used to memoize results
      * @return the total number of unique subsequences starting from the
      *         current index
+      * 翻译：current index
      */
     public static int countSubsequences(String st, int idx, int[] dp) {
 

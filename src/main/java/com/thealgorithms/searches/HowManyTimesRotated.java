@@ -44,7 +44,7 @@ final class HowManyTimesRotated {
     public static int rotated(int[] a) {
         int low = 0;
         int high = a.length - 1;
-        int mid = 0; // low + (high-low)/2 = (low + high)/2
+        int mid = 0; // low + (high-low)/2 = (low + high)/2 // 翻译：low + (high-low)/2 = (low + high)/2
 
         while (low <= high) {
             mid = low + (high - low) / 2;

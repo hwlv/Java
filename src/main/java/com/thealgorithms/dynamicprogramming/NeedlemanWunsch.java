@@ -2,11 +2,16 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * The Needleman–Wunsch algorithm performs global sequence alignment between two strings.
+  * The Needleman–Wunsch 算法 performs global sequence alignment between two 字符串s.
  * It computes the optimal alignment score using dynamic programming,
+  * It computes the optimal alignment score using 动态规划,
  * given a scoring scheme for matches, mismatches, and gaps.
+  * 翻译：given a scoring scheme for matches, mismatches, and gaps.
  *
  * Time Complexity: O(n * m)
+  * 翻译：Time Complexity: O(n * m)
  * Space Complexity: O(n * m)
+  * 翻译：Space Complexity: O(n * m)
  */
 public final class NeedlemanWunsch {
 
@@ -16,6 +21,7 @@ public final class NeedlemanWunsch {
 
     /**
      * Computes the Needleman–Wunsch global alignment score between two strings.
+      * Computes the Needleman–Wunsch global alignment score between two 字符串s.
      *
      * @param s1 the first string
      * @param s2 the second string
@@ -47,10 +53,10 @@ public final class NeedlemanWunsch {
             for (int j = 1; j <= m; j++) {
                 int matchOrMismatch = (s1.charAt(i - 1) == s2.charAt(j - 1)) ? matchScore : mismatchPenalty;
 
-                dp[i][j] = Math.max(Math.max(dp[i - 1][j - 1] + matchOrMismatch, // match/mismatch
-                                        dp[i - 1][j] + gapPenalty // deletion (gap in s2)
+                dp[i][j] = Math.max(Math.max(dp[i - 1][j - 1] + matchOrMismatch, // match/mismatch // 翻译：match/mismatch
+                                        dp[i - 1][j] + gapPenalty // deletion (gap in s2) // 翻译：deletion (gap in s2)
                                         ),
-                    dp[i][j - 1] + gapPenalty // insertion (gap in s1)
+                    dp[i][j - 1] + gapPenalty // insertion (gap in s1) // 插入ion (gap in s1)
                 );
             }
         }

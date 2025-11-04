@@ -10,7 +10,7 @@ public final class RabinKarpAlgorithm {
 
     public static int search(String pattern, String text, int primeNumber) {
 
-        int index = -1; // -1 here represents not found
+        int index = -1; // -1 here represents not found // 翻译：-1 here represents not found
         int patternLength = pattern.length();
         int textLength = text.length();
         int hashForPattern = 0;
@@ -62,7 +62,7 @@ public final class RabinKarpAlgorithm {
                 }
             }
         }
-        return index; // return -1 if pattern does not found
+        return index; // return -1 if pattern does not found // 返回 -1 if pattern does not found
     }
 }
 // This code is contributed by nuclode

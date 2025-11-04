@@ -5,9 +5,13 @@ import java.util.Arrays;
 
 /**
  * The MatrixChainMultiplication class provides functionality to compute the
+  * The MatrixChainMultiplication 类 provides 函数ality to compute the
  * optimal way to multiply a sequence of matrices. The optimal multiplication
+  * 翻译：optimal way to multiply a sequence of matrices. The optimal multiplication
  * order is determined using dynamic programming, which minimizes the total
+  * order is determined using 动态规划, which minimizes the total
  * number of scalar multiplications required.
+  * 翻译：number of scalar multiplications required.
  */
 public final class MatrixChainMultiplication {
     private MatrixChainMultiplication() {
@@ -20,11 +24,14 @@ public final class MatrixChainMultiplication {
 
     /**
      * Calculates the optimal order for multiplying a given list of matrices.
+      * Calculates the optimal order for multiplying a given 列表 of matrices.
      *
      * @param matrices an ArrayList of Matrix objects representing the matrices
      *                 to be multiplied.
+      * 翻译：to be multiplied.
      * @return a Result object containing the matrices of minimum costs and
      *         optimal splits.
+      * 翻译：optimal splits.
      */
     public static Result calculateMatrixChainOrder(ArrayList<Matrix> matrices) {
         int size = matrices.size();
@@ -47,7 +54,9 @@ public final class MatrixChainMultiplication {
 
     /**
      * A helper method that computes the minimum cost of multiplying
+      * A helper 方法 that computes the minimum cost of multiplying
      * the matrices using dynamic programming.
+      * the matrices using 动态规划.
      *
      * @param size the number of matrices in the multiplication sequence.
      */
@@ -74,7 +83,9 @@ public final class MatrixChainMultiplication {
 
     /**
      * The Result class holds the results of the matrix chain multiplication
+      * The Result 类 holds the results of the matrix chain multiplication
      * calculation, including the matrix of minimum costs and split points.
+      * 翻译：calculation, including the matrix of minimum costs and split points.
      */
     public static class Result {
         private final int[][] m;
@@ -82,7 +93,9 @@ public final class MatrixChainMultiplication {
 
         /**
          * Constructs a Result object with the specified matrices of minimum
+          * 翻译：Constructs a Result object with the specified matrices of minimum
          * costs and split points.
+          * 翻译：costs and split points.
          *
          * @param m the matrix of minimum multiplication costs.
          * @param s the matrix of optimal split points.
@@ -94,6 +107,7 @@ public final class MatrixChainMultiplication {
 
         /**
          * Returns the matrix of minimum multiplication costs.
+          * 翻译：Returns the matrix of minimum multiplication costs.
          *
          * @return the matrix of minimum multiplication costs.
          */
@@ -103,6 +117,7 @@ public final class MatrixChainMultiplication {
 
         /**
          * Returns the matrix of optimal split points.
+          * 翻译：Returns the matrix of optimal split points.
          *
          * @return the matrix of optimal split points.
          */
@@ -113,6 +128,7 @@ public final class MatrixChainMultiplication {
 
     /**
      * The Matrix class represents a matrix with its dimensions and count.
+      * The Matrix 类 represents a matrix with its dimensions and count.
      */
     public static class Matrix {
         private final int count;
@@ -121,7 +137,9 @@ public final class MatrixChainMultiplication {
 
         /**
          * Constructs a Matrix object with the specified count, number of columns,
+          * 翻译：Constructs a Matrix object with the specified count, number of columns,
          * and number of rows.
+          * 翻译：and number of rows.
          *
          * @param count the identifier for the matrix.
          * @param col   the number of columns in the matrix.
@@ -135,6 +153,7 @@ public final class MatrixChainMultiplication {
 
         /**
          * Returns the identifier of the matrix.
+          * 翻译：Returns the identifier of the matrix.
          *
          * @return the identifier of the matrix.
          */
@@ -144,6 +163,7 @@ public final class MatrixChainMultiplication {
 
         /**
          * Returns the number of columns in the matrix.
+          * 翻译：Returns the number of columns in the matrix.
          *
          * @return the number of columns in the matrix.
          */
@@ -153,6 +173,7 @@ public final class MatrixChainMultiplication {
 
         /**
          * Returns the number of rows in the matrix.
+          * 翻译：Returns the number of rows in the matrix.
          *
          * @return the number of rows in the matrix.
          */

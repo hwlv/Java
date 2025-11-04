@@ -2,23 +2,33 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * A DynamicProgramming based solution for Edit Distance problem In Java
+  * 翻译：A DynamicProgramming based solution for Edit Distance problem In Java
  * Description of Edit Distance with an Example:
+  * 翻译：Description of Edit Distance with an Example:
  *
  * <p>
  * Edit distance is a way of quantifying how dissimilar two strings (e.g.,
+  * Edit distance is a way of quantifying how dissimilar two 字符串s (e.g.,
  * words) are to one another, by counting the minimum number of operations
+  * 翻译：words) are to one another, by counting the minimum number of operations
  * required to transform one string into the other. The distance operations are
+  * required to 转换 one 字符串 into the other. The distance operations are
  * the removal, insertion, or substitution of a character in the string.
+  * the removal, 插入ion, or substitution of a character in the 字符串.
  *
  * <p>
  *
  * <p>
  * The Distance between "kitten" and "sitting" is 3. A minimal edit script that
+  * 翻译：The Distance between "kitten" and "sitting" is 3. A minimal edit script that
  * transforms the former into the latter is:
+  * 转换s the former into the latter is:
  *
  * <p>
  * kitten → sitten (substitution of "s" for "k") sitten → sittin (substitution
+  * 翻译：kitten → sitten (substitution of "s" for "k") sitten → sittin (substitution
  * of "i" for "e") sittin → sitting (insertion of "g" at the end).
+  * of "i" for "e") sittin → sitting (插入ion of "g" at the end).
  *
  * @author SUBHAM SANGHAI
  */

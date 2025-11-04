@@ -7,11 +7,15 @@ import java.util.Set;
 
 /**
  * A Random Search algorithm that randomly selects an index and checks if the
+  * A Random Search 算法 that randomly selects an index and checks if the
  * value at that index matches the target. It repeats the process until it
+  * value at that index matches the target. It repeats the 处理 until it
  * finds the target or checks all elements.
+  * 翻译：finds the target or checks all elements.
  *
  * <p>
  * Time Complexity: O(n) in the worst case.
+  * 翻译：Time Complexity: O(n) in the worst case.
  * </p>
  *
  * @author Hardvan
@@ -22,6 +26,7 @@ public class RandomSearch implements SearchAlgorithm {
 
     /**
      * Finds the index of a given element using random search.
+      * 翻译：Finds the index of a given element using random search.
      *
      * @param array Array to search through
      * @param key Element to search for

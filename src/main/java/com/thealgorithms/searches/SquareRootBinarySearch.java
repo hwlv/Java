@@ -2,13 +2,19 @@ package com.thealgorithms.searches;
 
 /**
  * Given an integer x, find the square root of x. If x is not a perfect square,
+  * 翻译：Given an integer x, find the square root of x. If x is not a perfect square,
  * then return floor(√x).
+  * then 返回 floor(√x).
  * <p>
  * For example, if x = 5, The answer should be 2 which is the floor value of √5.
+  * 翻译：For example, if x = 5, The answer should be 2 which is the floor value of √5.
  * <p>
  * The approach that will be used for solving the above problem is not going to
+  * 翻译：The approach that will be used for solving the above problem is not going to
  * be a straight forward Math.sqrt(). Instead we will be using Binary Search to
+  * 翻译：be a straight forward Math.sqrt(). Instead we will be using Binary Search to
  * find the square root of a number in the most optimised way.
+  * 翻译：find the square root of a number in the most optimised way.
  *
  * @author sahil
  */
@@ -18,8 +24,11 @@ public final class SquareRootBinarySearch {
 
     /**
      * This function calculates the floor of square root of a number. We use
+      * This 函数 计算s the floor of square root of a number. We use
      * Binary Search algorithm to calculate the square root in a more optimised
+      * Binary Search 算法 to 计算 the square root in a more optimised
      * way.
+      * 翻译：way.
      *
      * @param num Number
      * @return answer

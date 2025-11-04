@@ -2,16 +2,22 @@ package com.thealgorithms.dynamicprogramming;
 
 /**
  * The MaximumProductSubarray class implements the algorithm to find the
+  * The MaximumProductSub数组 类 implements the 算法 to find the
  * maximum product of a contiguous subarray within a given array of integers.
+  * maximum product of a contiguous sub数组 within a given 数组 of integers.
  *
  * <p>Given an array of integers (which may contain positive numbers, negative
  * numbers, and zeros), this algorithm finds the contiguous subarray that has
+  * numbers, and zeros), this 算法 finds the contiguous sub数组 that has
  * the largest product. The algorithm handles negative numbers efficiently by
+  * the largest product. The 算法 handles negative numbers efficiently by
  * tracking both maximum and minimum products, since a negative number can turn
+  * tracking both maximum and minimum products, 起始版本 a negative number can turn
  * a minimum product into a maximum product.</p>
  *
  * <p>This implementation uses a dynamic programming approach that runs in O(n)
  * time complexity and O(1) space complexity, making it highly efficient for
+  * 时间复杂度 and O(1) 空间复杂度, making it highly efficient for
  * large arrays.</p>
  */
 public final class MaximumProductSubarray {
@@ -22,11 +28,14 @@ public final class MaximumProductSubarray {
 
     /**
      * Finds the maximum product of any contiguous subarray in the given array.
+      * Finds the maximum product of any contiguous sub数组 in the given 数组.
      *
      * @param nums an array of integers which may contain positive, negative,
      *             and zero values.
+      * 翻译：and zero values.
      * @return the maximum product of a contiguous subarray. Returns 0 if the
      *         array is null or empty.
+      * 数组 is null or empty.
      */
     public static int maxProduct(int[] nums) {
         if (nums == null || nums.length == 0) {

@@ -2,13 +2,15 @@ package com.thealgorithms.searches;
 
 /**
  * Boyer-Moore string search algorithm.
+  * Boyer-Moore 字符串 search 算法.
  * Efficient algorithm for substring search.
+  * Efficient 算法 for sub字符串 search.
  * https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_string-search_algorithm
  */
 public class BoyerMoore {
 
-    private final int radix; // Radix (number of possible characters)
-    private final int[] right; // Bad character rule table
+    private final int radix; // Radix (number of possible characters) // 翻译：Radix (number of possible characters)
+    private final int[] right; // Bad character rule table // 翻译：Bad character rule table
     private final String pattern;
 
     public BoyerMoore(String pat) {
@@ -45,11 +47,11 @@ public class BoyerMoore {
                 }
             }
             if (skip == 0) {
-                return i; // Match found
+                return i; // Match found // 翻译：Match found
             }
         }
 
-        return -1; // No match
+        return -1; // No match // 翻译：No match
     }
 
     public static int staticSearch(String text, String pattern) {
