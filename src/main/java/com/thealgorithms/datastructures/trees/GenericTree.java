@@ -5,6 +5,7 @@ import java.util.LinkedList;
 import java.util.Scanner;
 
 /**
+ *
  * A generic tree is a tree which can have as many children as it can be It
  * might be possible that every node present is directly connected to root node.
  *
@@ -49,8 +50,9 @@ public class GenericTree {
     }
 
     /**
-     * Function to display the generic tree
-     */
+ *
+ * Function to display the generic tree
+ */
     public void display() { // Helper function
         display1(root);
     }
@@ -67,11 +69,12 @@ public class GenericTree {
     }
 
     /**
-     * One call store the size directly but if you are asked compute size this
-     * function to calculate size goes as follows
-     *
-     * @return size
-     */
+ *
+ * One call store the size directly but if you are asked compute size this
+ * function to calculate size goes as follows
+ *
+ * @return size
+ */
     public int size2call() {
         return size2(root);
     }
@@ -85,10 +88,11 @@ public class GenericTree {
     }
 
     /**
-     * Function to compute maximum value in the generic tree
-     *
-     * @return maximum value
-     */
+ *
+ * Function to compute maximum value in the generic tree
+ *
+ * @return maximum value
+ */
     public int maxcall() {
         int maxi = root.data;
         return max(root, maxi);
@@ -106,10 +110,11 @@ public class GenericTree {
     }
 
     /**
-     * Function to compute HEIGHT of the generic tree
-     *
-     * @return height
-     */
+ *
+ * Function to compute HEIGHT of the generic tree
+ *
+ * @return height
+ */
     public int heightcall() {
         return height(root) - 1;
     }
@@ -126,11 +131,12 @@ public class GenericTree {
     }
 
     /**
-     * Function to find whether a number is present in the generic tree or not
-     *
-     * @param info number
-     * @return present or not
-     */
+ *
+ * Function to find whether a number is present in the generic tree or not
+ *
+ * @param info number
+ * @return present or not
+ */
     public boolean findcall(int info) {
         return find(root, info);
     }
@@ -148,10 +154,11 @@ public class GenericTree {
     }
 
     /**
-     * Function to calculate depth of generic tree
-     *
-     * @param dep depth
-     */
+ *
+ * Function to calculate depth of generic tree
+ *
+ * @param dep depth
+ */
     public void depthcaller(int dep) {
         depth(root, dep);
     }
@@ -167,8 +174,9 @@ public class GenericTree {
     }
 
     /**
-     * Function to print generic tree in pre-order
-     */
+ *
+ * Function to print generic tree in pre-order
+ */
     public void preordercall() {
         preorder(root);
         System.out.println(".");
@@ -182,8 +190,9 @@ public class GenericTree {
     }
 
     /**
-     * Function to print generic tree in post-order
-     */
+ *
+ * Function to print generic tree in post-order
+ */
     public void postordercall() {
         postorder(root);
         System.out.println(".");
@@ -197,8 +206,9 @@ public class GenericTree {
     }
 
     /**
-     * Function to print generic tree in level-order
-     */
+ *
+ * Function to print generic tree in level-order
+ */
     public void levelorder() {
         LinkedList<Node> q = new LinkedList<>();
         q.addLast(root);
@@ -215,8 +225,9 @@ public class GenericTree {
     }
 
     /**
-     * Function to remove all leaves of generic tree
-     */
+ *
+ * Function to remove all leaves of generic tree
+ */
     public void removeleavescall() {
         removeleaves(root);
     }

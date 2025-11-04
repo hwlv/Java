@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * Implementation of pancake sort
  *
  * @author Podshivalov Nikita (https://github.com/nikitap492)
@@ -23,13 +24,14 @@ public class PancakeSort implements SortAlgorithm {
     }
 
     /**
-     * Finds the index of the maximum element in the array up to the given size.
-     *
-     * @param array      the array to be searched
-     * @param currentSize the current size of the unsorted portion of the array
-     * @param <T>        the type of elements in the array
-     * @return the index of the maximum element
-     */
+ *
+ * Finds the index of the maximum element in the array up to the given size.
+ *
+ * @param array      the array to be searched
+ * @param currentSize the current size of the unsorted portion of the array
+ * @param <T>        the type of elements in the array
+ * @return the index of the maximum element
+ */
     private <T extends Comparable<T>> int findMaxIndex(T[] array, int currentSize) {
         T max = array[0];
         int maxIndex = 0;

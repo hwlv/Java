@@ -3,6 +3,7 @@ package com.thealgorithms.searches;
 import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
+ *
  * Binary search is one of the most popular algorithms The algorithm finds the
  * position of a target value within a sorted array
  *
@@ -18,30 +19,32 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 class BinarySearch implements SearchAlgorithm {
 
     /**
-     * @param array is an array where the element should be found
-     * @param key is an element which should be found
-     * @param <T> is any comparable type
-     * @return index of the element
-     */
+ *
+ * @param array is an array where the element should be found
+ * @param key is an element which should be found
+ * @param <T> is any comparable type
+ * @return index of the element
+ */
     @Override
     public <T extends Comparable<T>> int find(T[] array, T key) {
         return search(array, key, 0, array.length - 1);
     }
 
     /**
-     * This method implements the Generic Binary Search
-     *
-     * @param array The array to make the binary search
-     * @param key The number you are looking for
-     * @param left The lower bound
-     * @param right The upper bound
-     * @return the location of the key
-     */
+ *
+ * This method implements the Generic Binary Search
+ *
+ * @param array The array to make the binary search
+ * @param key The number you are looking for
+ * @param left The lower bound
+ * @param right The upper bound
+ * @return the location of the key
+ */
     private <T extends Comparable<T>> int search(T[] array, T key, int left, int right) {
         if (right < left) {
             return -1; // this means that the key not found
         }
-        // find median
+        // find median / 查找 中位数
         int median = (left + right) >>> 1;
         int comp = key.compareTo(array[median]);
 

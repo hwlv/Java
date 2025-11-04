@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.heaps;
 
 /**
+ *
  * A MinPriorityQueue is a specialized data structure that maintains the
  * min-heap property, where the smallest element has the highest priority.
  *
@@ -10,13 +11,13 @@ package com.thealgorithms.datastructures.heaps;
  *
  * <p>Functions:</p>
  * <ul>
- *     <li><b>insert(int key)</b>: Inserts a new key into the queue.</li>
- *     <li><b>delete()</b>: Removes and returns the highest priority value (the minimum).</li>
- *     <li><b>peek()</b>: Returns the highest priority value without removing it.</li>
- *     <li><b>isEmpty()</b>: Checks if the queue is empty.</li>
- *     <li><b>isFull()</b>: Checks if the queue is full.</li>
- *     <li><b>heapSort()</b>: Sorts the elements in ascending order.</li>
- *     <li><b>print()</b>: Prints the current elements in the queue.</li>
+ * <li><b>insert(int key)</b>: Inserts a new key into the queue.</li>
+ * <li><b>delete()</b>: Removes and returns the highest priority value (the minimum).</li>
+ * <li><b>peek()</b>: Returns the highest priority value without removing it.</li>
+ * <li><b>isEmpty()</b>: Checks if the queue is empty.</li>
+ * <li><b>isFull()</b>: Checks if the queue is full.</li>
+ * <li><b>heapSort()</b>: Sorts the elements in ascending order.</li>
+ * <li><b>print()</b>: Prints the current elements in the queue.</li>
  * </ul>
  */
 public class MinPriorityQueue {
@@ -26,10 +27,11 @@ public class MinPriorityQueue {
     private int size;
 
     /**
-     * Initializes a new MinPriorityQueue with a specified capacity.
-     *
-     * @param c the maximum number of elements the queue can hold
-     */
+ *
+ * Initializes a new MinPriorityQueue with a specified capacity.
+ *
+ * @param c the maximum number of elements the queue can hold
+ */
     public MinPriorityQueue(int c) {
         this.capacity = c;
         this.size = 0;
@@ -37,10 +39,11 @@ public class MinPriorityQueue {
     }
 
     /**
-     * Inserts a new key into the min-priority queue.
-     *
-     * @param key the value to be inserted
-     */
+ *
+ * Inserts a new key into the min-priority queue.
+ *
+ * @param key the value to be inserted
+ */
     public void insert(int key) {
         if (this.isFull()) {
             throw new IllegalStateException("MinPriorityQueue is full. Cannot insert new element.");
@@ -59,11 +62,12 @@ public class MinPriorityQueue {
     }
 
     /**
-     * Retrieves the highest priority value (the minimum) without removing it.
-     *
-     * @return the minimum value in the queue
-     * @throws IllegalStateException if the queue is empty
-     */
+ *
+ * Retrieves the highest priority value (the minimum) without removing it.
+ *
+ * @return the minimum value in the queue
+ * @throws IllegalStateException if the queue is empty
+ */
     public int peek() {
         if (isEmpty()) {
             throw new IllegalStateException("MinPriorityQueue is empty. Cannot peek.");
@@ -72,26 +76,29 @@ public class MinPriorityQueue {
     }
 
     /**
-     * Checks whether the queue is empty.
-     *
-     * @return true if the queue is empty, false otherwise
-     */
+ *
+ * Checks whether the queue is empty.
+ *
+ * @return true if the queue is empty, false otherwise
+ */
     public boolean isEmpty() {
         return size == 0;
     }
 
     /**
-     * Checks whether the queue is full.
-     *
-     * @return true if the queue is full, false otherwise
-     */
+ *
+ * Checks whether the queue is full.
+ *
+ * @return true if the queue is full, false otherwise
+ */
     public boolean isFull() {
         return size == capacity;
     }
 
     /**
-     * Prints the elements of the queue.
-     */
+ *
+ * Prints the elements of the queue.
+ */
     public void print() {
         for (int i = 1; i <= this.size; i++) {
             System.out.print(this.heap[i] + " ");
@@ -100,8 +107,9 @@ public class MinPriorityQueue {
     }
 
     /**
-     * Sorts the elements in the queue using heap sort.
-     */
+ *
+ * Sorts the elements in the queue using heap sort.
+ */
     public void heapSort() {
         for (int i = 1; i <= this.size; i++) {
             this.delete();
@@ -109,8 +117,9 @@ public class MinPriorityQueue {
     }
 
     /**
-     * Reorders the heap after a deletion to maintain the heap property.
-     */
+ *
+ * Reorders the heap after a deletion to maintain the heap property.
+ */
     private void sink() {
         int k = 1;
         while (2 * k <= this.size) {
@@ -137,11 +146,12 @@ public class MinPriorityQueue {
     }
 
     /**
-     * Deletes and returns the highest priority value (the minimum) from the queue.
-     *
-     * @return the minimum value from the queue
-     * @throws IllegalStateException if the queue is empty
-     */
+ *
+ * Deletes and returns the highest priority value (the minimum) from the queue.
+ *
+ * @return the minimum value from the queue
+ * @throws IllegalStateException if the queue is empty
+ */
     public int delete() {
         if (isEmpty()) {
             throw new IllegalStateException("MinPriorityQueue is empty. Cannot delete.");

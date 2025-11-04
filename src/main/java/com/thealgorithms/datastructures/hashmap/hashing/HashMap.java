@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.hashmap.hashing;
 
 /**
+ *
  * A generic HashMap implementation that uses separate chaining with linked lists
  * to handle collisions. The class supports basic operations such as insert, delete,
  * and search, as well as displaying the contents of the hash map.
@@ -14,10 +15,11 @@ public class HashMap<K, V> {
     private final LinkedList<K, V>[] buckets;
 
     /**
-     * Constructs a HashMap with the specified hash size.
-     *
-     * @param hashSize the number of buckets in the hash map
-     */
+ *
+ * Constructs a HashMap with the specified hash size.
+ *
+ * @param hashSize the number of buckets in the hash map
+ */
     @SuppressWarnings("unchecked")
     public HashMap(int hashSize) {
         this.hashSize = hashSize;
@@ -29,12 +31,13 @@ public class HashMap<K, V> {
     }
 
     /**
-     * Computes the hash code for the specified key.
-     * Null keys are hashed to bucket 0.
-     *
-     * @param key the key for which the hash code is to be computed
-     * @return the hash code corresponding to the key
-     */
+ *
+ * Computes the hash code for the specified key.
+ * Null keys are hashed to bucket 0.
+ *
+ * @param key the key for which the hash code is to be computed
+ * @return the hash code corresponding to the key
+ */
     private int computeHash(K key) {
         if (key == null) {
             return 0; // Use a special bucket (e.g., bucket 0) for null keys
@@ -44,33 +47,36 @@ public class HashMap<K, V> {
     }
 
     /**
-     * Inserts the specified key-value pair into the hash map.
-     * If the key already exists, the value is updated.
-     *
-     * @param key   the key to be inserted
-     * @param value the value to be associated with the key
-     */
+ *
+ * Inserts the specified key-value pair into the hash map.
+ * If the key already exists, the value is updated.
+ *
+ * @param key   the key to be inserted
+ * @param value the value to be associated with the key
+ */
     public void insert(K key, V value) {
         int hash = computeHash(key);
         buckets[hash].insert(key, value);
     }
 
     /**
-     * Deletes the key-value pair associated with the specified key from the hash map.
-     *
-     * @param key the key whose key-value pair is to be deleted
-     */
+ *
+ * Deletes the key-value pair associated with the specified key from the hash map.
+ *
+ * @param key the key whose key-value pair is to be deleted
+ */
     public void delete(K key) {
         int hash = computeHash(key);
         buckets[hash].delete(key);
     }
 
     /**
-     * Searches for the value associated with the specified key in the hash map.
-     *
-     * @param key the key whose associated value is to be returned
-     * @return the value associated with the specified key, or null if the key does not exist
-     */
+ *
+ * Searches for the value associated with the specified key in the hash map.
+ *
+ * @param key the key whose associated value is to be returned
+ * @return the value associated with the specified key, or null if the key does not exist
+ */
     public V search(K key) {
         int hash = computeHash(key);
         Node<K, V> node = buckets[hash].findKey(key);
@@ -78,8 +84,9 @@ public class HashMap<K, V> {
     }
 
     /**
-     * Displays the contents of the hash map, showing each bucket and its key-value pairs.
-     */
+ *
+ * Displays the contents of the hash map, showing each bucket and its key-value pairs.
+ */
     public void display() {
         for (int i = 0; i < hashSize; i++) {
             System.out.printf("Bucket %d: %s%n", i, buckets[i].display());
@@ -87,8 +94,9 @@ public class HashMap<K, V> {
     }
 
     /**
-     * Clears the contents of the hash map by reinitializing each bucket.
-     */
+ *
+ * Clears the contents of the hash map by reinitializing each bucket.
+ */
     public void clear() {
         for (int i = 0; i < hashSize; i++) {
             buckets[i] = new LinkedList<>();
@@ -96,10 +104,11 @@ public class HashMap<K, V> {
     }
 
     /**
-     * Gets the number of key-value pairs in the hash map.
-     *
-     * @return the number of key-value pairs in the hash map
-     */
+ *
+ * Gets the number of key-value pairs in the hash map.
+ *
+ * @return the number of key-value pairs in the hash map
+ */
     public int size() {
         int size = 0;
         for (int i = 0; i < hashSize; i++) {
@@ -109,22 +118,24 @@ public class HashMap<K, V> {
     }
 
     /**
-     * A nested static class that represents a linked list used for separate chaining in the hash map.
-     *
-     * @param <K> the type of keys maintained by this linked list
-     * @param <V> the type of mapped values
-     */
+ *
+ * A nested static class that represents a linked list used for separate chaining in the hash map.
+ *
+ * @param <K> the type of keys maintained by this linked list
+ * @param <V> the type of mapped values
+ */
     public static class LinkedList<K, V> {
         private Node<K, V> head;
 
         /**
-         * Inserts the specified key-value pair into the linked list.
-         * If the linked list is empty, the pair becomes the head.
-         * Otherwise, the pair is added to the end of the list.
-         *
-         * @param key   the key to be inserted
-         * @param value the value to be associated with the key
-         */
+ *
+ * Inserts the specified key-value pair into the linked list.
+ * If the linked list is empty, the pair becomes the head.
+ * Otherwise, the pair is added to the end of the list.
+ *
+ * @param key   the key to be inserted
+ * @param value the value to be associated with the key
+ */
         public void insert(K key, V value) {
             Node<K, V> existingNode = findKey(key);
             if (existingNode != null) {
@@ -140,11 +151,12 @@ public class HashMap<K, V> {
         }
 
         /**
-         * Finds the last node in the linked list.
-         *
-         * @param node the starting node
-         * @return the last node in the linked list
-         */
+ *
+ * Finds the last node in the linked list.
+ *
+ * @param node the starting node
+ * @return the last node in the linked list
+ */
         private Node<K, V> findEnd(Node<K, V> node) {
             while (node.getNext() != null) {
                 node = node.getNext();
@@ -153,11 +165,12 @@ public class HashMap<K, V> {
         }
 
         /**
-         * Finds the node associated with the specified key in the linked list.
-         *
-         * @param key the key to search for
-         * @return the node associated with the specified key, or null if not found
-         */
+ *
+ * Finds the node associated with the specified key in the linked list.
+ *
+ * @param key the key to search for
+ * @return the node associated with the specified key, or null if not found
+ */
         public Node<K, V> findKey(K key) {
             Node<K, V> temp = head;
             while (temp != null) {
@@ -170,11 +183,12 @@ public class HashMap<K, V> {
         }
 
         /**
-         * Deletes the node associated with the specified key from the linked list.
-         * Handles the case where the key could be null.
-         *
-         * @param key the key whose associated node is to be deleted
-         */
+ *
+ * Deletes the node associated with the specified key from the linked list.
+ * Handles the case where the key could be null.
+ *
+ * @param key the key whose associated node is to be deleted
+ */
         public void delete(K key) {
             if (isEmpty()) {
                 return;
@@ -198,20 +212,22 @@ public class HashMap<K, V> {
         }
 
         /**
-         * Displays the contents of the linked list as a string.
-         *
-         * @return a string representation of the linked list
-         */
+ *
+ * Displays the contents of the linked list as a string.
+ *
+ * @return a string representation of the linked list
+ */
         public String display() {
             return display(head);
         }
 
         /**
-         * Constructs a string representation of the linked list non-recursively.
-         *
-         * @param node the starting node
-         * @return a string representation of the linked list starting from the given node
-         */
+ *
+ * Constructs a string representation of the linked list non-recursively.
+ *
+ * @param node the starting node
+ * @return a string representation of the linked list starting from the given node
+ */
         private String display(Node<K, V> node) {
             StringBuilder sb = new StringBuilder();
             while (node != null) {
@@ -225,51 +241,56 @@ public class HashMap<K, V> {
         }
 
         /**
-         * Checks if the linked list is empty.
-         *
-         * @return true if the linked list is empty, false otherwise
-         */
+ *
+ * Checks if the linked list is empty.
+ *
+ * @return true if the linked list is empty, false otherwise
+ */
         public boolean isEmpty() {
             return head == null;
         }
     }
 
     /**
-     * A nested static class representing a node in the linked list.
-     *
-     * @param <K> the type of key maintained by this node
-     * @param <V> the type of value maintained by this node
-     */
+ *
+ * A nested static class representing a node in the linked list.
+ *
+ * @param <K> the type of key maintained by this node
+ * @param <V> the type of value maintained by this node
+ */
     public static class Node<K, V> {
         private final K key;
         private V value;
         private Node<K, V> next;
 
         /**
-         * Constructs a Node with the specified key and value.
-         *
-         * @param key   the key associated with this node
-         * @param value the value associated with this node
-         */
+ *
+ * Constructs a Node with the specified key and value.
+ *
+ * @param key   the key associated with this node
+ * @param value the value associated with this node
+ */
         public Node(K key, V value) {
             this.key = key;
             this.value = value;
         }
 
         /**
-         * Gets the key associated with this node.
-         *
-         * @return the key associated with this node
-         */
+ *
+ * Gets the key associated with this node.
+ *
+ * @return the key associated with this node
+ */
         public K getKey() {
             return key;
         }
 
         /**
-         * Gets the value associated with this node.
-         *
-         * @return the value associated with this node
-         */
+ *
+ * Gets the value associated with this node.
+ *
+ * @return the value associated with this node
+ */
         public V getValue() {
             return value;
         }
@@ -279,19 +300,21 @@ public class HashMap<K, V> {
         }
 
         /**
-         * Gets the next node in the linked list.
-         *
-         * @return the next node in the linked list
-         */
+ *
+ * Gets the next node in the linked list.
+ *
+ * @return the next node in the linked list
+ */
         public Node<K, V> getNext() {
             return next;
         }
 
         /**
-         * Sets the next node in the linked list.
-         *
-         * @param next the next node to be linked
-         */
+ *
+ * Sets the next node in the linked list.
+ *
+ * @param next the next node to be linked
+ */
         public void setNext(Node<K, V> next) {
             this.next = next;
         }

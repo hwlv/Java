@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Objects;
 
 /**
+ *
  * An implementation of the Quickselect algorithm as described
  * <a href="https://en.wikipedia.org/wiki/Median_of_medians">here</a>.
  */
@@ -14,20 +15,21 @@ public final class QuickSelect {
     }
 
     /**
-     * Selects the {@code n}-th largest element of {@code list}, i.e. the element that would
-     * be at index n if the list was sorted.
-     * <p>
-     * Calling this function might change the order of elements in {@code list}.
-     *
-     * @param list the list of elements
-     * @param n    the index
-     * @param <T>  the type of list elements
-     * @return the n-th largest element in the list
-     * @throws IndexOutOfBoundsException if n is less than 0 or greater or equal to
-     *                                   the number of elements in the list
-     * @throws IllegalArgumentException  if the list is empty
-     * @throws NullPointerException      if {@code list} is null
-     */
+ *
+ * Selects the {@code n}-th largest element of {@code list}, i.e. the element that would
+ * be at index n if the list was sorted.
+ * <p>
+ * Calling this function might change the order of elements in {@code list}.
+ *
+ * @param list the list of elements
+ * @param n    the index
+ * @param <T>  the type of list elements
+ * @return the n-th largest element in the list
+ * @throws IndexOutOfBoundsException if n is less than 0 or greater or equal to
+ * the number of elements in the list
+ * @throws IllegalArgumentException  if the list is empty
+ * @throws NullPointerException      if {@code list} is null
+ */
     public static <T extends Comparable<T>> T select(List<T> list, int n) {
         Objects.requireNonNull(list, "The list of elements must not be null.");
 

@@ -7,6 +7,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /**
+ *
  * Inverted Index implementation with BM25 Scoring for movie search.
  * This class supports adding movie documents and searching for terms
  * within those documents using the BM25 algorithm.
@@ -21,13 +22,14 @@ class Movie {
     String content; // Full text content (could be the description or script)
 
     /**
-     * Constructor for the Movie class.
-     * @param docId Unique identifier for the movie.
-     * @param name Name of the movie.
-     * @param imdbRating IMDb rating of the movie.
-     * @param releaseYear Release year of the movie.
-     * @param content Content or description of the movie.
-     */
+ *
+ * Constructor for the Movie class.
+ * @param docId Unique identifier for the movie.
+ * @param name Name of the movie.
+ * @param imdbRating IMDb rating of the movie.
+ * @param releaseYear Release year of the movie.
+ * @param content Content or description of the movie.
+ */
     Movie(int docId, String name, double imdbRating, int releaseYear, String content) {
         this.docId = docId;
         this.name = name;
@@ -37,10 +39,11 @@ class Movie {
     }
 
     /**
-     * Get all the words from the movie's name and content.
-     * Converts the name and content to lowercase and splits on non-word characters.
-     * @return Array of words from the movie name and content.
-     */
+ *
+ * Get all the words from the movie's name and content.
+ * Converts the name and content to lowercase and splits on non-word characters.
+ * @return Array of words from the movie name and content.
+ */
     public String[] getWords() {
         return (name + " " + content).toLowerCase().split("\\W+");
     }
@@ -57,10 +60,11 @@ class SearchResult {
     double relevanceScore; // Relevance score based on the BM25 algorithm
 
     /**
-     * Constructor for SearchResult class.
-     * @param docId Document ID (movie) for this search result.
-     * @param relevanceScore The relevance score based on BM25 scoring.
-     */
+ *
+ * Constructor for SearchResult class.
+ * @param docId Document ID (movie) for this search result.
+ * @param relevanceScore The relevance score based on BM25 scoring.
+ */
     SearchResult(int docId, double relevanceScore) {
         this.docId = docId;
         this.relevanceScore = relevanceScore;
@@ -107,9 +111,10 @@ public final class BM25InvertedIndex {
     private static final double B = 0.75; // BM25 tuning parameter, controls length normalization
 
     /**
-     * Constructor for BM25InvertedIndex.
-     * Initializes the inverted index and movie storage.
-     */
+ *
+ * Constructor for BM25InvertedIndex.
+ * Initializes the inverted index and movie storage.
+ */
     BM25InvertedIndex() {
         index = new HashMap<>();
         movies = new HashMap<>();
@@ -118,13 +123,14 @@ public final class BM25InvertedIndex {
     }
 
     /**
-     * Add a movie to the index.
-     * @param docId Unique identifier for the movie.
-     * @param name Name of the movie.
-     * @param imdbRating IMDb rating of the movie.
-     * @param releaseYear Release year of the movie.
-     * @param content Content or description of the movie.
-     */
+ *
+ * Add a movie to the index.
+ * @param docId Unique identifier for the movie.
+ * @param name Name of the movie.
+ * @param imdbRating IMDb rating of the movie.
+ * @param releaseYear Release year of the movie.
+ * @param content Content or description of the movie.
+ */
     public void addMovie(int docId, String name, double imdbRating, int releaseYear, String content) {
         Movie movie = new Movie(docId, name, imdbRating, releaseYear, content);
         movies.put(docId, movie);
@@ -158,10 +164,11 @@ public final class BM25InvertedIndex {
     }
 
     /**
-     * Search for documents containing a term using BM25 scoring.
-     * @param term The search term.
-     * @return A list of search results sorted by relevance score.
-     */
+ *
+ * Search for documents containing a term using BM25 scoring.
+ * @param term The search term.
+ * @return A list of search results sorted by relevance score.
+ */
     public List<SearchResult> search(String term) {
         term = term.toLowerCase(); // Normalize search term
         if (!index.containsKey(term)) {
@@ -195,12 +202,13 @@ public final class BM25InvertedIndex {
     }
 
     /**
-     * Compute the BM25 score for a given term and document.
-     * @param termFrequency The frequency of the term in the document.
-     * @param docLength The length of the document.
-     * @param idf The inverse document frequency of the term.
-     * @return The BM25 relevance score for the term in the document.
-     */
+ *
+ * Compute the BM25 score for a given term and document.
+ * @param termFrequency The frequency of the term in the document.
+ * @param docLength The length of the document.
+ * @param idf The inverse document frequency of the term.
+ * @return The BM25 relevance score for the term in the document.
+ */
     private double computeBM25Score(int termFrequency, double docLength, double idf) {
         double numerator = termFrequency * (K + 1);
         double denominator = termFrequency + K * (1 - B + B * (docLength / avgDocumentLength));
@@ -208,11 +216,12 @@ public final class BM25InvertedIndex {
     }
 
     /**
-     * Compute the inverse document frequency (IDF) of a term.
-     * The IDF measures the importance of a term across the entire document set.
-     * @param docFrequency The number of documents that contain the term.
-     * @return The inverse document frequency (IDF) value.
-     */
+ *
+ * Compute the inverse document frequency (IDF) of a term.
+ * The IDF measures the importance of a term across the entire document set.
+ * @param docFrequency The number of documents that contain the term.
+ * @return The inverse document frequency (IDF) value.
+ */
     private double computeIDF(int docFrequency) {
         // Total number of documents in the index
         return Math.log((totalDocuments - docFrequency + 0.5) / (docFrequency + 0.5) + 1);

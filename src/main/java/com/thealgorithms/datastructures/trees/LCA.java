@@ -50,14 +50,15 @@ public final class LCA {
     }
 
     /**
-     * Depth first search to calculate parent and depth of every vertex
-     *
-     * @param adj The adjacency list representation of the tree
-     * @param s The source vertex
-     * @param p Parent of source
-     * @param parent An array to store parents of all vertices
-     * @param depth An array to store depth of all vertices
-     */
+ *
+ * Depth first search to calculate parent and depth of every vertex
+ *
+ * @param adj The adjacency list representation of the tree
+ * @param s The source vertex
+ * @param p Parent of source
+ * @param parent An array to store parents of all vertices
+ * @param depth An array to store depth of all vertices
+ */
     private static void dfs(ArrayList<ArrayList<Integer>> adj, int s, int p, int[] parent, int[] depth) {
         for (int adjacent : adj.get(s)) {
             if (adjacent != p) {
@@ -69,14 +70,15 @@ public final class LCA {
     }
 
     /**
-     * Method to calculate Lowest Common Ancestor
-     *
-     * @param v1 The first vertex
-     * @param v2 The second vertex
-     * @param depth An array with depths of all vertices
-     * @param parent An array with parents of all vertices
-     * @return Returns a vertex that is LCA of v1 and v2
-     */
+ *
+ * Method to calculate Lowest Common Ancestor
+ *
+ * @param v1 The first vertex
+ * @param v2 The second vertex
+ * @param depth An array with depths of all vertices
+ * @param parent An array with parents of all vertices
+ * @return Returns a vertex that is LCA of v1 and v2
+ */
     private static int getLCA(int v1, int v2, int[] depth, int[] parent) {
         if (depth[v1] < depth[v2]) {
             int temp = v1;
@@ -97,18 +99,20 @@ public final class LCA {
     }
 }
 /*
- * Input:
- * 10
- * 0 1
- * 0 2
- * 1 5
- * 5 6
- * 2 4
- * 2 3
- * 3 7
- * 7 9
- * 7 8
- * 9 4
- * Output:
- * 2
+ * *
+ * * Input:
+ * * 10
+ * * 0 1
+ * * 0 2
+ * * 1 5
+ * * 5 6
+ * * 2 4
+ * * 2 3
+ * * 3 7
+ * * 7 9
+ * * 7 8
+ * * 9 4
+ * * Output:
+ * * 2
+ * *
  */

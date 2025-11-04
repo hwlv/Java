@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.hashmap.hashing;
 import java.util.ArrayList;
 
 /**
+ *
  * This class implements a hash table using linear probing to resolve collisions.
  * Linear probing is a collision resolution method where each slot in the hash table is checked in a sequential manner
  * until an empty slot is found.
@@ -15,12 +16,12 @@ import java.util.ArrayList;
  * <p>
  * This implementation supports basic operations such as:
  * <ul>
- *     <li><b>put(Key key, Value value)</b>: Adds a key-value pair to the hash table. If the key already exists, its value is updated.</li>
- *     <li><b>get(Key key)</b>: Retrieves the value associated with the given key.</li>
- *     <li><b>delete(Key key)</b>: Removes the key and its associated value from the hash table.</li>
- *     <li><b>contains(Key key)</b>: Checks if the hash table contains a given key.</li>
- *     <li><b>size()</b>: Returns the number of key-value pairs in the hash table.</li>
- *     <li><b>keys()</b>: Returns an iterable collection of keys stored in the hash table.</li>
+ * <li><b>put(Key key, Value value)</b>: Adds a key-value pair to the hash table. If the key already exists, its value is updated.</li>
+ * <li><b>get(Key key)</b>: Retrieves the value associated with the given key.</li>
+ * <li><b>delete(Key key)</b>: Removes the key and its associated value from the hash table.</li>
+ * <li><b>contains(Key key)</b>: Checks if the hash table contains a given key.</li>
+ * <li><b>size()</b>: Returns the number of key-value pairs in the hash table.</li>
+ * <li><b>keys()</b>: Returns an iterable collection of keys stored in the hash table.</li>
  * </ul>
  * </p>
  *

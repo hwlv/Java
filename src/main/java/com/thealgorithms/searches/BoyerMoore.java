@@ -1,6 +1,7 @@
 package com.thealgorithms.searches;
 
 /**
+ *
  * Boyer-Moore string search algorithm.
  * Efficient algorithm for substring search.
  * https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_string-search_algorithm

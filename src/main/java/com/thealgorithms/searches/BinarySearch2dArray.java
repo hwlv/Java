@@ -1,8 +1,10 @@
 package com.thealgorithms.searches;
 
 /**
+ *
  * This class provides a method to search for a target value in a 2D sorted
  * array.
+ * 数组.
  * The search is performed using a combination of binary search on rows and
  * columns.
  * The 2D array must be strictly sorted in both rows and columns.
@@ -20,14 +22,15 @@ public final class BinarySearch2dArray {
     }
 
     /**
-     * Performs a binary search on a 2D sorted array to find the target value.
-     * The array must be sorted in ascending order in both rows and columns.
-     *
-     * @param arr    The 2D array to search in.
-     * @param target The value to search for.
-     * @return An array containing the row and column indices of the target, or [-1,
-     *         -1] if the target is not found.
-     */
+ *
+ * Performs a binary search on a 2D sorted array to find the target value.
+ * The array must be sorted in ascending order in both rows and columns.
+ *
+ * @param arr    The 2D array to search in.
+ * @param target The value to search for.
+ * @return An array containing the row and column indices of the target, or [-1,
+ * -1] if the target is not found.
+ */
     static int[] binarySearch(int[][] arr, int target) {
         int rowCount = arr.length;
         int colCount = arr[0].length;
@@ -93,16 +96,17 @@ public final class BinarySearch2dArray {
     }
 
     /**
-     * Performs a binary search on a specific row of the 2D array.
-     *
-     * @param arr      The 2D array to search in.
-     * @param target   The value to search for.
-     * @param row      The row index where the target will be searched.
-     * @param colStart The starting column index for the search.
-     * @param colEnd   The ending column index for the search.
-     * @return An array containing the row and column indices of the target, or [-1,
-     *         -1] if the target is not found.
-     */
+ *
+ * Performs a binary search on a specific row of the 2D array.
+ *
+ * @param arr      The 2D array to search in.
+ * @param target   The value to search for.
+ * @param row      The row index where the target will be searched.
+ * @param colStart The starting column index for the search.
+ * @param colEnd   The ending column index for the search.
+ * @return An array containing the row and column indices of the target, or [-1,
+ * -1] if the target is not found.
+ */
     static int[] binarySearch(int[][] arr, int target, int row, int colStart, int colEnd) {
         // Perform binary search within the specified column range.
         while (colStart <= colEnd) {

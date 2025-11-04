@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.queues;
 import java.util.NoSuchElementException;
 
 /**
+ *
  * A [deque](https://en.wikipedia.org/wiki/Double-ended_queue) is short for a
  * double ended queue pronounced "deck" and sometimes referred to as a head-tail
  * linked list. A deque is a data structure based on a doubly linked list, but
@@ -14,8 +15,9 @@ import java.util.NoSuchElementException;
 public class Deque<T> {
 
     /**
-     * Node for the deque
-     */
+ *
+ * Node for the deque
+ */
     private static class DequeNode<S> {
         S val;
         DequeNode<S> next = null;
@@ -31,10 +33,11 @@ public class Deque<T> {
     private int size = 0;
 
     /**
-     * Adds the specified value to the head of the deque
-     *
-     * @param val Value to add to the deque
-     */
+ *
+ * Adds the specified value to the head of the deque
+ *
+ * @param val Value to add to the deque
+ */
     public void addFirst(T val) {
         DequeNode<T> newNode = new DequeNode<>(val);
 
@@ -51,10 +54,11 @@ public class Deque<T> {
     }
 
     /**
-     * Adds the specified value to the tail of the deque
-     *
-     * @param val Value to add to the deque
-     */
+ *
+ * Adds the specified value to the tail of the deque
+ *
+ * @param val Value to add to the deque
+ */
     public void addLast(T val) {
         DequeNode<T> newNode = new DequeNode<>(val);
         if (tail == null) {
@@ -69,11 +73,12 @@ public class Deque<T> {
     }
 
     /**
-     * Removes and returns the first (head) value in the deque
-     *
-     * @return the value of the head of the deque
-     * @throws NoSuchElementException if the deque is empty
-     */
+ *
+ * Removes and returns the first (head) value in the deque
+ *
+ * @return the value of the head of the deque
+ * @throws NoSuchElementException if the deque is empty
+ */
     public T pollFirst() {
         if (head == null) {
             throw new NoSuchElementException("Deque is empty");
@@ -92,11 +97,12 @@ public class Deque<T> {
     }
 
     /**
-     * Removes and returns the last (tail) value in the deque
-     *
-     * @return the value of the tail of the deque
-     * @throws NoSuchElementException if the deque is empty
-     */
+ *
+ * Removes and returns the last (tail) value in the deque
+ *
+ * @return the value of the tail of the deque
+ * @throws NoSuchElementException if the deque is empty
+ */
     public T pollLast() {
         if (tail == null) {
             throw new NoSuchElementException("Deque is empty");
@@ -115,49 +121,54 @@ public class Deque<T> {
     }
 
     /**
-     * Returns the first (head) value of the deque WITHOUT removing
-     *
-     * @return the value of the head of the deque, or null if empty
-     */
+ *
+ * Returns the first (head) value of the deque WITHOUT removing
+ *
+ * @return the value of the head of the deque, or null if empty
+ */
     public T peekFirst() {
         return head != null ? head.val : null;
     }
 
     /**
-     * Returns the last (tail) value of the deque WITHOUT removing
-     *
-     * @return the value of the tail of the deque, or null if empty
-     */
+ *
+ * Returns the last (tail) value of the deque WITHOUT removing
+ *
+ * @return the value of the tail of the deque, or null if empty
+ */
     public T peekLast() {
         return tail != null ? tail.val : null;
     }
 
     /**
-     * Returns the size of the deque
-     *
-     * @return the size of the deque
-     */
+ *
+ * Returns the size of the deque
+ *
+ * @return the size of the deque
+ */
     public int size() {
         return size;
     }
 
     /**
-     * Returns whether or not the deque is empty
-     *
-     * @return whether or not the deque is empty
-     */
+ *
+ * Returns whether or not the deque is empty
+ *
+ * @return whether or not the deque is empty
+ */
     public boolean isEmpty() {
         return size == 0;
     }
 
     /**
-     * Returns a stringified deque in a pretty form:
-     *
-     * <p>
-     * Head -> 1 <-> 2 <-> 3 <- Tail
-     *
-     * @return the stringified deque
-     */
+ *
+ * Returns a stringified deque in a pretty form:
+ *
+ * <p>
+ * Head -> 1 <-> 2 <-> 3 <- Tail
+ *
+ * @return the stringified deque
+ */
     @Override
     public String toString() {
         StringBuilder dequeString = new StringBuilder("Head -> ");

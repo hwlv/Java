@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
+ *
  * The {@code Intersection} class provides a method to compute the intersection of two integer arrays.
  * <p>
  * This intersection includes duplicate values — meaning elements are included in the result
@@ -38,18 +39,19 @@ public final class Intersection {
     }
 
     /**
-     * Computes the intersection of two integer arrays, preserving element frequency.
-     * For example, given [1,2,2,3] and [2,2,4], the result will be [2,2].
-     *
-     * Steps:
-     * 1. Count the occurrences of each element in the first array using a map.
-     * 2. Iterate over the second array and collect common elements.
-     *
-     * @param arr1 the first array of integers
-     * @param arr2 the second array of integers
-     * @return a list containing the intersection of the two arrays (with duplicates),
-     *         or an empty list if either array is null or empty
-     */
+ *
+ * Computes the intersection of two integer arrays, preserving element frequency.
+ * For example, given [1,2,2,3] and [2,2,4], the result will be [2,2].
+ *
+ * Steps:
+ * 1. Count the occurrences of each element in the first array using a map.
+ * 2. Iterate over the second array and collect common elements.
+ *
+ * @param arr1 the first array of integers
+ * @param arr2 the second array of integers
+ * @return a list containing the intersection of the two arrays (with duplicates),
+ * or an empty list if either array is null or empty
+ */
     public static List<Integer> intersection(int[] arr1, int[] arr2) {
         if (arr1 == null || arr2 == null || arr1.length == 0 || arr2.length == 0) {
             return Collections.emptyList();

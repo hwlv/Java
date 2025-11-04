@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.hashmap.hashing;
 import java.util.Objects;
 
 /**
+ *
  * This class implements a hash table using Cuckoo Hashing.
  * Cuckoo hashing is a type of open-addressing hash table that resolves collisions
  * by relocating existing keys. It utilizes two hash functions to minimize collisions
@@ -20,10 +21,11 @@ public class HashMapCuckooHashing {
     private int thresh; // Threshold for detecting infinite loops during insertion
 
     /**
-     * Constructs a HashMapCuckooHashing object with the specified initial table size.
-     *
-     * @param tableSize the initial size of the hash map
-     */
+ *
+ * Constructs a HashMapCuckooHashing object with the specified initial table size.
+ *
+ * @param tableSize the initial size of the hash map
+ */
     public HashMapCuckooHashing(int tableSize) {
         this.buckets = new Integer[tableSize];
         this.tableSize = tableSize;
@@ -33,11 +35,12 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Computes the first hash index for a given key using the modulo operation.
-     *
-     * @param key the key for which the hash index is computed
-     * @return an integer index corresponding to the key
-     */
+ *
+ * Computes the first hash index for a given key using the modulo operation.
+ *
+ * @param key the key for which the hash index is computed
+ * @return an integer index corresponding to the key
+ */
     public int hashFunction1(int key) {
         int hash = key % tableSize;
         if (hash < 0) {
@@ -47,11 +50,12 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Computes the second hash index for a given key using integer division.
-     *
-     * @param key the key for which the hash index is computed
-     * @return an integer index corresponding to the key
-     */
+ *
+ * Computes the second hash index for a given key using integer division.
+ *
+ * @param key the key for which the hash index is computed
+ * @return an integer index corresponding to the key
+ */
     public int hashFunction2(int key) {
         int hash = key / tableSize;
         hash %= tableSize;
@@ -62,14 +66,15 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Inserts a key into the hash table using cuckoo hashing.
-     * If the target bucket is occupied, it relocates the existing key and attempts to insert
-     * it into its alternate location. If the insertion process exceeds the threshold,
-     * the table is resized.
-     *
-     * @param key the key to be inserted into the hash table
-     * @throws IllegalArgumentException if the key already exists in the table
-     */
+ *
+ * Inserts a key into the hash table using cuckoo hashing.
+ * If the target bucket is occupied, it relocates the existing key and attempts to insert
+ * it into its alternate location. If the insertion process exceeds the threshold,
+ * the table is resized.
+ *
+ * @param key the key to be inserted into the hash table
+ * @throws IllegalArgumentException if the key already exists in the table
+ */
     public void insertKey2HashTable(int key) {
         Integer wrappedInt = key;
         Integer temp;
@@ -122,8 +127,9 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Rehashes the current table to a new size (double the current size) and reinserts existing keys.
-     */
+ *
+ * Rehashes the current table to a new size (double the current size) and reinserts existing keys.
+ */
     public void reHashTableIncreasesTableSize() {
         HashMapCuckooHashing newT = new HashMapCuckooHashing(tableSize * 2);
         for (int i = 0; i < tableSize; i++) {
@@ -137,11 +143,12 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Deletes a key from the hash table, marking its position as available.
-     *
-     * @param key the key to be deleted from the hash table
-     * @throws IllegalArgumentException if the table is empty or if the key is not found
-     */
+ *
+ * Deletes a key from the hash table, marking its position as available.
+ *
+ * @param key the key to be deleted from the hash table
+ * @throws IllegalArgumentException if the table is empty or if the key is not found
+ */
     public void deleteKeyFromHashTable(int key) {
         Integer wrappedInt = key;
         int hash = hashFunction1(key);
@@ -165,8 +172,9 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Displays the hash table contents, bucket by bucket.
-     */
+ *
+ * Displays the hash table contents, bucket by bucket.
+ */
     public void displayHashtable() {
         for (int i = 0; i < tableSize; i++) {
             if ((buckets[i] == null) || Objects.equals(buckets[i], emptySlot)) {
@@ -179,12 +187,13 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Finds the index of a given key in the hash table.
-     *
-     * @param key the key to be found
-     * @return the index where the key is located
-     * @throws IllegalArgumentException if the table is empty or the key is not found
-     */
+ *
+ * Finds the index of a given key in the hash table.
+ *
+ * @param key the key to be found
+ * @return the index where the key is located
+ * @throws IllegalArgumentException if the table is empty or the key is not found
+ */
     public int findKeyInTable(int key) {
         Integer wrappedInt = key;
         int hash = hashFunction1(key);
@@ -206,21 +215,23 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Checks if the given key is present in the hash table.
-     *
-     * @param key the key to be checked
-     * @return true if the key exists, false otherwise
-     */
+ *
+ * Checks if the given key is present in the hash table.
+ *
+ * @param key the key to be checked
+ * @return true if the key exists, false otherwise
+ */
     public boolean checkTableContainsKey(int key) {
         return ((buckets[hashFunction1(key)] != null && buckets[hashFunction1(key)].equals(key)) || (buckets[hashFunction2(key)] != null && buckets[hashFunction2(key)].equals(key)));
     }
 
     /**
-     * Checks the load factor of the hash table. If the load factor exceeds 0.7,
-     * the table is resized to prevent further collisions.
-     *
-     * @return the current load factor of the hash table
-     */
+ *
+ * Checks the load factor of the hash table. If the load factor exceeds 0.7,
+ * the table is resized to prevent further collisions.
+ *
+ * @return the current load factor of the hash table
+ */
     public double checkLoadFactor() {
         double factor = (double) size / tableSize;
         if (factor > .7) {
@@ -231,10 +242,11 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Checks if the hash map is full.
-     *
-     * @return true if the hash map is full, false otherwise
-     */
+ *
+ * Checks if the hash map is full.
+ *
+ * @return true if the hash map is full, false otherwise
+ */
     public boolean isFull() {
         for (int i = 0; i < tableSize; i++) {
             if (buckets[i] == null || Objects.equals(buckets[i], emptySlot)) {
@@ -245,10 +257,11 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Checks if the hash map is empty.
-     *
-     * @return true if the hash map is empty, false otherwise
-     */
+ *
+ * Checks if the hash map is empty.
+ *
+ * @return true if the hash map is empty, false otherwise
+ */
     public boolean isEmpty() {
         for (int i = 0; i < tableSize; i++) {
             if (buckets[i] != null) {
@@ -259,10 +272,11 @@ public class HashMapCuckooHashing {
     }
 
     /**
-     * Returns the current number of keys in the hash table.
-     *
-     * @return the number of keys present in the hash table
-     */
+ *
+ * Returns the current number of keys in the hash table.
+ *
+ * @return the number of keys present in the hash table
+ */
     public int getNumberOfKeysInTable() {
         return size;
     }

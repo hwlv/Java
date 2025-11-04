@@ -3,26 +3,30 @@ package com.thealgorithms.sorts;
 class InsertionSort implements SortAlgorithm {
 
     /**
-     * Sorts the given array using the standard Insertion Sort algorithm.
-     *
-     * @param array The array to be sorted
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @return The sorted array
-     */
+ *
+ * Sorts the given array using the standard Insertion Sort algorithm.
+ *
+ * @param array The array to be sorted
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @return The sorted array
+ * @返回 The 已排序的 数组
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         return sort(array, 0, array.length);
     }
 
     /**
-     * Sorts a subarray of the given array using the standard Insertion Sort algorithm.
-     *
-     * @param array The array to be sorted
-     * @param lo    The starting index of the subarray
-     * @param hi    The ending index of the subarray (exclusive)
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @return The sorted array
-     */
+ *
+ * Sorts a subarray of the given array using the standard Insertion Sort algorithm.
+ *
+ * @param array The array to be sorted
+ * @param lo    The starting index of the subarray
+ * @param hi    The ending index of the subarray (exclusive)
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @return The sorted array
+ * @返回 The 已排序的 数组
+ */
     public <T extends Comparable<T>> T[] sort(T[] array, final int lo, final int hi) {
         if (array == null || lo >= hi) {
             return array;
@@ -42,15 +46,17 @@ class InsertionSort implements SortAlgorithm {
     }
 
     /**
-     * Sentinel sort is a function which on the first step finds the minimal element in the provided
-     * array and puts it to the zero position, such a trick gives us an ability to avoid redundant
-     * comparisons like `j > 0` and swaps (we can move elements on position right, until we find
-     * the right position for the chosen element) on further step.
-     *
-     * @param array The array to be sorted
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @return The sorted array
-     */
+ *
+ * Sentinel sort is a function which on the first step finds the minimal element in the provided
+ * array and puts it to the zero position, such a trick gives us an ability to avoid redundant
+ * comparisons like `j > 0` and swaps (we can move elements on position right, until we find
+ * the right position for the chosen element) on further step.
+ *
+ * @param array The array to be sorted
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @return The sorted array
+ * @返回 The 已排序的 数组
+ */
     public <T extends Comparable<T>> T[] sentinelSort(T[] array) {
         if (array == null || array.length <= 1) {
             return array;
@@ -73,12 +79,13 @@ class InsertionSort implements SortAlgorithm {
     }
 
     /**
-     * Finds the index of the minimum element in the array.
-     *
-     * @param array The array to be searched
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @return The index of the minimum element
-     */
+ *
+ * Finds the index of the minimum element in the array.
+ *
+ * @param array The array to be searched
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @return The index of the minimum element
+ */
     private <T extends Comparable<T>> int findMinIndex(final T[] array) {
         int minIndex = 0;
         for (int i = 1; i < array.length; i++) {

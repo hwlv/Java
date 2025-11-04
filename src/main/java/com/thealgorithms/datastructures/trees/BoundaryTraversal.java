@@ -6,6 +6,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 /**
+ *
  * BoundaryTraversal
  * <p>
  * Start with the Root:
@@ -79,7 +80,7 @@ public final class BoundaryTraversal {
             return;
         }
         if (isLeaf(node)) {
-            result.add(node.data); // Add leaf node
+            result.add(node.data); // Add leaf node / 添加 leaf 节点
         } else {
             addLeaves(node.left, result); // Recur for left subtree
             addLeaves(node.right, result); // Recur for right subtree

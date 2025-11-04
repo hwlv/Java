@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * Point is a simple class that represents a point in 2D space.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Point_(geometry)">Point</a>
@@ -20,6 +21,7 @@ class Point {
 }
 
 /**
+ *
  * BoundingBox is a simple class that represents a bounding box in 2D space.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Bounding_box">Bounding Box</a>
@@ -35,21 +37,23 @@ class BoundingBox {
     }
 
     /**
-     * Checks if the point is inside the bounding box
-     *
-     * @param point The point to check
-     * @return true if the point is inside the bounding box, false otherwise
-     */
+ *
+ * Checks if the point is inside the bounding box
+ *
+ * @param point The point to check
+ * @return true if the point is inside the bounding box, false otherwise
+ */
     public boolean containsPoint(Point point) {
         return point.x >= center.x - halfWidth && point.x <= center.x + halfWidth && point.y >= center.y - halfWidth && point.y <= center.y + halfWidth;
     }
 
     /**
-     * Checks if the bounding box intersects with the other bounding box
-     *
-     * @param otherBoundingBox The other bounding box
-     * @return true if the bounding box intersects with the other bounding box, false otherwise
-     */
+ *
+ * Checks if the bounding box intersects with the other bounding box
+ *
+ * @param otherBoundingBox The other bounding box
+ * @return true if the bounding box intersects with the other bounding box, false otherwise
+ */
     public boolean intersectsBoundingBox(BoundingBox otherBoundingBox) {
         return otherBoundingBox.center.x - otherBoundingBox.halfWidth <= center.x + halfWidth && otherBoundingBox.center.x + otherBoundingBox.halfWidth >= center.x - halfWidth && otherBoundingBox.center.y - otherBoundingBox.halfWidth <= center.y + halfWidth
             && otherBoundingBox.center.y + otherBoundingBox.halfWidth >= center.y - halfWidth;
@@ -57,6 +61,7 @@ class BoundingBox {
 }
 
 /**
+ *
  * QuadTree is a tree data structure that is used to store spatial information
  * in an efficient way.
  *
@@ -89,11 +94,12 @@ public class QuadTree {
     }
 
     /**
-     * Inserts a point into the tree
-     *
-     * @param point The point to insert
-     * @return true if the point is successfully inserted, false otherwise
-     */
+ *
+ * Inserts a point into the tree
+ *
+ * @param point The point to insert
+ * @return true if the point is successfully inserted, false otherwise
+ */
     public boolean insert(Point point) {
         if (point == null) {
             return false;
@@ -136,8 +142,9 @@ public class QuadTree {
     }
 
     /**
-     * Create four children that fully divide this quad into four quads of equal area
-     */
+ *
+ * Create four children that fully divide this quad into four quads of equal area
+ */
     private void subDivide() {
         double quadrantHalfWidth = boundary.halfWidth / 2;
 
@@ -149,11 +156,12 @@ public class QuadTree {
     }
 
     /**
-     * Queries all the points that intersect with the other bounding box
-     *
-     * @param otherBoundingBox The other bounding box
-     * @return List of points that intersect with the other bounding box
-     */
+ *
+ * Queries all the points that intersect with the other bounding box
+ *
+ * @param otherBoundingBox The other bounding box
+ * @return List of points that intersect with the other bounding box
+ */
     public List<Point> query(BoundingBox otherBoundingBox) {
         List<Point> points = new ArrayList<>();
 

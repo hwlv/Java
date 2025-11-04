@@ -1,6 +1,7 @@
 package com.thealgorithms.searches;
 
 /**
+ *
  * LinearSearchThread is a multithreaded implementation of the linear search algorithm.
  * It creates multiple threads to search for a specific number in an array.
  *
@@ -24,6 +25,7 @@ public final class LinearSearchThread {
 }
 
 /**
+ *
  * The Searcher class extends Thread and is responsible for searching for a specific
  * number in a segment of an array.
  */
@@ -35,13 +37,14 @@ class Searcher extends Thread {
     private boolean found; // Result flag
 
     /**
-     * Constructor to initialize the Searcher.
-     *
-     * @param arr The array to search in
-     * @param left The starting index of the segment
-     * @param right The ending index of the segment
-     * @param x The number to search for
-     */
+ *
+ * Constructor to initialize the Searcher.
+ *
+ * @param arr The array to search in
+ * @param left The starting index of the segment
+ * @param right The ending index of the segment
+ * @param x The number to search for
+ */
     Searcher(int[] arr, int left, int right, int x) {
         this.arr = arr;
         this.left = left;
@@ -50,8 +53,9 @@ class Searcher extends Thread {
     }
 
     /**
-     * The run method for the thread, performing the linear search in its segment.
-     */
+ *
+ * The run method for the thread, performing the linear search in its segment.
+ */
     @Override
     public void run() {
         int k = left;
@@ -64,10 +68,11 @@ class Searcher extends Thread {
     }
 
     /**
-     * Returns whether the number was found in the segment.
-     *
-     * @return true if the number was found, false otherwise
-     */
+ *
+ * Returns whether the number was found in the segment.
+ *
+ * @return true if the number was found, false otherwise
+ */
     boolean getResult() {
         return found;
     }

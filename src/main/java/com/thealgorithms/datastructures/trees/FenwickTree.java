@@ -5,13 +5,17 @@ public class FenwickTree {
     private int n;
     private int[] fenTree;
 
-    /* Constructor which takes the size of the array as a parameter */
+    /*
+ * * Constructor which takes the size of the array as a parameter *
+ */
     public FenwickTree(int n) {
         this.n = n;
         this.fenTree = new int[n + 1];
     }
 
-    /* A function which will add the element val at index i*/
+    /*
+ * * A function which will add the element val at index i*
+ */
     public void update(int i, int val) {
         // As index starts from 0, increment the index by 1
         i += 1;
@@ -21,7 +25,9 @@ public class FenwickTree {
         }
     }
 
-    /* A function which will return the cumulative sum from index 1 to index i*/
+    /*
+ * * A function which will return the cumulative sum from index 1 to index i*
+ */
     public int query(int i) {
         // As index starts from 0, increment the index by 1
         i += 1;

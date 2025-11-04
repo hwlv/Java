@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * @author Varun Upadhyay (https://github.com/varunu28)
  * @author Podshivalov Nikita (https://github.com/nikitap492)
  * @see SortAlgorithm
@@ -8,12 +9,14 @@ package com.thealgorithms.sorts;
 class BubbleSort implements SortAlgorithm {
 
     /**
-     * Implements generic bubble sort algorithm.
-     *
-     * @param array the array to be sorted.
-     * @param <T> the type of elements in the array.
-     * @return the sorted array.
-     */
+ *
+ * Implements generic bubble sort algorithm.
+ *
+ * @param array the array to be sorted.
+ * @param <T> the type of elements in the array.
+ * @return the sorted array.
+ * @返回 the 已排序的 数组.
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         for (int i = 1, size = array.length; i < size; ++i) {

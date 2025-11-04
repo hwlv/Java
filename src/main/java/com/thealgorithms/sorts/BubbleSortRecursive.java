@@ -1,13 +1,16 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * BubbleSort algorithm implemented using recursion
  */
 public class BubbleSortRecursive implements SortAlgorithm {
     /**
-     * @param array - an array should be sorted
-     * @return sorted array
-     */
+ *
+ * @param array - an array should be sorted
+ * @return sorted array
+ * @返回 已排序的 数组
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         bubbleSort(array, array.length);
@@ -15,11 +18,12 @@ public class BubbleSortRecursive implements SortAlgorithm {
     }
 
     /**
-     * BubbleSort algorithm implements using recursion
-     *
-     * @param array array contains elements
-     * @param len length of given array
-     */
+ *
+ * BubbleSort algorithm implements using recursion
+ *
+ * @param array array contains elements
+ * @param len length of given array
+ */
     private static <T extends Comparable<T>> void bubbleSort(T[] array, int len) {
         boolean swapped = false;
         for (int i = 0; i < len - 1; ++i) {

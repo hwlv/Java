@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * CocktailShakerSort class implements the Cocktail Shaker Sort algorithm,
  * which is a bidirectional bubble sort. It sorts the array by passing
  * through it back and forth, progressively moving the largest elements
@@ -12,12 +13,14 @@ package com.thealgorithms.sorts;
 class CocktailShakerSort implements SortAlgorithm {
 
     /**
-     * Sorts the given array using the Cocktail Shaker Sort algorithm.
-     *
-     * @param <T> The type of elements in the array, which must be comparable
-     * @param array The array to be sorted
-     * @return The sorted array
-     */
+ *
+ * Sorts the given array using the Cocktail Shaker Sort algorithm.
+ *
+ * @param <T> The type of elements in the array, which must be comparable
+ * @param array The array to be sorted
+ * @return The sorted array
+ * @返回 The 已排序的 数组
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(final T[] array) {
         if (array.length == 0) {
@@ -36,14 +39,15 @@ class CocktailShakerSort implements SortAlgorithm {
     }
 
     /**
-     * Performs a forward pass through the array, moving larger elements to the end.
-     *
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @param array The array being sorted
-     * @param left  The current left boundary of the sorting area
-     * @param right The current right boundary of the sorting area
-     * @return The index of the last swapped element during this pass
-     */
+ *
+ * Performs a forward pass through the array, moving larger elements to the end.
+ *
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @param array The array being sorted
+ * @param left  The current left boundary of the sorting area
+ * @param right The current right boundary of the sorting area
+ * @return The index of the last swapped element during this pass
+ */
     private <T extends Comparable<T>> int performForwardPass(final T[] array, final int left, final int right) {
         int lastSwappedIndex = left;
 
@@ -58,14 +62,15 @@ class CocktailShakerSort implements SortAlgorithm {
     }
 
     /**
-     * Performs a backward pass through the array, moving smaller elements to the beginning.
-     *
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @param array The array being sorted
-     * @param left  The current left boundary of the sorting area
-     * @param right The current right boundary of the sorting area
-     * @return The index of the last swapped element during this pass
-     */
+ *
+ * Performs a backward pass through the array, moving smaller elements to the beginning.
+ *
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @param array The array being sorted
+ * @param left  The current left boundary of the sorting area
+ * @param right The current right boundary of the sorting area
+ * @return The index of the last swapped element during this pass
+ */
     private <T extends Comparable<T>> int performBackwardPass(final T[] array, final int left, final int right) {
         int lastSwappedIndex = right;
 

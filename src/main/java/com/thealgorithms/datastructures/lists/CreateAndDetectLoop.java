@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.lists;
 
 /**
+ *
  * CreateAndDetectLoop provides utility methods for creating and detecting loops
  * (cycles) in a singly linked list. Loops in a linked list are created by
  * connecting the "next" pointer of one node to a previous node in the list,
@@ -9,16 +10,18 @@ package com.thealgorithms.datastructures.lists;
 public final class CreateAndDetectLoop {
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private CreateAndDetectLoop() {
         throw new UnsupportedOperationException("Utility class");
     }
 
     /**
-     * Node represents an individual element in the linked list, containing
-     * data and a reference to the next node.
-     */
+ *
+ * Node represents an individual element in the linked list, containing
+ * data and a reference to the next node.
+ */
     static final class Node {
         int data;
         Node next;
@@ -30,15 +33,16 @@ public final class CreateAndDetectLoop {
     }
 
     /**
-     * Creates a loop in a linked list by connecting the next pointer of a node
-     * at a specified starting position (position2) to another node at a specified
-     * destination position (position1). If either position is invalid, no loop
-     * will be created.
-     *
-     * @param head the head node of the linked list
-     * @param position1 the position in the list where the loop should end
-     * @param position2 the position in the list where the loop should start
-     */
+ *
+ * Creates a loop in a linked list by connecting the next pointer of a node
+ * at a specified starting position (position2) to another node at a specified
+ * destination position (position1). If either position is invalid, no loop
+ * will be created.
+ *
+ * @param head the head node of the linked list
+ * @param position1 the position in the list where the loop should end
+ * @param position2 the position in the list where the loop should start
+ */
     static void createLoop(Node head, int position1, int position2) {
         if (position1 == 0 || position2 == 0) {
             return;
@@ -68,14 +72,15 @@ public final class CreateAndDetectLoop {
     }
 
     /**
-     * Detects the presence of a loop in the linked list using Floyd's cycle-finding
-     * algorithm, also known as the "tortoise and hare" method.
-     *
-     * @param head the head node of the linked list
-     * @return true if a loop is detected, false otherwise
-     * @see <a href="https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_tortoise_and_hare">
-     *     Floyd's Cycle Detection Algorithm</a>
-     */
+ *
+ * Detects the presence of a loop in the linked list using Floyd's cycle-finding
+ * algorithm, also known as the "tortoise and hare" method.
+ *
+ * @param head the head node of the linked list
+ * @return true if a loop is detected, false otherwise
+ * @see <a href="https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_tortoise_and_hare">
+ * Floyd's Cycle Detection Algorithm</a>
+ */
     static boolean detectLoop(Node head) {
         Node sptr = head;
         Node fptr = head;

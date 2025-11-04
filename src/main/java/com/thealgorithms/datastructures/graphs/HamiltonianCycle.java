@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.graphs;
 import java.util.Arrays;
 
 /**
+ *
  * Java program to find a Hamiltonian Cycle in a graph.
  * A Hamiltonian Cycle is a cycle that visits every vertex exactly once
  * and returns to the starting vertex.
@@ -20,13 +21,14 @@ public class HamiltonianCycle {
     private int[][] graph;
 
     /**
-     * Finds a Hamiltonian Cycle for the given graph.
-     *
-     * @param graph Adjacency matrix representing the graph G(V, E), where V is
-     *              the set of vertices and E is the set of edges.
-     * @return An array representing the Hamiltonian cycle if found, otherwise an
-     *         array filled with -1 indicating no Hamiltonian cycle exists.
-     */
+ *
+ * Finds a Hamiltonian Cycle for the given graph.
+ *
+ * @param graph Adjacency matrix representing the graph G(V, E), where V is
+ * the set of vertices and E is the set of edges.
+ * @return An array representing the Hamiltonian cycle if found, otherwise an
+ * array filled with -1 indicating no Hamiltonian cycle exists.
+ */
     public int[] findHamiltonianCycle(int[][] graph) {
         // Single vertex graph
         if (graph.length == 1) {
@@ -52,11 +54,12 @@ public class HamiltonianCycle {
     }
 
     /**
-     * Recursively searches for a Hamiltonian cycle from the given vertex.
-     *
-     * @param vertex The current vertex from which to explore paths.
-     * @return {@code true} if a Hamiltonian cycle is found, otherwise {@code false}.
-     */
+ *
+ * Recursively searches for a Hamiltonian cycle from the given vertex.
+ *
+ * @param vertex The current vertex from which to explore paths.
+ * @return {@code true} if a Hamiltonian cycle is found, otherwise {@code false}.
+ */
     public boolean isPathFound(int vertex) {
         boolean isLastVertexConnectedToStart = this.graph[vertex][0] == 1 && this.pathCount == this.vertex;
         if (isLastVertexConnectedToStart) {
@@ -90,11 +93,12 @@ public class HamiltonianCycle {
     }
 
     /**
-     * Checks if a vertex is already part of the current Hamiltonian path.
-     *
-     * @param vertex The vertex to check.
-     * @return {@code true} if the vertex is already in the path, otherwise {@code false}.
-     */
+ *
+ * Checks if a vertex is already part of the current Hamiltonian path.
+ *
+ * @param vertex The vertex to check.
+ * @return {@code true} if the vertex is already in the path, otherwise {@code false}.
+ */
     public boolean isPresent(int vertex) {
         for (int i = 0; i < pathCount - 1; i++) {
             if (cycle[i] == vertex) {

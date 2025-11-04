@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * @author Amir Hassan (https://github.com/ahsNT)
  * @see SortAlgorithm
  */

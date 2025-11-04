@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.lists;
 
 /**
+ *
  * This class is a circular doubly linked list implementation. In a circular
  * doubly linked list,
  * the last node points back to the first node and the first node points back to
@@ -31,10 +32,11 @@ public class CircularDoublyLinkedList<E> {
     Node<E> head = null;
 
     /**
-     * Initializes a new circular doubly linked list. A dummy head node is used for
-     * simplicity,
-     * pointing initially to itself to ensure the list is never empty.
-     */
+ *
+ * Initializes a new circular doubly linked list. A dummy head node is used for
+ * simplicity,
+ * pointing initially to itself to ensure the list is never empty.
+ */
     public CircularDoublyLinkedList() {
         head = new Node<>(null, null, null);
         head.next = head;
@@ -43,22 +45,24 @@ public class CircularDoublyLinkedList<E> {
     }
 
     /**
-     * Returns the current size of the list.
-     *
-     * @return the number of elements in the list
-     */
+ *
+ * Returns the current size of the list.
+ *
+ * @return the number of elements in the list
+ */
     public int getSize() {
         return size;
     }
 
     /**
-     * Appends a new element to the end of the list. Throws a NullPointerException
-     * if
-     * a null value is provided.
-     *
-     * @param value the value to append to the list
-     * @throws NullPointerException if the value is null
-     */
+ *
+ * Appends a new element to the end of the list. Throws a NullPointerException
+ * if
+ * a null value is provided.
+ *
+ * @param value the value to append to the list
+ * @throws NullPointerException if the value is null
+ */
     public void append(E value) {
         if (value == null) {
             throw new NullPointerException("Cannot add null element to the list");
@@ -70,12 +74,13 @@ public class CircularDoublyLinkedList<E> {
     }
 
     /**
-     * Returns a string representation of the list in the format "[ element1,
-     * element2, ... ]".
-     * An empty list is represented as "[]".
-     *
-     * @return the string representation of the list
-     */
+ *
+ * Returns a string representation of the list in the format "[ element1,
+ * element2, ... ]".
+ * An empty list is represented as "[]".
+ *
+ * @return the string representation of the list
+ */
     public String toString() {
         if (size == 0) {
             return "[]";
@@ -94,13 +99,14 @@ public class CircularDoublyLinkedList<E> {
     }
 
     /**
-     * Removes and returns the element at the specified position in the list.
-     * Throws an IndexOutOfBoundsException if the position is invalid.
-     *
-     * @param pos the position of the element to remove
-     * @return the value of the removed element - pop operation
-     * @throws IndexOutOfBoundsException if the position is out of range
-     */
+ *
+ * Removes and returns the element at the specified position in the list.
+ * Throws an IndexOutOfBoundsException if the position is invalid.
+ *
+ * @param pos the position of the element to remove
+ * @return the value of the removed element - pop operation
+ * @throws IndexOutOfBoundsException if the position is out of range
+ */
     public E remove(int pos) {
         if (pos >= size || pos < 0) {
             throw new IndexOutOfBoundsException("Position out of bounds");

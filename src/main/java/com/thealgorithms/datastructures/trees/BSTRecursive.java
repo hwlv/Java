@@ -5,6 +5,7 @@ import com.thealgorithms.datastructures.trees.BinaryTree.Node;
 /**
  *
  *
+ *
  * <h1>Binary Search Tree (Recursive)</h1>
  *
  * An implementation of BST recursively. In recursive implementation the checks
@@ -22,13 +23,15 @@ import com.thealgorithms.datastructures.trees.BinaryTree.Node;
 public class BSTRecursive {
 
     /**
-     * only data member is root of BST
-     */
+ *
+ * only data member is root of BST
+ */
     private Node root;
 
     /**
-     * Constructor use to initialize node as null
-     */
+ *
+ * Constructor use to initialize node as null
+ */
     BSTRecursive() {
         root = null;
     }
@@ -38,12 +41,13 @@ public class BSTRecursive {
     }
 
     /**
-     * Recursive method to delete a data if present in BST.
-     *
-     * @param node the current node to search for data
-     * @param data the value to be deleted
-     * @return Node the updated value of root parameter after delete operation
-     */
+ *
+ * Recursive method to delete a data if present in BST.
+ *
+ * @param node the current node to search for data
+ * @param data the value to be deleted
+ * @return Node the updated value of root parameter after delete operation
+ */
     private Node delete(Node node, int data) {
         if (node == null) {
             System.out.println("No such data present in BST.");
@@ -76,13 +80,14 @@ public class BSTRecursive {
     }
 
     /**
-     * Recursive insertion of value in BST.
-     *
-     * @param node to check if the data can be inserted in current node or its
-     * subtree
-     * @param data the value to be inserted
-     * @return the modified value of the root parameter after insertion
-     */
+ *
+ * Recursive insertion of value in BST.
+ *
+ * @param node to check if the data can be inserted in current node or its
+ * subtree
+ * @param data the value to be inserted
+ * @return the modified value of the root parameter after insertion
+ */
     private Node insert(Node node, int data) {
         if (node == null) {
             node = new Node(data);
@@ -95,12 +100,13 @@ public class BSTRecursive {
     }
 
     /**
-     * Search recursively if the given value is present in BST or not.
-     *
-     * @param node the current node to check
-     * @param data the value to be checked
-     * @return boolean if data is present or not
-     */
+ *
+ * Search recursively if the given value is present in BST or not.
+ *
+ * @param node the current node to check
+ * @param data the value to be checked
+ * @return boolean if data is present or not
+ */
     private boolean search(Node node, int data) {
         if (node == null) {
             return false;
@@ -114,29 +120,32 @@ public class BSTRecursive {
     }
 
     /**
-     * add in BST. if the value is not already present it is inserted or else no
-     * change takes place.
-     *
-     * @param data the value to be inserted
-     */
+ *
+ * add in BST. if the value is not already present it is inserted or else no
+ * change takes place.
+ *
+ * @param data the value to be inserted
+ */
     public void add(int data) {
         this.root = insert(this.root, data);
     }
 
     /**
-     * If data is present in BST delete it else do nothing.
-     *
-     * @param data the value to be removed
-     */
+ *
+ * If data is present in BST delete it else do nothing.
+ *
+ * @param data the value to be removed
+ */
     public void remove(int data) {
         this.root = delete(this.root, data);
     }
 
     /**
-     * To check if given value is present in tree or not.
-     *
-     * @param data the data to be found for
-     */
+ *
+ * To check if given value is present in tree or not.
+ *
+ * @param data the data to be found for
+ */
     public boolean find(int data) {
         if (search(this.root, data)) {
             System.out.println(data + " is present in given BST.");

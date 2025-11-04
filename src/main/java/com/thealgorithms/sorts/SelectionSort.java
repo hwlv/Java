@@ -2,12 +2,14 @@ package com.thealgorithms.sorts;
 
 public class SelectionSort implements SortAlgorithm {
     /**
-     * Sorts an array of comparable elements in increasing order using the selection sort algorithm.
-     *
-     * @param array the array to be sorted
-     * @param <T> the class of array elements
-     * @return the sorted array
-     */
+ *
+ * Sorts an array of comparable elements in increasing order using the selection sort algorithm.
+ *
+ * @param array the array to be sorted
+ * @param <T> the class of array elements
+ * @return the sorted array
+ * @返回 the 已排序的 数组
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
 

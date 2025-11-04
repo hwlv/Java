@@ -3,6 +3,7 @@ package com.thealgorithms.searches;
 import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
+ *
  * An iterative implementation of the Ternary Search algorithm.
  *
  * <p>

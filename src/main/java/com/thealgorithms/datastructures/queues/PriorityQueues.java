@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.queues;
 
 /**
+ *
  * This class implements a PriorityQueue.
  *
  * <p>
@@ -14,30 +15,36 @@ package com.thealgorithms.datastructures.queues;
 class PriorityQueue {
 
     /**
-     * The max size of the queue
-     */
+ *
+ * The max size of the queue
+ */
     private int maxSize;
     /**
-     * The array for the queue
-     */
+ *
+ * The array for the queue
+ */
     private int[] queueArray;
     /**
-     * How many items are in the queue
-     */
+ *
+ * How many items are in the queue
+ */
     private int nItems;
 
     /**
-     * Default Constructor
-     */
+ *
+ * Default Constructor
+ */
 
     PriorityQueue() {
-        /* If capacity is not defined, default size of 11 would be used
-         *  capacity=max+1 because we cant access 0th element of PQ, and to
-         *  accomodate (max)th elements we need capacity to be max+1.
-         *  Parent is at position k, child at position (k*2,k*2+1), if we
-         *  use position 0 in our queue, its child would be at:
-         *  (0*2, 0*2+1) -> (0,0). This is why we start at position 1
-         */
+        /*
+ * * If capacity is not defined, default size of 11 would be used
+ * *  capacity=max+1 because we cant access 0th element of PQ, and to
+ * *  accomodate (max)th elements we need capacity to be max+1.
+ * *  Parent is at position k, child at position (k*2,k*2+1), if we
+ * *  use position 0 in our queue, its child would be at:
+ * *  (0*2, 0*2+1) -> (0,0). This is why we start at position 1
+ * *
+ */
         int size = 11; // Default value of 11
         maxSize = size + 1;
         queueArray = new int[maxSize];
@@ -45,10 +52,11 @@ class PriorityQueue {
     }
 
     /**
-     * Parameterized Constructor
-     *
-     * @param size Size of the queue
-     */
+ *
+ * Parameterized Constructor
+ *
+ * @param size Size of the queue
+ */
 
     PriorityQueue(int size) {
         maxSize = size + 1;
@@ -57,12 +65,13 @@ class PriorityQueue {
     }
 
     /**
-     * Helper function for the max-heap implementation of PQ
-     * Function would help demote parent node to their correct
-     * position
-     *
-     * @param pos Position of newly added element at bottom
-     */
+ *
+ * Helper function for the max-heap implementation of PQ
+ * Function would help demote parent node to their correct
+ * position
+ *
+ * @param pos Position of newly added element at bottom
+ */
     private void swim(int pos) {
         // Check if parent is smaller than child node
         while (pos > 1 && (queueArray[pos / 2] < queueArray[pos])) {
@@ -76,12 +85,13 @@ class PriorityQueue {
     }
 
     /**
-     * Helper function for the max-heap implementation of PQ
-     * Function would help demote parent node to their correct
-     * position
-     *
-     * @param pos Position of element at top
-     */
+ *
+ * Helper function for the max-heap implementation of PQ
+ * Function would help demote parent node to their correct
+ * position
+ *
+ * @param pos Position of element at top
+ */
     private void sink(int pos) {
         // Check if node's position is that of parent node
         while (2 * pos <= nItems) {
@@ -104,10 +114,11 @@ class PriorityQueue {
     }
 
     /**
-     * Inserts an element in it's appropriate place
-     *
-     * @param value Value to be inserted
-     */
+ *
+ * Inserts an element in it's appropriate place
+ *
+ * @param value Value to be inserted
+ */
     public void insert(int value) {
         // Print overflow message if the capacity is full
         if (isFull()) {
@@ -119,10 +130,11 @@ class PriorityQueue {
     }
 
     /**
-     * Dequeue the element with the max priority from PQ
-     *
-     * @return The element removed
-     */
+ *
+ * Dequeue the element with the max priority from PQ
+ *
+ * @return The element removed
+ */
     public int remove() {
         if (isEmpty()) {
             throw new RuntimeException("Queue is Empty");
@@ -142,37 +154,41 @@ class PriorityQueue {
     }
 
     /**
-     * Checks what's at the front of the queue
-     *
-     * @return element at the front of the queue
-     */
+ *
+ * Checks what's at the front of the queue
+ *
+ * @return element at the front of the queue
+ */
     public int peek() {
         return queueArray[1];
     }
 
     /**
-     * Returns true if the queue is empty
-     *
-     * @return true if the queue is empty
-     */
+ *
+ * Returns true if the queue is empty
+ *
+ * @return true if the queue is empty
+ */
     public boolean isEmpty() {
         return (nItems == 0);
     }
 
     /**
-     * Returns true if the queue is full
-     *
-     * @return true if the queue is full
-     */
+ *
+ * Returns true if the queue is full
+ *
+ * @return true if the queue is full
+ */
     public boolean isFull() {
         return (nItems == maxSize - 1);
     }
 
     /**
-     * Returns the number of elements in the queue
-     *
-     * @return number of elements in the queue
-     */
+ *
+ * Returns the number of elements in the queue
+ *
+ * @return number of elements in the queue
+ */
     public int getSize() {
         return nItems;
     }

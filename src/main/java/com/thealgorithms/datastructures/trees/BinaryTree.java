@@ -4,10 +4,13 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 /*
- * This entire class is used to build a Binary Tree data structure. There is the
- * Node Class and the Tree Class, both explained below.
+ * *
+ * * This entire class is used to build a Binary Tree data structure. There is the
+ * * Node Class and the Tree Class, both explained below.
+ * *
  */
 /**
+ *
  * A binary tree is a data structure in which an element has two
  * successors(children). The left child is usually smaller than the parent, and
  * the right child is usually bigger.
@@ -17,36 +20,42 @@ import java.util.Queue;
 public class BinaryTree {
 
     /**
-     * This class implements the nodes that will go on the Binary Tree. They
-     * consist of the data in them, the node to the left, the node to the right,
-     * and the parent from which they came from.
-     *
-     * @author Unknown
-     */
+ *
+ * This class implements the nodes that will go on the Binary Tree. They
+ * consist of the data in them, the node to the left, the node to the right,
+ * and the parent from which they came from.
+ *
+ * @author Unknown
+ */
     static class Node {
 
         /**
-         * Data for the node
-         */
+ *
+ * Data for the node
+ */
         public int data;
         /**
-         * The Node to the left of this one
-         */
+ *
+ * The Node to the left of this one
+ */
         public Node left;
         /**
-         * The Node to the right of this one
-         */
+ *
+ * The Node to the right of this one
+ */
         public Node right;
         /**
-         * The parent of this node
-         */
+ *
+ * The parent of this node
+ */
         public Node parent;
 
         /**
-         * Constructor of Node
-         *
-         * @param value Value to put in the node
-         */
+ *
+ * Constructor of Node
+ *
+ * @param value Value to put in the node
+ */
         Node(int value) {
             data = value;
             left = null;
@@ -56,30 +65,34 @@ public class BinaryTree {
     }
 
     /**
-     * The root of the Binary Tree
-     */
+ *
+ * The root of the Binary Tree
+ */
     private Node root;
 
     /**
-     * Constructor
-     */
+ *
+ * Constructor
+ */
     public BinaryTree() {
         root = null;
     }
 
     /**
-     * Parameterized Constructor
-     */
+ *
+ * Parameterized Constructor
+ */
     public BinaryTree(Node root) {
         this.root = root;
     }
 
     /**
-     * Method to find a Node with a certain value
-     *
-     * @param key Value being looked for
-     * @return The node if it finds it, otherwise returns the parent
-     */
+ *
+ * Method to find a Node with a certain value
+ *
+ * @param key Value being looked for
+ * @return The node if it finds it, otherwise returns the parent
+ */
     public Node find(int key) {
         Node current = root;
         while (current != null) {
@@ -101,10 +114,11 @@ public class BinaryTree {
     }
 
     /**
-     * Inserts certain value into the Binary Tree
-     *
-     * @param value Value to be inserted
-     */
+ *
+ * Inserts certain value into the Binary Tree
+ *
+ * @param value Value to be inserted
+ */
     public void put(int value) {
         Node newNode = new Node(value);
         if (root == null) {
@@ -125,11 +139,12 @@ public class BinaryTree {
     }
 
     /**
-     * Deletes a given value from the Binary Tree
-     *
-     * @param value Value to be deleted
-     * @return If the value was deleted
-     */
+ *
+ * Deletes a given value from the Binary Tree
+ *
+ * @param value Value to be deleted
+ * @return If the value was deleted
+ */
     public boolean remove(int value) {
         // temp is the node to be deleted
         Node temp = find(value);
@@ -225,12 +240,13 @@ public class BinaryTree {
     }
 
     /**
-     * This method finds the Successor to the Node given. Move right once and go
-     * left down the tree as far as you can
-     *
-     * @param n Node that you want to find the Successor of
-     * @return The Successor of the node
-     */
+ *
+ * This method finds the Successor to the Node given. Move right once and go
+ * left down the tree as far as you can
+ *
+ * @param n Node that you want to find the Successor of
+ * @return The Successor of the node
+ */
     public Node findSuccessor(Node n) {
         if (n.right == null) {
             return n;
@@ -245,20 +261,22 @@ public class BinaryTree {
     }
 
     /**
-     * Returns the root of the Binary Tree
-     *
-     * @return the root of the Binary Tree
-     */
+ *
+ * Returns the root of the Binary Tree
+ *
+ * @return the root of the Binary Tree
+ */
     public Node getRoot() {
         return root;
     }
 
     /**
-     * Prints leftChild - root - rightChild This is the equivalent of a depth
-     * first search
-     *
-     * @param localRoot The local root of the binary tree
-     */
+ *
+ * Prints leftChild - root - rightChild This is the equivalent of a depth
+ * first search
+ *
+ * @param localRoot The local root of the binary tree
+ */
     public void inOrder(Node localRoot) {
         if (localRoot != null) {
             inOrder(localRoot.left);
@@ -268,10 +286,11 @@ public class BinaryTree {
     }
 
     /**
-     * Prints root - leftChild - rightChild
-     *
-     * @param localRoot The local root of the binary tree
-     */
+ *
+ * Prints root - leftChild - rightChild
+ *
+ * @param localRoot The local root of the binary tree
+ */
     public void preOrder(Node localRoot) {
         if (localRoot != null) {
             System.out.print(localRoot.data + " ");
@@ -281,10 +300,11 @@ public class BinaryTree {
     }
 
     /**
-     * Prints leftChild - rightChild - root
-     *
-     * @param localRoot The local root of the binary tree
-     */
+ *
+ * Prints leftChild - rightChild - root
+ *
+ * @param localRoot The local root of the binary tree
+ */
     public void postOrder(Node localRoot) {
         if (localRoot != null) {
             postOrder(localRoot.left);
@@ -294,12 +314,13 @@ public class BinaryTree {
     }
 
     /**
-     * Prints the tree in a breadth first search order This is similar to
-     * pre-order traversal, but instead of being implemented with a stack (or
-     * recursion), it is implemented with a queue
-     *
-     * @param localRoot The local root of the binary tree
-     */
+ *
+ * Prints the tree in a breadth first search order This is similar to
+ * pre-order traversal, but instead of being implemented with a stack (or
+ * recursion), it is implemented with a queue
+ *
+ * @param localRoot The local root of the binary tree
+ */
     public void bfs(Node localRoot) {
         // Create a queue for the order of the nodes
         Queue<Node> queue = new LinkedList<>();

@@ -3,6 +3,7 @@ package com.thealgorithms.sorts;
 import static com.thealgorithms.sorts.SortUtils.less;
 
 /**
+ *
  * This is simplified TimSort algorithm implementation. The original one is more complicated.
  * <p>
  * For more details @see <a href="https://en.wikipedia.org/wiki/Timsort">TimSort Algorithm</a>

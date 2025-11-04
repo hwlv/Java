@@ -5,6 +5,7 @@ import com.thealgorithms.datastructures.trees.BinaryTree.Node;
 /**
  *
  *
+ *
  * <h1>Binary Search Tree (Iterative)</h1>
  *
  * <p>
@@ -19,13 +20,15 @@ import com.thealgorithms.datastructures.trees.BinaryTree.Node;
 public class BSTIterative {
 
     /**
-     * Reference for the node of BST.
-     */
+ *
+ * Reference for the node of BST.
+ */
     private Node root;
 
     /**
-     * Default Constructor Initializes the root of BST with null.
-     */
+ *
+ * Default Constructor Initializes the root of BST with null.
+ */
     BSTIterative() {
         root = null;
     }
@@ -35,18 +38,21 @@ public class BSTIterative {
     }
 
     /**
-     * A method to insert a new value in BST. If the given value is already
-     * present in BST the insertion is ignored.
-     *
-     * @param data the value to be inserted
-     */
+ *
+ * A method to insert a new value in BST. If the given value is already
+ * present in BST the insertion is ignored.
+ *
+ * @param data the value to be inserted
+ */
     public void add(int data) {
         Node parent = null;
         Node temp = this.root;
         int rightOrLeft = -1;
-        /* Finds the proper place this node can
-         * be placed in according to rules of BST.
-         */
+        /*
+ * * Finds the proper place this node can
+ * * be placed in according to rules of BST.
+ * *
+ */
         while (temp != null) {
             if (temp.data > data) {
                 parent = temp;
@@ -61,20 +67,26 @@ public class BSTIterative {
                 return; // if data already present we ignore insertion
             }
         }
-        /* Creates a newNode with the value passed
-         * Since this data doesn't already exists
-         */
+        /*
+ * * Creates a newNode with the value passed
+ * * Since this data doesn't already exists
+ * *
+ */
         Node newNode = new Node(data);
-        /* If the parent node is null
-         * then the insertion is to be done in
-         * root itself.
-         */
+        /*
+ * * If the parent node is null
+ * * then the insertion is to be done in
+ * * root itself.
+ * *
+ */
         if (parent == null) {
             this.root = newNode;
         } else {
-            /* Check if insertion is to be made in
-             * left or right subtree.
-             */
+            /*
+ * * Check if insertion is to be made in
+ * * left or right subtree.
+ * *
+ */
             if (rightOrLeft == 0) {
                 parent.left = newNode;
             } else {
@@ -84,21 +96,24 @@ public class BSTIterative {
     }
 
     /**
-     * A method to delete the node in BST. If node is present it will be deleted
-     *
-     * @param data the value that needs to be deleted
-     */
+ *
+ * A method to delete the node in BST. If node is present it will be deleted
+ *
+ * @param data the value that needs to be deleted
+ */
     public void remove(int data) {
         Node parent = null;
         Node temp = this.root;
         int rightOrLeft = -1;
-        /* Find the parent of the node and node itself
-         * That is to be deleted.
-         * parent variable store parent
-         * temp stores node itself.
-         * rightOrLeft use to keep track weather child
-         * is left or right subtree
-         */
+        /*
+ * * Find the parent of the node and node itself
+ * * That is to be deleted.
+ * * parent variable store parent
+ * * temp stores node itself.
+ * * rightOrLeft use to keep track weather child
+ * * is left or right subtree
+ * *
+ */
         while (temp != null) {
             if (temp.data == data) {
                 break;
@@ -112,9 +127,11 @@ public class BSTIterative {
                 rightOrLeft = 1;
             }
         }
-        /* If temp is null than node with given value is not
-         * present in our tree.
-         */
+        /*
+ * * If temp is null than node with given value is not
+ * * present in our tree.
+ * *
+ */
         if (temp != null) {
             Node replacement; // used to store the new values for replacing nodes
             if (temp.right == null && temp.left == null) { // Leaf node Case
@@ -126,12 +143,14 @@ public class BSTIterative {
                 replacement = temp.right;
                 temp.right = null;
             } else {
-                /* If both left and right child are present
-                 * we replace this nodes data with
-                 * leftmost node's data in its right subtree
-                 * to maintain the balance of BST.
-                 * And then delete that node
-                 */
+                /*
+ * * If both left and right child are present
+ * * we replace this nodes data with
+ * * leftmost node's data in its right subtree
+ * * to maintain the balance of BST.
+ * * And then delete that node
+ * *
+ */
                 if (temp.right.left == null) {
                     temp.data = temp.right.data;
                     replacement = temp;
@@ -148,9 +167,11 @@ public class BSTIterative {
                     replacement = temp;
                 }
             }
-            /* Change references of parent after
-             * deleting the child.
-             */
+            /*
+ * * Change references of parent after
+ * * deleting the child.
+ * *
+ */
             if (parent == null) {
                 this.root = replacement;
             } else {
@@ -164,23 +185,28 @@ public class BSTIterative {
     }
 
     /**
-     * A method to check if given data exists in out Binary Search Tree.
-     *
-     * @param data the value that needs to be searched for
-     * @return boolean representing if the value was find
-     */
+ *
+ * A method to check if given data exists in out Binary Search Tree.
+ *
+ * @param data the value that needs to be searched for
+ * @return boolean representing if the value was find
+ */
     public boolean find(int data) {
         Node temp = this.root;
-        /* Check if node exists
-         */
+        /*
+ * * Check if node exists
+ * *
+ */
         while (temp != null) {
             if (temp.data > data) {
                 temp = temp.left;
             } else if (temp.data < data) {
                 temp = temp.right;
             } else {
-                /* If found return true
-                 */
+                /*
+ * * If found return true
+ * *
+ */
                 System.out.println(data + " is present in the BST.");
                 return true;
             }

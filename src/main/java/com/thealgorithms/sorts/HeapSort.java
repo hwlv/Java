@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * Heap Sort Algorithm Implementation
  *
  * @see <a href="https://en.wikipedia.org/wiki/Heapsort">Heap Sort Algorithm</a>
@@ -8,11 +9,12 @@ package com.thealgorithms.sorts;
 public class HeapSort implements SortAlgorithm {
 
     /**
-     * For simplicity, we are considering the heap root index as 1 instead of 0.
-     * This approach simplifies future calculations. As a result, we decrease
-     * the indexes by 1 when calling {@link SortUtils#less(Comparable, Comparable)}
-     * and provide adjusted values to the {@link SortUtils#swap(Object[], int, int)} methods.
-     */
+ *
+ * For simplicity, we are considering the heap root index as 1 instead of 0.
+ * This approach simplifies future calculations. As a result, we decrease
+ * the indexes by 1 when calling {@link SortUtils#less(Comparable, Comparable)}
+ * and provide adjusted values to the {@link SortUtils#swap(Object[], int, int)} methods.
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         int n = array.length;

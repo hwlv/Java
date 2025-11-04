@@ -9,12 +9,14 @@ public final class PigeonholeSort {
     }
 
     /**
-     * Sorts the given array using the pigeonhole sort algorithm.
-     *
-     * @param array the array to be sorted
-     * @throws IllegalArgumentException if any negative integers are found
-     * @return the sorted array
-     */
+ *
+ * Sorts the given array using the pigeonhole sort algorithm.
+ *
+ * @param array the array to be sorted
+ * @throws IllegalArgumentException if any negative integers are found
+ * @return the sorted array
+ * @返回 the 已排序的 数组
+ */
     public static int[] sort(int[] array) {
 
         checkForNegativeInput(array);
@@ -33,11 +35,12 @@ public final class PigeonholeSort {
     }
 
     /**
-     * Checks if the array contains any negative integers.
-     *
-     * @param array the array to be checked
-     * @throws IllegalArgumentException if any negative integers are found
-     */
+ *
+ * Checks if the array contains any negative integers.
+ *
+ * @param array the array to be checked
+ * @throws IllegalArgumentException if any negative integers are found
+ */
     private static void checkForNegativeInput(int[] array) {
         for (final int number : array) {
             if (number < 0) {
@@ -47,11 +50,12 @@ public final class PigeonholeSort {
     }
 
     /**
-     * Creates pigeonholes for sorting using an ArrayList of ArrayLists.
-     *
-     * @param maxElement the maximum element in the array
-     * @return an ArrayList of ArrayLists
-     */
+ *
+ * Creates pigeonholes for sorting using an ArrayList of ArrayLists.
+ *
+ * @param maxElement the maximum element in the array
+ * @return an ArrayList of ArrayLists
+ */
     private static List<List<Integer>> createPigeonHoles(int maxElement) {
         List<List<Integer>> pigeonHoles = new ArrayList<>(maxElement + 1);
         for (int i = 0; i <= maxElement; i++) {
@@ -61,11 +65,12 @@ public final class PigeonholeSort {
     }
 
     /**
-     * Populates the pigeonholes with elements from the array.
-     *
-     * @param array the array to be sorted
-     * @param pigeonHoles the pigeonholes to be populated
-     */
+ *
+ * Populates the pigeonholes with elements from the array.
+ *
+ * @param array the array to be sorted
+ * @param pigeonHoles the pigeonholes to be populated
+ */
     private static void populatePigeonHoles(int[] array, List<List<Integer>> pigeonHoles) {
         for (int element : array) {
             pigeonHoles.get(element).add(element);
@@ -73,11 +78,12 @@ public final class PigeonholeSort {
     }
 
     /**
-     * Collects sorted elements from the pigeonholes back into the array.
-     *
-     * @param array the array to be sorted
-     * @param pigeonHoles the populated pigeonholes
-     */
+ *
+ * Collects sorted elements from the pigeonholes back into the array.
+ *
+ * @param array the array to be sorted
+ * @param pigeonHoles the populated pigeonholes
+ */
     private static void collectFromPigeonHoles(int[] array, Iterable<List<Integer>> pigeonHoles) {
         int index = 0;
         for (final var pigeonHole : pigeonHoles) {

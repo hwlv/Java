@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * The SortedLinkedList class represents a singly linked list that maintains its elements in sorted order.
  * Elements are ordered based on their natural ordering, with smaller elements at the head and larger elements toward the tail.
  * The class provides methods for inserting, deleting, and searching elements, as well as checking if the list is empty.
@@ -17,11 +18,11 @@ import java.util.List;
  *
  * <b>Usage Example:</b>
  * <pre>
- *     SortedLinkedList list = new SortedLinkedList();
- *     list.insert(10);
- *     list.insert(5);
- *     list.insert(20);
- *     System.out.println(list); // Outputs: [5, 10, 20]
+ * SortedLinkedList list = new SortedLinkedList();
+ * list.insert(10);
+ * list.insert(5);
+ * list.insert(20);
+ * System.out.println(list); // Outputs: [5, 10, 20]
  * </pre>
  */
 public class SortedLinkedList {
@@ -29,18 +30,20 @@ public class SortedLinkedList {
     private Node tail;
 
     /**
-     * Initializes an empty sorted linked list.
-     */
+ *
+ * Initializes an empty sorted linked list.
+ */
     public SortedLinkedList() {
         this.head = null;
         this.tail = null;
     }
 
     /**
-     * Inserts a new integer into the list, maintaining sorted order.
-     *
-     * @param value the integer to insert
-     */
+ *
+ * Inserts a new integer into the list, maintaining sorted order.
+ *
+ * @param value the integer to insert
+ */
     public void insert(int value) {
         Node newNode = new Node(value);
         if (head == null) {
@@ -66,11 +69,12 @@ public class SortedLinkedList {
     }
 
     /**
-     * Deletes the first occurrence of a specified integer in the list.
-     *
-     * @param value the integer to delete
-     * @return {@code true} if the element was found and deleted; {@code false} otherwise
-     */
+ *
+ * Deletes the first occurrence of a specified integer in the list.
+ *
+ * @param value the integer to delete
+ * @return {@code true} if the element was found and deleted; {@code false} otherwise
+ */
     public boolean delete(int value) {
         if (this.head == null) {
             return false;
@@ -99,11 +103,12 @@ public class SortedLinkedList {
     }
 
     /**
-     * Searches for a specified integer in the list.
-     *
-     * @param value the integer to search for
-     * @return {@code true} if the value is present in the list; {@code false} otherwise
-     */
+ *
+ * Searches for a specified integer in the list.
+ *
+ * @param value the integer to search for
+ * @return {@code true} if the value is present in the list; {@code false} otherwise
+ */
     public boolean search(int value) {
         Node temp = this.head;
         while (temp != null) {
@@ -116,19 +121,21 @@ public class SortedLinkedList {
     }
 
     /**
-     * Checks if the list is empty.
-     *
-     * @return {@code true} if the list is empty; {@code false} otherwise
-     */
+ *
+ * Checks if the list is empty.
+ *
+ * @return {@code true} if the list is empty; {@code false} otherwise
+ */
     public boolean isEmpty() {
         return head == null;
     }
 
     /**
-     * Returns a string representation of the sorted linked list in the format [element1, element2, ...].
-     *
-     * @return a string representation of the sorted linked list
-     */
+ *
+ * Returns a string representation of the sorted linked list in the format [element1, element2, ...].
+ *
+ * @return a string representation of the sorted linked list
+ */
     @Override
     public String toString() {
         if (this.head != null) {
@@ -145,8 +152,9 @@ public class SortedLinkedList {
     }
 
     /**
-     * Node represents an element in the sorted linked list.
-     */
+ *
+ * Node represents an element in the sorted linked list.
+ */
     public final class Node {
         public final int value;
         public Node next;

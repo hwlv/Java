@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Stack;
 
 /**
+ *
  * This class will check if a BinaryTree is balanced. A balanced binary tree is
  * defined as a binary tree where the difference in height between the left and
  * right subtree of each node differs by at most one.
@@ -18,10 +19,11 @@ public final class CheckIfBinaryTreeBalanced {
     private CheckIfBinaryTreeBalanced() {
     }
     /**
-     * Recursive is BT balanced implementation
-     *
-     * @param root The binary tree to check if balanced
-     */
+ *
+ * Recursive is BT balanced implementation
+ *
+ * @param root The binary tree to check if balanced
+ */
     public static boolean isBalancedRecursive(BinaryTree.Node root) {
         if (root == null) {
             return true;
@@ -37,14 +39,15 @@ public final class CheckIfBinaryTreeBalanced {
     }
 
     /**
-     * Private helper method to keep track of the depth and balance during
-     * recursion. We effectively perform a modified post-order traversal where
-     * we are looking at the heights of both children of each node in the tree
-     *
-     * @param node       The current node to explore
-     * @param depth      The current depth of the node
-     * @param isBalanced The array of length 1 keeping track of our balance
-     */
+ *
+ * Private helper method to keep track of the depth and balance during
+ * recursion. We effectively perform a modified post-order traversal where
+ * we are looking at the heights of both children of each node in the tree
+ *
+ * @param node       The current node to explore
+ * @param depth      The current depth of the node
+ * @param isBalanced The array of length 1 keeping track of our balance
+ */
     private static int isBalancedRecursive(BinaryTree.Node node, int depth, boolean[] isBalanced) {
         // If the node is null, we should not explore it and the height is 0
         // If the tree is already not balanced, might as well stop because we
@@ -69,8 +72,9 @@ public final class CheckIfBinaryTreeBalanced {
     }
 
     /**
-     * Iterative is BT balanced implementation
-     */
+ *
+ * Iterative is BT balanced implementation
+ */
     public static boolean isBalancedIterative(BinaryTree.Node root) {
         if (root == null) {
             return true;

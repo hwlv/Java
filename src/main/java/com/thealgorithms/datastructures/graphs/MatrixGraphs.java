@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Queue;
 
 /**
+ *
  * Implementation of a graph in a matrix form Also known as an adjacency matrix
  * representation [Adjacency matrix -
  * Wikipedia](https://en.wikipedia.org/wiki/Adjacency_matrix)
@@ -41,35 +42,41 @@ public final class MatrixGraphs {
 }
 
 /**
+ *
  * AdjacencyMatrixGraph Implementation
  */
 class AdjacencyMatrixGraph {
 
     /**
-     * The number of vertices in the graph
-     */
+ *
+ * The number of vertices in the graph
+ */
     private int vertexCount;
 
     /**
-     * The number of edges in the graph
-     */
+ *
+ * The number of edges in the graph
+ */
     private int edgeCount;
 
     /**
-     * The adjacency matrix for the graph
-     */
+ *
+ * The adjacency matrix for the graph
+ */
     private int[][] adjMatrix;
 
     /**
-     * Static variables to define whether or not an edge exists in the adjacency
-     * matrix
-     */
+ *
+ * Static variables to define whether or not an edge exists in the adjacency
+ * matrix
+ */
     static final int EDGE_EXIST = 1;
     static final int EDGE_NONE = 0;
 
     /**
-     * Constructor
-     */
+ *
+ * Constructor
+ */
     AdjacencyMatrixGraph(int givenNumberOfVertices) {
         this.setNumberOfVertices(givenNumberOfVertices);
         this.setNumberOfEdges(0);
@@ -82,88 +89,97 @@ class AdjacencyMatrixGraph {
     }
 
     /**
-     * Updates the number of vertices in the graph
-     *
-     * @param newNumberOfVertices the new number of vertices
-     */
+ *
+ * Updates the number of vertices in the graph
+ *
+ * @param newNumberOfVertices the new number of vertices
+ */
     private void setNumberOfVertices(int newNumberOfVertices) {
         this.vertexCount = newNumberOfVertices;
     }
 
     /**
-     * Getter for `this.vertexCount`
-     *
-     * @return the number of vertices in the graph
-     */
+ *
+ * Getter for `this.vertexCount`
+ *
+ * @return the number of vertices in the graph
+ */
     public int numberOfVertices() {
         return this.vertexCount;
     }
 
     /**
-     * Updates the number of edges in the graph
-     *
-     * @param newNumberOfEdges the new number of edges
-     *
-     */
+ *
+ * Updates the number of edges in the graph
+ *
+ * @param newNumberOfEdges the new number of edges
+ *
+ */
     private void setNumberOfEdges(int newNumberOfEdges) {
         this.edgeCount = newNumberOfEdges;
     }
 
     /**
-     * Getter for `this.edgeCount`
-     *
-     * @return the number of edges
-     */
+ *
+ * Getter for `this.edgeCount`
+ *
+ * @return the number of edges
+ */
     public int numberOfEdges() {
         return this.edgeCount;
     }
 
     /**
-     * Sets a new matrix as the adjacency matrix
-     *
-     * @param newAdjacency the new adjaceny matrix
-     */
+ *
+ * Sets a new matrix as the adjacency matrix
+ *
+ * @param newAdjacency the new adjaceny matrix
+ */
     private void setAdjacency(int[][] newAdjacency) {
         this.adjMatrix = newAdjacency;
     }
 
     /**
-     * Getter for the adjacency matrix
-     *
-     * @return the adjacency matrix
-     */
+ *
+ * Getter for the adjacency matrix
+ *
+ * @return the adjacency matrix
+ */
     private int[][] adjacency() {
         return this.adjMatrix;
     }
 
     /**
-     * Checks if two vertices are connected by an edge
-     *
-     * @param from the parent vertex to check for adjacency
-     * @param to the child vertex to check for adjacency
-     * @return whether or not the vertices are adjancent
-     */
+ *
+ * Checks if two vertices are connected by an edge
+ *
+ * @param from the parent vertex to check for adjacency
+ * @param to the child vertex to check for adjacency
+ * @return whether or not the vertices are adjancent
+ */
     private boolean adjacencyOfEdgeDoesExist(int from, int to) {
         return (this.adjacency()[from][to] != AdjacencyMatrixGraph.EDGE_NONE);
     }
 
     /**
-     * Checks if a particular vertex exists in a graph
-     *
-     * @param aVertex the vertex to check for existence
-     * @return whether or not the vertex exists
-     */
+ *
+ * Checks if a particular vertex exists in a graph
+ *
+ * @param aVertex the vertex to check for existence
+ * @return whether or not the vertex exists
+ */
     public boolean vertexDoesExist(int aVertex) {
         return aVertex >= 0 && aVertex < this.numberOfVertices();
     }
 
     /**
-     * Checks if two vertices are connected by an edge
-     *
-     * @param from the parent vertex to check for adjacency
-     * @param to the child vertex to check for adjacency
-     * @return whether or not the vertices are adjancent
-     */
+ *
+ * Checks if two vertices are connected by an edge
+ *
+ * @param from the parent vertex to check for adjacency
+ * @param to the child vertex to check for adjacency
+ * @return whether or not the vertices are adjancent
+ */
     public boolean edgeDoesExist(int from, int to) {
         if (this.vertexDoesExist(from) && this.vertexDoesExist(to)) {
             return (this.adjacencyOfEdgeDoesExist(from, to));
@@ -173,13 +189,14 @@ class AdjacencyMatrixGraph {
     }
 
     /**
-     * This method adds an edge to the graph between two specified vertices
-     *
-     * @param from the data of the vertex the edge is from
-     * @param to the data of the vertex the edge is going to
-     * @return returns true if the edge did not exist, return false if it
-     * already did
-     */
+ *
+ * This method adds an edge to the graph between two specified vertices
+ *
+ * @param from the data of the vertex the edge is from
+ * @param to the data of the vertex the edge is going to
+ * @return returns true if the edge did not exist, return false if it
+ * already did
+ */
     public boolean addEdge(int from, int to) {
         if (this.vertexDoesExist(from) && this.vertexDoesExist(to)) {
             if (!this.adjacencyOfEdgeDoesExist(from, to)) {
@@ -194,13 +211,14 @@ class AdjacencyMatrixGraph {
     }
 
     /**
-     * this method removes an edge from the graph between two specified vertices
-     *
-     * @param from the data of the vertex the edge is from
-     * @param to the data of the vertex the edge is going to
-     * @return returns false if the edge doesn't exist, returns true if the edge
-     * exists and is removed
-     */
+ *
+ * this method removes an edge from the graph between two specified vertices
+ *
+ * @param from the data of the vertex the edge is from
+ * @param to the data of the vertex the edge is going to
+ * @return returns false if the edge doesn't exist, returns true if the edge
+ * exists and is removed
+ */
     public boolean removeEdge(int from, int to) {
         if (this.vertexDoesExist(from) && this.vertexDoesExist(to)) {
             if (this.adjacencyOfEdgeDoesExist(from, to)) {
@@ -214,12 +232,13 @@ class AdjacencyMatrixGraph {
     }
 
     /**
-     * This method returns a list of the vertices in a depth first order
-     * beginning with the specified vertex
-     *
-     * @param startVertex the vertex to begin the traversal
-     * @return the list of the ordered vertices
-     */
+ *
+ * This method returns a list of the vertices in a depth first order
+ * beginning with the specified vertex
+ *
+ * @param startVertex the vertex to begin the traversal
+ * @return the list of the ordered vertices
+ */
     public List<Integer> depthFirstOrder(int startVertex) {
         // If the startVertex is invalid, return an empty list
         if (startVertex >= vertexCount || startVertex < 0) {
@@ -239,14 +258,15 @@ class AdjacencyMatrixGraph {
     }
 
     /**
-     * Helper method for public depthFirstOrder(int) that will perform a depth
-     * first traversal recursively on the graph
-     *
-     * @param currentVertex the currently exploring vertex
-     * @param visited the array of values denoting whether or not that vertex
-     * has been visited
-     * @param orderList the list to add vertices to as they are visited
-     */
+ *
+ * Helper method for public depthFirstOrder(int) that will perform a depth
+ * first traversal recursively on the graph
+ *
+ * @param currentVertex the currently exploring vertex
+ * @param visited the array of values denoting whether or not that vertex
+ * has been visited
+ * @param orderList the list to add vertices to as they are visited
+ */
     private void depthFirstOrder(int currentVertex, boolean[] visited, List<Integer> orderList) {
         // If this vertex has already been visited, do nothing and return
         if (visited[currentVertex]) {
@@ -269,12 +289,13 @@ class AdjacencyMatrixGraph {
     }
 
     /**
-     * This method returns a list of the vertices in a breadth first order
-     * beginning with the specified vertex
-     *
-     * @param startVertex the vertext to begin the traversal
-     * @return the list of the ordered vertices
-     */
+ *
+ * This method returns a list of the vertices in a breadth first order
+ * beginning with the specified vertex
+ *
+ * @param startVertex the vertext to begin the traversal
+ * @return the list of the ordered vertices
+ */
     public List<Integer> breadthFirstOrder(int startVertex) {
         // If the specified startVertex is invalid, return an empty list
         if (startVertex >= vertexCount || startVertex < 0) {
@@ -322,10 +343,11 @@ class AdjacencyMatrixGraph {
     }
 
     /**
-     * this gives a list of vertices in the graph and their adjacencies
-     *
-     * @return returns a string describing this graph
-     */
+ *
+ * this gives a list of vertices in the graph and their adjacencies
+ *
+ * @return returns a string describing this graph
+ */
     public String toString() {
         StringBuilder s = new StringBuilder("    ");
         for (int i = 0; i < this.numberOfVertices(); i++) {

@@ -6,6 +6,7 @@ import java.util.Comparator;
 import java.util.Random;
 
 /**
+ *
  * Monte Carlo Tree Search (MCTS) is a heuristic search algorithm used in
  * decition taking problems especially games.
  *
@@ -40,12 +41,13 @@ public class MonteCarloTreeSearch {
     static final int TIME_LIMIT = 500; // Time the algorithm will be running for (in milliseconds).
 
     /**
-     * Explores a game tree using Monte Carlo Tree Search (MCTS) and returns the
-     * most promising node.
-     *
-     * @param rootNode Root node of the game tree.
-     * @return The most promising child of the root node.
-     */
+ *
+ * Explores a game tree using Monte Carlo Tree Search (MCTS) and returns the
+ * most promising node.
+ *
+ * @param rootNode Root node of the game tree.
+ * @return The most promising child of the root node.
+ */
     public Node monteCarloTreeSearch(Node rootNode) {
         Node winnerNode;
         double timeLimit;
@@ -84,13 +86,14 @@ public class MonteCarloTreeSearch {
     }
 
     /**
-     * Uses UCT to find a promising child node to be explored.
-     *
-     * UCT: Upper Confidence bounds applied to Trees.
-     *
-     * @param rootNode Root node of the tree.
-     * @return The most promising node according to UCT.
-     */
+ *
+ * Uses UCT to find a promising child node to be explored.
+ *
+ * UCT: Upper Confidence bounds applied to Trees.
+ *
+ * @param rootNode Root node of the tree.
+ * @return The most promising node according to UCT.
+ */
     public Node getPromisingNode(Node rootNode) {
         Node promisingNode = rootNode;
 
@@ -127,11 +130,12 @@ public class MonteCarloTreeSearch {
     }
 
     /**
-     * Simulates a random play from a nodes current state and back propagates
-     * the result.
-     *
-     * @param promisingNode Node that will be simulated.
-     */
+ *
+ * Simulates a random play from a nodes current state and back propagates
+ * the result.
+ *
+ * @param promisingNode Node that will be simulated.
+ */
     public void simulateRandomPlay(Node promisingNode) {
         Random rand = new Random();
         Node tempNode = promisingNode;

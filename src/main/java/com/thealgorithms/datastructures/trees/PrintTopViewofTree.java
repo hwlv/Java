@@ -51,7 +51,7 @@ class Tree {
 
     // This method prints nodes in top view of binary tree
     public void printTopView() {
-        // base case
+        // base case / 基本情况
         if (root == null) {
             return;
         }
@@ -94,16 +94,18 @@ public final class PrintTopViewofTree {
     }
 
     public static void main(String[] args) {
-        /* Create following Binary Tree
-       1
-     /  \
-    2    3
-     \
-      4
-       \
-        5
-         \
-          6*/
+        /*
+ * * Create following Binary Tree
+ * 1
+ * /  \
+ * 2    3
+ * \
+ * 4
+ * \
+ * 5
+ * \
+ * 6*
+ */
         TreeNode root = new TreeNode(1);
         root.left = new TreeNode(2);
         root.right = new TreeNode(3);

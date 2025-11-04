@@ -5,44 +5,50 @@ import java.util.NoSuchElementException;
 import java.util.StringJoiner;
 
 /**
+ *
  * <a href="https://en.wikipedia.org/wiki/Linked_list">wikipedia</a>
  */
 public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
-     * Head refer to the front of the list
-     */
+ *
+ * Head refer to the front of the list
+ */
     private SinglyLinkedListNode head;
 
     /**
-     * Size of SinglyLinkedList
-     */
+ *
+ * Size of SinglyLinkedList
+ */
     private int size;
 
     /**
-     * Init SinglyLinkedList
-     */
+ *
+ * Init SinglyLinkedList
+ */
     public SinglyLinkedList() {
         head = null;
         size = 0;
     }
 
     /**
-     * Init SinglyLinkedList with specified head node and size
-     *
-     * @param head the head node of list
-     * @param size the size of list
-     */
+ *
+ * Init SinglyLinkedList with specified head node and size
+ *
+ * @param head the head node of list
+ * @param size the size of list
+ */
     public SinglyLinkedList(SinglyLinkedListNode head, int size) {
         this.head = head;
         this.size = size;
     }
 
     /**
-     * Detects if there is a loop in the singly linked list using floy'd turtle
-     * and hare algorithm.
-     *
-     */
+ *
+ * Detects if there is a loop in the singly linked list using floy'd turtle
+ * and hare algorithm.
+ *
+ */
     public boolean detectLoop() {
         SinglyLinkedListNode currentNodeFast = head;
         SinglyLinkedListNode currentNodeSlow = head;
@@ -57,10 +63,11 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Return the node in the middle of the list
-     * If the length of the list is even then return item number length/2
-     * @return middle node of the list
-     */
+ *
+ * Return the node in the middle of the list
+ * If the length of the list is even then return item number length/2
+ * @return middle node of the list
+ */
     public SinglyLinkedListNode middle() {
         if (head == null) {
             return null;
@@ -75,9 +82,10 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Swaps nodes of two given values a and b.
-     *
-     */
+ *
+ * Swaps nodes of two given values a and b.
+ *
+ */
     public void swapNodes(int valueFirst, int valueSecond) {
         if (valueFirst == valueSecond) {
             return;
@@ -95,7 +103,9 @@ public class SinglyLinkedList implements Iterable<Integer> {
             previousB = currentB;
             currentB = currentB.next;
         }
-        /* If either of 'a' or 'b' is not present, then return */
+        /*
+ * * If either of 'a' or 'b' is not present, then return *
+ */
         if (currentA == null || currentB == null) {
             return;
         }
@@ -123,9 +133,10 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Reverse a singly linked list[Iterative] from a given node till the end
-     *
-     */
+ *
+ * Reverse a singly linked list[Iterative] from a given node till the end
+ *
+ */
     public SinglyLinkedListNode reverseListIter(SinglyLinkedListNode node) {
         SinglyLinkedListNode prev = null;
         SinglyLinkedListNode curr = node;
@@ -146,9 +157,10 @@ public class SinglyLinkedList implements Iterable<Integer> {
         return prev;
     }
     /**
-     * Reverse a singly linked list[Recursive] from a given node till the end
-     *
-     */
+ *
+ * Reverse a singly linked list[Recursive] from a given node till the end
+ *
+ */
     public SinglyLinkedListNode reverseListRec(SinglyLinkedListNode head) {
         if (head == null || head.next == null) {
             return head;
@@ -164,8 +176,9 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Clear all nodes in the list
-     */
+ *
+ * Clear all nodes in the list
+ */
     public void clear() {
         SinglyLinkedListNode cur = head;
         while (cur != null) {
@@ -176,45 +189,50 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Checks if the list is empty
-     *
-     * @return {@code true} if list is empty, otherwise {@code false}.
-     */
+ *
+ * Checks if the list is empty
+ *
+ * @return {@code true} if list is empty, otherwise {@code false}.
+ */
     public boolean isEmpty() {
         return size == 0;
     }
 
     /**
-     * Returns the size of the linked list.
-     *
-     * @return the size of the list.
-     */
+ *
+ * Returns the size of the linked list.
+ *
+ * @return the size of the list.
+ */
     public int size() {
         return size;
     }
 
     /**
-     * Get head of the list.
-     *
-     * @return head of the list.
-     */
+ *
+ * Get head of the list.
+ *
+ * @return head of the list.
+ */
     public SinglyLinkedListNode getHead() {
         return head;
     }
 
     /**
-     * Set head of the list.
-     *
-     */
+ *
+ * Set head of the list.
+ *
+ */
     public void setHead(SinglyLinkedListNode head) {
         this.head = head;
     }
 
     /**
-     * Calculate the count of the list manually
-     *
-     * @return count of the list
-     */
+ *
+ * Calculate the count of the list manually
+ *
+ * @return count of the list
+ */
     public int count() {
         int count = 0;
         for (final var element : this) {
@@ -224,12 +242,13 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Test if the value key is present in the list.
-     *
-     * @param key the value to be searched.
-     * @return {@code true} if key is present in the list, otherwise
-     * {@code false}.
-     */
+ *
+ * Test if the value key is present in the list.
+ *
+ * @param key the value to be searched.
+ * @return {@code true} if key is present in the list, otherwise
+ * {@code false}.
+ */
     public boolean search(final int key) {
         for (final var element : this) {
             if (element == key) {
@@ -285,40 +304,47 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Inserts an element at the head of the list
-     *
-     * @param x element to be added
-     */
+ *
+ * Inserts an element at the head of the list
+ *
+ * @param x element to be added
+ */
     public void insertHead(int x) {
         insertNth(x, 0);
     }
 
     /**
-     * Insert an element at the tail of the list
-     *
-     * @param data element to be added
-     */
+ *
+ * Insert an element at the tail of the list
+ *
+ * @param data element to be added
+ */
     public void insert(int data) {
         insertNth(data, size);
     }
 
     /**
-     * Inserts a new node at a specified position of the list
-     *
-     * @param data data to be stored in a new node
-     * @param position position at which a new node is to be inserted
-     */
+ *
+ * Inserts a new node at a specified position of the list
+ *
+ * @param data data to be stored in a new node
+ * @param position position at which a new node is to be inserted
+ */
     public void insertNth(int data, int position) {
         checkBounds(position, 0, size);
         SinglyLinkedListNode newNode = new SinglyLinkedListNode(data);
         if (head == null) {
-            /* the list is empty */
+            /*
+ * * the list is empty *
+ */
             head = newNode;
             size++;
             return;
         }
         if (position == 0) {
-            /* insert at the head of the list */
+            /*
+ * * insert at the head of the list *
+ */
             newNode.next = head;
             head = newNode;
             size++;
@@ -335,27 +361,32 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Deletes a node at the head
-     */
+ *
+ * Deletes a node at the head
+ */
     public void deleteHead() {
         deleteNth(0);
     }
 
     /**
-     * Deletes an element at the tail
-     */
+ *
+ * Deletes an element at the tail
+ */
     public void delete() {
         deleteNth(size - 1);
     }
 
     /**
-     * Deletes an element at Nth position
-     */
+ *
+ * Deletes an element at Nth position
+ */
     public void deleteNth(int position) {
         checkBounds(position, 0, size - 1);
         if (position == 0) {
             head = head.next;
-            /* clear to let GC do its work */
+            /*
+ * * clear to let GC do its work *
+ */
             size--;
             return;
         }
@@ -369,11 +400,12 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Return element at special index.
-     *
-     * @param index given index of element
-     * @return element at special index.
-     */
+ *
+ * Return element at special index.
+ *
+ * @param index given index of element
+ * @return element at special index.
+ */
     public int getNth(int index) {
         checkBounds(index, 0, size - 1);
         SinglyLinkedListNode cur = head;
@@ -384,12 +416,13 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * @param position to check position
-     * @param low low index
-     * @param high high index
-     * @throws IndexOutOfBoundsException if {@code position} not in range
-     * {@code low} to {@code high}
-     */
+ *
+ * @param position to check position
+ * @param low low index
+ * @param high high index
+ * @throws IndexOutOfBoundsException if {@code position} not in range
+ * {@code low} to {@code high}
+ */
     public void checkBounds(int position, int low, int high) {
         if (position > high || position < low) {
             throw new IndexOutOfBoundsException(position + "");
@@ -397,15 +430,18 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
 
     /**
-     * Driver Code
-     */
+ *
+ * Driver Code
+ */
     public static void main(String[] arg) {
         SinglyLinkedList list = new SinglyLinkedList();
         assert list.isEmpty();
         assert list.size() == 0 && list.count() == 0;
         assert list.toString().isEmpty();
 
-        /* Test insert function */
+        /*
+ * * Test insert function *
+ */
         list.insertHead(5);
         list.insertHead(7);
         list.insertHead(10);
@@ -413,13 +449,19 @@ public class SinglyLinkedList implements Iterable<Integer> {
         list.insertNth(1, 4);
         assert list.toString().equals("10->7->5->3->1");
         System.out.println(list);
-        /* Test search function */
+        /*
+ * * Test search function *
+ */
         assert list.search(10) && list.search(5) && list.search(1) && !list.search(100);
 
-        /* Test get function */
+        /*
+ * * Test get function *
+ */
         assert list.getNth(0) == 10 && list.getNth(2) == 5 && list.getNth(4) == 1;
 
-        /* Test delete function */
+        /*
+ * * Test delete function *
+ */
         list.deleteHead();
         list.deleteNth(1);
         list.delete();
@@ -433,10 +475,14 @@ public class SinglyLinkedList implements Iterable<Integer> {
         try {
             list.delete();
             assert false;
-            /* this should not happen */
+            /*
+ * * this should not happen *
+ */
         } catch (Exception e) {
             assert true;
-            /* this should happen */
+            /*
+ * * this should happen *
+ */
         }
 
         SinglyLinkedList instance = new SinglyLinkedList();

@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.heaps;
 
 /**
+ *
  * The {@code FibonacciHeap} class implements a Fibonacci Heap data structure,
  * which is a collection of trees that satisfy the minimum heap property.
  * This heap allows for efficient merging of heaps, as well as faster
@@ -8,10 +9,10 @@ package com.thealgorithms.datastructures.heaps;
  *
  * <p>Key features of the Fibonacci Heap include:
  * <ul>
- *   <li>Amortized O(1) time complexity for insert and decrease-key operations.</li>
- *   <li>Amortized O(log n) time complexity for delete and delete-min operations.</li>
- *   <li>Meld operation that combines two heaps in O(1) time.</li>
- *   <li>Potential function that helps analyze the amortized time complexity.</li>
+ * <li>Amortized O(1) time complexity for insert and decrease-key operations.</li>
+ * <li>Amortized O(log n) time complexity for delete and delete-min operations.</li>
+ * <li>Meld operation that combines two heaps in O(1) time.</li>
+ * <li>Potential function that helps analyze the amortized time complexity.</li>
  * </ul>
  *
  * <p>This implementation maintains additional statistics such as the total number
@@ -36,19 +37,23 @@ public class FibonacciHeap {
     private int markedHeapNodesCounter = 0;
 
     /*
-     * a constructor for an empty Heap
-     * set the min to be null
-     */
+ * *
+ * * a constructor for an empty Heap
+ * * set the min to be null
+ * *
+ */
     public FibonacciHeap() {
         this.min = null;
     }
 
     /*
-     * a constructor for a Heap with one element
-     * set the min to be the HeapNode with the given key
-     * @pre key>=0
-     * @post empty == false
-     */
+ * *
+ * * a constructor for a Heap with one element
+ * * set the min to be the HeapNode with the given key
+ * * @pre key>=0
+ * * @post empty == false
+ * *
+ */
     public FibonacciHeap(int key) {
         this.min = new HeapNode(key);
         this.numOfTrees++;
@@ -56,21 +61,24 @@ public class FibonacciHeap {
     }
 
     /*
-     * check if the heap is empty
-     * $ret == true - if the tree is empty
-     */
+ * *
+ * * check if the heap is empty
+ * * $ret == true - if the tree is empty
+ * *
+ */
     public boolean empty() {
         return (this.min == null);
     }
 
     /**
-     * Creates a node (of type HeapNode) which contains the given key, and inserts it into the heap.
-     *
-     * @pre key>=0
-     * @post (numOfnodes = = $prev numOfnodes + 1)
-     * @post empty == false
-     * $ret = the HeapNode we inserted
-     */
+ *
+ * Creates a node (of type HeapNode) which contains the given key, and inserts it into the heap.
+ *
+ * @pre key>=0
+ * @post (numOfnodes = = $prev numOfnodes + 1)
+ * @post empty == false
+ * $ret = the HeapNode we inserted
+ */
     public HeapNode insert(int key) {
         HeapNode toInsert = new HeapNode(key); // creates the node
         if (this.empty()) {
@@ -85,11 +93,12 @@ public class FibonacciHeap {
     }
 
     /**
-     * Delete the node containing the minimum key in the heap
-     * updates new min
-     *
-     * @post (numOfnodes = = $prev numOfnodes - 1)
-     */
+ *
+ * Delete the node containing the minimum key in the heap
+ * updates new min
+ *
+ * @post (numOfnodes = = $prev numOfnodes - 1)
+ */
     public void deleteMin() {
         if (this.empty()) {
             return;
@@ -125,19 +134,21 @@ public class FibonacciHeap {
     }
 
     /**
-     * Return the node of the heap whose key is minimal.
-     * $ret == null if (empty==true)
-     */
+ *
+ * Return the node of the heap whose key is minimal.
+ * $ret == null if (empty==true)
+ */
     public HeapNode findMin() {
         return this.min;
     }
 
     /**
-     * Meld the heap with heap2
-     *
-     * @pre heap2 != null
-     * @post (numOfnodes = = $prev numOfnodes + heap2.numOfnodes)
-     */
+ *
+ * Meld the heap with heap2
+ *
+ * @pre heap2 != null
+ * @post (numOfnodes = = $prev numOfnodes + heap2.numOfnodes)
+ */
     public void meld(FibonacciHeap heap2) {
         if (heap2.empty()) {
             return;
@@ -153,17 +164,19 @@ public class FibonacciHeap {
     }
 
     /**
-     * Return the number of elements in the heap
-     * $ret == 0 if heap is empty
-     */
+ *
+ * Return the number of elements in the heap
+ * $ret == 0 if heap is empty
+ */
     public int size() {
         return this.numOfHeapNodes;
     }
 
     /**
-     * Return a counters array, where the value of the i-th index is the number of trees with rank i
-     * in the heap. returns an empty array for an empty heap
-     */
+ *
+ * Return a counters array, where the value of the i-th index is the number of trees with rank i
+ * in the heap. returns an empty array for an empty heap
+ */
     public int[] countersRep() {
         if (this.empty()) {
             return new int[0]; /// return an empty array
@@ -179,22 +192,24 @@ public class FibonacciHeap {
     }
 
     /**
-     * Deletes the node x from the heap (using decreaseKey(x) to -1)
-     *
-     * @pre heap contains x
-     * @post (numOfnodes = = $prev numOfnodes - 1)
-     */
+ *
+ * Deletes the node x from the heap (using decreaseKey(x) to -1)
+ *
+ * @pre heap contains x
+ * @post (numOfnodes = = $prev numOfnodes - 1)
+ */
     public void delete(HeapNode x) {
         this.decreaseKey(x, x.getKey() + 1); // change key to be the minimal (-1)
         this.deleteMin(); // delete it
     }
 
     /**
-     * The function decreases the key of the node x by delta.
-     *
-     * @pre x.key >= delta (we don't realize it when calling from delete())
-     * @pre heap contains x
-     */
+ *
+ * The function decreases the key of the node x by delta.
+ *
+ * @pre x.key >= delta (we don't realize it when calling from delete())
+ * @pre heap contains x
+ */
     private void decreaseKey(HeapNode x, int delta) {
         int newKey = x.getKey() - delta;
         x.key = newKey;
@@ -211,35 +226,40 @@ public class FibonacciHeap {
     }
 
     /**
-     * returns the current potential of the heap, which is:
-     * Potential = #trees + 2*#markedNodes
-     */
+ *
+ * returns the current potential of the heap, which is:
+ * Potential = #trees + 2*#markedNodes
+ */
     public int potential() {
         return numOfTrees + (2 * markedHeapNodesCounter);
     }
 
     /**
-     * This static function returns the total number of link operations made during the run-time of
-     * the program. A link operation is the operation which gets as input two trees of the same
-     * rank, and generates a tree of rank bigger by one.
-     */
+ *
+ * This static function returns the total number of link operations made during the run-time of
+ * the program. A link operation is the operation which gets as input two trees of the same
+ * rank, and generates a tree of rank bigger by one.
+ */
     public static int totalLinks() {
         return totalLinks;
     }
 
     /**
-     * This static function returns the total number of cut operations made during the run-time of
-     * the program. A cut operation is the operation which disconnects a subtree from its parent
-     * (during decreaseKey/delete methods).
-     */
+ *
+ * This static function returns the total number of cut operations made during the run-time of
+ * the program. A cut operation is the operation which disconnects a subtree from its parent
+ * (during decreaseKey/delete methods).
+ */
     public static int totalCuts() {
         return totalCuts;
     }
 
     /*
-     * updates the min of the heap (if needed)
-     * @pre this.min == @param (posMin) if and only if (posMin.key < this.min.key)
-     */
+ * *
+ * * updates the min of the heap (if needed)
+ * * @pre this.min == @param (posMin) if and only if (posMin.key < this.min.key)
+ * *
+ */
     private void updateMin(HeapNode posMin) {
         if (posMin.getKey() < this.min.getKey()) {
             this.min = posMin;
@@ -247,12 +267,14 @@ public class FibonacciHeap {
     }
 
     /*
-     * Recursively "runs" all the way up from @param (curr) and mark the nodes.
-     * stop the recursion if we had arrived to a marked node or to a root.
-     * if we arrived to a marked node, we cut it and continue recursively.
-     * called after a node was cut.
-     * @post (numOfnodes == $prev numOfnodes)
-     */
+ * *
+ * * Recursively "runs" all the way up from @param (curr) and mark the nodes.
+ * * stop the recursion if we had arrived to a marked node or to a root.
+ * * if we arrived to a marked node, we cut it and continue recursively.
+ * * called after a node was cut.
+ * * @post (numOfnodes == $prev numOfnodes)
+ * *
+ */
     private void cascadingCuts(HeapNode curr) {
         if (!curr.isMarked()) { // stop the recursion
             curr.mark();
@@ -270,10 +292,12 @@ public class FibonacciHeap {
     }
 
     /*
-     * cut a node (and his "subtree") from his origin tree and connect it to the heap as a new tree.
-     * called after a node was cut.
-     * @post (numOfnodes == $prev numOfnodes)
-     */
+ * *
+ * * cut a node (and his "subtree") from his origin tree and connect it to the heap as a new tree.
+ * * called after a node was cut.
+ * * @post (numOfnodes == $prev numOfnodes)
+ * *
+ */
     private void cut(HeapNode curr) {
         curr.parent.rank--;
         if (curr.marked) {
@@ -299,16 +323,20 @@ public class FibonacciHeap {
     }
 
     /*
-     *
-     */
+ * *
+ * *
+ * *
+ */
     private void successiveLink(HeapNode curr) {
         HeapNode[] buckets = this.toBuckets(curr);
         this.min = this.fromBuckets(buckets);
     }
 
     /*
-     *
-     */
+ * *
+ * *
+ * *
+ */
     private HeapNode[] toBuckets(HeapNode curr) {
         HeapNode[] buckets = new HeapNode[(int) Math.floor(Math.log(this.size()) / Math.log(GOLDEN_RATIO)) + 1];
         curr.prev.next = null;
@@ -328,8 +356,10 @@ public class FibonacciHeap {
     }
 
     /*
-     *
-     */
+ * *
+ * *
+ * *
+ */
     private HeapNode fromBuckets(HeapNode[] buckets) {
         HeapNode tmpMin = null;
         this.numOfTrees = 0;
@@ -352,9 +382,11 @@ public class FibonacciHeap {
     }
 
     /*
-     * link between two nodes (and their trees)
-     * defines the smaller node to be the parent
-     */
+ * *
+ * * link between two nodes (and their trees)
+ * * defines the smaller node to be the parent
+ * *
+ */
     private HeapNode link(HeapNode c1, HeapNode c2) {
         if (c1.getKey() > c2.getKey()) {
             HeapNode c3 = c1;
@@ -373,9 +405,10 @@ public class FibonacciHeap {
     }
 
     /**
-     * public class HeapNode
-     * each HeapNode belongs to a heap (Inner class)
-     */
+ *
+ * public class HeapNode
+ * each HeapNode belongs to a heap (Inner class)
+ */
     public class HeapNode {
 
         public int key;
@@ -387,10 +420,12 @@ public class FibonacciHeap {
         private HeapNode parent;
 
         /*
-         * a constructor for a heapNode withe key @param (key)
-         * prev == next == this
-         * parent == child == null
-         */
+ * *
+ * * a constructor for a heapNode withe key @param (key)
+ * * prev == next == this
+ * * parent == child == null
+ * *
+ */
         public HeapNode(int key) {
             this.key = key;
             this.marked = false;
@@ -399,24 +434,30 @@ public class FibonacciHeap {
         }
 
         /*
-         * returns the key of the node.
-         */
+ * *
+ * * returns the key of the node.
+ * *
+ */
         public int getKey() {
             return this.key;
         }
 
         /*
-         * checks whether the node is marked
-         * $ret = true if one child has been cut
-         */
+ * *
+ * * checks whether the node is marked
+ * * $ret = true if one child has been cut
+ * *
+ */
         private boolean isMarked() {
             return this.marked;
         }
 
         /*
-         * mark a node (after a child was cut)
-         * @inv root.mark() == false.
-         */
+ * *
+ * * mark a node (after a child was cut)
+ * * @inv root.mark() == false.
+ * *
+ */
         private void mark() {
             if (this.isRoot()) {
                 return;
@@ -425,9 +466,11 @@ public class FibonacciHeap {
         }
 
         /*
-         * add the node @param (newNext) to be between this and this.next
-         * works fine also if @param (newNext) does not "stands" alone
-         */
+ * *
+ * * add the node @param (newNext) to be between this and this.next
+ * * works fine also if @param (newNext) does not "stands" alone
+ * *
+ */
         private void setNext(HeapNode newNext) {
             HeapNode tmpNext = this.next;
             this.next = newNext;
@@ -437,16 +480,20 @@ public class FibonacciHeap {
         }
 
         /*
-         * returns the next node to this node
-         */
+ * *
+ * * returns the next node to this node
+ * *
+ */
         private HeapNode getNext() {
             return this.next;
         }
 
         /*
-         * check if the node is a root
-         * root definition - this.parent == null (uppest in his tree)
-         */
+ * *
+ * * check if the node is a root
+ * * root definition - this.parent == null (uppest in his tree)
+ * *
+ */
         private boolean isRoot() {
             return (this.parent == null);
         }

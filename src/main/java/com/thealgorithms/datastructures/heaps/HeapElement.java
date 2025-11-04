@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.heaps;
 
 /**
+ *
  * Class representing an element in a heap.
  *
  * <p>
@@ -29,84 +30,92 @@ public class HeapElement {
 
     // Constructors
     /**
-     * Creates a HeapElement with the specified key and additional information.
-     *
-     * @param key  the key of the element (primitive type double)
-     * @param info any immutable object containing additional information, may be null
-     */
+ *
+ * Creates a HeapElement with the specified key and additional information.
+ *
+ * @param key  the key of the element (primitive type double)
+ * @param info any immutable object containing additional information, may be null
+ */
     public HeapElement(double key, Object info) {
         this.key = key;
         this.additionalInfo = info;
     }
 
     /**
-     * Creates a HeapElement with the specified key and additional information.
-     *
-     * @param key  the key of the element (primitive type int)
-     * @param info any immutable object containing additional information, may be null
-     */
+ *
+ * Creates a HeapElement with the specified key and additional information.
+ *
+ * @param key  the key of the element (primitive type int)
+ * @param info any immutable object containing additional information, may be null
+ */
     public HeapElement(int key, Object info) {
         this.key = key;
         this.additionalInfo = info;
     }
 
     /**
-     * Creates a HeapElement with the specified key and additional information.
-     *
-     * @param key  the key of the element (object type Integer)
-     * @param info any immutable object containing additional information, may be null
-     */
+ *
+ * Creates a HeapElement with the specified key and additional information.
+ *
+ * @param key  the key of the element (object type Integer)
+ * @param info any immutable object containing additional information, may be null
+ */
     public HeapElement(Integer key, Object info) {
         this.key = key;
         this.additionalInfo = info;
     }
 
     /**
-     * Creates a HeapElement with the specified key and additional information.
-     *
-     * @param key  the key of the element (object type Double)
-     * @param info any immutable object containing additional information, may be null
-     */
+ *
+ * Creates a HeapElement with the specified key and additional information.
+ *
+ * @param key  the key of the element (object type Double)
+ * @param info any immutable object containing additional information, may be null
+ */
     public HeapElement(Double key, Object info) {
         this.key = key;
         this.additionalInfo = info;
     }
 
     /**
-     * Creates a HeapElement with the specified key.
-     *
-     * @param key the key of the element (primitive type double)
-     */
+ *
+ * Creates a HeapElement with the specified key.
+ *
+ * @param key the key of the element (primitive type double)
+ */
     public HeapElement(double key) {
         this.key = key;
         this.additionalInfo = null;
     }
 
     /**
-     * Creates a HeapElement with the specified key.
-     *
-     * @param key the key of the element (primitive type int)
-     */
+ *
+ * Creates a HeapElement with the specified key.
+ *
+ * @param key the key of the element (primitive type int)
+ */
     public HeapElement(int key) {
         this.key = key;
         this.additionalInfo = null;
     }
 
     /**
-     * Creates a HeapElement with the specified key.
-     *
-     * @param key the key of the element (object type Integer)
-     */
+ *
+ * Creates a HeapElement with the specified key.
+ *
+ * @param key the key of the element (object type Integer)
+ */
     public HeapElement(Integer key) {
         this.key = key;
         this.additionalInfo = null;
     }
 
     /**
-     * Creates a HeapElement with the specified key.
-     *
-     * @param key the key of the element (object type Double)
-     */
+ *
+ * Creates a HeapElement with the specified key.
+ *
+ * @param key the key of the element (object type Double)
+ */
     public HeapElement(Double key) {
         this.key = key;
         this.additionalInfo = null;
@@ -114,39 +123,43 @@ public class HeapElement {
 
     // Getters
     /**
-     * Returns the object containing the additional information provided by the user.
-     *
-     * @return the additional information
-     */
+ *
+ * Returns the object containing the additional information provided by the user.
+ *
+ * @return the additional information
+ */
     public Object getInfo() {
         return additionalInfo;
     }
 
     /**
-     * Returns the key value of the element.
-     *
-     * @return the key of the element
-     */
+ *
+ * Returns the key value of the element.
+ *
+ * @return the key of the element
+ */
     public double getKey() {
         return key;
     }
 
     // Overridden object methods
     /**
-     * Returns a string representation of the heap element.
-     *
-     * @return a string describing the key and additional information
-     */
+ *
+ * Returns a string representation of the heap element.
+ *
+ * @return a string describing the key and additional information
+ */
     @Override
     public String toString() {
         return "Key: " + key + " - " + (additionalInfo != null ? additionalInfo.toString() : "No additional info");
     }
 
     /**
-     * @param o : an object to compare with the current element
-     * @return true if the keys on both elements are identical and the
-     * additional info objects are identical.
-     */
+ *
+ * @param o : an object to compare with the current element
+ * @return true if the keys on both elements are identical and the
+ * additional info objects are identical.
+ */
     @Override
     public boolean equals(Object o) {
         if (o instanceof HeapElement otherHeapElement) {
@@ -156,10 +169,11 @@ public class HeapElement {
     }
 
     /**
-     * Returns a hash code value for the heap element.
-     *
-     * @return a hash code value for this heap element
-     */
+ *
+ * Returns a hash code value for the heap element.
+ *
+ * @return a hash code value for this heap element
+ */
     @Override
     public int hashCode() {
         int result = 31 * (int) key;

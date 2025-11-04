@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
+ *
  * This class provides a method to find the majority element(s) in an array of integers.
  * A majority element is defined as an element that appears at least ⌊n/2⌋ times,
  * where n is the length of the array. If multiple elements qualify as majority elements,
@@ -17,11 +18,12 @@ public final class MajorityElement {
     }
 
     /**
-     * Returns a list of majority element(s) from the given array of integers.
-     *
-     * @param nums an array of integers
-     * @return a list containing the majority element(s); returns an empty list if none exist or input is null/empty
-     */
+ *
+ * Returns a list of majority element(s) from the given array of integers.
+ *
+ * @param nums an array of integers
+ * @return a list containing the majority element(s); returns an empty list if none exist or input is null/empty
+ */
     public static List<Integer> majority(int[] nums) {
         if (nums == null || nums.length == 0) {
             return Collections.emptyList();

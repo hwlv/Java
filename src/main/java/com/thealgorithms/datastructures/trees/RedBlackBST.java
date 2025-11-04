@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.trees;
 import java.util.Scanner;
 
 /**
+ *
  * @author jack870131
  */
 public class RedBlackBST {

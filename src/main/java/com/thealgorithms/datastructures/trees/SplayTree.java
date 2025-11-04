@@ -4,6 +4,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 /**
+ *
  * Implementation of a Splay Tree data structure.
  *
  * A splay tree is a self-adjusting binary search tree with the additional
@@ -32,41 +33,45 @@ public class SplayTree {
     private Node root;
 
     /**
-     * Checks if the tree is empty.
-     *
-     * @return True if the tree is empty, otherwise false.
-     */
+ *
+ * Checks if the tree is empty.
+ *
+ * @return True if the tree is empty, otherwise false.
+ */
     public boolean isEmpty() {
         return root == null;
     }
 
     /**
-     * Insert a key into the SplayTree.
-     *
-     * @param key The key to insert.
-     */
+ *
+ * Insert a key into the SplayTree.
+ *
+ * @param key The key to insert.
+ */
     public void insert(final int key) {
         root = insertRec(root, key);
         root = splay(root, key);
     }
 
     /**
-     * Search for a key in the SplayTree.
-     *
-     * @param key The key to search for.
-     * @return True if the key is found, otherwise false.
-     */
+ *
+ * Search for a key in the SplayTree.
+ *
+ * @param key The key to search for.
+ * @return True if the key is found, otherwise false.
+ */
     public boolean search(int key) {
         root = splay(root, key);
         return root != null && root.key == key;
     }
 
     /**
-     * Deletes a key from the SplayTree.
-     *
-     * @param key The key to delete.
-     * @throws IllegalArgumentException If the tree is empty.
-     */
+ *
+ * Deletes a key from the SplayTree.
+ *
+ * @param key The key to delete.
+ * @throws IllegalArgumentException If the tree is empty.
+ */
     public void delete(final int key) {
         if (isEmpty()) {
             throw new EmptyTreeException("Cannot delete from an empty tree");
@@ -88,11 +93,12 @@ public class SplayTree {
     }
 
     /**
-     * Perform a traversal of the SplayTree.
-     *
-     * @param traversal The type of traversal method.
-     * @return A list containing the keys in the specified traversal order.
-     */
+ *
+ * Perform a traversal of the SplayTree.
+ *
+ * @param traversal The type of traversal method.
+ * @return A list containing the keys in the specified traversal order.
+ */
     public List<Integer> traverse(TreeTraversal traversal) {
         List<Integer> result = new LinkedList<>();
         traversal.traverse(root, result);
@@ -100,16 +106,17 @@ public class SplayTree {
     }
 
     /**
-     * Finds the node with the maximum key in a given subtree.
-     *
-     * <p>
-     * This method traverses the right children of the subtree until it finds the
-     * rightmost node, which contains the maximum key.
-     * </p>
-     *
-     * @param root The root node of the subtree.
-     * @return The node with the maximum key in the subtree.
-     */
+ *
+ * Finds the node with the maximum key in a given subtree.
+ *
+ * <p>
+ * This method traverses the right children of the subtree until it finds the
+ * rightmost node, which contains the maximum key.
+ * </p>
+ *
+ * @param root The root node of the subtree.
+ * @return The node with the maximum key in the subtree.
+ */
     private Node findMax(Node root) {
         while (root.right != null) {
             root = root.right;
@@ -118,19 +125,20 @@ public class SplayTree {
     }
 
     /**
-     * Zig operation.
-     *
-     * <p>
-     * The zig operation is used to perform a single rotation on a node to move it
-     * closer to
-     * the root of the tree. It is typically applied when the node is a left child
-     * of its parent
-     * and needs to be rotated to the right.
-     * </p>
-     *
-     * @param x The node to perform the zig operation on.
-     * @return The new root node after the operation.
-     */
+ *
+ * Zig operation.
+ *
+ * <p>
+ * The zig operation is used to perform a single rotation on a node to move it
+ * closer to
+ * the root of the tree. It is typically applied when the node is a left child
+ * of its parent
+ * and needs to be rotated to the right.
+ * </p>
+ *
+ * @param x The node to perform the zig operation on.
+ * @return The new root node after the operation.
+ */
     private Node rotateRight(Node x) {
         Node y = x.left;
         x.left = y.right;
@@ -139,19 +147,20 @@ public class SplayTree {
     }
 
     /**
-     * Zag operation.
-     *
-     * <p>
-     * The zag operation is used to perform a single rotation on a node to move it
-     * closer to
-     * the root of the tree. It is typically applied when the node is a right child
-     * of its parent
-     * and needs to be rotated to the left.
-     * </p>
-     *
-     * @param x The node to perform the zag operation on.
-     * @return The new root node after the operation.
-     */
+ *
+ * Zag operation.
+ *
+ * <p>
+ * The zag operation is used to perform a single rotation on a node to move it
+ * closer to
+ * the root of the tree. It is typically applied when the node is a right child
+ * of its parent
+ * and needs to be rotated to the left.
+ * </p>
+ *
+ * @param x The node to perform the zag operation on.
+ * @return The new root node after the operation.
+ */
     private Node rotateLeft(Node x) {
         Node y = x.right;
         x.right = y.left;
@@ -160,37 +169,38 @@ public class SplayTree {
     }
 
     /**
-     * Splay operation.
-     *
-     * <p>
-     * The splay operation is the core operation of a splay tree. It moves a
-     * specified node
-     * closer to the root of the tree by performing a series of rotations. The goal
-     * of the splay
-     * operation is to improve the access time for frequently accessed nodes by
-     * bringing them
-     * closer to the root.
-     * </p>
-     *
-     * <p>
-     * The splay operation consists of three main cases:
-     * <ul>
-     * <li>Zig-Zig case: Perform two consecutive rotations.</li>
-     * <li>Zig-Zag case: Perform two consecutive rotations in opposite
-     * directions.</li>
-     * <li>Zag-Zag case: Perform two consecutive rotations.</li>
-     * </ul>
-     * </p>
-     *
-     * <p>
-     * After performing the splay operation, the accessed node becomes the new root
-     * of the tree.
-     * </p>
-     *
-     * @param root The root of the subtree to splay.
-     * @param key  The key to splay around.
-     * @return The new root of the splayed subtree.
-     */
+ *
+ * Splay operation.
+ *
+ * <p>
+ * The splay operation is the core operation of a splay tree. It moves a
+ * specified node
+ * closer to the root of the tree by performing a series of rotations. The goal
+ * of the splay
+ * operation is to improve the access time for frequently accessed nodes by
+ * bringing them
+ * closer to the root.
+ * </p>
+ *
+ * <p>
+ * The splay operation consists of three main cases:
+ * <ul>
+ * <li>Zig-Zig case: Perform two consecutive rotations.</li>
+ * <li>Zig-Zag case: Perform two consecutive rotations in opposite
+ * directions.</li>
+ * <li>Zag-Zag case: Perform two consecutive rotations.</li>
+ * </ul>
+ * </p>
+ *
+ * <p>
+ * After performing the splay operation, the accessed node becomes the new root
+ * of the tree.
+ * </p>
+ *
+ * @param root The root of the subtree to splay.
+ * @param key  The key to splay around.
+ * @return The new root of the splayed subtree.
+ */
     private Node splay(Node root, final int key) {
         if (root == null || root.key == key) {
             return root;
@@ -275,11 +285,12 @@ public class SplayTree {
 
     public interface TreeTraversal {
         /**
-         * Recursive function for a specific order traversal.
-         *
-         * @param root   The root of the subtree to traverse.
-         * @param result The list to store the traversal result.
-         */
+ *
+ * Recursive function for a specific order traversal.
+ *
+ * @param root   The root of the subtree to traverse.
+ * @param result The list to store the traversal result.
+ */
         void traverse(Node root, List<Integer> result);
     }
 

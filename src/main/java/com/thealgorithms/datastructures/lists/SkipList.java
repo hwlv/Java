@@ -10,6 +10,7 @@ import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
 /**
+ *
  * Skip list is a data structure that allows {@code O(log n)} search complexity
  * as well as {@code O(log n)} insertion complexity within an ordered sequence
  * of {@code n} elements. Thus it can get the best features of a sorted array
@@ -23,7 +24,7 @@ import java.util.stream.IntStream;
  * [ ] ------> [ ] --> [ ]
  * [ ] --> [ ] [ ] --> [ ]
  * [ ] [ ] [ ] [ ] [ ] [ ]
- *  H   0   1   2   3   4
+ * H   0   1   2   3   4
  * </pre>
  *
  * @param <E> type of elements
@@ -33,25 +34,29 @@ import java.util.stream.IntStream;
 public class SkipList<E extends Comparable<E>> {
 
     /**
-     * Node before first node.
-     */
+ *
+ * Node before first node.
+ */
     private final Node<E> head;
 
     /**
-     * Maximum layers count.
-     * Calculated by {@link #heightStrategy}.
-     */
+ *
+ * Maximum layers count.
+ * Calculated by {@link #heightStrategy}.
+ */
     private final int height;
 
     /**
-     * Function for determining height of new nodes.
-     * @see HeightStrategy
-     */
+ *
+ * Function for determining height of new nodes.
+ * @see HeightStrategy
+ */
     private final HeightStrategy heightStrategy;
 
     /**
-     * Current count of elements in list.
-     */
+ *
+ * Current count of elements in list.
+ */
     private int size;
 
     private static final int DEFAULT_CAPACITY = 100;
@@ -131,17 +136,18 @@ public class SkipList<E extends Comparable<E>> {
     }
 
     /**
-     * A search for a target element begins at the head element in the top
-     * list, and proceeds horizontally until the current element is greater
-     * than or equal to the target. If the current element is equal to the
-     * target, it has been found. If the current element is greater than the
-     * target, or the search reaches the end of the linked list, the procedure
-     * is repeated after returning to the previous element and dropping down
-     * vertically to the next lower list.
-     *
-     * @param e element whose presence in this list is to be tested
-     * @return true if this list contains the specified element
-     */
+ *
+ * A search for a target element begins at the head element in the top
+ * list, and proceeds horizontally until the current element is greater
+ * than or equal to the target. If the current element is equal to the
+ * target, it has been found. If the current element is greater than the
+ * target, or the search reaches the end of the linked list, the procedure
+ * is repeated after returning to the previous element and dropping down
+ * vertically to the next lower list.
+ *
+ * @param e element whose presence in this list is to be tested
+ * @return true if this list contains the specified element
+ */
     public boolean contains(E e) {
         Objects.requireNonNull(e);
         Node<E> current = head;
@@ -165,17 +171,18 @@ public class SkipList<E extends Comparable<E>> {
     }
 
     /**
-     * Print height distribution of the nodes in a manner:
-     * <pre>
-     * [ ] --- --- [ ] --- [ ]
-     * [ ] --- [ ] [ ] --- [ ]
-     * [ ] [ ] [ ] [ ] [ ] [ ]
-     *  H   0   1   2   3   4
-     * </pre>
-     * Values of nodes is not presented.
-     *
-     * @return string representation
-     */
+ *
+ * Print height distribution of the nodes in a manner:
+ * <pre>
+ * [ ] --- --- [ ] --- [ ]
+ * [ ] --- [ ] [ ] --- [ ]
+ * [ ] [ ] [ ] [ ] [ ] [ ]
+ * H   0   1   2   3   4
+ * </pre>
+ * Values of nodes is not presented.
+ *
+ * @return string representation
+ */
     @Override
     public String toString() {
         List<boolean[]> layers = new ArrayList<>();
@@ -215,11 +222,12 @@ public class SkipList<E extends Comparable<E>> {
     }
 
     /**
-     * Value container.
-     * Each node have pointers to the closest nodes left and right from current
-     * on each layer of nodes height.
-     * @param <E> type of elements
-     */
+ *
+ * Value container.
+ * Each node have pointers to the closest nodes left and right from current
+ * on each layer of nodes height.
+ * @param <E> type of elements
+ */
     private static class Node<E> {
 
         private final E value;
@@ -267,26 +275,28 @@ public class SkipList<E extends Comparable<E>> {
     }
 
     /**
-     * Height strategy is a way of calculating maximum height for skip list
-     * and height for each node.
-     * @see BernoulliHeightStrategy
-     */
+ *
+ * Height strategy is a way of calculating maximum height for skip list
+ * and height for each node.
+ * @see BernoulliHeightStrategy
+ */
     public interface HeightStrategy {
         int height(int expectedSize);
         int nodeHeight(int heightCap);
     }
 
     /**
-     * In most common skip list realisation element in layer {@code i} appears
-     * in layer {@code i+1} with some fixed probability {@code p}.
-     * Two commonly used values for {@code p} are 1/2 and 1/4.
-     * Probability of appearing element in layer {@code i} could be calculated
-     * with <code>P = p<sup>i</sup>(1 - p)</code>
-     * <p>
-     * Maximum height that would give the best search complexity
-     * calculated by <code>log<sub>1/p</sub>n</code>
-     * where {@code n} is an expected count of elements in list.
-     */
+ *
+ * In most common skip list realisation element in layer {@code i} appears
+ * in layer {@code i+1} with some fixed probability {@code p}.
+ * Two commonly used values for {@code p} are 1/2 and 1/4.
+ * Probability of appearing element in layer {@code i} could be calculated
+ * with <code>P = p<sup>i</sup>(1 - p)</code>
+ * <p>
+ * Maximum height that would give the best search complexity
+ * calculated by <code>log<sub>1/p</sub>n</code>
+ * where {@code n} is an expected count of elements in list.
+ */
     public static class BernoulliHeightStrategy implements HeightStrategy {
 
         private final double probability;

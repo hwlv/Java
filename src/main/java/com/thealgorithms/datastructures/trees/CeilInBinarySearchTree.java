@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.trees;
 import com.thealgorithms.datastructures.trees.BinaryTree.Node;
 
 /**
+ *
  * Problem Statement Ceil value for any number x in a collection is a number y
  * which is either equal to x or the least greater number than x.
  *

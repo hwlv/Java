@@ -6,8 +6,9 @@ import java.util.NoSuchElementException;
 public class LinkedQueue<T> implements Iterable<T> {
 
     /**
-     * Node class representing each element in the queue.
-     */
+ *
+ * Node class representing each element in the queue.
+ */
     private static class Node<T> {
         T data;
         Node<T> next;
@@ -23,8 +24,9 @@ public class LinkedQueue<T> implements Iterable<T> {
     private int size; // Size of the queue
 
     /**
-     * Initializes an empty LinkedQueue.
-     */
+ *
+ * Initializes an empty LinkedQueue.
+ */
     public LinkedQueue() {
         front = null;
         rear = null;
@@ -32,20 +34,22 @@ public class LinkedQueue<T> implements Iterable<T> {
     }
 
     /**
-     * Checks if the queue is empty.
-     *
-     * @return true if the queue is empty, otherwise false.
-     */
+ *
+ * Checks if the queue is empty.
+ *
+ * @return true if the queue is empty, otherwise false.
+ */
     public boolean isEmpty() {
         return size == 0;
     }
 
     /**
-     * Adds an element to the rear of the queue.
-     *
-     * @param data the element to insert.
-     * @throws IllegalArgumentException if data is null.
-     */
+ *
+ * Adds an element to the rear of the queue.
+ *
+ * @param data the element to insert.
+ * @throws IllegalArgumentException if data is null.
+ */
     public void enqueue(T data) {
         if (data == null) {
             throw new IllegalArgumentException("Cannot enqueue null data");
@@ -63,11 +67,12 @@ public class LinkedQueue<T> implements Iterable<T> {
     }
 
     /**
-     * Removes and returns the element at the front of the queue.
-     *
-     * @return the element at the front of the queue.
-     * @throws NoSuchElementException if the queue is empty.
-     */
+ *
+ * Removes and returns the element at the front of the queue.
+ *
+ * @return the element at the front of the queue.
+ * @throws NoSuchElementException if the queue is empty.
+ */
     public T dequeue() {
         if (isEmpty()) {
             throw new NoSuchElementException("Queue is empty");
@@ -85,11 +90,12 @@ public class LinkedQueue<T> implements Iterable<T> {
     }
 
     /**
-     * Returns the element at the front of the queue without removing it.
-     *
-     * @return the element at the front of the queue.
-     * @throws NoSuchElementException if the queue is empty.
-     */
+ *
+ * Returns the element at the front of the queue without removing it.
+ *
+ * @return the element at the front of the queue.
+ * @throws NoSuchElementException if the queue is empty.
+ */
     public T peekFront() {
         if (isEmpty()) {
             throw new NoSuchElementException("Queue is empty");
@@ -98,11 +104,12 @@ public class LinkedQueue<T> implements Iterable<T> {
     }
 
     /**
-     * Returns the element at the rear of the queue without removing it.
-     *
-     * @return the element at the rear of the queue.
-     * @throws NoSuchElementException if the queue is empty.
-     */
+ *
+ * Returns the element at the rear of the queue without removing it.
+ *
+ * @return the element at the rear of the queue.
+ * @throws NoSuchElementException if the queue is empty.
+ */
     public T peekRear() {
         if (isEmpty()) {
             throw new NoSuchElementException("Queue is empty");
@@ -111,12 +118,13 @@ public class LinkedQueue<T> implements Iterable<T> {
     }
 
     /**
-     * Returns the element at the specified position (1-based index).
-     *
-     * @param pos the position to peek at (1-based index).
-     * @return the element at the specified position.
-     * @throws IndexOutOfBoundsException if the position is out of range.
-     */
+ *
+ * Returns the element at the specified position (1-based index).
+ *
+ * @param pos the position to peek at (1-based index).
+ * @return the element at the specified position.
+ * @throws IndexOutOfBoundsException if the position is out of range.
+ */
     public T peek(int pos) {
         if (pos < 1 || pos > size) {
             throw new IndexOutOfBoundsException("Position " + pos + " out of range!");
@@ -130,10 +138,11 @@ public class LinkedQueue<T> implements Iterable<T> {
     }
 
     /**
-     * Returns an iterator over the elements in the queue.
-     *
-     * @return an iterator over the elements in the queue.
-     */
+ *
+ * Returns an iterator over the elements in the queue.
+ *
+ * @return an iterator over the elements in the queue.
+ */
     @Override
     public Iterator<T> iterator() {
         return new Iterator<>() {
@@ -158,17 +167,19 @@ public class LinkedQueue<T> implements Iterable<T> {
     }
 
     /**
-     * Returns the size of the queue.
-     *
-     * @return the size of the queue.
-     */
+ *
+ * Returns the size of the queue.
+ *
+ * @return the size of the queue.
+ */
     public int size() {
         return size;
     }
 
     /**
-     * Clears all elements from the queue.
-     */
+ *
+ * Clears all elements from the queue.
+ */
     public void clear() {
         front = null;
         rear = null;
@@ -176,10 +187,11 @@ public class LinkedQueue<T> implements Iterable<T> {
     }
 
     /**
-     * Returns a string representation of the queue.
-     *
-     * @return a string representation of the queue.
-     */
+ *
+ * Returns a string representation of the queue.
+ *
+ * @return a string representation of the queue.
+ */
     @Override
     public String toString() {
         if (isEmpty()) {

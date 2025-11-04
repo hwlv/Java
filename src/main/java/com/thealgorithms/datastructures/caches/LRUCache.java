@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * A Least Recently Used (LRU) Cache implementation.
  *
  * <p>An LRU cache is a fixed-size cache that maintains items in order of use. When the cache reaches
@@ -12,18 +13,18 @@ import java.util.Map;
  *
  * <p>Features:</p>
  * <ul>
- *   <li>Fixed-size cache with configurable capacity</li>
- *   <li>Constant time O(1) operations for get and put</li>
- *   <li>Thread-unsafe - should be externally synchronized if used in concurrent environments</li>
- *   <li>Supports null values but not null keys</li>
+ * <li>Fixed-size cache with configurable capacity</li>
+ * <li>Constant time O(1) operations for get and put</li>
+ * <li>Thread-unsafe - should be externally synchronized if used in concurrent environments</li>
+ * <li>Supports null values but not null keys</li>
  * </ul>
  *
  * <p>Implementation Details:</p>
  * <ul>
- *   <li>Uses a HashMap for O(1) key-value lookups</li>
- *   <li>Maintains a doubly-linked list for tracking access order</li>
- *   <li>The head of the list contains the least recently used item</li>
- *   <li>The tail of the list contains the most recently used item</li>
+ * <li>Uses a HashMap for O(1) key-value lookups</li>
+ * <li>Maintains a doubly-linked list for tracking access order</li>
+ * <li>The head of the list contains the least recently used item</li>
+ * <li>The tail of the list contains the most recently used item</li>
  * </ul>
  *
  * <p>Example usage:</p>
@@ -56,10 +57,11 @@ public class LRUCache<K, V> {
     }
 
     /**
-     * Returns the current capacity of the cache.
-     *
-     * @param newCapacity the new capacity of the cache
-     */
+ *
+ * Returns the current capacity of the cache.
+ *
+ * @param newCapacity the new capacity of the cache
+ */
     private void setCapacity(int newCapacity) {
         checkCapacity(newCapacity);
         for (int i = data.size(); i > newCapacity; i--) {
@@ -70,10 +72,11 @@ public class LRUCache<K, V> {
     }
 
     /**
-     * Evicts the least recently used item from the cache.
-     *
-     * @return the evicted entry
-     */
+ *
+ * Evicts the least recently used item from the cache.
+ *
+ * @return the evicted entry
+ */
     private Entry<K, V> evict() {
         if (head == null) {
             throw new RuntimeException("cache cannot be empty!");
@@ -86,10 +89,11 @@ public class LRUCache<K, V> {
     }
 
     /**
-     * Checks if the capacity is valid.
-     *
-     * @param capacity the capacity to check
-     */
+ *
+ * Checks if the capacity is valid.
+ *
+ * @param capacity the capacity to check
+ */
     private void checkCapacity(int capacity) {
         if (capacity <= 0) {
             throw new RuntimeException("capacity must greater than 0!");
@@ -97,13 +101,14 @@ public class LRUCache<K, V> {
     }
 
     /**
-     * Returns the value to which the specified key is mapped, or null if this cache contains no
-     * mapping for the key.
-     *
-     * @param key the key whose associated value is to be returned
-     * @return the value to which the specified key is mapped, or null if this cache contains no
-     * mapping for the key
-     */
+ *
+ * Returns the value to which the specified key is mapped, or null if this cache contains no
+ * mapping for the key.
+ *
+ * @param key the key whose associated value is to be returned
+ * @return the value to which the specified key is mapped, or null if this cache contains no
+ * mapping for the key
+ */
     public V get(K key) {
         if (!data.containsKey(key)) {
             return null;
@@ -114,10 +119,11 @@ public class LRUCache<K, V> {
     }
 
     /**
-     * Moves the specified entry to the end of the list.
-     *
-     * @param entry the entry to move
-     */
+ *
+ * Moves the specified entry to the end of the list.
+ *
+ * @param entry the entry to move
+ */
     private void moveNodeToLast(Entry<K, V> entry) {
         if (tail == entry) {
             return;
@@ -140,11 +146,12 @@ public class LRUCache<K, V> {
     }
 
     /**
-     * Associates the specified value with the specified key in this cache.
-     *
-     * @param key the key with which the specified value is to be associated
-     * @param value the value to be associated with the specified key
-     */
+ *
+ * Associates the specified value with the specified key in this cache.
+ *
+ * @param key the key with which the specified value is to be associated
+ * @param value the value to be associated with the specified key
+ */
     public void put(K key, V value) {
         if (data.containsKey(key)) {
             final Entry<K, V> existingEntry = data.get(key);
@@ -167,10 +174,11 @@ public class LRUCache<K, V> {
     }
 
     /**
-     * Adds a new entry to the end of the list.
-     *
-     * @param newEntry the entry to add
-     */
+ *
+ * Adds a new entry to the end of the list.
+ *
+ * @param newEntry the entry to add
+ */
     private void addNewEntry(Entry<K, V> newEntry) {
         if (data.isEmpty()) {
             head = newEntry;

@@ -2,9 +2,11 @@ package com.thealgorithms.sorts;
 
 public class CircleSort implements SortAlgorithm {
 
-    /* This method implements the circle sort
-     * @param array The array to be sorted
-     */
+    /*
+ * * This method implements the circle sort
+ * * @param array The array to be sorted
+ * *
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         if (array.length == 0) {
@@ -16,15 +18,16 @@ public class CircleSort implements SortAlgorithm {
     }
 
     /**
-     * Recursively sorts the array in a circular manner by comparing elements
-     * from the start and end of the current segment.
-     *
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @param array The array to be sorted
-     * @param left  The left boundary of the current segment being sorted
-     * @param right The right boundary of the current segment being sorted
-     * @return true if any elements were swapped during the sort; false otherwise
-     */
+ *
+ * Recursively sorts the array in a circular manner by comparing elements
+ * from the start and end of the current segment.
+ *
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @param array The array to be sorted
+ * @param left  The left boundary of the current segment being sorted
+ * @param right The right boundary of the current segment being sorted
+ * @return true if any elements were swapped during the sort; false otherwise
+ */
     private <T extends Comparable<T>> boolean doSort(final T[] array, final int left, final int right) {
         boolean swapped = false;
 

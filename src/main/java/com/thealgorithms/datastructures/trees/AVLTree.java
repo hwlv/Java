@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * Represents an AVL Tree, a self-balancing binary search tree.
  * In an AVL tree, the heights of the two child subtrees of any node
  * differ by at most one. If they differ by more than one at any time,
@@ -32,11 +33,12 @@ public class AVLTree {
     }
 
     /**
-     * Inserts a new key into the AVL tree.
-     *
-     * @param key the key to be inserted
-     * @return {@code true} if the key was inserted, {@code false} if the key already exists
-     */
+ *
+ * Inserts a new key into the AVL tree.
+ *
+ * @param key the key to be inserted
+ * @return {@code true} if the key was inserted, {@code false} if the key already exists
+ */
     public boolean insert(int key) {
         if (root == null) {
             root = new Node(key, null);
@@ -67,10 +69,11 @@ public class AVLTree {
     }
 
     /**
-     * Deletes a key from the AVL tree.
-     *
-     * @param delKey the key to be deleted
-     */
+ *
+ * Deletes a key from the AVL tree.
+ *
+ * @param delKey the key to be deleted
+ */
     public void delete(int delKey) {
         if (root == null) {
             return;
@@ -124,10 +127,11 @@ public class AVLTree {
     }
 
     /**
-     * Returns a list of balance factors for each node in the tree.
-     *
-     * @return a list of integers representing the balance factors of the nodes
-     */
+ *
+ * Returns a list of balance factors for each node in the tree.
+ *
+ * @return a list of integers representing the balance factors of the nodes
+ */
     public List<Integer> returnBalance() {
         List<Integer> balances = new ArrayList<>();
         returnBalance(root, balances);
@@ -143,11 +147,12 @@ public class AVLTree {
     }
 
     /**
-     * Searches for a key in the AVL tree.
-     *
-     * @param key the key to be searched
-     * @return true if the key is found, false otherwise
-     */
+ *
+ * Searches for a key in the AVL tree.
+ *
+ * @param key the key to be searched
+ * @return true if the key is found, false otherwise
+ */
     public boolean search(int key) {
         Node result = searchHelper(this.root, key);
         return result != null;

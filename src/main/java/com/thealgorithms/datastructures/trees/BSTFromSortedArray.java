@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.trees;
 import com.thealgorithms.datastructures.trees.BinaryTree.Node;
 
 /**
+ *
  * Given a sorted array. Create a balanced binary search tree from it.
  *
  * Steps: 1. Find the middle element of array. This will act as root 2. Use the

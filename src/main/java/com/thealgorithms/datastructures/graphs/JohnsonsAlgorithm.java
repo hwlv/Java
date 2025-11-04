@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
+ *
  * This class implements Johnson's algorithm for finding all-pairs shortest paths in a weighted,
  * directed graph that may contain negative edge weights.
  *
@@ -27,16 +28,17 @@ public final class JohnsonsAlgorithm {
     }
 
     /**
-     * Executes Johnson's algorithm on the given graph.
-     * Steps:
-     * 1. Add a new vertex to the graph and run Bellman-Ford to compute modified weights
-     * 2. t the graph using the modified weights
-     * 3. Run Dijkstra's algorithm for each vertex to compute the shortest paths
-     * The final result is a 2D array of shortest distances between all pairs of vertices.
-     *
-     * @param graph The input graph represented as an adjacency matrix.
-     * @return A 2D array representing the shortest distances between all pairs of vertices.
-     */
+ *
+ * Executes Johnson's algorithm on the given graph.
+ * Steps:
+ * 1. Add a new vertex to the graph and run Bellman-Ford to compute modified weights
+ * 2. t the graph using the modified weights
+ * 3. Run Dijkstra's algorithm for each vertex to compute the shortest paths
+ * The final result is a 2D array of shortest distances between all pairs of vertices.
+ *
+ * @param graph The input graph represented as an adjacency matrix.
+ * @return A 2D array representing the shortest distances between all pairs of vertices.
+ */
     public static double[][] johnsonAlgorithm(double[][] graph) {
         int numVertices = graph.length;
         double[][] edges = convertToEdgeList(graph);
@@ -54,11 +56,12 @@ public final class JohnsonsAlgorithm {
     }
 
     /**
-     * Converts the adjacency matrix representation of the graph to an edge list.
-     *
-     * @param graph The input graph as an adjacency matrix.
-     * @return An array of edges, where each edge is represented as [from, to, weight].
-     */
+ *
+ * Converts the adjacency matrix representation of the graph to an edge list.
+ *
+ * @param graph The input graph as an adjacency matrix.
+ * @return An array of edges, where each edge is represented as [from, to, weight].
+ */
     public static double[][] convertToEdgeList(double[][] graph) {
         int numVertices = graph.length;
         List<double[]> edgeList = new ArrayList<>();
@@ -76,13 +79,14 @@ public final class JohnsonsAlgorithm {
     }
 
     /**
-     * Implements the Bellman-Ford algorithm to compute the shortest paths from a new vertex
-     * to all other vertices. This is used to calculate the weight function h(v) for reweighting.
-     *
-     * @param edges The edge list of the graph.
-     * @param numVertices The number of vertices in the original graph.
-     * @return An array of modified weights for each vertex.
-     */
+ *
+ * Implements the Bellman-Ford algorithm to compute the shortest paths from a new vertex
+ * to all other vertices. This is used to calculate the weight function h(v) for reweighting.
+ *
+ * @param edges The edge list of the graph.
+ * @param numVertices The number of vertices in the original graph.
+ * @return An array of modified weights for each vertex.
+ */
     private static double[] bellmanFord(double[][] edges, int numVertices) {
         double[] dist = new double[numVertices + 1];
         Arrays.fill(dist, INF);
@@ -120,12 +124,13 @@ public final class JohnsonsAlgorithm {
     }
 
     /**
-     * Reweights the graph using the modified weights computed by Bellman-Ford.
-     *
-     * @param graph The original graph.
-     * @param modifiedWeights The modified weights from Bellman-Ford.
-     * @return The reweighted graph.
-     */
+ *
+ * Reweights the graph using the modified weights computed by Bellman-Ford.
+ *
+ * @param graph The original graph.
+ * @param modifiedWeights The modified weights from Bellman-Ford.
+ * @return The reweighted graph.
+ */
     public static double[][] reweightGraph(double[][] graph, double[] modifiedWeights) {
         int numVertices = graph.length;
         double[][] reweightedGraph = new double[numVertices][numVertices];
@@ -143,13 +148,14 @@ public final class JohnsonsAlgorithm {
     }
 
     /**
-     * Implements Dijkstra's algorithm for finding shortest paths from a source vertex.
-     *
-     * @param reweightedGraph The reweighted graph to run Dijkstra's on.
-     * @param source The source vertex.
-     * @param modifiedWeights The modified weights from Bellman-Ford.
-     * @return An array of shortest distances from the source to all other vertices.
-     */
+ *
+ * Implements Dijkstra's algorithm for finding shortest paths from a source vertex.
+ *
+ * @param reweightedGraph The reweighted graph to run Dijkstra's on.
+ * @param source The source vertex.
+ * @param modifiedWeights The modified weights from Bellman-Ford.
+ * @return An array of shortest distances from the source to all other vertices.
+ */
     public static double[] dijkstra(double[][] reweightedGraph, int source, double[] modifiedWeights) {
         int numVertices = reweightedGraph.length;
         double[] dist = new double[numVertices];
@@ -179,13 +185,14 @@ public final class JohnsonsAlgorithm {
     }
 
     /**
-     * Finds the vertex with the minimum distance value from the set of vertices
-     * not yet included in the shortest path tree.
-     *
-     * @param dist Array of distances.
-     * @param visited Array of visited vertices.
-     * @return The index of the vertex with minimum distance.
-     */
+ *
+ * Finds the vertex with the minimum distance value from the set of vertices
+ * not yet included in the shortest path tree.
+ *
+ * @param dist Array of distances.
+ * @param visited Array of visited vertices.
+ * @return The index of the vertex with minimum distance.
+ */
     public static int minDistance(double[] dist, boolean[] visited) {
         double min = INF;
         int minIndex = -1;

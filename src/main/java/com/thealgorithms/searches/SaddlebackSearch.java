@@ -1,6 +1,7 @@
 package com.thealgorithms.searches;
 
 /**
+ *
  * Program to perform Saddleback Search Given a sorted 2D array(elements are
  * sorted across every row and column, assuming ascending order) of size n*m we
  * can search a given element in O(n+m)
@@ -19,16 +20,17 @@ public final class SaddlebackSearch {
     }
 
     /**
-     * This method performs Saddleback Search
-     *
-     * @param arr The **Sorted** array in which we will search the element.
-     * @param row the current row.
-     * @param col the current column.
-     * @param key the element that we want to search for.
-     * @throws IllegalArgumentException if the array is empty.
-     * @return The index(row and column) of the element if found. Else returns
-     * -1 -1.
-     */
+ *
+ * This method performs Saddleback Search
+ *
+ * @param arr The **Sorted** array in which we will search the element.
+ * @param row the current row.
+ * @param col the current column.
+ * @param key the element that we want to search for.
+ * @throws IllegalArgumentException if the array is empty.
+ * @return The index(row and column) of the element if found. Else returns
+ * -1 -1.
+ */
     static int[] find(int[][] arr, int row, int col, int key) {
         if (arr.length == 0) {
             throw new IllegalArgumentException("Array is empty");

@@ -3,6 +3,7 @@ package com.thealgorithms.searches;
 import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
+ *
  * Binary search is one of the most popular algorithms This class represents
  * iterative version {@link BinarySearch} Iterative binary search is likely to
  * have lower constant factors because it doesn't involve the overhead of
@@ -21,12 +22,13 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 public final class IterativeBinarySearch implements SearchAlgorithm {
 
     /**
-     * This method implements an iterative version of binary search algorithm
-     *
-     * @param array a sorted array
-     * @param key the key to search in array
-     * @return the index of key in the array or -1 if not found
-     */
+ *
+ * This method implements an iterative version of binary search algorithm
+ *
+ * @param array a sorted array
+ * @param key the key to search in array
+ * @return the index of key in the array or -1 if not found
+ */
     @Override
     public <T extends Comparable<T>> int find(T[] array, T key) {
         int l;

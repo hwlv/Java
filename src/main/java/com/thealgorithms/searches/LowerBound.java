@@ -3,6 +3,7 @@ package com.thealgorithms.searches;
 import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
+ *
  * The LowerBound method is used to return an index pointing to the first
  * element in the range [first, last) which has a value not less than val, i.e.
  * the index of the next smallest number just greater than or equal to that
@@ -23,31 +24,33 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 class LowerBound implements SearchAlgorithm {
 
     /**
-     * @param array is an array where the LowerBound value is to be found
-     * @param key is an element for which the LowerBound is to be found
-     * @param <T> is any comparable type
-     * @return index of the LowerBound element
-     */
+ *
+ * @param array is an array where the LowerBound value is to be found
+ * @param key is an element for which the LowerBound is to be found
+ * @param <T> is any comparable type
+ * @return index of the LowerBound element
+ */
     @Override
     public <T extends Comparable<T>> int find(T[] array, T key) {
         return search(array, key, 0, array.length - 1);
     }
 
     /**
-     * This method implements the Generic Binary Search
-     *
-     * @param array The array to make the binary search
-     * @param key The number you are looking for
-     * @param left The lower bound
-     * @param right The upper bound
-     * @return the location of the key
-     */
+ *
+ * This method implements the Generic Binary Search
+ *
+ * @param array The array to make the binary search
+ * @param key The number you are looking for
+ * @param left The lower bound
+ * @param right The upper bound
+ * @return the location of the key
+ */
     private <T extends Comparable<T>> int search(T[] array, T key, int left, int right) {
         if (right <= left) {
             return left;
         }
 
-        // find median
+        // find median / 查找 中位数
         int median = (left + right) >>> 1;
         int comp = key.compareTo(array[median]);
 

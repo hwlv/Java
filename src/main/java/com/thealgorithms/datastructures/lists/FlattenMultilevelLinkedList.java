@@ -1,5 +1,6 @@
 package com.thealgorithms.datastructures.lists;
 /**
+ *
  * Implements an algorithm to flatten a multilevel linked list.
  *
  * In this specific problem structure, each node has a `next` pointer (to the
@@ -15,15 +16,17 @@ package com.thealgorithms.datastructures.lists;
  */
 public final class FlattenMultilevelLinkedList {
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private FlattenMultilevelLinkedList() {
     }
     /**
-     * Node represents an element in the multilevel linked list. It contains the
-     * integer data, a reference to the next node at the same level, and a
-     * reference to the head of a child list.
-     */
+ *
+ * Node represents an element in the multilevel linked list. It contains the
+ * integer data, a reference to the next node at the same level, and a
+ * reference to the head of a child list.
+ */
     static class Node {
         int data;
         Node next;
@@ -37,13 +40,14 @@ public final class FlattenMultilevelLinkedList {
     }
 
     /**
-     * Merges two sorted linked lists (connected via the `child` pointer).
-     * This is a helper function for the main flatten algorithm.
-     *
-     * @param a The head of the first sorted list.
-     * @param b The head of the second sorted list.
-     * @return The head of the merged sorted list.
-     */
+ *
+ * Merges two sorted linked lists (connected via the `child` pointer).
+ * This is a helper function for the main flatten algorithm.
+ *
+ * @param a The head of the first sorted list.
+ * @param b The head of the second sorted list.
+ * @return The head of the merged sorted list.
+ */
     private static Node merge(Node a, Node b) {
         // If one of the lists is empty, return the other.
         if (a == null) {
@@ -68,12 +72,13 @@ public final class FlattenMultilevelLinkedList {
     }
 
     /**
-     * Flattens a multilevel linked list into a single sorted list.
-     * The flattened list is connected using the `child` pointers.
-     *
-     * @param head The head of the top-level list (connected via `next` pointers).
-     * @return The head of the fully flattened and sorted list.
-     */
+ *
+ * Flattens a multilevel linked list into a single sorted list.
+ * The flattened list is connected using the `child` pointers.
+ *
+ * @param head The head of the top-level list (connected via `next` pointers).
+ * @return The head of the fully flattened and sorted list.
+ */
     public static Node flatten(Node head) {
         // Base case: if the list is empty or has only one node, it's already flattened.
         if (head == null || head.next == null) {

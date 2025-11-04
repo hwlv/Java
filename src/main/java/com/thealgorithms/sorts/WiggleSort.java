@@ -7,6 +7,7 @@ import static com.thealgorithms.searches.QuickSelect.select;
 import java.util.Arrays;
 
 /**
+ *
  * A wiggle sort implementation based on John L.s' answer in
  * https://cs.stackexchange.com/questions/125372/how-to-wiggle-sort-an-array-in-linear-time-complexity
  * Also have a look at:
@@ -27,12 +28,13 @@ public class WiggleSort implements SortAlgorithm {
     }
 
     /**
-     * Modified Dutch National Flag Sort. See also: sorts/DutchNationalFlagSort
-     *
-     * @param sortThis array to sort into group "greater", "equal" and "smaller" than median
-     * @param median   defines the groups
-     * @param <T>      extends interface Comparable
-     */
+ *
+ * Modified Dutch National Flag Sort. See also: sorts/DutchNationalFlagSort
+ *
+ * @param sortThis array to sort into group "greater", "equal" and "smaller" than median
+ * @param median   defines the groups
+ * @param <T>      extends interface Comparable
+ */
     private <T extends Comparable<T>> void triColorSort(T[] sortThis, T median) {
         int n = sortThis.length;
         int i = 0;

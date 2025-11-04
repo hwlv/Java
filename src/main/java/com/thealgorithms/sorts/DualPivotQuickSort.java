@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * Dual Pivot Quick Sort Algorithm
  *
  * @author Debasish Biswas (https://github.com/debasishbsws) *
@@ -9,12 +10,14 @@ package com.thealgorithms.sorts;
 public class DualPivotQuickSort implements SortAlgorithm {
 
     /**
-     * Sorts an array using the Dual Pivot QuickSort algorithm.
-     *
-     * @param array The array to be sorted
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @return The sorted array
-     */
+ *
+ * Sorts an array using the Dual Pivot QuickSort algorithm.
+ *
+ * @param array The array to be sorted
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @return The sorted array
+ * @返回 The 已排序的 数组
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(final T[] array) {
         if (array.length <= 1) {
@@ -26,13 +29,14 @@ public class DualPivotQuickSort implements SortAlgorithm {
     }
 
     /**
-     * Recursively applies the Dual Pivot QuickSort algorithm to subarrays.
-     *
-     * @param array The array to be sorted
-     * @param left  The starting index of the subarray
-     * @param right The ending index of the subarray
-     * @param <T>   The type of elements in the array, which must be comparable
-     */
+ *
+ * Recursively applies the Dual Pivot QuickSort algorithm to subarrays.
+ *
+ * @param array The array to be sorted
+ * @param left  The starting index of the subarray
+ * @param right The ending index of the subarray
+ * @param <T>   The type of elements in the array, which must be comparable
+ */
     private static <T extends Comparable<T>> void dualPivotQuicksort(final T[] array, final int left, final int right) {
         if (left < right) {
             final int[] pivots = partition(array, left, right);
@@ -44,14 +48,15 @@ public class DualPivotQuickSort implements SortAlgorithm {
     }
 
     /**
-     * Partitions the array into three parts using two pivots.
-     *
-     * @param array The array to be partitioned
-     * @param left  The starting index for partitioning
-     * @param right The ending index for partitioning
-     * @param <T>   The type of elements in the array, which must be comparable
-     * @return An array containing the indices of the two pivots
-     */
+ *
+ * Partitions the array into three parts using two pivots.
+ *
+ * @param array The array to be partitioned
+ * @param left  The starting index for partitioning
+ * @param right The ending index for partitioning
+ * @param <T>   The type of elements in the array, which must be comparable
+ * @return An array containing the indices of the two pivots
+ */
     private static <T extends Comparable<T>> int[] partition(final T[] array, int left, final int right) {
         if (SortUtils.greater(array[left], array[right])) {
             SortUtils.swap(array, left, right);

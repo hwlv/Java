@@ -1,17 +1,20 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * Class that implements the Selection Sort algorithm using recursion.
  */
 public class SelectionSortRecursive implements SortAlgorithm {
 
     /**
-     * Sorts an array using recursive selection sort.
-     *
-     * @param array the array to be sorted
-     * @param <T>   the type of elements in the array (must be Comparable)
-     * @return the sorted array
-     */
+ *
+ * Sorts an array using recursive selection sort.
+ *
+ * @param array the array to be sorted
+ * @param <T>   the type of elements in the array (must be Comparable)
+ * @return the sorted array
+ * @返回 the 已排序的 数组
+ */
     public <T extends Comparable<T>> T[] sort(T[] array) {
         if (array.length == 0) {
             return array;
@@ -21,12 +24,13 @@ public class SelectionSortRecursive implements SortAlgorithm {
     }
 
     /**
-     * Recursively sorts the array using selection sort.
-     *
-     * @param array the array to be sorted
-     * @param index the current index to start sorting from
-     * @param <T>   the type of elements in the array (must be Comparable)
-     */
+ *
+ * Recursively sorts the array using selection sort.
+ *
+ * @param array the array to be sorted
+ * @param index the current index to start sorting from
+ * @param <T>   the type of elements in the array (must be Comparable)
+ */
     private static <T extends Comparable<T>> void recursiveSelectionSort(T[] array, final int index) {
         if (index == array.length - 1) {
             return;
@@ -39,13 +43,14 @@ public class SelectionSortRecursive implements SortAlgorithm {
     }
 
     /**
-     * Finds the index of the minimum element in the array starting from the given index.
-     *
-     * @param array the array to search
-     * @param start the starting index for the search
-     * @param <T>   the type of elements in the array
-     * @return the index of the minimum element
-     */
+ *
+ * Finds the index of the minimum element in the array starting from the given index.
+ *
+ * @param array the array to search
+ * @param start the starting index for the search
+ * @param <T>   the type of elements in the array
+ * @return the index of the minimum element
+ */
     private static <T extends Comparable<T>> int findMinIndex(T[] array, final int start) {
         // Base case: if start is the last index, return start
         if (start == array.length - 1) {

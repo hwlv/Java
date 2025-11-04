@@ -1,13 +1,14 @@
 package com.thealgorithms.datastructures.disjointsetunion;
 
 /**
+ *
  * Disjoint Set Union (DSU) with Union by Size.
  * This data structure tracks a set of elements partitioned into disjoint (non-overlapping) subsets.
  * It supports two primary operations efficiently:
  *
  * <ul>
- *     <li>Find: Determine which subset a particular element belongs to.</li>
- *     <li>Union: Merge two subsets into a single subset using union by size.</li>
+ * <li>Find: Determine which subset a particular element belongs to.</li>
+ * <li>Union: Merge two subsets into a single subset using union by size.</li>
  * </ul>
  *
  * Union by size always attaches the smaller tree under the root of the larger tree.
@@ -17,9 +18,10 @@ package com.thealgorithms.datastructures.disjointsetunion;
  */
 public class DisjointSetUnionBySize<T> {
     /**
-     * Node class for DSU by size.
-     * Each node keeps track of its parent and the size of the set it represents.
-     */
+ *
+ * Node class for DSU by size.
+ * Each node keeps track of its parent and the size of the set it represents.
+ */
     public static class Node<T> {
         public T value;
         public Node<T> parent;
@@ -33,20 +35,22 @@ public class DisjointSetUnionBySize<T> {
     }
 
     /**
-     * Creates a new disjoint set containing the single specified element.
-     * @param value the element to be placed in a new singleton set
-     * @return a node representing the new set
-     */
+ *
+ * Creates a new disjoint set containing the single specified element.
+ * @param value the element to be placed in a new singleton set
+ * @return a node representing the new set
+ */
     public Node<T> makeSet(final T value) {
         return new Node<>(value);
     }
 
     /**
-     * Finds and returns the representative (root) of the set containing the given node.
-     * This method applies path compression to flatten the tree structure for future efficiency.
-     * @param node the node whose set representative is to be found
-     * @return the representative (root) node of the set
-     */
+ *
+ * Finds and returns the representative (root) of the set containing the given node.
+ * This method applies path compression to flatten the tree structure for future efficiency.
+ * @param node the node whose set representative is to be found
+ * @return the representative (root) node of the set
+ */
     public Node<T> findSet(Node<T> node) {
         if (node != node.parent) {
             node.parent = findSet(node.parent); // path compression
@@ -55,11 +59,12 @@ public class DisjointSetUnionBySize<T> {
     }
 
     /**
-     * Merges the sets containing the two given nodes using union by size.
-     * The root of the smaller set is attached to the root of the larger set.
-     * @param x a node in the first set
-     * @param y a node in the second set
-     */
+ *
+ * Merges the sets containing the two given nodes using union by size.
+ * The root of the smaller set is attached to the root of the larger set.
+ * @param x a node in the first set
+ * @param y a node in the second set
+ */
     public void unionSets(Node<T> x, Node<T> y) {
         Node<T> rootX = findSet(x);
         Node<T> rootY = findSet(y);

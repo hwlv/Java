@@ -7,6 +7,7 @@ import java.util.LinkedHashMap;
 import java.util.LinkedList;
 
 /**
+ *
  * The Topological Sorting algorithm linearly orders a DAG or Directed Acyclic Graph into
  * a linked list. A Directed Graph is proven to be acyclic when a DFS or Depth First Search is
  * performed, yielding no back-edges.
@@ -21,8 +22,10 @@ public final class TopologicalSort {
     }
 
     /*
-     * Enum to represent the colors for the depth first search
-     * */
+ * *
+ * * Enum to represent the colors for the depth first search
+ * * *
+ */
     private enum Color {
         WHITE,
         GRAY,
@@ -30,23 +33,31 @@ public final class TopologicalSort {
     }
 
     /*
-     * Class to represent vertices
-     * */
+ * *
+ * * Class to represent vertices
+ * * *
+ */
     private static class Vertex {
 
         /*
-         * Name of vertex
-         * */
+ * *
+ * * Name of vertex
+ * * *
+ */
         public final String label;
 
         /*
-         * Represents the category of visit in DFS
-         * */
+ * *
+ * * Represents the category of visit in DFS
+ * * *
+ */
         public Color color = Color.WHITE;
 
         /*
-         * The array of names of descendant vertices
-         * */
+ * *
+ * * The array of names of descendant vertices
+ * * *
+ */
         public final ArrayList<String> next = new ArrayList<>();
 
         Vertex(String label) {
@@ -55,18 +66,24 @@ public final class TopologicalSort {
     }
 
     /*
-     * Graph class uses the adjacency list representation
-     * */
+ * *
+ * * Graph class uses the adjacency list representation
+ * * *
+ */
     static class Graph {
 
         /*
-         * Adjacency list representation
-         * */
+ * *
+ * * Adjacency list representation
+ * * *
+ */
         private final HashMap<String, Vertex> adj = new LinkedHashMap<>();
 
         /*
-         * Function to add an edge to the graph
-         * */
+ * *
+ * * Function to add an edge to the graph
+ * * *
+ */
         public void addEdge(String label, String... next) {
             adj.put(label, new Vertex(label));
             if (!next[0].isEmpty()) {
@@ -76,19 +93,21 @@ public final class TopologicalSort {
     }
 
     /*
-     * Depth First Search
-     *
-     * DFS(G)
-     *   for each vertex u ∈ G.V
-     *       u.color = WHITE
-     *       u.π = NIL
-     *   time = 0
-     *   for each vertex u ∈ G.V
-     *   if u.color == WHITE
-     *       DFS-VISIT(G, u)
-     *
-     * Performed in Θ(V + E) time
-     * */
+ * *
+ * * Depth First Search
+ * *
+ * * DFS(G)
+ * *   for each vertex u ∈ G.V
+ * *       u.color = WHITE
+ * *       u.π = NIL
+ * *   time = 0
+ * *   for each vertex u ∈ G.V
+ * *   if u.color == WHITE
+ * *       DFS-VISIT(G, u)
+ * *
+ * * Performed in Θ(V + E) time
+ * * *
+ */
     public static LinkedList<String> sort(Graph graph) {
         LinkedList<String> list = new LinkedList<>();
         graph.adj.forEach((name, vertex) -> {
@@ -100,20 +119,22 @@ public final class TopologicalSort {
     }
 
     /*
-     * Depth First Search Visit
-     *
-     * DFS-Visit(G, u)
-     *   time = time + 1
-     *   u.d = time
-     *   u.color = GRAY
-     *   for each v ∈ G.Adj[u]
-     *       if v.color == WHITE
-     *           v.π = u
-     *           DFS-Visit(G, u)
-     *   u.color = BLACK
-     *   time = time + 1
-     *   u.f = time
-     * */
+ * *
+ * * Depth First Search Visit
+ * *
+ * * DFS-Visit(G, u)
+ * *   time = time + 1
+ * *   u.d = time
+ * *   u.color = GRAY
+ * *   for each v ∈ G.Adj[u]
+ * *       if v.color == WHITE
+ * *           v.π = u
+ * *           DFS-Visit(G, u)
+ * *   u.color = BLACK
+ * *   time = time + 1
+ * *   u.f = time
+ * * *
+ */
     private static String sort(Graph graph, Vertex u, LinkedList<String> list) {
         u.color = Color.GRAY;
         graph.adj.get(u.label).next.forEach(label -> {
@@ -121,11 +142,13 @@ public final class TopologicalSort {
                 list.addFirst(sort(graph, graph.adj.get(label), list));
             } else if (graph.adj.get(label).color == Color.GRAY) {
                 /*
-                 * A back edge exists if an edge (u, v) connects a vertex u to its ancestor vertex v
-                 * in a depth first tree. If v.d ≤ u.d < u.f ≤ v.f
-                 *
-                 * In many cases, we will not know u.f, but v.color denotes the type of edge
-                 * */
+ * *
+ * * A back edge exists if an edge (u, v) connects a vertex u to its ancestor vertex v
+ * * in a depth first tree. If v.d ≤ u.d < u.f ≤ v.f
+ * *
+ * * In many cases, we will not know u.f, but v.color denotes the type of edge
+ * * *
+ */
                 throw new RuntimeException("This graph contains a cycle. No linear ordering is possible. Back edge: " + u.label + " -> " + label);
             }
         });

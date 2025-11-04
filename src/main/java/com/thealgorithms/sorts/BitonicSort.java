@@ -4,6 +4,7 @@ import java.util.Arrays;
 import java.util.function.BiPredicate;
 
 /**
+ *
  * BitonicSort class implements the SortAlgorithm interface using the bitonic sort technique.
  */
 public class BitonicSort implements SortAlgorithm {
@@ -13,12 +14,14 @@ public class BitonicSort implements SortAlgorithm {
     }
 
     /**
-     * Sorts the given array using the Bitonic Sort algorithm.
-     *
-     * @param <T> the type of elements in the array, which must implement the Comparable interface
-     * @param array the array to be sorted
-     * @return the sorted array
-     */
+ *
+ * Sorts the given array using the Bitonic Sort algorithm.
+ *
+ * @param <T> the type of elements in the array, which must implement the Comparable interface
+ * @param array the array to be sorted
+ * @return the sorted array
+ * @返回 the 已排序的 数组
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         if (array.length == 0) {
@@ -52,14 +55,15 @@ public class BitonicSort implements SortAlgorithm {
     }
 
     /**
-     * Merges the bitonic sequence in the specified direction.
-     *
-     * @param <T> the type of elements in the array, which must be Comparable
-     * @param array the array containing the bitonic sequence to be merged
-     * @param low the starting index of the sequence to be merged
-     * @param cnt the number of elements in the sequence to be merged
-     * @param direction the direction of sorting
-     */
+ *
+ * Merges the bitonic sequence in the specified direction.
+ *
+ * @param <T> the type of elements in the array, which must be Comparable
+ * @param array the array containing the bitonic sequence to be merged
+ * @param low the starting index of the sequence to be merged
+ * @param cnt the number of elements in the sequence to be merged
+ * @param direction the direction of sorting
+ */
     private <T extends Comparable<T>> void bitonicMerge(T[] array, int low, int cnt, Direction direction) {
         if (cnt > 1) {
             final int k = cnt / 2;
@@ -77,11 +81,12 @@ public class BitonicSort implements SortAlgorithm {
     }
 
     /**
-     * Finds the next power of two greater than or equal to the given number.
-     *
-     * @param n the number
-     * @return the next power of two
-     */
+ *
+ * Finds the next power of two greater than or equal to the given number.
+ *
+ * @param n the number
+ * @return the next power of two
+ */
     private static int nextPowerOfTwo(int n) {
         int count = 0;
 
@@ -99,13 +104,14 @@ public class BitonicSort implements SortAlgorithm {
     }
 
     /**
-     * Finds the maximum element in the given array.
-     *
-     * @param <T> the type of elements in the array, which must implement the Comparable interface
-     * @param array the array to be searched
-     * @return the maximum element in the array
-     * @throws IllegalArgumentException if the array is null or empty
-     */
+ *
+ * Finds the maximum element in the given array.
+ *
+ * @param <T> the type of elements in the array, which must implement the Comparable interface
+ * @param array the array to be searched
+ * @return the maximum element in the array
+ * @throws IllegalArgumentException if the array is null or empty
+ */
     private static <T extends Comparable<T>> T max(final T[] array) {
         return Arrays.stream(array).max(Comparable::compareTo).orElseThrow();
     }

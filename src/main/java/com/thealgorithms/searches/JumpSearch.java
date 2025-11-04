@@ -3,6 +3,7 @@ package com.thealgorithms.searches;
 import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
+ *
  * An implementation of the Jump Search algorithm.
  *
  * <p>
@@ -28,12 +29,13 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 public class JumpSearch implements SearchAlgorithm {
 
     /**
-     * Jump Search algorithm implementation.
-     *
-     * @param array the sorted array containing elements
-     * @param key   the element to be searched
-     * @return the index of {@code key} if found, otherwise -1
-     */
+ *
+ * Jump Search algorithm implementation.
+ *
+ * @param array the sorted array containing elements
+ * @param key   the element to be searched
+ * @return the index of {@code key} if found, otherwise -1
+ */
     @Override
     public <T extends Comparable<T>> int find(T[] array, T key) {
         int length = array.length;

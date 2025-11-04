@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * A Min Heap implementation where each node's key is lower than or equal to its children's keys.
  * This data structure provides O(log n) time complexity for insertion and deletion operations,
  * and O(1) for retrieving the minimum element.
@@ -16,8 +17,8 @@ import java.util.List;
  * Example usage:
  * ```java
  * List<HeapElement> elements = Arrays.asList(
- *     new HeapElement(5, "Five"),
- *     new HeapElement(2, "Two")
+ * new HeapElement(5, "Five"),
+ * new HeapElement(2, "Two")
  * );
  * MinHeap heap = new MinHeap(elements);
  * heap.insertElement(new HeapElement(1, "One"));
@@ -31,12 +32,13 @@ public class MinHeap implements Heap {
     private final List<HeapElement> minHeap;
 
     /**
-     * Constructs a new MinHeap from a list of elements.
-     * Null elements in the input list are ignored with a warning message.
-     *
-     * @param listElements List of HeapElement objects to initialize the heap
-     * @throws IllegalArgumentException if the input list is null
-     */
+ *
+ * Constructs a new MinHeap from a list of elements.
+ * Null elements in the input list are ignored with a warning message.
+ *
+ * @param listElements List of HeapElement objects to initialize the heap
+ * @throws IllegalArgumentException if the input list is null
+ */
     public MinHeap(List<HeapElement> listElements) {
         if (listElements == null) {
             throw new IllegalArgumentException("Input list cannot be null");
@@ -64,13 +66,14 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * Retrieves the element at the specified index without removing it.
-     * Note: The index is 1-based for consistency with heap operations.
-     *
-     * @param elementIndex 1-based index of the element to retrieve
-     * @return HeapElement at the specified index
-     * @throws IndexOutOfBoundsException if the index is invalid
-     */
+ *
+ * Retrieves the element at the specified index without removing it.
+ * Note: The index is 1-based for consistency with heap operations.
+ *
+ * @param elementIndex 1-based index of the element to retrieve
+ * @return HeapElement at the specified index
+ * @throws IndexOutOfBoundsException if the index is invalid
+ */
     public HeapElement getElement(int elementIndex) {
         if ((elementIndex <= 0) || (elementIndex > minHeap.size())) {
             throw new IndexOutOfBoundsException("Index " + elementIndex + " is out of heap range [1, " + minHeap.size() + "]");
@@ -79,12 +82,13 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * Retrieves the key value of an element at the specified index.
-     *
-     * @param elementIndex 1-based index of the element
-     * @return double value representing the key
-     * @throws IndexOutOfBoundsException if the index is invalid
-     */
+ *
+ * Retrieves the key value of an element at the specified index.
+ *
+ * @param elementIndex 1-based index of the element
+ * @return double value representing the key
+ * @throws IndexOutOfBoundsException if the index is invalid
+ */
     private double getElementKey(int elementIndex) {
         if ((elementIndex <= 0) || (elementIndex > minHeap.size())) {
             throw new IndexOutOfBoundsException("Index " + elementIndex + " is out of heap range [1, " + minHeap.size() + "]");
@@ -93,11 +97,12 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * Swaps two elements in the heap.
-     *
-     * @param index1 1-based index of first element
-     * @param index2 1-based index of second element
-     */
+ *
+ * Swaps two elements in the heap.
+ *
+ * @param index1 1-based index of first element
+ * @param index2 1-based index of second element
+ */
     private void swap(int index1, int index2) {
         HeapElement temporaryElement = minHeap.get(index1 - 1);
         minHeap.set(index1 - 1, minHeap.get(index2 - 1));
@@ -105,11 +110,12 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * Maintains heap properties by moving an element down the heap.
-     * Used specifically during initialization.
-     *
-     * @param elementIndex 1-based index of the element to heapify
-     */
+ *
+ * Maintains heap properties by moving an element down the heap.
+ * Used specifically during initialization.
+ *
+ * @param elementIndex 1-based index of the element to heapify
+ */
     private void heapifyDown(int elementIndex) {
         int smallest = elementIndex - 1; // Convert to 0-based index
         int leftChild = 2 * elementIndex - 1;
@@ -137,11 +143,12 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * Moves an element up the heap until heap properties are satisfied.
-     * This operation is called after insertion to maintain heap properties.
-     *
-     * @param elementIndex 1-based index of the element to move up
-     */
+ *
+ * Moves an element up the heap until heap properties are satisfied.
+ * This operation is called after insertion to maintain heap properties.
+ *
+ * @param elementIndex 1-based index of the element to move up
+ */
     private void toggleUp(int elementIndex) {
         if (elementIndex <= 1) {
             return;
@@ -158,11 +165,12 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * Moves an element down the heap until heap properties are satisfied.
-     * This operation is called after deletion to maintain heap properties.
-     *
-     * @param elementIndex 1-based index of the element to move down
-     */
+ *
+ * Moves an element down the heap until heap properties are satisfied.
+ * This operation is called after deletion to maintain heap properties.
+ *
+ * @param elementIndex 1-based index of the element to move down
+ */
     private void toggleDown(int elementIndex) {
         double key = minHeap.get(elementIndex - 1).getKey();
         int size = minHeap.size();
@@ -190,11 +198,12 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * Extracts and returns the minimum element from the heap.
-     *
-     * @return HeapElement with the lowest key
-     * @throws EmptyHeapException if the heap is empty
-     */
+ *
+ * Extracts and returns the minimum element from the heap.
+ *
+ * @return HeapElement with the lowest key
+ * @throws EmptyHeapException if the heap is empty
+ */
     private HeapElement extractMin() throws EmptyHeapException {
         if (minHeap.isEmpty()) {
             throw new EmptyHeapException("Cannot extract from empty heap");
@@ -205,8 +214,9 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * {@inheritDoc}
-     */
+ *
+ * {@inheritDoc}
+ */
     @Override
     public void insertElement(HeapElement element) {
         if (element == null) {
@@ -217,8 +227,9 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * {@inheritDoc}
-     */
+ *
+ * {@inheritDoc}
+ */
     @Override
     public void deleteElement(int elementIndex) throws EmptyHeapException {
         if (minHeap.isEmpty()) {
@@ -244,27 +255,30 @@ public class MinHeap implements Heap {
     }
 
     /**
-     * {@inheritDoc}
-     */
+ *
+ * {@inheritDoc}
+ */
     @Override
     public HeapElement getElement() throws EmptyHeapException {
         return extractMin();
     }
 
     /**
-     * Returns the current size of the heap.
-     *
-     * @return number of elements in the heap
-     */
+ *
+ * Returns the current size of the heap.
+ *
+ * @return number of elements in the heap
+ */
     public int size() {
         return minHeap.size();
     }
 
     /**
-     * Checks if the heap is empty.
-     *
-     * @return true if the heap contains no elements
-     */
+ *
+ * Checks if the heap is empty.
+ *
+ * @return true if the heap contains no elements
+ */
     public boolean isEmpty() {
         return minHeap.isEmpty();
     }

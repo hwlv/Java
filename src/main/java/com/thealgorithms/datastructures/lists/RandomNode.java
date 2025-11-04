@@ -5,6 +5,7 @@ import java.util.List;
 import java.util.Random;
 
 /**
+ *
  * @author <a href="https://github.com/skmodi649">Suraj Kumar</a>
  * <p>
  * PROBLEM DESCRIPTION :
@@ -62,18 +63,19 @@ public class RandomNode {
     }
 
     /**
-     * OUTPUT :
-     * First output :
-     * Random Node : 25
-     * Second output :
-     * Random Node : 78
-     * Time Complexity : O(n)
-     * Auxiliary Space Complexity : O(1)
-     * Time Complexity : O(n)
-     * Auxiliary Space Complexity : O(1)
-     * Time Complexity : O(n)
-     * Auxiliary Space Complexity : O(1)
-     */
+ *
+ * OUTPUT :
+ * First output :
+ * Random Node : 25
+ * Second output :
+ * Random Node : 78
+ * Time Complexity : O(n)
+ * Auxiliary Space Complexity : O(1)
+ * Time Complexity : O(n)
+ * Auxiliary Space Complexity : O(1)
+ * Time Complexity : O(n)
+ * Auxiliary Space Complexity : O(1)
+ */
     // Driver program to test above functions
     public static void main(String[] args) {
         ListNode head = new ListNode(15);

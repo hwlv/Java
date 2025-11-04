@@ -12,7 +12,7 @@ class KMPSearch {
         int j = 0; // index for pat[]
 
         // Preprocess the pattern (calculate lps[]
-        // array)
+        // array) / 数组)
         computeLPSArray(pat, m, lps);
 
         int i = 0; // index for txt[]

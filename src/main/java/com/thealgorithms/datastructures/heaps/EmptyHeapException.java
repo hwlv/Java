@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.heaps;
 
 /**
+ *
  * @author Nicolas Renard Exception to be thrown if the getElement method is
  * used on an empty heap.
  */

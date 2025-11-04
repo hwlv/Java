@@ -4,6 +4,7 @@ import com.thealgorithms.maths.NumberOfDigits;
 import java.util.Arrays;
 
 /**
+ *
  * This class provides an implementation of the radix sort algorithm.
  * It sorts an array of nonnegative integers in increasing order.
  */
@@ -14,12 +15,14 @@ public final class RadixSort {
     }
 
     /**
-     * Sorts an array of nonnegative integers using the radix sort algorithm.
-     *
-     * @param array the array to be sorted
-     * @return the sorted array
-     * @throws IllegalArgumentException if any negative integers are found
-     */
+ *
+ * Sorts an array of nonnegative integers using the radix sort algorithm.
+ *
+ * @param array the array to be sorted
+ * @return the sorted array
+ * @返回 the 已排序的 数组
+ * @throws IllegalArgumentException if any negative integers are found
+ */
     public static int[] sort(int[] array) {
         if (array.length == 0) {
             return array;
@@ -31,11 +34,12 @@ public final class RadixSort {
     }
 
     /**
-     * Checks if the array contains any negative integers.
-     *
-     * @param array the array to be checked
-     * @throws IllegalArgumentException if any negative integers are found
-     */
+ *
+ * Checks if the array contains any negative integers.
+ *
+ * @param array the array to be checked
+ * @throws IllegalArgumentException if any negative integers are found
+ */
     private static void checkForNegativeInput(int[] array) {
         for (int number : array) {
             if (number < 0) {
@@ -52,11 +56,12 @@ public final class RadixSort {
     }
 
     /**
-     * A utility method to perform counting sort of array[] according to the digit represented by exp.
-     *
-     * @param array the array to be sorted
-     * @param exp   the exponent representing the current digit position
-     */
+ *
+ * A utility method to perform counting sort of array[] according to the digit represented by exp.
+ *
+ * @param array the array to be sorted
+ * @param exp   the exponent representing the current digit position
+ */
     private static void countingSortByDigit(int[] array, int exp) {
         int[] count = countDigits(array, exp);
         accumulateCounts(count);

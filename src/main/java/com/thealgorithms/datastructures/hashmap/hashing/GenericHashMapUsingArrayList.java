@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.LinkedList;
 
 /**
+ *
  * A generic implementation of a hash map using an array list of linked lists for collision resolution.
  * This class allows storage of key-value pairs with average-case constant time complexity for insertion,
  * deletion, and retrieval operations.
@@ -29,8 +30,9 @@ public class GenericHashMapUsingArrayList<K, V> {
     private int size; // Number of key-value pairs in the hash map
 
     /**
-     * Constructs a new empty hash map with an initial capacity of 10 buckets.
-     */
+ *
+ * Constructs a new empty hash map with an initial capacity of 10 buckets.
+ */
     public GenericHashMapUsingArrayList() {
         buckets = new ArrayList<>();
         for (int i = 0; i < 10; i++) {
@@ -40,12 +42,13 @@ public class GenericHashMapUsingArrayList<K, V> {
     }
 
     /**
-     * Associates the specified value with the specified key in this map.
-     * If the map previously contained a mapping for the key, the old value is replaced.
-     *
-     * @param key the key with which the specified value is to be associated
-     * @param value the value to be associated with the specified key
-     */
+ *
+ * Associates the specified value with the specified key in this map.
+ * If the map previously contained a mapping for the key, the old value is replaced.
+ *
+ * @param key the key with which the specified value is to be associated
+ * @param value the value to be associated with the specified key
+ */
     public void put(K key, V value) {
         int hash = Math.abs(key.hashCode() % buckets.size());
         LinkedList<Node> nodes = buckets.get(hash);
@@ -68,8 +71,9 @@ public class GenericHashMapUsingArrayList<K, V> {
     }
 
     /**
-     * Resizes the hash map by doubling the number of buckets and rehashing existing entries.
-     */
+ *
+ * Resizes the hash map by doubling the number of buckets and rehashing existing entries.
+ */
     private void reHash() {
         ArrayList<LinkedList<Node>> oldBuckets = buckets;
         buckets = new ArrayList<>();
@@ -85,11 +89,12 @@ public class GenericHashMapUsingArrayList<K, V> {
     }
 
     /**
-     * Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
-     *
-     * @param key the key whose associated value is to be returned
-     * @return the value associated with the specified key, or null if no mapping exists
-     */
+ *
+ * Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
+ *
+ * @param key the key whose associated value is to be returned
+ * @return the value associated with the specified key, or null if no mapping exists
+ */
     public V get(K key) {
         int hash = Math.abs(key.hashCode() % buckets.size());
         LinkedList<Node> nodes = buckets.get(hash);
@@ -102,10 +107,11 @@ public class GenericHashMapUsingArrayList<K, V> {
     }
 
     /**
-     * Removes the mapping for the specified key from this map if present.
-     *
-     * @param key the key whose mapping is to be removed from the map
-     */
+ *
+ * Removes the mapping for the specified key from this map if present.
+ *
+ * @param key the key whose mapping is to be removed from the map
+ */
     public void remove(K key) {
         int hash = Math.abs(key.hashCode() % buckets.size());
         LinkedList<Node> nodes = buckets.get(hash);
@@ -124,29 +130,32 @@ public class GenericHashMapUsingArrayList<K, V> {
     }
 
     /**
-     * Returns true if this map contains a mapping for the specified key.
-     *
-     * @param key the key whose presence in this map is to be tested
-     * @return true if this map contains a mapping for the specified key
-     */
+ *
+ * Returns true if this map contains a mapping for the specified key.
+ *
+ * @param key the key whose presence in this map is to be tested
+ * @return true if this map contains a mapping for the specified key
+ */
     public boolean containsKey(K key) {
         return get(key) != null;
     }
 
     /**
-     * Returns the number of key-value pairs in this map.
-     *
-     * @return the number of key-value pairs
-     */
+ *
+ * Returns the number of key-value pairs in this map.
+ *
+ * @return the number of key-value pairs
+ */
     public int size() {
         return this.size;
     }
 
     /**
-     * Returns a string representation of the map, containing all key-value pairs.
-     *
-     * @return a string representation of the map
-     */
+ *
+ * Returns a string representation of the map, containing all key-value pairs.
+ *
+ * @return a string representation of the map
+ */
     @Override
     public String toString() {
         StringBuilder builder = new StringBuilder();
@@ -168,18 +177,20 @@ public class GenericHashMapUsingArrayList<K, V> {
     }
 
     /**
-     * A private inner class representing a key-value pair (node) in the hash map.
-     */
+ *
+ * A private inner class representing a key-value pair (node) in the hash map.
+ */
     private class Node {
         K key;
         V val;
 
         /**
-         * Constructs a new Node with the specified key and value.
-         *
-         * @param key the key of the key-value pair
-         * @param val the value of the key-value pair
-         */
+ *
+ * Constructs a new Node with the specified key and value.
+ *
+ * @param key the key of the key-value pair
+ * @param val the value of the key-value pair
+ */
         Node(K key, V val) {
             this.key = key;
             this.val = val;

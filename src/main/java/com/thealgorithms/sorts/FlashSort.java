@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * Implementation of Flash Sort algorithm that implements the SortAlgorithm interface.
  *
  * Sorts an array using the Flash Sort algorithm.
@@ -12,13 +13,13 @@ package com.thealgorithms.sorts;
  * <p>
  * The method works as follows:
  * <ol>
- *     <li>Finds the minimum and maximum values in the array.</li>
- *     <li>Initializes a classification array `L` to keep track of the number of elements in each class.</li>
- *     <li>Computes a normalization constant `c1` to map elements into classes.</li>
- *     <li>Classifies each element of the array into the corresponding bucket in the classification array.</li>
- *     <li>Transforms the classification array to compute the starting indices of each bucket.</li>
- *     <li>Permutes the elements of the array into sorted order based on the classification.</li>
- *     <li>Uses insertion sort for the final arrangement to ensure complete sorting.</li>
+ * <li>Finds the minimum and maximum values in the array.</li>
+ * <li>Initializes a classification array `L` to keep track of the number of elements in each class.</li>
+ * <li>Computes a normalization constant `c1` to map elements into classes.</li>
+ * <li>Classifies each element of the array into the corresponding bucket in the classification array.</li>
+ * <li>Transforms the classification array to compute the starting indices of each bucket.</li>
+ * <li>Permutes the elements of the array into sorted order based on the classification.</li>
+ * <li>Uses insertion sort for the final arrangement to ensure complete sorting.</li>
  * </ol>
  */
 public class FlashSort implements SortAlgorithm {
@@ -46,12 +47,14 @@ public class FlashSort implements SortAlgorithm {
     }
 
     /**
-     * Sorts an array using the Flash Sort algorithm.
-     *
-     * @param array the array to be sorted.
-     * @param <T> the type of elements to be sorted, must be comparable.
-     * @return the sorted array.
-     */
+ *
+ * Sorts an array using the Flash Sort algorithm.
+ *
+ * @param array the array to be sorted.
+ * @param <T> the type of elements to be sorted, must be comparable.
+ * @return the sorted array.
+ * @返回 the 已排序的 数组.
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         flashSort(array);
@@ -59,11 +62,12 @@ public class FlashSort implements SortAlgorithm {
     }
 
     /**
-     * Sorts an array using the Flash Sort algorithm.
-     *
-     * @param arr the array to be sorted.
-     * @param <T> the type of elements to be sorted, must be comparable.
-     */
+ *
+ * Sorts an array using the Flash Sort algorithm.
+ *
+ * @param arr the array to be sorted.
+ * @param <T> the type of elements to be sorted, must be comparable.
+ */
     private <T extends Comparable<? super T>> void flashSort(T[] arr) {
         if (arr.length == 0) {
             return;
@@ -92,12 +96,13 @@ public class FlashSort implements SortAlgorithm {
     }
 
     /**
-     * Finds the minimum value in the array.
-     *
-     * @param arr the array to find the minimum value in.
-     * @param <T> the type of elements in the array, must be comparable.
-     * @return the minimum value in the array.
-     */
+ *
+ * Finds the minimum value in the array.
+ *
+ * @param arr the array to find the minimum value in.
+ * @param <T> the type of elements in the array, must be comparable.
+ * @return the minimum value in the array.
+ */
     private <T extends Comparable<? super T>> T findMin(final T[] arr) {
         T min = arr[0];
         for (int i = 1; i < arr.length; i++) {
@@ -109,12 +114,13 @@ public class FlashSort implements SortAlgorithm {
     }
 
     /**
-     * Finds the index of the maximum value in the array.
-     *
-     * @param arr the array to find the maximum value index in.
-     * @param <T> the type of elements in the array, must be comparable.
-     * @return the index of the maximum value in the array.
-     */
+ *
+ * Finds the index of the maximum value in the array.
+ *
+ * @param arr the array to find the maximum value index in.
+ * @param <T> the type of elements in the array, must be comparable.
+ * @return the index of the maximum value in the array.
+ */
     private <T extends Comparable<? super T>> int findMaxIndex(final T[] arr) {
         int maxIndex = 0;
         for (int i = 1; i < arr.length; i++) {
@@ -126,14 +132,15 @@ public class FlashSort implements SortAlgorithm {
     }
 
     /**
-     * Classifies elements of the array into the classification array classificationArray.
-     *
-     * @param arr the array to be classified.
-     * @param classificationArray the classification array holding the count of elements in each class.
-     * @param c1 the normalization constant used to map the elements to the classification array.
-     * @param min the minimum value in the array.
-     * @param <T> the type of elements in the array, must be comparable.
-     */
+ *
+ * Classifies elements of the array into the classification array classificationArray.
+ *
+ * @param arr the array to be classified.
+ * @param classificationArray the classification array holding the count of elements in each class.
+ * @param c1 the normalization constant used to map the elements to the classification array.
+ * @param min the minimum value in the array.
+ * @param <T> the type of elements in the array, must be comparable.
+ */
     private <T extends Comparable<? super T>> void classify(final T[] arr, final int[] classificationArray, final double c1, final T min) {
         for (int i = 0; i < arr.length; i++) {
             int k = (int) (c1 * arr[i].compareTo(min));
@@ -142,10 +149,11 @@ public class FlashSort implements SortAlgorithm {
     }
 
     /**
-     * Transforms the classification array classificationArray into the starting index array.
-     *
-     * @param classificationArray the classification array holding the count of elements in each class.
-     */
+ *
+ * Transforms the classification array classificationArray into the starting index array.
+ *
+ * @param classificationArray the classification array holding the count of elements in each class.
+ */
     private void transform(final int[] classificationArray) {
         for (int i = 1; i < classificationArray.length; i++) {
             classificationArray[i] += classificationArray[i - 1];
@@ -153,16 +161,17 @@ public class FlashSort implements SortAlgorithm {
     }
 
     /**
-     * Permutes the array into sorted order based on the classification array classificationArray.
-     *
-     * @param arr the array to be permuted.
-     * @param classificationArray the classification array holding the count of elements in each class.
-     * @param c1 the normalization constant used to map the elements to the classification array.
-     * @param min the minimum value in the array.
-     * @param n the length of the array.
-     * @param m the number of classes in the classification array.
-     * @param <T> the type of elements in the array, must be comparable.
-     */
+ *
+ * Permutes the array into sorted order based on the classification array classificationArray.
+ *
+ * @param arr the array to be permuted.
+ * @param classificationArray the classification array holding the count of elements in each class.
+ * @param c1 the normalization constant used to map the elements to the classification array.
+ * @param min the minimum value in the array.
+ * @param n the length of the array.
+ * @param m the number of classes in the classification array.
+ * @param <T> the type of elements in the array, must be comparable.
+ */
     private <T extends Comparable<? super T>> void permute(final T[] arr, final int[] classificationArray, final double c1, T min, int n, int m) {
         int move = 0;
         int j = 0;
@@ -186,11 +195,12 @@ public class FlashSort implements SortAlgorithm {
     }
 
     /**
-     * Sorts an array using the insertion sort algorithm.
-     *
-     * @param arr the array to be sorted.
-     * @param <T> the type of elements to be sorted, must be comparable.
-     */
+ *
+ * Sorts an array using the insertion sort algorithm.
+ *
+ * @param arr the array to be sorted.
+ * @param <T> the type of elements to be sorted, must be comparable.
+ */
     private <T extends Comparable<? super T>> void insertionSort(final T[] arr) {
         int n = arr.length;
         for (int i = 1; i < n; i++) {

@@ -38,7 +38,9 @@ public final class LevelOrderTraversal {
         return result;
     }
 
-    /* Print nodes at the given level */
+    /*
+ * * Print nodes at the given level *
+ */
     public static void printGivenLevel(BinaryTree.Node root, int level) {
         if (root == null) {
             System.out.println("Root node must not be null! Exiting.");

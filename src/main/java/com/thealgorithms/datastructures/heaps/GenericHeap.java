@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 
 /**
+ *
  * A generic implementation of a max heap data structure.
  *
  * @param <T> the type of elements in this heap, must extend Comparable.
@@ -14,10 +15,11 @@ public class GenericHeap<T extends Comparable<T>> {
     private final HashMap<T, Integer> map = new HashMap<>();
 
     /**
-     * Adds an item to the heap, maintaining the heap property.
-     *
-     * @param item the item to be added
-     */
+ *
+ * Adds an item to the heap, maintaining the heap property.
+ *
+ * @param item the item to be added
+ */
     public void add(T item) {
         if (item == null) {
             throw new IllegalArgumentException("Cannot insert null into the heap.");
@@ -29,10 +31,11 @@ public class GenericHeap<T extends Comparable<T>> {
     }
 
     /**
-     * Restores the heap property by moving the item at the given index upwards.
-     *
-     * @param ci the index of the current item
-     */
+ *
+ * Restores the heap property by moving the item at the given index upwards.
+ *
+ * @param ci the index of the current item
+ */
     private void upHeapify(int ci) {
         int pi = (ci - 1) / 2;
         if (ci > 0 && isLarger(this.data.get(ci), this.data.get(pi)) > 0) {
@@ -42,28 +45,31 @@ public class GenericHeap<T extends Comparable<T>> {
     }
 
     /**
-     * Returns the number of elements in the heap.
-     *
-     * @return the size of the heap
-     */
+ *
+ * Returns the number of elements in the heap.
+ *
+ * @return the size of the heap
+ */
     public int size() {
         return this.data.size();
     }
 
     /**
-     * Checks if the heap is empty.
-     *
-     * @return true if the heap is empty, false otherwise
-     */
+ *
+ * Checks if the heap is empty.
+ *
+ * @return true if the heap is empty, false otherwise
+ */
     public boolean isEmpty() {
         return this.size() == 0;
     }
 
     /**
-     * Removes and returns the maximum item from the heap.
-     *
-     * @return the maximum item
-     */
+ *
+ * Removes and returns the maximum item from the heap.
+ *
+ * @return the maximum item
+ */
     public T remove() {
         if (isEmpty()) {
             throw new IllegalStateException("Heap is empty");
@@ -76,10 +82,11 @@ public class GenericHeap<T extends Comparable<T>> {
     }
 
     /**
-     * Restores the heap property by moving the item at the given index downwards.
-     *
-     * @param pi the index of the current item
-     */
+ *
+ * Restores the heap property by moving the item at the given index downwards.
+ *
+ * @param pi the index of the current item
+ */
     private void downHeapify(int pi) {
         int lci = 2 * pi + 1;
         int rci = 2 * pi + 2;
@@ -97,10 +104,11 @@ public class GenericHeap<T extends Comparable<T>> {
     }
 
     /**
-     * Retrieves the maximum item from the heap without removing it.
-     *
-     * @return the maximum item
-     */
+ *
+ * Retrieves the maximum item from the heap without removing it.
+ *
+ * @return the maximum item
+ */
     public T get() {
         if (isEmpty()) {
             throw new IllegalStateException("Heap is empty");
@@ -109,22 +117,24 @@ public class GenericHeap<T extends Comparable<T>> {
     }
 
     /**
-     * Compares two items to determine their order.
-     *
-     * @param t the first item
-     * @param o the second item
-     * @return a positive integer if t is greater than o, negative if t is less, and zero if they are equal
-     */
+ *
+ * Compares two items to determine their order.
+ *
+ * @param t the first item
+ * @param o the second item
+ * @return a positive integer if t is greater than o, negative if t is less, and zero if they are equal
+ */
     private int isLarger(T t, T o) {
         return t.compareTo(o);
     }
 
     /**
-     * Swaps two items in the heap and updates their indices in the map.
-     *
-     * @param i index of the first item
-     * @param j index of the second item
-     */
+ *
+ * Swaps two items in the heap and updates their indices in the map.
+ *
+ * @param i index of the first item
+ * @param j index of the second item
+ */
     private void swap(int i, int j) {
         T ith = this.data.get(i);
         T jth = this.data.get(j);
@@ -135,10 +145,11 @@ public class GenericHeap<T extends Comparable<T>> {
     }
 
     /**
-     * Updates the priority of the specified item by restoring the heap property.
-     *
-     * @param item the item whose priority is to be updated
-     */
+ *
+ * Updates the priority of the specified item by restoring the heap property.
+ *
+ * @param item the item whose priority is to be updated
+ */
     public void updatePriority(T item) {
         if (!map.containsKey(item)) {
             throw new IllegalArgumentException("Item not found in the heap");

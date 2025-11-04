@@ -44,14 +44,15 @@ class AdjacencyListGraph<E extends Comparable<E>> {
     }
 
     /**
-     * this method removes an edge from the graph between two specified
-     * vertices
-     *
-     * @param from the data of the vertex the edge is from
-     * @param to the data of the vertex the edge is going to
-     * @return returns false if the edge doesn't exist, returns true if the edge
-     * exists and is removed
-     */
+ *
+ * this method removes an edge from the graph between two specified
+ * vertices
+ *
+ * @param from the data of the vertex the edge is from
+ * @param to the data of the vertex the edge is going to
+ * @return returns false if the edge doesn't exist, returns true if the edge
+ * exists and is removed
+ */
     public boolean removeEdge(E from, E to) {
         Vertex fromV = null;
         for (Vertex v : vertices) {
@@ -67,13 +68,14 @@ class AdjacencyListGraph<E extends Comparable<E>> {
     }
 
     /**
-     * this method adds an edge to the graph between two specified vertices
-     *
-     * @param from the data of the vertex the edge is from
-     * @param to the data of the vertex the edge is going to
-     * @return returns true if the edge did not exist, return false if it
-     * already did
-     */
+ *
+ * this method adds an edge to the graph between two specified vertices
+ *
+ * @param from the data of the vertex the edge is from
+ * @param to the data of the vertex the edge is going to
+ * @return returns true if the edge did not exist, return false if it
+ * already did
+ */
     public boolean addEdge(E from, E to) {
         Vertex fromV = null;
         Vertex toV = null;
@@ -99,10 +101,11 @@ class AdjacencyListGraph<E extends Comparable<E>> {
     }
 
     /**
-     * this gives a list of vertices in the graph and their adjacencies
-     *
-     * @return returns a string describing this graph
-     */
+ *
+ * this gives a list of vertices in the graph and their adjacencies
+ *
+ * @return returns a string describing this graph
+ */
     @Override
     public String toString() {
         StringBuilder sb = new StringBuilder();

@@ -31,13 +31,17 @@ public final class RabinKarpAlgorithm {
 
         // Slide the pattern over text one by one
         for (int i = 0; i <= textLength - patternLength; i++) {
-            /* Check the hash values of current window of text
-               and pattern. If the hash values match then only
-               check for characters one by one*/
+            /*
+ * * Check the hash values of current window of text
+ * and pattern. If the hash values match then only
+ * check for characters one by one*
+ */
 
             int j = 0;
             if (hashForPattern == hashForText) {
-                /* Check for characters one by one */
+                /*
+ * * Check for characters one by one *
+ */
                 for (j = 0; j < patternLength; j++) {
                     if (text.charAt(i + j) != pattern.charAt(j)) {
                         break;

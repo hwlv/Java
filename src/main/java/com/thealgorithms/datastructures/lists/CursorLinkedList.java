@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.lists;
 import java.util.Objects;
 
 /**
+ *
  * CursorLinkedList is an array-based implementation of a singly linked list.
  * Each node in the array simulates a linked list node, storing an element and
  * the index of the next node. This structure allows for efficient list operations
@@ -14,9 +15,10 @@ import java.util.Objects;
 public class CursorLinkedList<T> {
 
     /**
-     * Node represents an individual element in the list, containing the element
-     * itself and a pointer (index) to the next node.
-     */
+ *
+ * Node represents an individual element in the list, containing the element
+ * itself and a pointer (index) to the next node.
+ */
     private static class Node<T> {
         T element;
         int next;
@@ -43,8 +45,9 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Constructs an empty CursorLinkedList with the default capacity.
-     */
+ *
+ * Constructs an empty CursorLinkedList with the default capacity.
+ */
     public CursorLinkedList() {
         os = 0;
         count = 0;
@@ -52,8 +55,9 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Prints all elements in the list in their current order.
-     */
+ *
+ * Prints all elements in the list in their current order.
+ */
     public void printList() {
         if (head != -1) {
             int start = head;
@@ -66,12 +70,13 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Finds the logical index of a specified element in the list.
-     *
-     * @param element the element to search for in the list
-     * @return the logical index of the element, or -1 if not found
-     * @throws NullPointerException if element is null
-     */
+ *
+ * Finds the logical index of a specified element in the list.
+ *
+ * @param element the element to search for in the list
+ * @return the logical index of the element, or -1 if not found
+ * @throws NullPointerException if element is null
+ */
     public int indexOf(T element) {
         if (element == null) {
             throw new NullPointerException("Element cannot be null");
@@ -92,11 +97,12 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Retrieves an element at a specified logical index in the list.
-     *
-     * @param position the logical index of the element
-     * @return the element at the specified position, or null if index is out of bounds
-     */
+ *
+ * Retrieves an element at a specified logical index in the list.
+ *
+ * @param position the logical index of the element
+ * @return the element at the specified position, or null if index is out of bounds
+ */
     public T get(int position) {
         if (position >= 0 && position < count) {
             int start = head;
@@ -114,10 +120,11 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Removes the element at a specified logical index from the list.
-     *
-     * @param index the logical index of the element to remove
-     */
+ *
+ * Removes the element at a specified logical index from the list.
+ *
+ * @param index the logical index of the element to remove
+ */
     public void removeByIndex(int index) {
         if (index >= 0 && index < count) {
             T element = get(index);
@@ -126,11 +133,12 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Removes a specified element from the list.
-     *
-     * @param element the element to be removed
-     * @throws NullPointerException if element is null
-     */
+ *
+ * Removes a specified element from the list.
+ *
+ * @param element the element to be removed
+ * @throws NullPointerException if element is null
+ */
     public void remove(T element) {
         Objects.requireNonNull(element);
         T tempElement = cursorSpace[head].element;
@@ -156,11 +164,12 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Allocates a new node index for storing an element.
-     *
-     * @return the index of the newly allocated node
-     * @throws OutOfMemoryError if no space is available in cursor space
-     */
+ *
+ * Allocates a new node index for storing an element.
+ *
+ * @return the index of the newly allocated node
+ * @throws OutOfMemoryError if no space is available in cursor space
+ */
     private int alloc() {
         int availableNodeIndex = cursorSpace[os].next;
         if (availableNodeIndex == 0) {
@@ -172,10 +181,11 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Releases a node back to the free list.
-     *
-     * @param index the index of the node to release
-     */
+ *
+ * Releases a node back to the free list.
+ *
+ * @param index the index of the node to release
+ */
     private void free(int index) {
         Node<T> osNode = cursorSpace[os];
         int osNext = osNode.next;
@@ -185,11 +195,12 @@ public class CursorLinkedList<T> {
     }
 
     /**
-     * Appends an element to the end of the list.
-     *
-     * @param element the element to append
-     * @throws NullPointerException if element is null
-     */
+ *
+ * Appends an element to the end of the list.
+ *
+ * @param element the element to append
+ * @throws NullPointerException if element is null
+ */
     public void append(T element) {
         Objects.requireNonNull(element);
         int availableIndex = alloc();

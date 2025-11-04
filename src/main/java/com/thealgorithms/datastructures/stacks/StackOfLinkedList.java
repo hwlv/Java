@@ -3,6 +3,7 @@ package com.thealgorithms.datastructures.stacks;
 import java.util.NoSuchElementException;
 
 /**
+ *
  * A stack implementation using a singly linked list.
  *
  * <p>This class provides methods to push, pop, and peek elements in a Last-In-First-Out (LIFO) manner.
@@ -27,6 +28,7 @@ class Node {
 }
 
 /**
+ *
  * A class that implements a stack using a linked list.
  *
  * <p>This stack supports basic operations:
@@ -44,19 +46,21 @@ class LinkedListStack {
     private int size; // Number of elements in the stack
 
     /**
-     * Initializes an empty stack.
-     */
+ *
+ * Initializes an empty stack.
+ */
     LinkedListStack() {
         head = null;
         size = 0;
     }
 
     /**
-     * Adds an element to the top of the stack.
-     *
-     * @param x the element to be added
-     * @return <tt>true</tt> if the element is added successfully
-     */
+ *
+ * Adds an element to the top of the stack.
+ *
+ * @param x the element to be added
+ * @return <tt>true</tt> if the element is added successfully
+ */
     public boolean push(int x) {
         Node newNode = new Node(x);
         newNode.next = head;
@@ -66,11 +70,12 @@ class LinkedListStack {
     }
 
     /**
-     * Removes and returns the top element of the stack.
-     *
-     * @return the element at the top of the stack
-     * @throws NoSuchElementException if the stack is empty
-     */
+ *
+ * Removes and returns the top element of the stack.
+ *
+ * @return the element at the top of the stack
+ * @throws NoSuchElementException if the stack is empty
+ */
     public int pop() {
         if (size == 0) {
             throw new NoSuchElementException("Empty stack. Nothing to pop");
@@ -84,11 +89,12 @@ class LinkedListStack {
     }
 
     /**
-     * Returns the top element of the stack without removing it.
-     *
-     * @return the element at the top of the stack
-     * @throws NoSuchElementException if the stack is empty
-     */
+ *
+ * Returns the top element of the stack without removing it.
+ *
+ * @return the element at the top of the stack
+ * @throws NoSuchElementException if the stack is empty
+ */
     public int peek() {
         if (size == 0) {
             throw new NoSuchElementException("Empty stack. Nothing to peek");
@@ -108,26 +114,29 @@ class LinkedListStack {
     }
 
     /**
-     * Checks if the stack is empty.
-     *
-     * @return <tt>true</tt> if the stack is empty, <tt>false</tt> otherwise
-     */
+ *
+ * Checks if the stack is empty.
+ *
+ * @return <tt>true</tt> if the stack is empty, <tt>false</tt> otherwise
+ */
     public boolean isEmpty() {
         return size == 0;
     }
 
     /**
-     * Returns the current size of the stack.
-     *
-     * @return the number of elements in the stack
-     */
+ *
+ * Returns the current size of the stack.
+ *
+ * @return the number of elements in the stack
+ */
     public int getSize() {
         return size;
     }
 
     /**
-     * Removes all elements from the stack.
-     */
+ *
+ * Removes all elements from the stack.
+ */
     public void makeEmpty() {
         head = null;
         size = 0;

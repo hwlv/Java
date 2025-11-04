@@ -3,6 +3,7 @@ package com.thealgorithms.searches;
 import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
+ *
  * FibonacciSearch is a search algorithm that finds the position of a target value in
  * a sorted array using Fibonacci numbers.
  *
@@ -19,14 +20,15 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 public class FibonacciSearch implements SearchAlgorithm {
 
     /**
-     * Finds the index of the specified key in a sorted array using Fibonacci search.
-     *
-     * @param array The sorted array to search.
-     * @param key The element to search for.
-     * @param <T> The type of the elements in the array, which must be comparable.
-     * @throws IllegalArgumentException if the input array is not sorted or empty, or if the key is null.
-     * @return The index of the key if found, otherwise -1.
-     */
+ *
+ * Finds the index of the specified key in a sorted array using Fibonacci search.
+ *
+ * @param array The sorted array to search.
+ * @param key The element to search for.
+ * @param <T> The type of the elements in the array, which must be comparable.
+ * @throws IllegalArgumentException if the input array is not sorted or empty, or if the key is null.
+ * @return The index of the key if found, otherwise -1.
+ */
     @Override
     public <T extends Comparable<T>> int find(T[] array, T key) {
         if (array.length == 0) {

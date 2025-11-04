@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * Represents a Most Recently Used (MRU) Cache.
  * <p>
  * In contrast to the Least Recently Used (LRU) strategy, the MRU caching policy
@@ -25,27 +26,30 @@ public class MRUCache<K, V> {
     private static final int DEFAULT_CAP = 100;
 
     /**
-     * Creates an MRUCache with the default capacity.
-     */
+ *
+ * Creates an MRUCache with the default capacity.
+ */
     public MRUCache() {
         setCapacity(DEFAULT_CAP);
     }
 
     /**
-     * Creates an MRUCache with a specified capacity.
-     *
-     * @param cap the maximum number of items the cache can hold
-     */
+ *
+ * Creates an MRUCache with a specified capacity.
+ *
+ * @param cap the maximum number of items the cache can hold
+ */
     public MRUCache(int cap) {
         setCapacity(cap);
     }
 
     /**
-     * Sets the capacity of the cache and evicts items if the new capacity
-     * is less than the current number of items.
-     *
-     * @param newCapacity the new capacity to set
-     */
+ *
+ * Sets the capacity of the cache and evicts items if the new capacity
+ * is less than the current number of items.
+ *
+ * @param newCapacity the new capacity to set
+ */
     private void setCapacity(int newCapacity) {
         checkCapacity(newCapacity);
         while (data.size() > newCapacity) {
@@ -56,11 +60,12 @@ public class MRUCache<K, V> {
     }
 
     /**
-     * Checks if the specified capacity is valid.
-     *
-     * @param capacity the capacity to check
-     * @throws IllegalArgumentException if the capacity is less than or equal to zero
-     */
+ *
+ * Checks if the specified capacity is valid.
+ *
+ * @param capacity the capacity to check
+ * @throws IllegalArgumentException if the capacity is less than or equal to zero
+ */
     private void checkCapacity(int capacity) {
         if (capacity <= 0) {
             throw new IllegalArgumentException("Capacity must be greater than 0!");
@@ -68,11 +73,12 @@ public class MRUCache<K, V> {
     }
 
     /**
-     * Evicts the most recently used entry from the cache.
-     *
-     * @return the evicted entry
-     * @throws RuntimeException if the cache is empty
-     */
+ *
+ * Evicts the most recently used entry from the cache.
+ *
+ * @return the evicted entry
+ * @throws RuntimeException if the cache is empty
+ */
     private Entry<K, V> evict() {
         if (head == null) {
             throw new RuntimeException("Cache cannot be empty!");
@@ -87,11 +93,12 @@ public class MRUCache<K, V> {
     }
 
     /**
-     * Retrieves the value associated with the specified key.
-     *
-     * @param key the key whose associated value is to be returned
-     * @return the value associated with the specified key, or null if the key does not exist
-     */
+ *
+ * Retrieves the value associated with the specified key.
+ *
+ * @param key the key whose associated value is to be returned
+ * @return the value associated with the specified key, or null if the key does not exist
+ */
     public V get(K key) {
         if (!data.containsKey(key)) {
             return null;
@@ -102,13 +109,14 @@ public class MRUCache<K, V> {
     }
 
     /**
-     * Associates the specified value with the specified key in the cache.
-     * If the key already exists, its value is updated and the entry is moved to the most recently used position.
-     * If the cache is full, the most recently used entry is evicted before adding the new entry.
-     *
-     * @param key   the key with which the specified value is to be associated
-     * @param value the value to be associated with the specified key
-     */
+ *
+ * Associates the specified value with the specified key in the cache.
+ * If the key already exists, its value is updated and the entry is moved to the most recently used position.
+ * If the cache is full, the most recently used entry is evicted before adding the new entry.
+ *
+ * @param key   the key with which the specified value is to be associated
+ * @param value the value to be associated with the specified key
+ */
     public void put(K key, V value) {
         if (data.containsKey(key)) {
             final Entry<K, V> existingEntry = data.get(key);
@@ -130,10 +138,11 @@ public class MRUCache<K, V> {
     }
 
     /**
-     * Adds a new entry to the cache and updates the head and tail pointers accordingly.
-     *
-     * @param newEntry the new entry to be added
-     */
+ *
+ * Adds a new entry to the cache and updates the head and tail pointers accordingly.
+ *
+ * @param newEntry the new entry to be added
+ */
     private void addNewEntry(Entry<K, V> newEntry) {
         if (data.isEmpty()) {
             head = newEntry;
@@ -147,10 +156,11 @@ public class MRUCache<K, V> {
     }
 
     /**
-     * Moves the specified entry to the most recently used position in the cache.
-     *
-     * @param entry the entry to be moved
-     */
+ *
+ * Moves the specified entry to the most recently used position in the cache.
+ *
+ * @param entry the entry to be moved
+ */
     private void moveEntryToLast(Entry<K, V> entry) {
         if (tail == entry) {
             return;
@@ -173,12 +183,13 @@ public class MRUCache<K, V> {
     }
 
     /**
-     * A nested class representing an entry in the cache, which holds a key-value pair
-     * and references to the previous and next entries in the linked list structure.
-     *
-     * @param <I> the type of the key
-     * @param <J> the type of the value
-     */
+ *
+ * A nested class representing an entry in the cache, which holds a key-value pair
+ * and references to the previous and next entries in the linked list structure.
+ *
+ * @param <I> the type of the key
+ * @param <J> the type of the value
+ */
     static final class Entry<I, J> {
         private Entry<I, J> preEntry;
         private Entry<I, J> nextEntry;

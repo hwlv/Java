@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Set;
 
 /**
+ *
  * An implementation of Dial's Algorithm for the single-source shortest path problem.
  * This algorithm is an optimization of Dijkstra's algorithm and is particularly
  * efficient for graphs with small, non-negative integer edge weights.
@@ -22,13 +23,15 @@ import java.util.Set;
  */
 public final class DialsAlgorithm {
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private DialsAlgorithm() {
     }
     /**
-     * Represents an edge in the graph, connecting to a destination vertex with a given weight.
-     */
+ *
+ * Represents an edge in the graph, connecting to a destination vertex with a given weight.
+ */
     public static class Edge {
         private final int destination;
         private final int weight;
@@ -47,16 +50,17 @@ public final class DialsAlgorithm {
         }
     }
     /**
-     * Finds the shortest paths from a source vertex to all other vertices in a weighted graph.
-     *
-     * @param graph The graph represented as an adjacency list.
-     * @param source The source vertex to start from (0-indexed).
-     * @param maxEdgeWeight The maximum weight of any single edge in the graph.
-     * @return An array of integers where the value at each index `i` is the
-     * shortest distance from the source to vertex `i`. Unreachable vertices
-     * will have a value of Integer.MAX_VALUE.
-     * @throws IllegalArgumentException if the source vertex is out of bounds.
-     */
+ *
+ * Finds the shortest paths from a source vertex to all other vertices in a weighted graph.
+ *
+ * @param graph The graph represented as an adjacency list.
+ * @param source The source vertex to start from (0-indexed).
+ * @param maxEdgeWeight The maximum weight of any single edge in the graph.
+ * @return An array of integers where the value at each index `i` is the
+ * shortest distance from the source to vertex `i`. Unreachable vertices
+ * will have a value of Integer.MAX_VALUE.
+ * @throws IllegalArgumentException if the source vertex is out of bounds.
+ */
     public static int[] run(List<List<Edge>> graph, int source, int maxEdgeWeight) {
         int numVertices = graph.size();
         if (source < 0 || source >= numVertices) {

@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.PriorityQueue;
 
 /**
+ *
  * AStar class implements the A* pathfinding algorithm to find the shortest path in a graph.
  * The graph is represented using an adjacency list, and the algorithm uses a heuristic to estimate
  * the cost to reach the destination node.
@@ -16,8 +17,9 @@ public final class AStar {
     }
 
     /**
-     * Represents a graph using an adjacency list.
-     */
+ *
+ * Represents a graph using an adjacency list.
+ */
     static class Graph {
         private ArrayList<ArrayList<Edge>> graph;
 
@@ -40,8 +42,9 @@ public final class AStar {
     }
 
     /**
-     * Represents an edge in the graph with a start node, end node, and weight.
-     */
+ *
+ * Represents an edge in the graph with a start node, end node, and weight.
+ */
     private static class Edge {
         private int from;
         private int to;
@@ -67,8 +70,9 @@ public final class AStar {
     }
 
     /**
-     * Contains information about the path and its total distance.
-     */
+ *
+ * Contains information about the path and its total distance.
+ */
     static class PathAndDistance {
         private int distance; // total distance from the start node
         private ArrayList<Integer> path; // list of nodes in the path
@@ -101,14 +105,15 @@ public final class AStar {
     }
 
     /**
-     * Implements the A* pathfinding algorithm to find the shortest path from a start node to a destination node.
-     *
-     * @param from     the starting node
-     * @param to       the destination node
-     * @param graph    the graph representation of the problem
-     * @param heuristic the heuristic estimates for each node
-     * @return a PathAndDistance object containing the shortest path and its distance
-     */
+ *
+ * Implements the A* pathfinding algorithm to find the shortest path from a start node to a destination node.
+ *
+ * @param from     the starting node
+ * @param to       the destination node
+ * @param graph    the graph representation of the problem
+ * @param heuristic the heuristic estimates for each node
+ * @return a PathAndDistance object containing the shortest path and its distance
+ */
     public static PathAndDistance aStar(int from, int to, Graph graph, int[] heuristic) {
         // PriorityQueue to explore nodes based on their distance and estimated cost to reach the destination
         PriorityQueue<PathAndDistance> queue = new PriorityQueue<>(Comparator.comparingInt(a -> (a.getDistance() + a.getEstimated())));

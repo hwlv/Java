@@ -7,11 +7,12 @@ import java.util.List;
 import java.util.Queue;
 
 /**
+ *
  * The EdmondsBlossomAlgorithm class implements Edmonds' Blossom Algorithm
  * to find the maximum matching in a general graph. The algorithm efficiently
  * handles cases where the graph contains odd-length cycles by contracting
  * "blossoms" and finding augmenting paths.
- *<p>
+ * <p>
  * <a href="https://stanford.edu/~rezab/classes/cme323/S16/projects_reports/shoemaker_vare.pdf">Documentation of Algorithm (Stanford University)</a>
  * <p></p>
  * <a href="https://en.wikipedia.org/wiki/Blossom_algorithm">Wikipedia Documentation</a>
@@ -24,12 +25,13 @@ public final class EdmondsBlossomAlgorithm {
     private static final int UNMATCHED = -1; // Constant to represent unmatched vertices
 
     /**
-     * Finds the maximum matching in a general graph (Edmonds Blossom Algorithm).
-     *
-     * @param edges A list of edges in the graph.
-     * @param vertexCount The number of vertices in the graph.
-     * @return A list of matched pairs of vertices.
-     */
+ *
+ * Finds the maximum matching in a general graph (Edmonds Blossom Algorithm).
+ *
+ * @param edges A list of edges in the graph.
+ * @param vertexCount The number of vertices in the graph.
+ * @return A list of matched pairs of vertices.
+ */
     public static List<int[]> maximumMatching(Iterable<int[]> edges, int vertexCount) {
         List<List<Integer>> graph = new ArrayList<>(vertexCount);
 
@@ -125,12 +127,13 @@ public final class EdmondsBlossomAlgorithm {
     }
 
     /**
-     * Updates the matching along the augmenting path found.
-     *
-     * @param match The matching array.
-     * @param parent The parent array used during the BFS.
-     * @param u The starting node of the augmenting path.
-     */
+ *
+ * Updates the matching along the augmenting path found.
+ *
+ * @param match The matching array.
+ * @param parent The parent array used during the BFS.
+ * @param u The starting node of the augmenting path.
+ */
     private static void updateMatching(int[] match, int[] parent, int u) {
         while (u != UNMATCHED) {
             int v = parent[u];
@@ -142,14 +145,15 @@ public final class EdmondsBlossomAlgorithm {
     }
 
     /**
-     * Finds the base of a node in the blossom.
-     *
-     * @param base The base array.
-     * @param parent The parent array.
-     * @param u One end of the edge.
-     * @param v The other end of the edge.
-     * @return The base of the node or UNMATCHED.
-     */
+ *
+ * Finds the base of a node in the blossom.
+ *
+ * @param base The base array.
+ * @param parent The parent array.
+ * @param u One end of the edge.
+ * @param v The other end of the edge.
+ * @return The base of the node or UNMATCHED.
+ */
     private static int findBase(int[] base, int[] parent, int u, int v) {
         boolean[] visited = new boolean[base.length];
 
@@ -176,10 +180,11 @@ public final class EdmondsBlossomAlgorithm {
     }
 
     /**
-     * Contracts a blossom and updates the base array.
-     *
-     * @param blossomData The data containing the parameters related to the blossom contraction.
-     */
+ *
+ * Contracts a blossom and updates the base array.
+ *
+ * @param blossomData The data containing the parameters related to the blossom contraction.
+ */
     private static void contractBlossom(BlossomData blossomData) {
         for (int x = blossomData.u; blossomData.auxData.base[x] != blossomData.lca; x = blossomData.auxData.parent[blossomData.auxData.match[x]]) {
             int baseX = blossomData.auxData.base[x];
@@ -212,8 +217,9 @@ public final class EdmondsBlossomAlgorithm {
     }
 
     /**
-     * Auxiliary data class to encapsulate common parameters for the blossom operations.
-     */
+ *
+ * Auxiliary data class to encapsulate common parameters for the blossom operations.
+ */
     static class BlossomAuxData {
         Queue<Integer> queue; // Queue for BFS traversal
         int[] parent; // Parent array to store the paths
@@ -233,8 +239,9 @@ public final class EdmondsBlossomAlgorithm {
     }
 
     /**
-     * BlossomData class with reduced parameters.
-     */
+ *
+ * BlossomData class with reduced parameters.
+ */
     static class BlossomData {
         BlossomAuxData auxData; // Use the auxiliary data class
         int u; // One vertex in the edge

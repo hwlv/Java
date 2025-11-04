@@ -4,6 +4,7 @@ import java.util.Collection;
 import java.util.List;
 
 /**
+ *
  * Utility class for merging two sorted ArrayLists of integers into a single sorted collection.
  *
  * <p>This class provides a static `merge` method to combine two pre-sorted lists of integers into a
@@ -33,16 +34,17 @@ public final class MergeSortedArrayList {
     }
 
     /**
-     * Merges two sorted lists of integers into a single sorted collection.
-     *
-     * <p>This method does not alter the original lists (`listA` and `listB`). Instead, it inserts elements from both
-     * lists into `listC` in a way that maintains ascending order.</p>
-     *
-     * @param listA The first sorted list of integers.
-     * @param listB The second sorted list of integers.
-     * @param listC The collection to hold the merged result, maintaining sorted order.
-     * @throws NullPointerException if any of the input lists or result collection is null.
-     */
+ *
+ * Merges two sorted lists of integers into a single sorted collection.
+ *
+ * <p>This method does not alter the original lists (`listA` and `listB`). Instead, it inserts elements from both
+ * lists into `listC` in a way that maintains ascending order.</p>
+ *
+ * @param listA The first sorted list of integers.
+ * @param listB The second sorted list of integers.
+ * @param listC The collection to hold the merged result, maintaining sorted order.
+ * @throws NullPointerException if any of the input lists or result collection is null.
+ */
     public static void merge(List<Integer> listA, List<Integer> listB, Collection<Integer> listC) {
         if (listA == null || listB == null || listC == null) {
             throw new NullPointerException("Input lists and result collection must not be null.");

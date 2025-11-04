@@ -2,6 +2,7 @@ package com.thealgorithms.sorts;
 import java.util.Arrays;
 
 /**
+ *
  * SpreadSort is a highly efficient sorting algorithm suitable for large datasets.
  * It distributes elements into buckets and recursively sorts these buckets.
  * This implementation is generic and can sort any array of elements that extend Comparable.
@@ -17,12 +18,13 @@ public class SpreadSort implements SortAlgorithm {
     private final int minBuckets;
 
     /**
-     * Constructor to initialize the SpreadSort algorithm with custom parameters.
-     *
-     * @param insertionSortThreshold the threshold for using insertion sort for small segments (1-1000)
-     * @param initialBucketCapacity  the initial capacity for each bucket (1-1000)
-     * @param minBuckets             the minimum number of buckets to use (1-100)
-     */
+ *
+ * Constructor to initialize the SpreadSort algorithm with custom parameters.
+ *
+ * @param insertionSortThreshold the threshold for using insertion sort for small segments (1-1000)
+ * @param initialBucketCapacity  the initial capacity for each bucket (1-1000)
+ * @param minBuckets             the minimum number of buckets to use (1-100)
+ */
     public SpreadSort(int insertionSortThreshold, int initialBucketCapacity, int minBuckets) {
         if (insertionSortThreshold < 1 || insertionSortThreshold > MAX_INSERTION_SORT_THRESHOLD) {
             throw new IllegalArgumentException("Insertion sort threshold must be between 1 and " + MAX_INSERTION_SORT_THRESHOLD);
@@ -40,19 +42,22 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Default constructor with predefined values.
-     */
+ *
+ * Default constructor with predefined values.
+ */
     public SpreadSort() {
         this(16, 16, 2);
     }
 
     /**
-     * Sorts an array using the SpreadSort algorithm.
-     *
-     * @param array the array to be sorted
-     * @param <T>   the type of elements in the array
-     * @return the sorted array
-     */
+ *
+ * Sorts an array using the SpreadSort algorithm.
+ *
+ * @param array the array to be sorted
+ * @param <T>   the type of elements in the array
+ * @return the sorted array
+ * @返回 the 已排序的 数组
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         if (array.length == 0) {
@@ -63,13 +68,14 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Internal method to sort an array segment using the SpreadSort algorithm.
-     *
-     * @param array the array to be sorted
-     * @param left  the left boundary of the segment
-     * @param right the right boundary of the segment
-     * @param <T>   the type of elements in the array
-     */
+ *
+ * Internal method to sort an array segment using the SpreadSort algorithm.
+ *
+ * @param array the array to be sorted
+ * @param left  the left boundary of the segment
+ * @param right the right boundary of the segment
+ * @param <T>   the type of elements in the array
+ */
     private <T extends Comparable<T>> void spreadSort(final T[] array, final int left, final int right) {
         if (left >= right) {
             return;
@@ -96,14 +102,15 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Finds the minimum element in the specified segment of the array.
-     *
-     * @param array the array to search
-     * @param left  the left boundary of the segment
-     * @param right the right boundary of the segment
-     * @param <T>   the type of elements in the array
-     * @return the minimum element
-     */
+ *
+ * Finds the minimum element in the specified segment of the array.
+ *
+ * @param array the array to search
+ * @param left  the left boundary of the segment
+ * @param right the right boundary of the segment
+ * @param <T>   the type of elements in the array
+ * @return the minimum element
+ */
     private <T extends Comparable<T>> T findMin(final T[] array, final int left, final int right) {
         T min = array[left];
         for (int i = left + 1; i <= right; i++) {
@@ -115,14 +122,15 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Finds the maximum element in the specified segment of the array.
-     *
-     * @param array the array to search
-     * @param left  the left boundary of the segment
-     * @param right the right boundary of the segment
-     * @param <T>   the type of elements in the array
-     * @return the maximum element
-     */
+ *
+ * Finds the maximum element in the specified segment of the array.
+ *
+ * @param array the array to search
+ * @param left  the left boundary of the segment
+ * @param right the right boundary of the segment
+ * @param <T>   the type of elements in the array
+ * @return the maximum element
+ */
     private <T extends Comparable<T>> T findMax(final T[] array, final int left, final int right) {
         T max = array[left];
         for (int i = left + 1; i <= right; i++) {
@@ -134,23 +142,25 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Calculates the number of buckets needed based on the size of the segment.
-     *
-     * @param segmentSize the size of the segment
-     * @return the number of buckets
-     */
+ *
+ * Calculates the number of buckets needed based on the size of the segment.
+ *
+ * @param segmentSize the size of the segment
+ * @return the number of buckets
+ */
     private int calculateNumBuckets(final int segmentSize) {
         int numBuckets = segmentSize / insertionSortThreshold;
         return Math.max(numBuckets, minBuckets);
     }
 
     /**
-     * Creates an array of buckets.
-     *
-     * @param numBuckets the number of buckets to create
-     * @param <T>        the type of elements in the buckets
-     * @return an array of buckets
-     */
+ *
+ * Creates an array of buckets.
+ *
+ * @param numBuckets the number of buckets to create
+ * @param <T>        the type of elements in the buckets
+ * @return an array of buckets
+ */
     @SuppressWarnings("unchecked")
     private <T extends Comparable<T>> Bucket<T>[] createBuckets(final int numBuckets) {
         final Bucket<T>[] buckets = new Bucket[numBuckets];
@@ -161,17 +171,18 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Distributes elements of the array segment into buckets.
-     *
-     * @param array      the array to be sorted
-     * @param left       the left boundary of the segment
-     * @param right      the right boundary of the segment
-     * @param min        the minimum element in the segment
-     * @param max        the maximum element in the segment
-     * @param numBuckets the number of buckets
-     * @param buckets    the array of buckets
-     * @param <T>        the type of elements in the array
-     */
+ *
+ * Distributes elements of the array segment into buckets.
+ *
+ * @param array      the array to be sorted
+ * @param left       the left boundary of the segment
+ * @param right      the right boundary of the segment
+ * @param min        the minimum element in the segment
+ * @param max        the maximum element in the segment
+ * @param numBuckets the number of buckets
+ * @param buckets    the array of buckets
+ * @param <T>        the type of elements in the array
+ */
     private <T extends Comparable<T>> void distributeElements(final T[] array, final int left, final int right, final T min, final T max, final int numBuckets, final Bucket<T>[] buckets) {
         final double range = max.compareTo(min);
         for (int i = left; i <= right; i++) {
@@ -182,13 +193,14 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Collects elements from the buckets back into the array.
-     *
-     * @param array   the array to be sorted
-     * @param left    the left boundary of the segment
-     * @param buckets the array of buckets
-     * @param <T>     the type of elements in the array
-     */
+ *
+ * Collects elements from the buckets back into the array.
+ *
+ * @param array   the array to be sorted
+ * @param left    the left boundary of the segment
+ * @param buckets the array of buckets
+ * @param <T>     the type of elements in the array
+ */
     private <T extends Comparable<T>> void collectElements(final T[] array, final int left, final Bucket<T>[] buckets) {
         int index = left;
         for (Bucket<T> bucket : buckets) {
@@ -203,13 +215,14 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Insertion sort implementation for small segments.
-     *
-     * @param array the array to be sorted
-     * @param left  the left boundary of the segment
-     * @param right the right boundary of the segment
-     * @param <T>   the type of elements in the array
-     */
+ *
+ * Insertion sort implementation for small segments.
+ *
+ * @param array the array to be sorted
+ * @param left  the left boundary of the segment
+ * @param right the right boundary of the segment
+ * @param <T>   the type of elements in the array
+ */
     private <T extends Comparable<T>> void insertionSort(final T[] array, final int left, final int right) {
         for (int i = left + 1; i <= right; i++) {
             T key = array[i];
@@ -223,17 +236,19 @@ public class SpreadSort implements SortAlgorithm {
     }
 
     /**
-     * Bucket class to hold elements during sorting.
-     *
-     * @param <T> the type of elements in the bucket
-     */
+ *
+ * Bucket class to hold elements during sorting.
+ *
+ * @param <T> the type of elements in the bucket
+ */
     private static class Bucket<T extends Comparable<T>> {
         private T[] elements;
         private int size;
 
         /**
-         * Constructs a new bucket with initial capacity.
-         */
+ *
+ * Constructs a new bucket with initial capacity.
+ */
         @SuppressWarnings("unchecked")
         Bucket(int initialBucketCapacity) {
             elements = (T[]) new Comparable[initialBucketCapacity];
@@ -241,10 +256,11 @@ public class SpreadSort implements SortAlgorithm {
         }
 
         /**
-         * Adds an element to the bucket.
-         *
-         * @param element the element to add
-         */
+ *
+ * Adds an element to the bucket.
+ *
+ * @param element the element to add
+ */
         void add(T element) {
             if (size == elements.length) {
                 elements = Arrays.copyOf(elements, size * 2);
@@ -253,19 +269,21 @@ public class SpreadSort implements SortAlgorithm {
         }
 
         /**
-         * Returns the number of elements in the bucket.
-         *
-         * @return the size of the bucket
-         */
+ *
+ * Returns the number of elements in the bucket.
+ *
+ * @return the size of the bucket
+ */
         int size() {
             return size;
         }
 
         /**
-         * Returns an array containing all elements in the bucket.
-         *
-         * @return an array containing all elements in the bucket
-         */
+ *
+ * Returns an array containing all elements in the bucket.
+ *
+ * @return an array containing all elements in the bucket
+ */
         @SuppressWarnings("unchecked")
         T[] toArray() {
             return Arrays.copyOf(elements, size);

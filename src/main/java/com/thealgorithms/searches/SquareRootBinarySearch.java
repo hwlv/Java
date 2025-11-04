@@ -1,6 +1,7 @@
 package com.thealgorithms.searches;
 
 /**
+ *
  * Given an integer x, find the square root of x. If x is not a perfect square,
  * then return floor(√x).
  * <p>
@@ -17,13 +18,14 @@ public final class SquareRootBinarySearch {
     }
 
     /**
-     * This function calculates the floor of square root of a number. We use
-     * Binary Search algorithm to calculate the square root in a more optimised
-     * way.
-     *
-     * @param num Number
-     * @return answer
-     */
+ *
+ * This function calculates the floor of square root of a number. We use
+ * Binary Search algorithm to calculate the square root in a more optimised
+ * way.
+ *
+ * @param num Number
+ * @return answer
+ */
     static long squareRoot(long num) {
         if (num == 0 || num == 1) {
             return num;

@@ -2,12 +2,13 @@ package com.thealgorithms.searches;
 
 public class SearchInARowAndColWiseSortedMatrix {
     /**
-     * Search a key in row and column wise sorted matrix
-     *
-     * @param matrix matrix to be searched
-     * @param value  Key being searched for
-     * @author Sadiul Hakim : https://github.com/sadiul-hakim
-     */
+ *
+ * Search a key in row and column wise sorted matrix
+ *
+ * @param matrix matrix to be searched
+ * @param value  Key being searched for
+ * @author Sadiul Hakim : https://github.com/sadiul-hakim
+ */
     public int[] search(int[][] matrix, int value) {
         int n = matrix.length;
         // This variable iterates over rows

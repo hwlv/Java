@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
+ *
  * The Union-Find data structure, also known as Disjoint Set Union (DSU),
  * is a data structure that tracks a set of elements partitioned into
  * disjoint (non-overlapping) subsets. It supports two main operations:
@@ -21,11 +22,12 @@ public class UnionFind {
     private final int[] r; // Rank array
 
     /**
-     * Initializes a Union-Find data structure with n elements.
-     * Each element is its own parent initially.
-     *
-     * @param n the number of elements
-     */
+ *
+ * Initializes a Union-Find data structure with n elements.
+ * Each element is its own parent initially.
+ *
+ * @param n the number of elements
+ */
     public UnionFind(int n) {
         p = new int[n];
         r = new int[n];
@@ -36,12 +38,13 @@ public class UnionFind {
     }
 
     /**
-     * Finds the root of the set containing the element i.
-     * Uses path compression to flatten the structure.
-     *
-     * @param i the element to find
-     * @return the root of the set
-     */
+ *
+ * Finds the root of the set containing the element i.
+ * Uses path compression to flatten the structure.
+ *
+ * @param i the element to find
+ * @return the root of the set
+ */
     public int find(int i) {
         int parent = p[i];
 
@@ -56,12 +59,13 @@ public class UnionFind {
     }
 
     /**
-     * Unites the sets containing elements x and y.
-     * Uses union by rank to attach the smaller tree under the larger tree.
-     *
-     * @param x the first element
-     * @param y the second element
-     */
+ *
+ * Unites the sets containing elements x and y.
+ * Uses union by rank to attach the smaller tree under the larger tree.
+ *
+ * @param x the first element
+ * @param y the second element
+ */
     public void union(int x, int y) {
         int r0 = find(x);
         int r1 = find(y);
@@ -82,10 +86,11 @@ public class UnionFind {
     }
 
     /**
-     * Counts the number of disjoint sets.
-     *
-     * @return the number of disjoint sets
-     */
+ *
+ * Counts the number of disjoint sets.
+ *
+ * @return the number of disjoint sets
+ */
     public int count() {
         List<Integer> parents = new ArrayList<>();
         for (int i = 0; i < p.length; i++) {

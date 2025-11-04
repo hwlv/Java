@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * The idea of Swap-Sort is to count the number m of smaller values (that are in
  * A) from each element of an array A(1...n) and then swap the element with the
  * element in A(m+1). This ensures that the exchanged element is already in the

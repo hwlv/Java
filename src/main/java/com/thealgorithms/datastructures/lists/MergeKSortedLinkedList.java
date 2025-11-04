@@ -4,6 +4,7 @@ import java.util.Comparator;
 import java.util.PriorityQueue;
 
 /**
+ *
  * The MergeKSortedLinkedList class provides a method to merge multiple sorted linked lists
  * into a single sorted linked list.
  * This implementation uses a min-heap (priority queue) to efficiently
@@ -28,16 +29,17 @@ import java.util.PriorityQueue;
 public class MergeKSortedLinkedList {
 
     /**
-     * Merges K sorted linked lists into a single sorted linked list.
-     *
-     * <p>This method uses a priority queue (min-heap) to repeatedly extract the smallest node from the heads of all the lists,
-     * then inserts the next node from that list into the heap. The process continues until all nodes have been processed,
-     * resulting in a fully merged and sorted linked list.</p>
-     *
-     * @param a Array of linked list heads to be merged.
-     * @param n Number of linked lists.
-     * @return Head of the merged sorted linked list.
-     */
+ *
+ * Merges K sorted linked lists into a single sorted linked list.
+ *
+ * <p>This method uses a priority queue (min-heap) to repeatedly extract the smallest node from the heads of all the lists,
+ * then inserts the next node from that list into the heap. The process continues until all nodes have been processed,
+ * resulting in a fully merged and sorted linked list.</p>
+ *
+ * @param a Array of linked list heads to be merged.
+ * @param n Number of linked lists.
+ * @return Head of the merged sorted linked list.
+ */
     Node mergeKList(Node[] a, int n) {
         if (a == null || n == 0) {
             return null;
@@ -75,8 +77,9 @@ public class MergeKSortedLinkedList {
     }
 
     /**
-     * Represents a node in the linked list.
-     */
+ *
+ * Represents a node in the linked list.
+ */
     static class Node {
         int data;
         Node next;

@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.lists;
 
 /**
+ *
  * This class implements a DoublyLinkedList. This is done using the classes
  * LinkedList and Link.
  *
@@ -16,32 +17,37 @@ package com.thealgorithms.datastructures.lists;
 public final class DoublyLinkedList {
 
     /**
-     * Head refers to the front of the list
-     */
+ *
+ * Head refers to the front of the list
+ */
     protected Link head;
     /**
-     * Tail refers to the back of the list
-     */
+ *
+ * Tail refers to the back of the list
+ */
     private Link tail;
     /**
-     * Link Operations to perform operations on nodes of the list
-     */
+ *
+ * Link Operations to perform operations on nodes of the list
+ */
     private LinkOperations linkOperations;
 
     /**
-     * Default Constructor
-     */
+ *
+ * Default Constructor
+ */
     public DoublyLinkedList() {
         head = null;
         tail = null;
     }
 
     /**
-     * Constructs a list containing the elements of the array
-     *
-     * @param array the array whose elements are to be placed into this list
-     * @throws NullPointerException if the specified collection is null
-     */
+ *
+ * Constructs a list containing the elements of the array
+ *
+ * @param array the array whose elements are to be placed into this list
+ * @throws NullPointerException if the specified collection is null
+ */
     public DoublyLinkedList(int[] array) {
         if (array == null) {
             throw new NullPointerException();
@@ -52,17 +58,19 @@ public final class DoublyLinkedList {
     }
 
     /**
-     * Returns true if list is empty
-     *
-     * @return true if list is empty
-     */
+ *
+ * Returns true if list is empty
+ *
+ * @return true if list is empty
+ */
     public boolean isEmpty() {
         return (head == null);
     }
 
     /**
-     * Prints contents of the list
-     */
+ *
+ * Prints contents of the list
+ */
     public void display() { // Prints contents of the list
         Link current = head;
         while (current != null) {
@@ -73,8 +81,9 @@ public final class DoublyLinkedList {
     }
 
     /**
-     * Prints the contents of the list in reverse order
-     */
+ *
+ * Prints the contents of the list in reverse order
+ */
     public void displayBackwards() {
         Link current = tail;
         while (current != null) {
@@ -86,6 +95,7 @@ public final class DoublyLinkedList {
 }
 
 /**
+ *
  * This class is used to implement the nodes of the linked list.
  *
  * @author Unknown
@@ -93,39 +103,45 @@ public final class DoublyLinkedList {
 class Link {
 
     /**
-     * Value of node
-     */
+ *
+ * Value of node
+ */
     public int value;
     /**
-     * This points to the link in front of the new link
-     */
+ *
+ * This points to the link in front of the new link
+ */
     public Link next;
     /**
-     * This points to the link behind the new link
-     */
+ *
+ * This points to the link behind the new link
+ */
     public Link previous;
 
     /**
-     * Constructor
-     *
-     * @param value Value of node
-     */
+ *
+ * Constructor
+ *
+ * @param value Value of node
+ */
     Link(int value) {
         this.value = value;
     }
 
     /**
-     * Displays the node
-     */
+ *
+ * Displays the node
+ */
     public void displayLink() {
         System.out.print(value + " ");
     }
 
     /**
-     * Main Method
-     *
-     * @param args Command line arguments
-     */
+ *
+ * Main Method
+ *
+ * @param args Command line arguments
+ */
     public static void main(String[] args) {
         DoublyLinkedList myList = new DoublyLinkedList();
         LinkOperations linkOperations = new LinkOperations();
@@ -167,29 +183,35 @@ class Link {
 }
 
 /*
- * This class implements the operations of the Link nodes.
+ * *
+ * * This class implements the operations of the Link nodes.
+ * *
  */
 class LinkOperations {
 
     /**
-     * Head refers to the front of the list
-     */
+ *
+ * Head refers to the front of the list
+ */
     private Link head;
     /**
-     * Tail refers to the back of the list
-     */
+ *
+ * Tail refers to the back of the list
+ */
     private Link tail;
 
     /**
-     * Size refers to the number of elements present in the list
-     */
+ *
+ * Size refers to the number of elements present in the list
+ */
     private int size;
 
     /**
-     * Insert an element at the head
-     *
-     * @param x Element to be inserted
-     */
+ *
+ * Insert an element at the head
+ *
+ * @param x Element to be inserted
+ */
     public void insertHead(int x, DoublyLinkedList doublyLinkedList) {
         Link newLink = new Link(x); // Create a new link with a value attached to it
         if (doublyLinkedList.isEmpty()) { // Set the first element added to be the tail
@@ -203,10 +225,11 @@ class LinkOperations {
     }
 
     /**
-     * Insert an element at the tail
-     *
-     * @param x Element to be inserted
-     */
+ *
+ * Insert an element at the tail
+ *
+ * @param x Element to be inserted
+ */
     public void insertTail(int x, DoublyLinkedList doublyLinkedList) {
         Link newLink = new Link(x);
         newLink.next = null; // currentTail(tail)     newlink -->
@@ -222,11 +245,12 @@ class LinkOperations {
     }
 
     /**
-     * Insert an element at the index
-     *
-     * @param x Element to be inserted
-     * @param index Index(from start) at which the element x to be inserted
-     */
+ *
+ * Insert an element at the index
+ *
+ * @param x Element to be inserted
+ * @param index Index(from start) at which the element x to be inserted
+ */
     public void insertElementByIndex(int x, int index, DoublyLinkedList doublyLinkedList) {
         if (index > size) {
             throw new IndexOutOfBoundsException("Index: " + index + ", Size: " + size);
@@ -253,10 +277,11 @@ class LinkOperations {
     }
 
     /**
-     * Delete the element at the head
-     *
-     * @return The new head
-     */
+ *
+ * Delete the element at the head
+ *
+ * @return The new head
+ */
     public Link deleteHead() {
         Link temp = head;
         head = head.next; // oldHead <--> 2ndElement(head)
@@ -272,10 +297,11 @@ class LinkOperations {
     }
 
     /**
-     * Delete the element at the tail
-     *
-     * @return The new tail
-     */
+ *
+ * Delete the element at the tail
+ *
+ * @return The new tail
+ */
     public Link deleteTail() {
         Link temp = tail;
         tail = tail.previous; // 2ndLast(tail) <--> oldTail --> null
@@ -290,11 +316,12 @@ class LinkOperations {
     }
 
     /**
-     * Delete the element from somewhere in the list
-     *
-     * @param x element to be deleted
-     * @return Link deleted
-     */
+ *
+ * Delete the element from somewhere in the list
+ *
+ * @param x element to be deleted
+ * @return Link deleted
+ */
     public void delete(int x) {
         Link current = head;
 
@@ -318,10 +345,11 @@ class LinkOperations {
     }
 
     /**
-     * Inserts element and reorders
-     *
-     * @param x Element to be added
-     */
+ *
+ * Inserts element and reorders
+ *
+ * @param x Element to be added
+ */
     public void insertOrdered(int x, DoublyLinkedList doublyLinkedList) {
         Link newLink = new Link(x);
         Link current = head;
@@ -343,10 +371,11 @@ class LinkOperations {
     }
 
     /**
-     * Deletes the passed node from the current list
-     *
-     * @param z Element to be deleted
-     */
+ *
+ * Deletes the passed node from the current list
+ *
+ * @param z Element to be deleted
+ */
     public void deleteNode(Link z) {
         if (z.next == null) {
             deleteTail();
@@ -374,8 +403,9 @@ class LinkOperations {
     }
 
     /**
-     * Reverses the list in place
-     */
+ *
+ * Reverses the list in place
+ */
     public void reverse() {
         // Keep references to the head and tail
         Link thisHead = this.head;
@@ -400,8 +430,9 @@ class LinkOperations {
     }
 
     /**
-     * Clears List
-     */
+ *
+ * Clears List
+ */
     public void clearList() {
         head = null;
         tail = null;

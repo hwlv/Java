@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * Dark Sort algorithm implementation.
  *
  * Dark Sort uses a temporary array to count occurrences of elements and
@@ -9,11 +10,13 @@ package com.thealgorithms.sorts;
 class DarkSort {
 
     /**
-     * Sorts the array using the Dark Sort algorithm.
-     *
-     * @param unsorted the array to be sorted
-     * @return sorted array
-     */
+ *
+ * Sorts the array using the Dark Sort algorithm.
+ *
+ * @param unsorted the array to be sorted
+ * @return sorted array
+ * @返回 已排序的 数组
+ */
     public Integer[] sort(Integer[] unsorted) {
         if (unsorted == null || unsorted.length <= 1) {
             return unsorted;
@@ -42,11 +45,12 @@ class DarkSort {
     }
 
     /**
-     * Helper method to find the maximum value in an array.
-     *
-     * @param arr the array
-     * @return the maximum value
-     */
+ *
+ * Helper method to find the maximum value in an array.
+ *
+ * @param arr the array
+ * @return the maximum value
+ */
     private int findMax(Integer[] arr) {
         int max = arr[0];
         for (int value : arr) {

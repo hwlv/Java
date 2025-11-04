@@ -1,6 +1,7 @@
 package com.thealgorithms.searches;
 
 /**
+ *
  * InterpolationSearch is an algorithm that searches for a target value within a sorted array
  * by estimating the position based on the values at the corners of the current search range.
  *
@@ -21,12 +22,13 @@ package com.thealgorithms.searches;
 class InterpolationSearch {
 
     /**
-     * Finds the index of the specified key in a sorted array using interpolation search.
-     *
-     * @param array The sorted array to search.
-     * @param key The value to search for.
-     * @return The index of the key if found, otherwise -1.
-     */
+ *
+ * Finds the index of the specified key in a sorted array using interpolation search.
+ *
+ * @param array The sorted array to search.
+ * @param key The value to search for.
+ * @return The index of the key if found, otherwise -1.
+ */
     public int find(int[] array, int key) {
         // Find indexes of two corners
         int start = 0;

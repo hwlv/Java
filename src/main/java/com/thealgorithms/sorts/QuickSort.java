@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * @author Varun Upadhyay (https://github.com/varunu28)
  * @author Podshivalov Nikita (https://github.com/nikitap492)
  * @see SortAlgorithm
@@ -8,10 +9,11 @@ package com.thealgorithms.sorts;
 class QuickSort implements SortAlgorithm {
 
     /**
-     * This method implements the Generic Quick Sort
-     *
-     * @param array The array to be sorted Sorts the array in increasing order
-     */
+ *
+ * This method implements the Generic Quick Sort
+ *
+ * @param array The array to be sorted Sorts the array in increasing order
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         doSort(array, 0, array.length - 1);
@@ -19,12 +21,13 @@ class QuickSort implements SortAlgorithm {
     }
 
     /**
-     * The sorting process
-     *
-     * @param left The first index of an array
-     * @param right The last index of an array
-     * @param array The array to be sorted
-     */
+ *
+ * The sorting process
+ *
+ * @param left The first index of an array
+ * @param right The last index of an array
+ * @param array The array to be sorted
+ */
     private static <T extends Comparable<T>> void doSort(T[] array, final int left, final int right) {
         if (left < right) {
             final int pivot = randomPartition(array, left, right);
@@ -34,13 +37,14 @@ class QuickSort implements SortAlgorithm {
     }
 
     /**
-     * Randomize the array to avoid the basically ordered sequences
-     *
-     * @param array The array to be sorted
-     * @param left The first index of an array
-     * @param right The last index of an array
-     * @return the partition index of the array
-     */
+ *
+ * Randomize the array to avoid the basically ordered sequences
+ *
+ * @param array The array to be sorted
+ * @param left The first index of an array
+ * @param right The last index of an array
+ * @return the partition index of the array
+ */
     private static <T extends Comparable<T>> int randomPartition(T[] array, final int left, final int right) {
         final int randomIndex = left + (int) (Math.random() * (right - left + 1));
         SortUtils.swap(array, randomIndex, right);
@@ -48,13 +52,15 @@ class QuickSort implements SortAlgorithm {
     }
 
     /**
-     * This method finds the partition index for an array
-     *
-     * @param array The array to be sorted
-     * @param left The first index of an array
-     * @param right The last index of an array Finds the partition index of an
-     * array
-     */
+ *
+ * This method finds the partition index for an array
+ *
+ * @param array The array to be sorted
+ * @param left The first index of an array
+ * @param right The last index of an array Finds the partition index of an
+ * array
+ * 数组
+ */
     private static <T extends Comparable<T>> int partition(T[] array, int left, int right) {
         final int mid = (left + right) >>> 1;
         final T pivot = array[mid];

@@ -5,17 +5,20 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
+ *
  * StrandSort class implementing the SortAlgorithm interface using arrays.
  */
 public final class StrandSort implements SortAlgorithm {
 
     /**
-     * Sorts the given array using the Strand Sort algorithm.
-     *
-     * @param <T> The type of elements to be sorted, must be Comparable.
-     * @param array The array to be sorted.
-     * @return The sorted array.
-     */
+ *
+ * Sorts the given array using the Strand Sort algorithm.
+ *
+ * @param <T> The type of elements to be sorted, must be Comparable.
+ * @param array The array to be sorted.
+ * @return The sorted array.
+ * @返回 The 已排序的 数组.
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         List<T> unsortedList = new ArrayList<>(Arrays.asList(array));
@@ -24,12 +27,14 @@ public final class StrandSort implements SortAlgorithm {
     }
 
     /**
-     * Strand Sort algorithm that sorts a list.
-     *
-     * @param <T> The type of elements to be sorted, must be Comparable.
-     * @param list The list to be sorted.
-     * @return The sorted list.
-     */
+ *
+ * Strand Sort algorithm that sorts a list.
+ *
+ * @param <T> The type of elements to be sorted, must be Comparable.
+ * @param list The list to be sorted.
+ * @return The sorted list.
+ * @返回 The 已排序的 列表.
+ */
     private static <T extends Comparable<? super T>> List<T> strandSort(List<T> list) {
         if (list.size() <= 1) {
             return list;
@@ -52,13 +57,14 @@ public final class StrandSort implements SortAlgorithm {
     }
 
     /**
-     * Merges two sorted lists into one sorted list.
-     *
-     * @param <T> The type of elements to be sorted, must be Comparable.
-     * @param left The first sorted list.
-     * @param right The second sorted list.
-     * @return The merged sorted list.
-     */
+ *
+ * Merges two sorted lists into one sorted list.
+ *
+ * @param <T> The type of elements to be sorted, must be Comparable.
+ * @param left The first sorted list.
+ * @param right The second sorted list.
+ * @return The merged sorted list.
+ */
     private static <T extends Comparable<? super T>> List<T> merge(List<T> left, List<T> right) {
         List<T> result = new ArrayList<>();
         int i = 0;

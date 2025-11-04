@@ -3,6 +3,7 @@ package com.thealgorithms.sorts;
 import java.util.Random;
 
 /**
+ *
  * @author Podshivalov Nikita (https://github.com/nikitap492)
  * @see SortAlgorithm
  */
@@ -43,7 +44,7 @@ public class BogoSort implements SortAlgorithm {
 
         BogoSort bogoSort = new BogoSort();
 
-        // print a sorted array
+        // print a sorted array / print a 已排序的 数组
         SortUtils.print(bogoSort.sort(integers));
 
         // String Input

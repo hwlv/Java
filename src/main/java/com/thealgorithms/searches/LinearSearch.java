@@ -3,6 +3,7 @@ package com.thealgorithms.searches;
 import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
+ *
  * Linear search is the easiest search algorithm It works with sorted and
  * unsorted arrays (an binary search works only with sorted array) This
  * algorithm just compares all elements of an array to find a value
@@ -19,12 +20,13 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
 public class LinearSearch implements SearchAlgorithm {
 
     /**
-     * Generic Linear search method
-     *
-     * @param array List to be searched
-     * @param value Key being searched for
-     * @return Location of the key
-     */
+ *
+ * Generic Linear search method
+ *
+ * @param array List to be searched
+ * @param value Key being searched for
+ * @return Location of the key
+ */
     @Override
     public <T extends Comparable<T>> int find(T[] array, T value) {
         for (int i = 0; i < array.length; i++) {

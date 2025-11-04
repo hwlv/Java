@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * PN-Counter (Positive-Negative Counter) is a state-based CRDT (Conflict-free Replicated Data Type)
  * designed for tracking counts with both increments and decrements in a distributed and concurrent environment.
  * It combines two G-Counters, one for increments (P) and one for decrements (N).
@@ -23,11 +24,12 @@ class PNCounter {
     private final int n;
 
     /**
-     * Constructs a PN-Counter for a cluster of n nodes.
-     *
-     * @param myId The identifier of the current node.
-     * @param n    The number of nodes in the cluster.
-     */
+ *
+ * Constructs a PN-Counter for a cluster of n nodes.
+ *
+ * @param myId The identifier of the current node.
+ * @param n    The number of nodes in the cluster.
+ */
     PNCounter(int myId, int n) {
         this.myId = myId;
         this.n = n;
@@ -41,24 +43,27 @@ class PNCounter {
     }
 
     /**
-     * Increments the increment counter for the current node.
-     */
+ *
+ * Increments the increment counter for the current node.
+ */
     public void increment() {
         pCounter.put(myId, pCounter.get(myId) + 1);
     }
 
     /**
-     * Increments the decrement counter for the current node.
-     */
+ *
+ * Increments the decrement counter for the current node.
+ */
     public void decrement() {
         nCounter.put(myId, nCounter.get(myId) + 1);
     }
 
     /**
-     * Gets the total value of the counter by subtracting the decrement counter from the increment counter.
-     *
-     * @return The total value of the counter.
-     */
+ *
+ * Gets the total value of the counter by subtracting the decrement counter from the increment counter.
+ *
+ * @return The total value of the counter.
+ */
     public int value() {
         int sumP = pCounter.values().stream().mapToInt(Integer::intValue).sum();
         int sumN = nCounter.values().stream().mapToInt(Integer::intValue).sum();
@@ -66,11 +71,12 @@ class PNCounter {
     }
 
     /**
-     * Compares the state of this PN-Counter with another PN-Counter.
-     *
-     * @param other The other PN-Counter to compare with.
-     * @return True if the state of this PN-Counter is less than or equal to the state of the other PN-Counter.
-     */
+ *
+ * Compares the state of this PN-Counter with another PN-Counter.
+ *
+ * @param other The other PN-Counter to compare with.
+ * @return True if the state of this PN-Counter is less than or equal to the state of the other PN-Counter.
+ */
     public boolean compare(PNCounter other) {
         if (this.n != other.n) {
             throw new IllegalArgumentException("Cannot compare PN-Counters with different number of nodes");
@@ -84,10 +90,11 @@ class PNCounter {
     }
 
     /**
-     * Merges the state of this PN-Counter with another PN-Counter.
-     *
-     * @param other The other PN-Counter to merge with.
-     */
+ *
+ * Merges the state of this PN-Counter with another PN-Counter.
+ *
+ * @param other The other PN-Counter to merge with.
+ */
     public void merge(PNCounter other) {
         if (this.n != other.n) {
             throw new IllegalArgumentException("Cannot merge PN-Counters with different number of nodes");

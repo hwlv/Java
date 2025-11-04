@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * G-Counter (Grow-only Counter) is a state-based CRDT (Conflict-free Replicated Data Type)
  * designed for tracking counts in a distributed and concurrent environment.
  * Each process maintains its own counter, allowing only increments. The total count
@@ -22,10 +23,11 @@ class GCounter {
     private final int n;
 
     /**
-     * Constructs a G-Counter for a cluster of n nodes.
-     *
-     * @param n The number of nodes in the cluster.
-     */
+ *
+ * Constructs a G-Counter for a cluster of n nodes.
+ *
+ * @param n The number of nodes in the cluster.
+ */
     GCounter(int myId, int n) {
         this.myId = myId;
         this.n = n;
@@ -37,17 +39,19 @@ class GCounter {
     }
 
     /**
-     * Increments the counter for the current node.
-     */
+ *
+ * Increments the counter for the current node.
+ */
     public void increment() {
         counterMap.put(myId, counterMap.get(myId) + 1);
     }
 
     /**
-     * Gets the total value of the counter by summing up values from all nodes.
-     *
-     * @return The total value of the counter.
-     */
+ *
+ * Gets the total value of the counter by summing up values from all nodes.
+ *
+ * @return The total value of the counter.
+ */
     public int value() {
         int sum = 0;
         for (int v : counterMap.values()) {
@@ -57,11 +61,12 @@ class GCounter {
     }
 
     /**
-     * Compares the state of this G-Counter with another G-Counter.
-     *
-     * @param other The other G-Counter to compare with.
-     * @return True if the state of this G-Counter is less than or equal to the state of the other G-Counter.
-     */
+ *
+ * Compares the state of this G-Counter with another G-Counter.
+ *
+ * @param other The other G-Counter to compare with.
+ * @return True if the state of this G-Counter is less than or equal to the state of the other G-Counter.
+ */
     public boolean compare(GCounter other) {
         for (int i = 0; i < n; i++) {
             if (this.counterMap.get(i) > other.counterMap.get(i)) {
@@ -72,10 +77,11 @@ class GCounter {
     }
 
     /**
-     * Merges the state of this G-Counter with another G-Counter.
-     *
-     * @param other The other G-Counter to merge with.
-     */
+ *
+ * Merges the state of this G-Counter with another G-Counter.
+ *
+ * @param other The other G-Counter to merge with.
+ */
     public void merge(GCounter other) {
         for (int i = 0; i < n; i++) {
             this.counterMap.put(i, Math.max(this.counterMap.get(i), other.counterMap.get(i)));

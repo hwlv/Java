@@ -6,12 +6,14 @@ public class BeadSort {
     private enum BeadState { BEAD, EMPTY }
 
     /**
-     * Sorts the given array using the BeadSort algorithm.
-     *
-     * @param array The array of non-negative integers to be sorted.
-     * @return The sorted array.
-     * @throws IllegalArgumentException If the array contains negative numbers.
-     */
+ *
+ * Sorts the given array using the BeadSort algorithm.
+ *
+ * @param array The array of non-negative integers to be sorted.
+ * @return The sorted array.
+ * @返回 The 已排序的 数组.
+ * @throws IllegalArgumentException If the array contains negative numbers.
+ */
     public int[] sort(int[] array) {
         allInputsMustBeNonNegative(array);
         return extractSortedFromGrid(fillGrid(array));

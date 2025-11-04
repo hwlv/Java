@@ -3,6 +3,7 @@ package com.thealgorithms.sorts;
 import java.util.Arrays;
 
 /**
+ *
  * A standard implementation of the Counting Sort algorithm for integer arrays.
  * This implementation has a time complexity of O(n + k), where n is the number
  * of elements in the input array and k is the range of the input.
@@ -19,11 +20,13 @@ public final class CountingSort {
     }
 
     /**
-     * Sorts an array of integers using the Counting Sort algorithm.
-     *
-     * @param array the array to be sorted
-     * @return the sorted array
-     */
+ *
+ * Sorts an array of integers using the Counting Sort algorithm.
+ *
+ * @param array the array to be sorted
+ * @return the sorted array
+ * @返回 the 已排序的 数组
+ */
     public static int[] sort(int[] array) {
         if (array.length == 0) {
             return array;

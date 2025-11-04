@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * Comb Sort algorithm implementation
  *
  * <p>
@@ -19,23 +20,26 @@ class CombSort implements SortAlgorithm {
     private static final double SHRINK_FACTOR = 1.3;
 
     /**
-     * Method to find the next gap
-     *
-     * @param gap the current gap
-     * @return the next gap value
-     */
+ *
+ * Method to find the next gap
+ *
+ * @param gap the current gap
+ * @return the next gap value
+ */
     private int getNextGap(int gap) {
         gap = (int) (gap / SHRINK_FACTOR);
         return Math.max(gap, 1);
     }
 
     /**
-     * Method to sort the array using CombSort
-     *
-     * @param arr the array to be sorted
-     * @param <T> the type of elements in the array
-     * @return the sorted array
-     */
+ *
+ * Method to sort the array using CombSort
+ *
+ * @param arr the array to be sorted
+ * @param <T> the type of elements in the array
+ * @return the sorted array
+ * @返回 the 已排序的 数组
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] arr) {
         int gap = arr.length;
@@ -50,13 +54,14 @@ class CombSort implements SortAlgorithm {
     }
 
     /**
-     * Method to perform the swapping of elements in the array based on the current gap
-     *
-     * @param arr the array to be sorted
-     * @param gap the current gap
-     * @param <T> the type of elements in the array
-     * @return true if a swap occurred, false otherwise
-     */
+ *
+ * Method to perform the swapping of elements in the array based on the current gap
+ *
+ * @param arr the array to be sorted
+ * @param gap the current gap
+ * @param <T> the type of elements in the array
+ * @return true if a swap occurred, false otherwise
+ */
     private <T extends Comparable<T>> boolean performSwaps(final T[] arr, final int gap) {
         boolean swapped = false;
 

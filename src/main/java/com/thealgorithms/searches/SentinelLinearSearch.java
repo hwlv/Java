@@ -3,6 +3,7 @@ package com.thealgorithms.searches;
 import com.thealgorithms.devutils.searches.SearchAlgorithm;
 
 /**
+ *
  * Sentinel Linear Search is a variation of linear search that eliminates the
  * need to check the array bounds in each iteration by placing the search key
  * at the end of the array as a sentinel value.
@@ -17,6 +18,7 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
  *
  * <p>
  * Time Complexity:
+ * 时间复杂度:
  * - Best case: O(1) - when the element is at the first position
  * - Average case: O(n) - when the element is in the middle
  * - Worst case: O(n) - when the element is not present
@@ -35,14 +37,15 @@ import com.thealgorithms.devutils.searches.SearchAlgorithm;
  */
 public class SentinelLinearSearch implements SearchAlgorithm {
     /**
-     * Performs sentinel linear search on the given array.
-     *
-     * @param array the array to search in
-     * @param key the element to search for
-     * @param <T> the type of elements in the array, must be Comparable
-     * @return the index of the first occurrence of the key, or -1 if not found
-     * @throws IllegalArgumentException if the array is null
-     */
+ *
+ * Performs sentinel linear search on the given array.
+ *
+ * @param array the array to search in
+ * @param key the element to search for
+ * @param <T> the type of elements in the array, must be Comparable
+ * @return the index of the first occurrence of the key, or -1 if not found
+ * @throws IllegalArgumentException if the array is null
+ */
     @Override
     public <T extends Comparable<T>> int find(T[] array, T key) {
         if (array == null) {
@@ -82,12 +85,13 @@ public class SentinelLinearSearch implements SearchAlgorithm {
     }
 
     /**
-     * Helper method to find null values in the array.
-     *
-     * @param array the array to search in
-     * @param <T> the type of elements in the array
-     * @return the index of the first null element, or -1 if not found
-     */
+ *
+ * Helper method to find null values in the array.
+ *
+ * @param array the array to search in
+ * @param <T> the type of elements in the array
+ * @return the index of the first null element, or -1 if not found
+ */
     private <T extends Comparable<T>> int findNull(T[] array) {
         for (int i = 0; i < array.length; i++) {
             if (array[i] == null) {

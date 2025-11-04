@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.Stack;
 
 /**
+ *
  * This class implements a solution to the 2-SAT (2-Satisfiability) problem
  * using Kosaraju's algorithm to find strongly connected components (SCCs)
  * in the implication graph.
@@ -15,15 +16,15 @@ import java.util.Stack;
  *
  * <pre>
  * 1. From each clause (a ∨ b), we can derive implications:
- *      (¬a → b) and (¬b → a)
+ * (¬a → b) and (¬b → a)
  *
  * 2. We construct an implication graph using these implications.
  *
  * 3. For each variable x, its negation ¬x is also represented as a node.
- *    If x and ¬x belong to the same SCC, the expression is unsatisfiable.
+ * If x and ¬x belong to the same SCC, the expression is unsatisfiable.
  *
  * 4. Otherwise, we assign truth values based on the SCC order:
- *    If SCC(x) > SCC(¬x), then x = true; otherwise, x = false.
+ * If SCC(x) > SCC(¬x), then x = true; otherwise, x = false.
  * </pre>
  *
  * <p>
@@ -51,10 +52,10 @@ import java.util.Stack;
  * twoSat.solve(); // Solve the problem
  *
  * if (twoSat.isSolutionExists()) {
- *     boolean[] solution = twoSat.getSolutions();
- *     for (int i = 1; i <= 5; i++) {
- *         System.out.println("x" + i + " = " + solution[i]);
- *     }
+ * boolean[] solution = twoSat.getSolutions();
+ * for (int i = 1; i <= 5; i++) {
+ * System.out.println("x" + i + " = " + solution[i]);
+ * }
  * }
  * </pre>
  * <p><strong>Reference</strong></p>
@@ -66,30 +67,43 @@ import java.util.Stack;
  */
 class TwoSat {
 
-    /** Number of variables in the boolean expression. */
+    /**
+ * Number of variables in the boolean expression.
+ */
     private final int numberOfVariables;
 
-    /** Implication graph built from the boolean clauses. */
+    /**
+ * Implication graph built from the boolean clauses.
+ */
     private final ArrayList<Integer>[] graph;
 
-    /** Transposed implication graph used in Kosaraju's algorithm. */
+    /**
+ * Transposed implication graph used in Kosaraju's algorithm.
+ */
     private final ArrayList<Integer>[] graphTranspose;
 
-    /** Stores one valid truth assignment for all variables (1-indexed). */
+    /**
+ * Stores one valid truth assignment for all variables (1-indexed).
+ */
     private final boolean[] variableAssignments;
 
-    /** Indicates whether a valid solution exists. */
+    /**
+ * Indicates whether a valid solution exists.
+ */
     private boolean hasSolution = true;
 
-    /** Tracks whether the {@code solve()} method has been called. */
+    /**
+ * Tracks whether the {@code solve()} method has been called.
+ */
     private boolean isSolved = false;
 
     /**
-     * Initializes the TwoSat solver with the given number of variables.
-     *
-     * @param numberOfVariables the number of boolean variables
-     * @throws IllegalArgumentException if the number of variables is negative
-     */
+ *
+ * Initializes the TwoSat solver with the given number of variables.
+ *
+ * @param numberOfVariables the number of boolean variables
+ * @throws IllegalArgumentException if the number of variables is negative
+ */
     @SuppressWarnings({"unchecked", "rawtypes"})
     TwoSat(int numberOfVariables) {
         if (numberOfVariables < 0) {
@@ -108,22 +122,23 @@ class TwoSat {
     }
 
     /**
-     * Adds a clause of the form (a ∨ b) to the boolean expression.
-     *
-     * <p>
-     * Example: To add (¬x₁ ∨ x₂), call:
-     * </p>
-     *
-     * <pre>{@code
-     * addClause(1, true, 2, false);
-     * }</pre>
-     *
-     * @param a         the first variable (1 ≤ a ≤ numberOfVariables)
-     * @param isNegateA {@code true} if variable {@code a} is negated
-     * @param b         the second variable (1 ≤ b ≤ numberOfVariables)
-     * @param isNegateB {@code true} if variable {@code b} is negated
-     * @throws IllegalArgumentException if {@code a} or {@code b} are out of range
-     */
+ *
+ * Adds a clause of the form (a ∨ b) to the boolean expression.
+ *
+ * <p>
+ * Example: To add (¬x₁ ∨ x₂), call:
+ * </p>
+ *
+ * <pre>{@code
+ * addClause(1, true, 2, false);
+ * }</pre>
+ *
+ * @param a         the first variable (1 ≤ a ≤ numberOfVariables)
+ * @param isNegateA {@code true} if variable {@code a} is negated
+ * @param b         the second variable (1 ≤ b ≤ numberOfVariables)
+ * @param isNegateB {@code true} if variable {@code b} is negated
+ * @throws IllegalArgumentException if {@code a} or {@code b} are out of range
+ */
     void addClause(int a, boolean isNegateA, int b, boolean isNegateB) {
         if (a <= 0 || a > numberOfVariables) {
             throw new IllegalArgumentException("Variable number must be between 1 and " + numberOfVariables);
@@ -147,9 +162,10 @@ class TwoSat {
     }
 
     /**
-     * Solves the 2-SAT problem using Kosaraju's algorithm to find SCCs
-     * and determines whether a satisfying assignment exists.
-     */
+ *
+ * Solves the 2-SAT problem using Kosaraju's algorithm to find SCCs
+ * and determines whether a satisfying assignment exists.
+ */
     void solve() {
         isSolved = true;
         int n = 2 * numberOfVariables + 1;
@@ -190,11 +206,12 @@ class TwoSat {
     }
 
     /**
-     * Returns whether the given boolean formula is satisfiable.
-     *
-     * @return {@code true} if a solution exists; {@code false} otherwise
-     * @throws Error if called before {@link #solve()}
-     */
+ *
+ * Returns whether the given boolean formula is satisfiable.
+ *
+ * @return {@code true} if a solution exists; {@code false} otherwise
+ * @throws Error if called before {@link #solve()}
+ */
     boolean isSolutionExists() {
         if (!isSolved) {
             throw new Error("Please call solve() before checking for a solution.");
@@ -203,12 +220,13 @@ class TwoSat {
     }
 
     /**
-     * Returns one valid assignment of variables that satisfies the boolean formula.
-     *
-     * @return a boolean array where {@code result[i]} represents the truth value of
-     *         variable {@code xᵢ}
-     * @throws Error if called before {@link #solve()} or if no solution exists
-     */
+ *
+ * Returns one valid assignment of variables that satisfies the boolean formula.
+ *
+ * @return a boolean array where {@code result[i]} represents the truth value of
+ * variable {@code xᵢ}
+ * @throws Error if called before {@link #solve()} or if no solution exists
+ */
     boolean[] getSolutions() {
         if (!isSolved) {
             throw new Error("Please call solve() before fetching the solution.");
@@ -219,7 +237,9 @@ class TwoSat {
         return variableAssignments.clone();
     }
 
-    /** Performs DFS to compute topological order. */
+    /**
+ * Performs DFS to compute topological order.
+ */
     private void dfsForTopologicalOrder(int u, boolean[] visited, Stack<Integer> topologicalOrder) {
         visited[u] = true;
         for (int v : graph[u]) {
@@ -230,7 +250,9 @@ class TwoSat {
         topologicalOrder.push(u);
     }
 
-    /** Performs DFS on the transposed graph to identify SCCs. */
+    /**
+ * Performs DFS on the transposed graph to identify SCCs.
+ */
     private void dfsForScc(int u, boolean[] visited, int[] component, int sccId) {
         visited[u] = true;
         component[u] = sccId;
@@ -242,23 +264,24 @@ class TwoSat {
     }
 
     /**
-     * Returns the index representing the negation of the given variable.
-     *
-     * <p>
-     * Mapping rule:
-     * </p>
-     *
-     * <pre>
-     * For a variable i:
-     *     negate(i) = i + n
-     * For a negated variable (i + n):
-     *     negate(i + n) = i
-     * where n = numberOfVariables
-     * </pre>
-     *
-     * @param a the variable index
-     * @return the index representing its negation
-     */
+ *
+ * Returns the index representing the negation of the given variable.
+ *
+ * <p>
+ * Mapping rule:
+ * </p>
+ *
+ * <pre>
+ * For a variable i:
+ * negate(i) = i + n
+ * For a negated variable (i + n):
+ * negate(i + n) = i
+ * where n = numberOfVariables
+ * </pre>
+ *
+ * @param a the variable index
+ * @return the index representing its negation
+ */
     private int negate(int a) {
         return a <= numberOfVariables ? a + numberOfVariables : a - numberOfVariables;
     }

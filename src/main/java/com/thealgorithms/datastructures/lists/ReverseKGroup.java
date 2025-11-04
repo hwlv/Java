@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.lists;
 
 /**
+ *
  * The ReverseKGroup class provides functionality to reverse nodes in a
  * linked list in groups of k nodes.
  * <p>
@@ -16,15 +17,15 @@ package com.thealgorithms.datastructures.lists;
  * The implementation contains:
  * - {@code length(SinglyLinkedListNode head)}: A method to calculate the length of the linked list.
  * - {@code reverse(SinglyLinkedListNode head, int count, int k)}: A helper method that reverses the nodes
- *   in the linked list in groups of k.
+ * in the linked list in groups of k.
  * - {@code reverseKGroup(SinglyLinkedListNode head, int k)}: The main method that initiates the reversal
- *   process by calling the reverse method.
+ * process by calling the reverse method.
  * </p>
  * <p>
  * Complexity:
  * <ul>
- *   <li>Time Complexity: O(n), where n is the number of nodes in the linked list.</li>
- *   <li>Space Complexity: O(1), as we are reversing in place.</li>
+ * <li>Time Complexity: O(n), where n is the number of nodes in the linked list.</li>
+ * <li>Space Complexity: O(1), as we are reversing in place.</li>
  * </ul>
  * </p>
  *
@@ -33,11 +34,12 @@ package com.thealgorithms.datastructures.lists;
 public class ReverseKGroup {
 
     /**
-     * Calculates the length of the linked list.
-     *
-     * @param head The head node of the linked list.
-     * @return The total number of nodes in the linked list.
-     */
+ *
+ * Calculates the length of the linked list.
+ *
+ * @param head The head node of the linked list.
+ * @return The total number of nodes in the linked list.
+ */
     public int length(SinglyLinkedListNode head) {
         SinglyLinkedListNode curr = head;
         int count = 0;
@@ -49,13 +51,14 @@ public class ReverseKGroup {
     }
 
     /**
-     * Reverses the linked list in groups of k nodes.
-     *
-     * @param head The head node of the linked list.
-     * @param count The remaining number of nodes.
-     * @param k The size of the group to reverse.
-     * @return The new head of the reversed linked list segment.
-     */
+ *
+ * Reverses the linked list in groups of k nodes.
+ *
+ * @param head The head node of the linked list.
+ * @param count The remaining number of nodes.
+ * @param k The size of the group to reverse.
+ * @return The new head of the reversed linked list segment.
+ */
     public SinglyLinkedListNode reverse(SinglyLinkedListNode head, int count, int k) {
         if (count < k) {
             return head;
@@ -79,12 +82,13 @@ public class ReverseKGroup {
     }
 
     /**
-     * Reverses the linked list in groups of k nodes.
-     *
-     * @param head The head node of the linked list.
-     * @param k The size of the group to reverse.
-     * @return The head of the modified linked list after reversal.
-     */
+ *
+ * Reverses the linked list in groups of k nodes.
+ *
+ * @param head The head node of the linked list.
+ * @param k The size of the group to reverse.
+ * @return The head of the modified linked list after reversal.
+ */
     public SinglyLinkedListNode reverseKGroup(SinglyLinkedListNode head, int k) {
         int count = length(head);
         return reverse(head, count, k);

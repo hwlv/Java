@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * Implementation of gnome sort
  *
  * @author Podshivalov Nikita (https://github.com/nikitap492)

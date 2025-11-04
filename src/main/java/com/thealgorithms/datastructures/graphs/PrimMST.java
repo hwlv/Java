@@ -1,6 +1,7 @@
 package com.thealgorithms.datastructures.graphs;
 
 /**
+ *
  * A Java program for Prim's Minimum Spanning Tree (MST) algorithm.
  * Adjacency matrix representation of the graph.
  */

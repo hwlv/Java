@@ -3,12 +3,14 @@ package com.thealgorithms.datastructures.graphs;
 import java.util.Scanner;
 
 class BellmanFord /*
-                   * Implementation of Bellman ford to detect negative cycles. Graph accepts
-                   * inputs
-                   * in form of edges which have start vertex, end vertex and weights. Vertices
-                   * should be labelled with a
-                   * number between 0 and total number of vertices-1,both inclusive
-                   */
+ * *
+ * * Implementation of Bellman ford to detect negative cycles. Graph accepts
+ * * inputs
+ * * in form of edges which have start vertex, end vertex and weights. Vertices
+ * * should be labelled with a
+ * * number between 0 and total number of vertices-1,both inclusive
+ * *
+ */
 {
 
     int vertex;
@@ -29,10 +31,11 @@ class BellmanFord /*
         int w;
 
         /**
-         * @param u Source Vertex
-         * @param v End vertex
-         * @param c Weight
-         */
+ *
+ * @param u Source Vertex
+ * @param v End vertex
+ * @param c Weight
+ */
         Edge(int a, int b, int c) {
             u = a;
             v = b;
@@ -41,9 +44,10 @@ class BellmanFord /*
     }
 
     /**
-     * @param p[] Parent array which shows updates in edges
-     * @param i   Current vertex under consideration
-     */
+ *
+ * @param p[] Parent array which shows updates in edges
+ * @param i   Current vertex under consideration
+ */
     void printPath(int[] p, int i) {
         if (p[i] == -1) { // Found the path back to parent
             return;
@@ -93,7 +97,7 @@ class BellmanFord /*
             for (i = 0; i < v - 1; i++) {
                 for (j = 0; j < e; j++) {
                     if (dist[arr[j].u] != Integer.MAX_VALUE && dist[arr[j].v] > dist[arr[j].u] + arr[j].w) {
-                        dist[arr[j].v] = dist[arr[j].u] + arr[j].w; // Update
+                        dist[arr[j].v] = dist[arr[j].u] + arr[j].w; // Update / 更新
                         p[arr[j].v] = arr[j].u;
                     }
                 }
@@ -122,10 +126,11 @@ class BellmanFord /*
     }
 
     /**
-     * @param source Starting vertex
-     * @param end    Ending vertex
-     * @param Edge   Array of edges
-     */
+ *
+ * @param source Starting vertex
+ * @param end    Ending vertex
+ * @param Edge   Array of edges
+ */
     public void show(int source, int end,
         Edge[] arr) { // be created by using addEdge() method and passed by calling getEdgeArray()
                       // method // Just shows results of computation, if graph is passed to it. The
@@ -147,7 +152,7 @@ class BellmanFord /*
         for (i = 0; i < v - 1; i++) {
             for (j = 0; j < e; j++) {
                 if ((int) dist[arr[j].u] != Integer.MAX_VALUE && dist[arr[j].v] > dist[arr[j].u] + arr[j].w) {
-                    dist[arr[j].v] = dist[arr[j].u] + arr[j].w; // Update
+                    dist[arr[j].v] = dist[arr[j].u] + arr[j].w; // Update / 更新
                     p[arr[j].v] = arr[j].u;
                 }
             }
@@ -170,10 +175,11 @@ class BellmanFord /*
     }
 
     /**
-     * @param x Source Vertex
-     * @param y End vertex
-     * @param z Weight
-     */
+ *
+ * @param x Source Vertex
+ * @param y End vertex
+ * @param z Weight
+ */
     public void addEdge(int x, int y, int z) { // Adds unidirectional edge
         edges[index++] = new Edge(x, y, z);
     }

@@ -2,13 +2,15 @@ package com.thealgorithms.searches;
 
 // URL: https://www.geeksforgeeks.org/order-agnostic-binary-search/
 
-/* Order Agnostic Binary Search is an algorithm where we do not know whether the given
-   sorted array is ascending or descending order.
-   We declare a boolean variable to find whether the array is ascending order.
-   In the while loop, we use the two pointer method (start and end) to get the middle element.
-   if the middle element is equal to our target element, then that is the answer.
-   If not, then we check if the array is ascending or descending order.
-   Depending upon the condition, respective statements will be executed and we will get our answer.
+/*
+ * * Order Agnostic Binary Search is an algorithm where we do not know whether the given
+ * sorted array is ascending or descending order.
+ * We declare a boolean variable to find whether the array is ascending order.
+ * In the while loop, we use the two pointer method (start and end) to get the middle element.
+ * if the middle element is equal to our target element, then that is the answer.
+ * If not, then we check if the array is ascending or descending order.
+ * Depending upon the condition, respective statements will be executed and we will get our answer.
+ * *
  */
 
 public final class OrderAgnosticBinarySearch {

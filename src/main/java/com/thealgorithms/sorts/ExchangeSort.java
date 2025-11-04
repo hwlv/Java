@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * ExchangeSort is an implementation of the Exchange Sort algorithm.
  *
  * <p>
@@ -21,12 +22,14 @@ package com.thealgorithms.sorts;
  */
 class ExchangeSort implements SortAlgorithm {
     /**
-     * Implementation of Exchange Sort Algorithm
-     *
-     * @param array the array to be sorted.
-     * @param <T>   the type of elements in the array.
-     * @return the sorted array.
-     */
+ *
+ * Implementation of Exchange Sort Algorithm
+ *
+ * @param array the array to be sorted.
+ * @param <T>   the type of elements in the array.
+ * @return the sorted array.
+ * @返回 the 已排序的 数组.
+ */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
         for (int i = 0; i < array.length - 1; i++) {

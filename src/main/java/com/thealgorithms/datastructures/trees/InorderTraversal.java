@@ -6,6 +6,7 @@ import java.util.Deque;
 import java.util.List;
 
 /**
+ *
  * Given tree is traversed in an 'inorder' way: LEFT -> ROOT -> RIGHT.
  * Below are given the recursive and iterative implementations.
  *
@@ -16,12 +17,12 @@ import java.util.List;
  * and 'h' is the height of a binary tree.
  * In the worst case 'h' can be O(n) if tree is completely unbalanced, for instance:
  * 5
- *  \
- *   6
- *    \
- *     7
- *      \
- *       8
+ * \
+ * 6
+ * \
+ * 7
+ * \
+ * 8
  *
  * @author Albina Gimaletdinova on 21/02/2023
  */

@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * <h1>Binary Search Tree (Recursive) Generic Type Implementation</h1>
  *
  * <p>
@@ -18,20 +19,23 @@ import java.util.List;
 public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
-     * only data member is root of BST
-     */
+ *
+ * only data member is root of BST
+ */
     private Node<T> root;
 
     /**
-     * Constructor use to initialize node as null
-     */
+ *
+ * Constructor use to initialize node as null
+ */
     public BSTRecursiveGeneric() {
         root = null;
     }
 
     /**
-     * Displays the tree is a structed format
-     */
+ *
+ * Displays the tree is a structed format
+ */
     public void prettyDisplay() {
         prettyDisplay(root, 0);
     }
@@ -53,8 +57,9 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * main function for testing
-     */
+ *
+ * main function for testing
+ */
     public static void main(String[] args) {
         System.out.println("Testing for integer data...");
         // Integer
@@ -83,9 +88,11 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
         assert integerTree.find(70)
             : "70 was inserted but not found";
         /*
-            Will print in following order
-            5 10 20 70
-         */
+ * *
+ * Will print in following order
+ * 5 10 20 70
+ * *
+ */
         System.out.println("Pretty Display of current tree is:");
         integerTree.prettyDisplay();
         integerTree.inorder();
@@ -93,7 +100,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
         integerTree.prettyDisplay();
         System.out.println();
         System.out.println("Testing for string data...");
-        // String
+        // String / 字符串
         BSTRecursiveGeneric<String> stringTree = new BSTRecursiveGeneric<String>();
 
         stringTree.add("banana");
@@ -117,21 +124,24 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
         System.out.println("Pretty Display of current tree is:");
         stringTree.prettyDisplay();
         /*
-     Will print in following order
-     banana hills india pineapple
-         */
+ * *
+ * Will print in following order
+ * banana hills india pineapple
+ * *
+ */
         stringTree.inorder();
         System.out.println("Pretty Display of current tree is:");
         stringTree.prettyDisplay();
     }
 
     /**
-     * Recursive method to delete a data if present in BST.
-     *
-     * @param node the node under which to (recursively) search for data
-     * @param data the value to be deleted
-     * @return Node the updated value of root parameter after delete operation
-     */
+ *
+ * Recursive method to delete a data if present in BST.
+ *
+ * @param node the node under which to (recursively) search for data
+ * @param data the value to be deleted
+ * @return Node the updated value of root parameter after delete operation
+ */
     private Node<T> delete(Node<T> node, T data) {
         if (node == null) {
             System.out.println("No such data present in BST.");
@@ -164,13 +174,14 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * Recursive insertion of value in BST.
-     *
-     * @param node to check if the data can be inserted in current node or its
-     * subtree
-     * @param data the value to be inserted
-     * @return the modified value of the root parameter after insertion
-     */
+ *
+ * Recursive insertion of value in BST.
+ *
+ * @param node to check if the data can be inserted in current node or its
+ * subtree
+ * @param data the value to be inserted
+ * @return the modified value of the root parameter after insertion
+ */
     private Node<T> insert(Node<T> node, T data) {
         if (node == null) {
             node = new Node<>(data);
@@ -183,10 +194,11 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * Recursively print Preorder traversal of the BST
-     *
-     * @param node the root node
-     */
+ *
+ * Recursively print Preorder traversal of the BST
+ *
+ * @param node the root node
+ */
     private void preOrder(Node<T> node) {
         if (node == null) {
             return;
@@ -201,10 +213,11 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * Recursively print Postorder traversal of BST.
-     *
-     * @param node the root node
-     */
+ *
+ * Recursively print Postorder traversal of BST.
+ *
+ * @param node the root node
+ */
     private void postOrder(Node<T> node) {
         if (node == null) {
             return;
@@ -219,10 +232,11 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * Recursively print Inorder traversal of BST.
-     *
-     * @param node the root node
-     */
+ *
+ * Recursively print Inorder traversal of BST.
+ *
+ * @param node the root node
+ */
     private void inOrder(Node<T> node) {
         if (node == null) {
             return;
@@ -237,12 +251,13 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * Recursively traverse the tree using inorder traversal and keep adding
-     * elements to argument list.
-     *
-     * @param node the root node
-     * @param sortedList the list to add the srted elements into
-     */
+ *
+ * Recursively traverse the tree using inorder traversal and keep adding
+ * elements to argument list.
+ *
+ * @param node the root node
+ * @param sortedList the list to add the srted elements into
+ */
     private void inOrderSort(Node<T> node, List<T> sortedList) {
         if (node == null) {
             return;
@@ -257,12 +272,13 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * Search recursively if the given value is present in BST or not.
-     *
-     * @param node the node under which to check
-     * @param data the value to be checked
-     * @return boolean if data is present or not
-     */
+ *
+ * Search recursively if the given value is present in BST or not.
+ *
+ * @param node the node under which to check
+ * @param data the value to be checked
+ * @return boolean if data is present or not
+ */
     private boolean search(Node<T> node, T data) {
         if (node == null) {
             return false;
@@ -276,27 +292,30 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * add in BST. if the value is not already present it is inserted or else no
-     * change takes place.
-     *
-     * @param data the value to be inserted
-     */
+ *
+ * add in BST. if the value is not already present it is inserted or else no
+ * change takes place.
+ *
+ * @param data the value to be inserted
+ */
     public void add(T data) {
         this.root = insert(this.root, data);
     }
 
     /**
-     * If data is present in BST delete it else do nothing.
-     *
-     * @param data the value to be removed
-     */
+ *
+ * If data is present in BST delete it else do nothing.
+ *
+ * @param data the value to be removed
+ */
     public void remove(T data) {
         this.root = delete(this.root, data);
     }
 
     /**
-     * To call inorder traversal on tree
-     */
+ *
+ * To call inorder traversal on tree
+ */
     public void inorder() {
         System.out.println("Inorder traversal of this tree is:");
         inOrder(this.root);
@@ -304,9 +323,10 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * return a sorted list by traversing the tree elements using inorder
-     * traversal
-     */
+ *
+ * return a sorted list by traversing the tree elements using inorder
+ * traversal
+ */
     public List<T> inorderSort() {
         List<T> sortedList = new ArrayList<>();
         inOrderSort(this.root, sortedList);
@@ -314,8 +334,9 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * To call postorder traversal on tree
-     */
+ *
+ * To call postorder traversal on tree
+ */
     public void postorder() {
         System.out.println("Postorder traversal of this tree is:");
         postOrder(this.root);
@@ -323,8 +344,9 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * To call preorder traversal on tree.
-     */
+ *
+ * To call preorder traversal on tree.
+ */
     public void preorder() {
         System.out.println("Preorder traversal of this tree is:");
         preOrder(this.root);
@@ -332,10 +354,11 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * To check if given value is present in tree or not.
-     *
-     * @param data the data to be found for
-     */
+ *
+ * To check if given value is present in tree or not.
+ *
+ * @param data the data to be found for
+ */
     public boolean find(T data) {
         if (search(this.root, data)) {
             System.out.println(data + " is present in given BST.");
@@ -346,8 +369,9 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
     }
 
     /**
-     * The generic Node class used for building binary search tree
-     */
+ *
+ * The generic Node class used for building binary search tree
+ */
     private static class Node<T> {
 
         T data;
@@ -355,8 +379,9 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
         Node<T> right;
 
         /**
-         * Constructor with data as parameter
-         */
+ *
+ * Constructor with data as parameter
+ */
         Node(T d) {
             data = d;
             left = null;

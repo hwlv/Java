@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * Boruvka's algorithm to find Minimum Spanning Tree
  * (https://en.wikipedia.org/wiki/Bor%C5%AFvka%27s_algorithm)
  *
@@ -15,8 +16,9 @@ final class BoruvkaAlgorithm {
     }
 
     /**
-     * Represents an edge in the graph
-     */
+ *
+ * Represents an edge in the graph
+ */
     static class Edge {
         final int src;
         final int dest;
@@ -30,18 +32,20 @@ final class BoruvkaAlgorithm {
     }
 
     /**
-     * Represents the graph
-     */
+ *
+ * Represents the graph
+ */
     static class Graph {
         final int vertex;
         final List<Edge> edges;
 
         /**
-         * Constructor for the graph
-         *
-         * @param vertex number of vertices
-         * @param edges  list of edges
-         */
+ *
+ * Constructor for the graph
+ *
+ * @param vertex number of vertices
+ * @param edges  list of edges
+ */
         Graph(final int vertex, final List<Edge> edges) {
             if (vertex < 0) {
                 throw new IllegalArgumentException("Number of vertices must be positive");
@@ -60,8 +64,9 @@ final class BoruvkaAlgorithm {
     }
 
     /**
-     * Represents a subset for Union-Find operations
-     */
+ *
+ * Represents a subset for Union-Find operations
+ */
     private static class Component {
         int parent;
         int rank;
@@ -73,8 +78,9 @@ final class BoruvkaAlgorithm {
     }
 
     /**
-     * Represents the state of Union-Find components and the result list
-     */
+ *
+ * Represents the state of Union-Find components and the result list
+ */
     private static class BoruvkaState {
         List<Edge> result;
         Component[] components;
@@ -87,10 +93,11 @@ final class BoruvkaAlgorithm {
         }
 
         /**
-         * Adds the cheapest edges to the result list and performs Union operation on the subsets.
-         *
-         * @param cheapest Array containing the cheapest edge for each subset.
-         */
+ *
+ * Adds the cheapest edges to the result list and performs Union operation on the subsets.
+ *
+ * @param cheapest Array containing the cheapest edge for each subset.
+ */
         void merge(final Edge[] cheapest) {
             for (int i = 0; i < graph.vertex; ++i) {
                 if (cheapest[i] != null) {
@@ -106,19 +113,21 @@ final class BoruvkaAlgorithm {
         }
 
         /**
-         * Checks if there are more edges to add to the result list
-         *
-         * @return true if there are more edges to add, false otherwise
-         */
+ *
+ * Checks if there are more edges to add to the result list
+ *
+ * @return true if there are more edges to add, false otherwise
+ */
         boolean hasMoreEdgesToAdd() {
             return result.size() < graph.vertex - 1;
         }
 
         /**
-         * Computes the cheapest edges for each subset in the Union-Find structure.
-         *
-         * @return an array containing the cheapest edge for each subset.
-         */
+ *
+ * Computes the cheapest edges for each subset in the Union-Find structure.
+ *
+ * @return an array containing the cheapest edge for each subset.
+ */
         private Edge[] computeCheapestEdges() {
             Edge[] cheapest = new Edge[graph.vertex];
             for (final var edge : graph.edges) {
@@ -138,11 +147,12 @@ final class BoruvkaAlgorithm {
         }
 
         /**
-         * Initializes subsets for Union-Find
-         *
-         * @param graph the graph
-         * @return the initialized subsets
-         */
+ *
+ * Initializes subsets for Union-Find
+ *
+ * @param graph the graph
+ * @return the initialized subsets
+ */
         private static Component[] initializeComponents(final Graph graph) {
             Component[] components = new Component[graph.vertex];
             for (int v = 0; v < graph.vertex; ++v) {
@@ -153,12 +163,13 @@ final class BoruvkaAlgorithm {
     }
 
     /**
-     * Finds the parent of the subset using path compression
-     *
-     * @param components array of subsets
-     * @param i          index of the subset
-     * @return the parent of the subset
-     */
+ *
+ * Finds the parent of the subset using path compression
+ *
+ * @param components array of subsets
+ * @param i          index of the subset
+ * @return the parent of the subset
+ */
     static int find(final Component[] components, final int i) {
         if (components[i].parent != i) {
             components[i].parent = find(components, components[i].parent);
@@ -167,12 +178,13 @@ final class BoruvkaAlgorithm {
     }
 
     /**
-     * Performs the Union operation for Union-Find
-     *
-     * @param components array of subsets
-     * @param x          index of the first subset
-     * @param y          index of the second subset
-     */
+ *
+ * Performs the Union operation for Union-Find
+ *
+ * @param components array of subsets
+ * @param x          index of the first subset
+ * @param y          index of the second subset
+ */
     static void union(Component[] components, final int x, final int y) {
         final int xroot = find(components, x);
         final int yroot = find(components, y);
@@ -188,11 +200,12 @@ final class BoruvkaAlgorithm {
     }
 
     /**
-     * Boruvka's algorithm to find the Minimum Spanning Tree
-     *
-     * @param graph the graph
-     * @return list of edges in the Minimum Spanning Tree
-     */
+ *
+ * Boruvka's algorithm to find the Minimum Spanning Tree
+ *
+ * @param graph the graph
+ * @return list of edges in the Minimum Spanning Tree
+ */
     static List<Edge> boruvkaMST(final Graph graph) {
         var boruvkaState = new BoruvkaState(graph);
 
@@ -204,11 +217,12 @@ final class BoruvkaAlgorithm {
     }
 
     /**
-     * Checks if the edge vertices are in a valid range
-     *
-     * @param vertex     the vertex to check
-     * @param upperBound the upper bound for the vertex range
-     */
+ *
+ * Checks if the edge vertices are in a valid range
+ *
+ * @param vertex     the vertex to check
+ * @param upperBound the upper bound for the vertex range
+ */
     private static void checkEdgeVertices(final int vertex, final int upperBound) {
         if (vertex < 0 || vertex >= upperBound) {
             throw new IllegalArgumentException("Edge vertex out of range");

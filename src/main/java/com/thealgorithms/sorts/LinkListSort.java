@@ -2,6 +2,7 @@ package com.thealgorithms.sorts;
 
 import java.util.Arrays;
 /**
+ *
  * @author <a href="https://github.com/siddhant2002">Siddhant Swarup Mallick</a>
  * Program description - To sort the LinkList as per sorting technique
  */
@@ -113,16 +114,17 @@ public class LinkListSort {
         return false;
     }
     /**
-     * OUTPUT :
-     * Input - {89,56,98,123,26,75,12,40,39,68,91} is same for all the 3 classes
-     * Output: [12 26 39 40 56 68 75 89 91 98 123] is same for all the 3 classes
-     * 1st approach Time Complexity : O(n logn)
-     * Auxiliary Space Complexity : O(n)
-     * 2nd approach Time Complexity : O(n^2)
-     * Auxiliary Space Complexity : O(n)
-     * 3rd approach Time Complexity : O(n logn)
-     * Auxiliary Space Complexity : O(n)
-     */
+ *
+ * OUTPUT :
+ * Input - {89,56,98,123,26,75,12,40,39,68,91} is same for all the 3 classes
+ * Output: [12 26 39 40 56 68 75 89 91 98 123] is same for all the 3 classes
+ * 1st approach Time Complexity : O(n logn)
+ * Auxiliary Space Complexity : O(n)
+ * 2nd approach Time Complexity : O(n^2)
+ * Auxiliary Space Complexity : O(n)
+ * 3rd approach Time Complexity : O(n logn)
+ * Auxiliary Space Complexity : O(n)
+ */
     boolean compare(int[] a, int[] b) {
         for (int i = 0; i < a.length; i++) {
             if (a[i] != b[i]) {

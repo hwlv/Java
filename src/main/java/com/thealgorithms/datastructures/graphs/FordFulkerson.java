@@ -4,6 +4,7 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 /**
+ *
  * This class implements the Ford-Fulkerson algorithm to compute the maximum flow
  * in a flow network.
  *
@@ -18,15 +19,16 @@ public final class FordFulkerson {
     }
 
     /**
-     * Computes the maximum flow in a flow network using the Ford-Fulkerson algorithm.
-     *
-     * @param vertexCount the number of vertices in the flow network
-     * @param capacity    a 2D array representing the capacity of edges in the network
-     * @param flow        a 2D array representing the current flow in the network
-     * @param source      the source vertex in the flow network
-     * @param sink        the sink vertex in the flow network
-     * @return the total maximum flow from the source to the sink
-     */
+ *
+ * Computes the maximum flow in a flow network using the Ford-Fulkerson algorithm.
+ *
+ * @param vertexCount the number of vertices in the flow network
+ * @param capacity    a 2D array representing the capacity of edges in the network
+ * @param flow        a 2D array representing the current flow in the network
+ * @param source      the source vertex in the flow network
+ * @param sink        the sink vertex in the flow network
+ * @return the total maximum flow from the source to the sink
+ */
     public static int networkFlow(int vertexCount, int[][] capacity, int[][] flow, int source, int sink) {
         int totalFlow = 0;
 

@@ -4,6 +4,7 @@ import java.util.Deque;
 import java.util.LinkedList;
 
 /**
+ *
  * The {@code SlidingWindowMaximum} class provides a method to efficiently compute
  * the maximum element within every sliding window of size {@code k} in a given array.
  *
@@ -18,18 +19,19 @@ public final class SlidingWindowMaximum {
     }
 
     /**
-     * Returns an array of the maximum values for each sliding window of size {@code k}.
-     * <p>If {@code nums} has fewer elements than {@code k}, the result will be an empty array.
-     * <p>Example:
-     * <pre>
-     * Input: nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3
-     * Output: [3, 3, 5, 5, 6, 7]
-     * </pre>
-     *
-     * @param nums the input array of integers
-     * @param k the size of the sliding window
-     * @return an array containing the maximum element for each sliding window
-     */
+ *
+ * Returns an array of the maximum values for each sliding window of size {@code k}.
+ * <p>If {@code nums} has fewer elements than {@code k}, the result will be an empty array.
+ * <p>Example:
+ * <pre>
+ * Input: nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3
+ * Output: [3, 3, 5, 5, 6, 7]
+ * </pre>
+ *
+ * @param nums the input array of integers
+ * @param k the size of the sliding window
+ * @return an array containing the maximum element for each sliding window
+ */
     public static int[] maxSlidingWindow(int[] nums, int k) {
         int n = nums.length;
         if (n < k || k == 0) {
