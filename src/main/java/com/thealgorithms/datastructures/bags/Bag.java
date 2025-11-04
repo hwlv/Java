@@ -5,8 +5,11 @@ import java.util.NoSuchElementException;
 
 /**
  * A generic collection that allows adding and iterating over elements but does not support
+  * 翻译：A generic collection that allows adding and iterating over elements but does not support
  * element removal. This class implements a simple bag data structure, which can hold duplicate
+  * element removal. This 类 implements a simple bag data structure, which can hold duplicate
  * elements and provides operations to check for membership and the size of the collection.
+  * 翻译：elements and provides operations to check for membership and the size of the collection.
  *
  * <p>Bag is not thread-safe and should not be accessed by multiple threads concurrently.
  *
@@ -14,8 +17,8 @@ import java.util.NoSuchElementException;
  */
 public class Bag<E> implements Iterable<E> {
 
-    private Node<E> firstElement; // Reference to the first element in the bag
-    private int size; // Count of elements in the bag
+    private Node<E> firstElement; // Reference to the first element in the bag // 翻译：Reference to the first element in the bag
+    private int size; // Count of elements in the bag // 翻译：Count of elements in the bag
 
     // Node class representing each element in the bag
     private static final class Node<E> {
@@ -25,6 +28,7 @@ public class Bag<E> implements Iterable<E> {
 
     /**
      * Constructs an empty bag.
+      * 翻译：Constructs an empty bag.
      * <p>This initializes the bag with zero elements.
      */
     public Bag() {
@@ -34,6 +38,7 @@ public class Bag<E> implements Iterable<E> {
 
     /**
      * Checks if the bag is empty.
+      * 翻译：Checks if the bag is empty.
      *
      * @return {@code true} if the bag contains no elements; {@code false} otherwise
      */
@@ -43,6 +48,7 @@ public class Bag<E> implements Iterable<E> {
 
     /**
      * Returns the number of elements in the bag.
+      * 翻译：Returns the number of elements in the bag.
      *
      * @return the number of elements currently in the bag
      */
@@ -52,9 +58,11 @@ public class Bag<E> implements Iterable<E> {
 
     /**
      * Adds an element to the bag.
+      * 翻译：Adds an element to the bag.
      *
      * <p>This method adds the specified element to the bag. Duplicates are allowed, and the
      * bag will maintain the order in which elements are added.
+      * 翻译：bag will maintain the order in which elements are added.
      *
      * @param element the element to add; must not be {@code null}
      */
@@ -68,6 +76,7 @@ public class Bag<E> implements Iterable<E> {
 
     /**
      * Checks if the bag contains a specific element.
+      * 翻译：Checks if the bag contains a specific element.
      *
      * <p>This method uses the {@code equals} method of the element to determine membership.
      *
@@ -85,6 +94,7 @@ public class Bag<E> implements Iterable<E> {
 
     /**
      * Returns an iterator over the elements in this bag.
+      * 翻译：Returns an iterator over the elements in this bag.
      *
      * <p>The iterator provides a way to traverse the elements in the order they were added.
      *
@@ -102,6 +112,7 @@ public class Bag<E> implements Iterable<E> {
 
         /**
          * Constructs a ListIterator starting from the given first element.
+          * 翻译：Constructs a ListIterator starting from the given first element.
          *
          * @param firstElement the first element of the bag to iterate over
          */
@@ -111,6 +122,7 @@ public class Bag<E> implements Iterable<E> {
 
         /**
          * Checks if there are more elements to iterate over.
+          * 翻译：Checks if there are more elements to iterate over.
          *
          * @return {@code true} if there are more elements; {@code false} otherwise
          */
@@ -121,6 +133,7 @@ public class Bag<E> implements Iterable<E> {
 
         /**
          * Returns the next element in the iteration.
+          * Returns the next element in the 迭代.
          *
          * @return the next element in the bag
          * @throws NoSuchElementException if there are no more elements to return

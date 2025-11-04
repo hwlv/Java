@@ -2,8 +2,11 @@ package com.thealgorithms.datastructures.hashmap.hashing;
 
 /**
  * A generic HashMap implementation that uses separate chaining with linked lists
+  * A generic HashMap implementation that uses separate chaining with linked 列表s
  * to handle collisions. The class supports basic operations such as insert, delete,
+  * to handle collisions. The 类 supports basic operations such as 插入, 删除,
  * and search, as well as displaying the contents of the hash map.
+  * 翻译：and search, as well as displaying the contents of the hash map.
  *
  * @param <K> the type of keys maintained by this map
  * @param <V> the type of mapped values
@@ -15,6 +18,7 @@ public class HashMap<K, V> {
 
     /**
      * Constructs a HashMap with the specified hash size.
+      * 翻译：Constructs a HashMap with the specified hash size.
      *
      * @param hashSize the number of buckets in the hash map
      */
@@ -30,14 +34,16 @@ public class HashMap<K, V> {
 
     /**
      * Computes the hash code for the specified key.
+      * 翻译：Computes the hash code for the specified key.
      * Null keys are hashed to bucket 0.
+      * 翻译：Null keys are hashed to bucket 0.
      *
      * @param key the key for which the hash code is to be computed
      * @return the hash code corresponding to the key
      */
     private int computeHash(K key) {
         if (key == null) {
-            return 0; // Use a special bucket (e.g., bucket 0) for null keys
+            return 0; // Use a special bucket (e.g., bucket 0) for null keys // 翻译：Use a special bucket (e.g., bucket 0) for null keys
         }
         int hash = key.hashCode() % hashSize;
         return hash < 0 ? hash + hashSize : hash;
@@ -45,7 +51,9 @@ public class HashMap<K, V> {
 
     /**
      * Inserts the specified key-value pair into the hash map.
+      * 翻译：Inserts the specified key-value pair into the hash map.
      * If the key already exists, the value is updated.
+      * If the key already exists, the value is 更新d.
      *
      * @param key   the key to be inserted
      * @param value the value to be associated with the key
@@ -57,6 +65,7 @@ public class HashMap<K, V> {
 
     /**
      * Deletes the key-value pair associated with the specified key from the hash map.
+      * 翻译：Deletes the key-value pair associated with the specified key from the hash map.
      *
      * @param key the key whose key-value pair is to be deleted
      */
@@ -67,6 +76,7 @@ public class HashMap<K, V> {
 
     /**
      * Searches for the value associated with the specified key in the hash map.
+      * 翻译：Searches for the value associated with the specified key in the hash map.
      *
      * @param key the key whose associated value is to be returned
      * @return the value associated with the specified key, or null if the key does not exist
@@ -79,6 +89,7 @@ public class HashMap<K, V> {
 
     /**
      * Displays the contents of the hash map, showing each bucket and its key-value pairs.
+      * 翻译：Displays the contents of the hash map, showing each bucket and its key-value pairs.
      */
     public void display() {
         for (int i = 0; i < hashSize; i++) {
@@ -88,6 +99,7 @@ public class HashMap<K, V> {
 
     /**
      * Clears the contents of the hash map by reinitializing each bucket.
+      * 翻译：Clears the contents of the hash map by reinitializing each bucket.
      */
     public void clear() {
         for (int i = 0; i < hashSize; i++) {
@@ -97,6 +109,7 @@ public class HashMap<K, V> {
 
     /**
      * Gets the number of key-value pairs in the hash map.
+      * 翻译：Gets the number of key-value pairs in the hash map.
      *
      * @return the number of key-value pairs in the hash map
      */
@@ -110,6 +123,7 @@ public class HashMap<K, V> {
 
     /**
      * A nested static class that represents a linked list used for separate chaining in the hash map.
+      * A nested static 类 that represents a linked 列表 used for separate chaining in the hash map.
      *
      * @param <K> the type of keys maintained by this linked list
      * @param <V> the type of mapped values
@@ -119,8 +133,11 @@ public class HashMap<K, V> {
 
         /**
          * Inserts the specified key-value pair into the linked list.
+          * Inserts the specified key-value pair into the linked 列表.
          * If the linked list is empty, the pair becomes the head.
+          * If the linked 列表 is empty, the pair becomes the head.
          * Otherwise, the pair is added to the end of the list.
+          * Otherwise, the pair is added to the end of the 列表.
          *
          * @param key   the key to be inserted
          * @param value the value to be associated with the key
@@ -128,7 +145,7 @@ public class HashMap<K, V> {
         public void insert(K key, V value) {
             Node<K, V> existingNode = findKey(key);
             if (existingNode != null) {
-                existingNode.setValue(value); // Update the value, even if it's null
+                existingNode.setValue(value); // Update the value, even if it's null // 翻译：Update the value, even if it's null
             } else {
                 if (isEmpty()) {
                     head = new Node<>(key, value);
@@ -141,6 +158,7 @@ public class HashMap<K, V> {
 
         /**
          * Finds the last node in the linked list.
+          * Finds the last 节点 in the linked 列表.
          *
          * @param node the starting node
          * @return the last node in the linked list
@@ -154,6 +172,7 @@ public class HashMap<K, V> {
 
         /**
          * Finds the node associated with the specified key in the linked list.
+          * Finds the 节点 associated with the specified key in the linked 列表.
          *
          * @param key the key to search for
          * @return the node associated with the specified key, or null if not found
@@ -171,7 +190,9 @@ public class HashMap<K, V> {
 
         /**
          * Deletes the node associated with the specified key from the linked list.
+          * Deletes the 节点 associated with the specified key from the linked 列表.
          * Handles the case where the key could be null.
+          * 翻译：Handles the case where the key could be null.
          *
          * @param key the key whose associated node is to be deleted
          */
@@ -199,6 +220,7 @@ public class HashMap<K, V> {
 
         /**
          * Displays the contents of the linked list as a string.
+          * Displays the contents of the linked 列表 as a 字符串.
          *
          * @return a string representation of the linked list
          */
@@ -208,6 +230,7 @@ public class HashMap<K, V> {
 
         /**
          * Constructs a string representation of the linked list non-recursively.
+          * Constructs a 字符串 representation of the linked 列表 non-recursively.
          *
          * @param node the starting node
          * @return a string representation of the linked list starting from the given node
@@ -226,6 +249,7 @@ public class HashMap<K, V> {
 
         /**
          * Checks if the linked list is empty.
+          * Checks if the linked 列表 is empty.
          *
          * @return true if the linked list is empty, false otherwise
          */
@@ -236,6 +260,7 @@ public class HashMap<K, V> {
 
     /**
      * A nested static class representing a node in the linked list.
+      * A nested static 类 representing a 节点 in the linked 列表.
      *
      * @param <K> the type of key maintained by this node
      * @param <V> the type of value maintained by this node
@@ -247,6 +272,7 @@ public class HashMap<K, V> {
 
         /**
          * Constructs a Node with the specified key and value.
+          * 翻译：Constructs a Node with the specified key and value.
          *
          * @param key   the key associated with this node
          * @param value the value associated with this node
@@ -258,6 +284,7 @@ public class HashMap<K, V> {
 
         /**
          * Gets the key associated with this node.
+          * Gets the key associated with this 节点.
          *
          * @return the key associated with this node
          */
@@ -267,6 +294,7 @@ public class HashMap<K, V> {
 
         /**
          * Gets the value associated with this node.
+          * Gets the value associated with this 节点.
          *
          * @return the value associated with this node
          */
@@ -274,12 +302,13 @@ public class HashMap<K, V> {
             return value;
         }
 
-        public void setValue(V value) { // This method allows updating the value
+        public void setValue(V value) { // This method allows updating the value // 此方法 allows updating the value
             this.value = value;
         }
 
         /**
          * Gets the next node in the linked list.
+          * Gets the next 节点 in the linked 列表.
          *
          * @return the next node in the linked list
          */
@@ -289,6 +318,7 @@ public class HashMap<K, V> {
 
         /**
          * Sets the next node in the linked list.
+          * Sets the next 节点 in the linked 列表.
          *
          * @param next the next node to be linked
          */

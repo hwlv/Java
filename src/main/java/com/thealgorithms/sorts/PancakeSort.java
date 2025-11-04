@@ -2,6 +2,7 @@ package com.thealgorithms.sorts;
 
 /**
  * Implementation of pancake sort
+  * 翻译：Implementation of pancake sort
  *
  * @author Podshivalov Nikita (https://github.com/nikitap492)
  * @since 2018-04-10
@@ -24,6 +25,7 @@ public class PancakeSort implements SortAlgorithm {
 
     /**
      * Finds the index of the maximum element in the array up to the given size.
+      * Finds the index of the maximum element in the 数组 up to the given size.
      *
      * @param array      the array to be searched
      * @param currentSize the current size of the unsorted portion of the array

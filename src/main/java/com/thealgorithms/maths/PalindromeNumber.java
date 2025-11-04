@@ -5,10 +5,12 @@ public final class PalindromeNumber {
     }
     /**
      * Check if {@code n} is palindrome number or not
+      * 翻译：Check if {@code n} is palindrome number or not
      *
      * @param number the number
      * @return {@code true} if {@code n} is palindrome number, otherwise
      * {@code false}
+      * 翻译：{@code false}
      */
     public static boolean isPalindrome(int number) {
         if (number < 0) {

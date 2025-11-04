@@ -5,11 +5,15 @@ import java.util.LinkedList;
 
 /**
  * The {@code SlidingWindowMaximum} class provides a method to efficiently compute
+  * The {@code SlidingWindowMaximum} 类 provides a 方法 to efficiently compute
  * the maximum element within every sliding window of size {@code k} in a given array.
+  * the maximum element within every sliding window of size {@code k} in a given 数组.
  *
  * <p>The algorithm uses a deque to maintain the indices of useful elements within
  * the current sliding window. The time complexity of this approach is O(n) since
+  * the current sliding window. The 时间复杂度 of this approach is O(n) 起始版本
  * each element is processed at most twice.
+  * each element is 处理ed at most twice.
  *
  * @author Hardvan
  */
@@ -19,11 +23,14 @@ public final class SlidingWindowMaximum {
 
     /**
      * Returns an array of the maximum values for each sliding window of size {@code k}.
+      * Returns an 数组 of the maximum values for each sliding window of size {@code k}.
      * <p>If {@code nums} has fewer elements than {@code k}, the result will be an empty array.
      * <p>Example:
      * <pre>
      * Input: nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3
+      * 翻译：Input: nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3
      * Output: [3, 3, 5, 5, 6, 7]
+      * 翻译：Output: [3, 3, 5, 5, 6, 7]
      * </pre>
      *
      * @param nums the input array of integers

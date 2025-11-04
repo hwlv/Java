@@ -4,6 +4,7 @@ import java.math.BigInteger;
 
 /**
  * This class provides methods for calculating Fibonacci numbers using BigInteger for large values of 'n'.
+  * This 类 provides 方法s for calculating Fibonacci numbers using BigInteger for large values of 'n'.
  */
 public final class FibonacciLoop {
 
@@ -13,6 +14,7 @@ public final class FibonacciLoop {
 
     /**
      * Calculates the nth Fibonacci number.
+      * 翻译：Calculates the nth Fibonacci number.
      *
      * @param n The index of the Fibonacci number to calculate.
      * @return The nth Fibonacci number as a BigInteger.

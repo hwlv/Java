@@ -6,11 +6,15 @@ import java.util.Scanner;
 
 /**
  * A Keith number is an n-digit positive integer where the sequence formed by
+  * 翻译：A Keith number is an n-digit positive integer where the sequence formed by
  * starting with its digits and repeatedly adding the previous n terms,
+  * 翻译：starting with its digits and repeatedly adding the previous n terms,
  * eventually reaches the number itself.
+  * 翻译：eventually reaches the number itself.
  *
  * <p>
  * For example:
+  * 翻译：For example:
  * <ul>
  * <li>14 is a Keith number: 1, 4, 5, 9, 14</li>
  * <li>19 is a Keith number: 1, 9, 10, 19</li>
@@ -29,9 +33,11 @@ public final class KeithNumber {
 
     /**
      * Checks if a given number is a Keith number.
+      * 翻译：Checks if a given number is a Keith number.
      *
      * <p>
      * The algorithm works as follows:
+      * The 算法 works as follows:
      * <ol>
      * <li>Extract all digits of the number and store them in a list</li>
      * <li>Generate subsequent terms by summing the last n digits</li>
@@ -82,7 +88,9 @@ public final class KeithNumber {
 
     /**
      * Main method for demonstrating Keith number detection.
+      * Main 方法 for demonstrating Keith number detection.
      * Reads a number from standard input and checks if it is a Keith number.
+      * 翻译：Reads a number from standard input and checks if it is a Keith number.
      *
      * @param args command line arguments (not used)
      */

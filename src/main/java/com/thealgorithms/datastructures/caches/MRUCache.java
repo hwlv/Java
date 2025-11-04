@@ -5,12 +5,17 @@ import java.util.Map;
 
 /**
  * Represents a Most Recently Used (MRU) Cache.
+  * 翻译：Represents a Most Recently Used (MRU) Cache.
  * <p>
  * In contrast to the Least Recently Used (LRU) strategy, the MRU caching policy
+  * 翻译：In contrast to the Least Recently Used (LRU) strategy, the MRU caching policy
  * evicts the most recently accessed items first. This class provides methods to
+  * evicts the most recently accessed items first. This 类 provides 方法s to
  * store key-value pairs and manage cache eviction based on this policy.
+  * 翻译：store key-value pairs and manage cache eviction based on this policy.
  *
  * For more information, refer to:
+  * 翻译：For more information, refer to:
  * <a href="https://en.wikipedia.org/wiki/Cache_replacement_policies#Most_recently_used_(MRU)">MRU on Wikipedia</a>.
  *
  * @param <K> the type of keys maintained by this cache
@@ -26,6 +31,7 @@ public class MRUCache<K, V> {
 
     /**
      * Creates an MRUCache with the default capacity.
+      * 翻译：Creates an MRUCache with the default capacity.
      */
     public MRUCache() {
         setCapacity(DEFAULT_CAP);
@@ -33,6 +39,7 @@ public class MRUCache<K, V> {
 
     /**
      * Creates an MRUCache with a specified capacity.
+      * 翻译：Creates an MRUCache with a specified capacity.
      *
      * @param cap the maximum number of items the cache can hold
      */
@@ -42,7 +49,9 @@ public class MRUCache<K, V> {
 
     /**
      * Sets the capacity of the cache and evicts items if the new capacity
+      * 翻译：Sets the capacity of the cache and evicts items if the new capacity
      * is less than the current number of items.
+      * 翻译：is less than the current number of items.
      *
      * @param newCapacity the new capacity to set
      */
@@ -57,6 +66,7 @@ public class MRUCache<K, V> {
 
     /**
      * Checks if the specified capacity is valid.
+      * 翻译：Checks if the specified capacity is valid.
      *
      * @param capacity the capacity to check
      * @throws IllegalArgumentException if the capacity is less than or equal to zero
@@ -69,6 +79,7 @@ public class MRUCache<K, V> {
 
     /**
      * Evicts the most recently used entry from the cache.
+      * 翻译：Evicts the most recently used entry from the cache.
      *
      * @return the evicted entry
      * @throws RuntimeException if the cache is empty
@@ -88,6 +99,7 @@ public class MRUCache<K, V> {
 
     /**
      * Retrieves the value associated with the specified key.
+      * 翻译：Retrieves the value associated with the specified key.
      *
      * @param key the key whose associated value is to be returned
      * @return the value associated with the specified key, or null if the key does not exist
@@ -103,8 +115,11 @@ public class MRUCache<K, V> {
 
     /**
      * Associates the specified value with the specified key in the cache.
+      * 翻译：Associates the specified value with the specified key in the cache.
      * If the key already exists, its value is updated and the entry is moved to the most recently used position.
+      * If the key already exists, its value is 更新d and the entry is moved to the most recently used position.
      * If the cache is full, the most recently used entry is evicted before adding the new entry.
+      * 翻译：If the cache is full, the most recently used entry is evicted before adding the new entry.
      *
      * @param key   the key with which the specified value is to be associated
      * @param value the value to be associated with the specified key
@@ -131,6 +146,7 @@ public class MRUCache<K, V> {
 
     /**
      * Adds a new entry to the cache and updates the head and tail pointers accordingly.
+      * Adds a new entry to the cache and 更新s the head and tail pointers accordingly.
      *
      * @param newEntry the new entry to be added
      */
@@ -148,6 +164,7 @@ public class MRUCache<K, V> {
 
     /**
      * Moves the specified entry to the most recently used position in the cache.
+      * 翻译：Moves the specified entry to the most recently used position in the cache.
      *
      * @param entry the entry to be moved
      */
@@ -174,7 +191,9 @@ public class MRUCache<K, V> {
 
     /**
      * A nested class representing an entry in the cache, which holds a key-value pair
+      * A nested 类 representing an entry in the cache, which holds a key-value pair
      * and references to the previous and next entries in the linked list structure.
+      * and references to the previous and next entries in the linked 列表 structure.
      *
      * @param <I> the type of the key
      * @param <J> the type of the value

@@ -6,10 +6,13 @@ import java.util.Stack;
 
 /**
  * Java program that implements Tarjan's Algorithm to find Strongly Connected Components (SCCs) in a directed graph.
+  * Java program that implements Tarjan's Algorithm to find Strongly Connected Components (SCCs) in a directed 图.
  *
  * <p>
  * Tarjan's algorithm is a linear time algorithm (O(V + E)) that identifies the SCCs of a directed graph.
+  * Tarjan's 算法 is a linear time 算法 (O(V + E)) that identifies the SCCs of a directed 图.
  * An SCC is a maximal subgraph where every vertex is reachable from every other vertex within the subgraph.
+  * An SCC is a maximal sub图 where every 顶点 is reachable from every other 顶点 within the sub图.
  *
  * <h3>Algorithm Overview:</h3>
  * <ul>
@@ -23,36 +26,55 @@ import java.util.Stack;
  *
  * <p>
  * Example of a directed graph:
+  * Example of a directed 图:
  * <pre>
  *  0 --------> 1 -------> 3 --------> 4
+  * 翻译：0 --------> 1 -------> 3 --------> 4
  *  ^          /
+  * 翻译：^          /
  *  |         /
+  * 翻译：|         /
  *  |        /
+  * 翻译：|        /
  *  |       /
+  * 翻译：|       /
  *  |      /
+  * 翻译：|      /
  *  |     /
+  * 翻译：|     /
  *  |    /
+  * 翻译：|    /
  *  |   /
+  * 翻译：|   /
  *  |  /
+  * 翻译：|  /
  *  | /
+  * 翻译：| /
  *  V
+  * 翻译：V
  *  2
+  * 翻译：2
  * </pre>
  *
  * <p>
  * For the above graph, the SCC list is as follows:
+  * For the above 图, the SCC 列表 is as follows:
  * <ul>
  * <li>1, 2, 0</li>
  * <li>3</li>
  * <li>4</li>
  * </ul>
  * The order of nodes in an SCC does not matter as they form cycles.
+  * The order of 节点s in an SCC does not matter as they form cycles.
  *
  * <h3>Comparison with Kosaraju's Algorithm:</h3>
  * <p>
  * Kosaraju's algorithm also identifies SCCs but does so using two DFS traversals.
+  * Kosaraju's 算法 also identifies SCCs but does so using two DFS traversals.
  * In contrast, Tarjan's algorithm achieves this in a single DFS traversal, leading to improved performance
+  * In contrast, Tarjan's 算法 achieves this in a single DFS traversal, leading to improved performance
  * in terms of constant factors.
+  * 翻译：in terms of constant factors.
  * </p>
  */
 public class TarjansAlgorithm {
@@ -65,6 +87,7 @@ public class TarjansAlgorithm {
 
     /**
      * Finds and returns the strongly connected components (SCCs) of the directed graph.
+      * Finds and 返回s the strongly connected components (SCCs) of the directed 图.
      *
      * @param v the number of vertices in the graph
      * @param graph the adjacency list representation of the graph
@@ -96,6 +119,7 @@ public class TarjansAlgorithm {
 
     /**
      * A utility function to perform DFS and find SCCs.
+      * A utility 函数 to perform DFS and find SCCs.
      *
      * @param u the current vertex being visited
      * @param lowTime array to keep track of the low-link values

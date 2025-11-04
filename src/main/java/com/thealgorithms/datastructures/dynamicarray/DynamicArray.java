@@ -11,9 +11,13 @@ import java.util.stream.StreamSupport;
 
 /**
  * This class implements a dynamic array, which can grow or shrink in size
+  * This 类 implements a dynamic 数组, which can grow or shrink in size
  * as elements are added or removed. It provides an array-like interface
+  * as elements are added or removed. It provides an 数组-like 接口
  * with methods to add, remove, and access elements, along with iterators
+  * with 方法s to add, remove, and access elements, along with iterators
  * to traverse the elements.
+  * 翻译：to traverse the elements.
  *
  * @param <E> the type of elements that this array can hold
  */
@@ -21,11 +25,12 @@ public class DynamicArray<E> implements Iterable<E> {
 
     private static final int DEFAULT_CAPACITY = 16;
     private int size;
-    private int modCount; // Tracks structural modifications for iterator integrity
+    private int modCount; // Tracks structural modifications for iterator integrity // 翻译：Tracks structural modifications for iterator integrity
     private Object[] elements;
 
     /**
      * Constructs a new DynamicArray with the specified initial capacity.
+      * 翻译：Constructs a new DynamicArray with the specified initial capacity.
      *
      * @param capacity the initial capacity of the array
      * @throws IllegalArgumentException if the specified capacity is negative
@@ -41,6 +46,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Constructs a new DynamicArray with a default initial capacity.
+      * 翻译：Constructs a new DynamicArray with a default initial capacity.
      */
     public DynamicArray() {
         this(DEFAULT_CAPACITY);
@@ -48,18 +54,21 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Adds an element to the end of the array. If the array is full, it
+      * Adds an element to the end of the 数组. If the 数组 is full, it
      * creates a new array with double the size to accommodate the new element.
+      * creates a new 数组 with double the size to accommodate the new element.
      *
      * @param element the element to be added to the array
      */
     public void add(final E element) {
         ensureCapacity(size + 1);
         elements[size++] = element;
-        modCount++; // Increment modification count
+        modCount++; // Increment modification count // 翻译：Increment modification count
     }
 
     /**
      * Places an element at the specified index, expanding capacity if necessary.
+      * 翻译：Places an element at the specified index, expanding capacity if necessary.
      *
      * @param index   the index at which the element is to be placed
      * @param element the element to be inserted at the specified index
@@ -74,11 +83,12 @@ public class DynamicArray<E> implements Iterable<E> {
         if (index >= size) {
             size = index + 1;
         }
-        modCount++; // Increment modification count
+        modCount++; // Increment modification count // 翻译：Increment modification count
     }
 
     /**
      * Retrieves the element at the specified index.
+      * 翻译：Retrieves the element at the specified index.
      *
      * @param index the index of the element to retrieve
      * @return the element at the specified index
@@ -94,6 +104,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Removes and returns the element at the specified index.
+      * Removes and 返回s the element at the specified index.
      *
      * @param index the index of the element to be removed
      * @return the element that was removed from the array
@@ -105,12 +116,13 @@ public class DynamicArray<E> implements Iterable<E> {
         }
         @SuppressWarnings("unchecked") E oldElement = (E) elements[index];
         fastRemove(index);
-        modCount++; // Increment modification count
+        modCount++; // Increment modification count // 翻译：Increment modification count
         return oldElement;
     }
 
     /**
      * Returns the current number of elements in the array.
+      * Returns the current number of elements in the 数组.
      *
      * @return the number of elements in the array
      */
@@ -120,6 +132,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Checks whether the array is empty.
+      * Checks whether the 数组 is empty.
      *
      * @return true if the array contains no elements, false otherwise
      */
@@ -129,6 +142,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Returns a sequential stream with this collection as its source.
+      * 翻译：Returns a sequential stream with this collection as its source.
      *
      * @return a stream of the elements in the array
      */
@@ -138,6 +152,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Ensures that the array has enough capacity to hold the specified number of elements.
+      * Ensures that the 数组 has enough capacity to hold the specified number of elements.
      *
      * @param minCapacity the minimum capacity required
      */
@@ -150,7 +165,9 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Removes the element at the specified index without resizing the array.
+      * Removes the element at the specified index without resizing the 数组.
      * This method shifts any subsequent elements to the left and clears the last element.
+      * 此方法 shifts any subsequent elements to the left and clears the last element.
      *
      * @param index the index of the element to remove
      */
@@ -159,11 +176,12 @@ public class DynamicArray<E> implements Iterable<E> {
         if (numMoved > 0) {
             System.arraycopy(elements, index + 1, elements, index, numMoved);
         }
-        elements[--size] = null; // Clear to let GC do its work
+        elements[--size] = null; // Clear to let GC do its work // 翻译：Clear to let GC do its work
     }
 
     /**
      * Returns a string representation of the array, including only the elements that are currently stored.
+      * Returns a 字符串 representation of the 数组, including only the elements that are currently stored.
      *
      * @return a string containing the elements in the array
      */
@@ -174,6 +192,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Returns an iterator over the elements in this array in proper sequence.
+      * Returns an iterator over the elements in this 数组 in proper sequence.
      *
      * @return an Iterator over the elements in the array
      */
@@ -184,6 +203,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
     /**
      * Private iterator class for the DynamicArray.
+      * Private iterator 类 for the DynamicArray.
      */
     private final class DynamicArrayIterator implements Iterator<E> {
 
@@ -192,6 +212,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
         /**
          * Constructs a new iterator for the dynamic array.
+          * Constructs a new iterator for the dynamic 数组.
          */
         DynamicArrayIterator() {
             this.expectedModCount = modCount;
@@ -199,6 +220,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
         /**
          * Checks if there are more elements in the iteration.
+          * Checks if there are more elements in the 迭代.
          *
          * @return true if there are more elements, false otherwise
          */
@@ -210,6 +232,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
         /**
          * Returns the next element in the iteration.
+          * Returns the next element in the 迭代.
          *
          * @return the next element in the iteration
          * @throws NoSuchElementException if the iteration has no more elements
@@ -226,6 +249,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
         /**
          * Removes the last element returned by this iterator.
+          * Removes the last element 返回ed by this iterator.
          *
          * @throws IllegalStateException if the next method has not yet been called, or the remove method has already been called after the last call to the next method
          */
@@ -241,6 +265,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
         /**
          * Checks for concurrent modifications to the array during iteration.
+          * Checks for concurrent modifications to the 数组 during 迭代.
          *
          * @throws ConcurrentModificationException if the array has been modified structurally
          */
@@ -252,6 +277,7 @@ public class DynamicArray<E> implements Iterable<E> {
 
         /**
          * Performs the given action for each remaining element in the iterator until all elements have been processed.
+          * Performs the given action for each remaining element in the iterator until all elements have been 处理ed.
          *
          * @param action the action to be performed for each element
          * @throws NullPointerException if the specified action is null

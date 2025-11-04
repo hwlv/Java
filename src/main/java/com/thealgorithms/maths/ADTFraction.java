@@ -3,7 +3,9 @@ package com.thealgorithms.maths;
 public record ADTFraction(int numerator, int denominator) {
     /**
      * Initializes a newly created {@code ADTFraction} object so that it represents
+      * 翻译：Initializes a newly created {@code ADTFraction} object so that it represents
      * a fraction with the {@code numerator} and {@code denominator} provided as arguments.
+      * 翻译：a fraction with the {@code numerator} and {@code denominator} provided as arguments.
      *
      * @param numerator   The fraction numerator
      * @param denominator The fraction denominator
@@ -16,6 +18,7 @@ public record ADTFraction(int numerator, int denominator) {
 
     /**
      * Add two fractions.
+      * 翻译：Add two fractions.
      *
      * @param fraction the {@code ADTFraction} to add
      * @return A new {@code ADTFraction} containing the result of the operation
@@ -28,6 +31,7 @@ public record ADTFraction(int numerator, int denominator) {
 
     /**
      * Multiply fraction by a number.
+      * 翻译：Multiply fraction by a number.
      *
      * @param number the number to multiply
      * @return A new {@code ADTFraction} containing the result of the operation
@@ -38,6 +42,7 @@ public record ADTFraction(int numerator, int denominator) {
 
     /**
      * Multiply two fractions.
+      * 翻译：Multiply two fractions.
      *
      * @param fraction the {@code ADTFraction} to multiply
      * @return A new {@code ADTFraction} containing the result of the operation
@@ -50,6 +55,7 @@ public record ADTFraction(int numerator, int denominator) {
 
     /**
      * Generates the reciprocal of the fraction.
+      * 翻译：Generates the reciprocal of the fraction.
      *
      * @return A new {@code ADTFraction} with the {@code numerator} and {@code denominator} switched
      */
@@ -59,9 +65,11 @@ public record ADTFraction(int numerator, int denominator) {
 
     /**
      * Calculates the result of the fraction.
+      * 翻译：Calculates the result of the fraction.
      *
      * @return The numerical result of the division between {@code numerator} and {@code
      *     denominator}
+      * 翻译：denominator}
      */
     public float value() {
         return (float) this.numerator / this.denominator;
@@ -69,7 +77,9 @@ public record ADTFraction(int numerator, int denominator) {
 
     /**
      * Returns a string representation of this {@code ADTFraction} in the format
+      * Returns a 字符串 representation of this {@code ADTFraction} in the format
      * {@code numerator}/{@code denominator}.
+      * 翻译：{@code numerator}/{@code denominator}.
      *
      * @return A string representation of this {@code ADTFraction}
      */

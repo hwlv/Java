@@ -7,21 +7,35 @@ import java.util.List;
 
 /**
  * Given tree is traversed in a 'pre-order' way: ROOT -> LEFT -> RIGHT.
+  * Given 树 is traversed in a 'pre-order' way: ROOT -> LEFT -> RIGHT.
  * Below are given the recursive and iterative implementations.
+  * 翻译：Below are given the recursive and iterative implementations.
  *
  * Complexities:
+  * 翻译：Complexities:
  * Recursive: O(n) - time, O(n) - space, where 'n' is the number of nodes in a tree.
+  * Recursive: O(n) - time, O(n) - space, where 'n' is the number of 节点s in a 树.
  *
  * Iterative: O(n) - time, O(h) - space, where 'n' is the number of nodes in a tree
+  * Iterative: O(n) - time, O(h) - space, where 'n' is the number of 节点s in a 树
  * and 'h' is the height of a binary tree.
+  * and 'h' is the height of a binary 树.
  * In the worst case 'h' can be O(n) if tree is completely unbalanced, for instance:
+  * In the worst case 'h' can be O(n) if 树 is completely unbalanced, for instance:
  * 5
+  * 翻译：5
  *  \
+  * 翻译：\
  *   6
+  * 翻译：6
  *    \
+  * 翻译：\
  *     7
+  * 翻译：7
  *      \
+  * 翻译：\
  *       8
+  * 翻译：8
  *
  * @author Albina Gimaletdinova on 17/02/2023
  */

@@ -2,14 +2,19 @@ package com.thealgorithms.datastructures.lists;
 
 /**
  * CreateAndDetectLoop provides utility methods for creating and detecting loops
+  * CreateAndDetectLoop provides utility 方法s for creating and detecting loops
  * (cycles) in a singly linked list. Loops in a linked list are created by
+  * (cycles) in a singly linked 列表. Loops in a linked 列表 are created by
  * connecting the "next" pointer of one node to a previous node in the list,
+  * connecting the "next" pointer of one 节点 to a previous 节点 in the 列表,
  * forming a cycle.
+  * 翻译：forming a cycle.
  */
 public final class CreateAndDetectLoop {
 
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      */
     private CreateAndDetectLoop() {
         throw new UnsupportedOperationException("Utility class");
@@ -17,7 +22,9 @@ public final class CreateAndDetectLoop {
 
     /**
      * Node represents an individual element in the linked list, containing
+      * Node represents an individual element in the linked 列表, containing
      * data and a reference to the next node.
+      * data and a reference to the next 节点.
      */
     static final class Node {
         int data;
@@ -31,9 +38,13 @@ public final class CreateAndDetectLoop {
 
     /**
      * Creates a loop in a linked list by connecting the next pointer of a node
+      * Creates a loop in a linked 列表 by connecting the next pointer of a 节点
      * at a specified starting position (position2) to another node at a specified
+      * at a specified starting position (position2) to another 节点 at a specified
      * destination position (position1). If either position is invalid, no loop
+      * 翻译：destination position (position1). If either position is invalid, no loop
      * will be created.
+      * 翻译：will be created.
      *
      * @param head the head node of the linked list
      * @param position1 the position in the list where the loop should end
@@ -69,7 +80,9 @@ public final class CreateAndDetectLoop {
 
     /**
      * Detects the presence of a loop in the linked list using Floyd's cycle-finding
+      * Detects the presence of a loop in the linked 列表 using Floyd's cycle-finding
      * algorithm, also known as the "tortoise and hare" method.
+      * 算法, also known as the "tortoise and hare" 方法.
      *
      * @param head the head node of the linked list
      * @return true if a loop is detected, false otherwise

@@ -6,6 +6,7 @@ public final class Factorial {
 
     /**
      * Calculate factorial N using iteration
+      * Calculate 阶乘 N using 迭代
      *
      * @param n the number
      * @return the factorial of {@code n}

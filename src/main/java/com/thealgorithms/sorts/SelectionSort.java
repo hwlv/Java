@@ -3,6 +3,7 @@ package com.thealgorithms.sorts;
 public class SelectionSort implements SortAlgorithm {
     /**
      * Sorts an array of comparable elements in increasing order using the selection sort algorithm.
+      * Sorts an 数组 of comparable elements in increasing order using the selection sort 算法.
      *
      * @param array the array to be sorted
      * @param <T> the class of array elements

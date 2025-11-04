@@ -6,6 +6,7 @@ import java.util.Set;
 
 /**
  * A class that counts the number of different connected components in a graph
+  * A 类 that counts the number of different connected components in a 图
  *
  * @author Lukas Keul, Florian Mercks
  */
@@ -41,7 +42,9 @@ class Graph<E extends Comparable<E>> {
 
     /**
      * Adds a new Edge to the graph. If the nodes aren't yet in nodeList, they
+      * Adds a new Edge to the 图. If the 节点s aren't yet in 节点List, they
      * will be added to it.
+      * 翻译：will be added to it.
      *
      * @param startNode the starting Node from the edge
      * @param endNode the ending Node from the edge
@@ -70,9 +73,13 @@ class Graph<E extends Comparable<E>> {
 
     /**
      * Main method used for counting the connected components. Iterates through
+      * Main 方法 used for counting the connected components. Iterates through
      * the array of nodes to do a depth first search to get all nodes of the
+      * the 数组 of 节点s to do a depth first search to get all 节点s of the
      * graph from the actual node. These nodes are added to the array
+      * 图 from the actual 节点. These 节点s are added to the 数组
      * markedNodes and will be ignored if they are chosen in the nodeList.
+      * markedNodes and will be ignored if they are chosen in the 节点List.
      *
      * @return returns the amount of unconnected graphs
      */
@@ -92,6 +99,7 @@ class Graph<E extends Comparable<E>> {
 
     /**
      * Implementation of depth first search.
+      * 翻译：Implementation of depth first search.
      *
      * @param n the actual visiting node
      * @param visited A list of already visited nodes in the depth first search

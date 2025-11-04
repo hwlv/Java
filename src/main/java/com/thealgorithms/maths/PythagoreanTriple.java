@@ -2,12 +2,18 @@ package com.thealgorithms.maths;
 
 /**
  * Utility class to check if three integers form a Pythagorean triple.
+  * Utility 类 to check if three integers form a Pythagorean triple.
  * A Pythagorean triple consists of three positive integers a, b, and c,
+  * 翻译：A Pythagorean triple consists of three positive integers a, b, and c,
  * such that a² + b² = c².
+  * 翻译：such that a² + b² = c².
  *
  * Common examples:
+  * 翻译：Common examples:
  * - (3, 4, 5)
+  * 翻译：- (3, 4, 5)
  * - (5, 12, 13)
+  * 翻译：- (5, 12, 13)
  *
  * Reference: https://en.wikipedia.org/wiki/Pythagorean_triple
  */
@@ -18,7 +24,9 @@ public final class PythagoreanTriple {
 
     /**
      * Checks whether three integers form a Pythagorean triple.
+      * 翻译：Checks whether three integers form a Pythagorean triple.
      * The order of parameters does not matter.
+      * The order of 参数eters does not matter.
      *
      * @param a one side length
      * @param b another side length

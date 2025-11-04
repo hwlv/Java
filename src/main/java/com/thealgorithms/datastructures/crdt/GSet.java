@@ -5,10 +5,15 @@ import java.util.Set;
 
 /**
  * GSet (Grow-only Set) is a state-based CRDT (Conflict-free Replicated Data Type)
+  * 翻译：GSet (Grow-only Set) is a state-based CRDT (Conflict-free Replicated Data Type)
  * that allows only the addition of elements and ensures that once an element is added,
+  * 翻译：that allows only the addition of elements and ensures that once an element is added,
  * it cannot be removed. The merge operation of two G-Sets is their union.
+  * 翻译：it cannot be removed. The merge operation of two G-Sets is their union.
  * This implementation supports adding elements, looking up elements, comparing with other G-Sets,
+  * 翻译：This implementation supports adding elements, looking up elements, comparing with other G-Sets,
  * and merging with another G-Set to create a new G-Set containing all unique elements from both sets.
+  * 翻译：and merging with another G-Set to create a new G-Set containing all unique elements from both sets.
  * (https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type)
  *
  * @author itakurah (Niklas Hoefflin) (https://github.com/itakurah)
@@ -19,6 +24,7 @@ public class GSet<T> {
 
     /**
      * Constructs an empty G-Set.
+      * 翻译：Constructs an empty G-Set.
      */
     public GSet() {
         this.elements = new HashSet<>();
@@ -26,6 +32,7 @@ public class GSet<T> {
 
     /**
      * Adds an element to the G-Set.
+      * 翻译：Adds an element to the G-Set.
      *
      * @param e the element to be added
      */
@@ -35,6 +42,7 @@ public class GSet<T> {
 
     /**
      * Checks if the given element is present in the G-Set.
+      * 翻译：Checks if the given element is present in the G-Set.
      *
      * @param e the element to be checked
      * @return true if the element is present, false otherwise
@@ -45,6 +53,7 @@ public class GSet<T> {
 
     /**
      * Compares the G-Set with another G-Set to check if it is a subset.
+      * 翻译：Compares the G-Set with another G-Set to check if it is a subset.
      *
      * @param other the other G-Set to compare with
      * @return true if the current G-Set is a subset of the other, false otherwise
@@ -55,7 +64,9 @@ public class GSet<T> {
 
     /**
      * Merges the current G-Set with another G-Set, creating a new G-Set
+      * 翻译：Merges the current G-Set with another G-Set, creating a new G-Set
      * containing all unique elements from both sets.
+      * 翻译：containing all unique elements from both sets.
      *
      * @param other the G-Set to merge with
      */

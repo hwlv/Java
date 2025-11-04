@@ -6,13 +6,19 @@ import java.util.Scanner;
 
 /**
  * A generic tree is a tree which can have as many children as it can be It
+  * A generic 树 is a 树 which can have as many children as it can be It
  * might be possible that every node present is directly connected to root node.
+  * might be possible that every 节点 present is directly connected to root 节点.
  *
  * <p>
  * In this code Every function has two copies: one function is helper function
+  * In this code Every 函数 has two copies: one 函数 is helper 函数
  * which can be called from main and from that function a private function is
+  * which can be called from main and from that 函数 a private 函数 is
  * called which will do the actual work. I have done this, while calling from
+  * 翻译：called which will do the actual work. I have done this, while calling from
  * main one have to give minimum parameters.
+  * main one have to give minimum 参数eters.
  */
 public class GenericTree {
 
@@ -24,7 +30,7 @@ public class GenericTree {
 
     private final Node root;
 
-    public GenericTree() { // Constructor
+    public GenericTree() { // Constructor // 翻译：Constructor
         Scanner scn = new Scanner(System.in);
         root = createTreeG(null, 0, scn);
     }
@@ -50,8 +56,9 @@ public class GenericTree {
 
     /**
      * Function to display the generic tree
+      * Function to display the generic 树
      */
-    public void display() { // Helper function
+    public void display() { // Helper function // Helper 函数
         display1(root);
     }
 
@@ -68,7 +75,9 @@ public class GenericTree {
 
     /**
      * One call store the size directly but if you are asked compute size this
+      * 翻译：One call store the size directly but if you are asked compute size this
      * function to calculate size goes as follows
+      * 函数 to 计算 size goes as follows
      *
      * @return size
      */
@@ -86,6 +95,7 @@ public class GenericTree {
 
     /**
      * Function to compute maximum value in the generic tree
+      * Function to compute maximum value in the generic 树
      *
      * @return maximum value
      */
@@ -107,6 +117,7 @@ public class GenericTree {
 
     /**
      * Function to compute HEIGHT of the generic tree
+      * Function to compute HEIGHT of the generic 树
      *
      * @return height
      */
@@ -127,6 +138,7 @@ public class GenericTree {
 
     /**
      * Function to find whether a number is present in the generic tree or not
+      * Function to find whether a number is present in the generic 树 or not
      *
      * @param info number
      * @return present or not
@@ -149,6 +161,7 @@ public class GenericTree {
 
     /**
      * Function to calculate depth of generic tree
+      * Function to 计算 depth of generic 树
      *
      * @param dep depth
      */
@@ -168,6 +181,7 @@ public class GenericTree {
 
     /**
      * Function to print generic tree in pre-order
+      * Function to print generic 树 in pre-order
      */
     public void preordercall() {
         preorder(root);
@@ -183,6 +197,7 @@ public class GenericTree {
 
     /**
      * Function to print generic tree in post-order
+      * Function to print generic 树 in post-order
      */
     public void postordercall() {
         postorder(root);
@@ -198,6 +213,7 @@ public class GenericTree {
 
     /**
      * Function to print generic tree in level-order
+      * Function to print generic 树 in level-order
      */
     public void levelorder() {
         LinkedList<Node> q = new LinkedList<>();
@@ -216,6 +232,7 @@ public class GenericTree {
 
     /**
      * Function to remove all leaves of generic tree
+      * Function to remove all leaves of generic 树
      */
     public void removeleavescall() {
         removeleaves(root);

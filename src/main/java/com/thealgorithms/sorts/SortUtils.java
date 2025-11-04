@@ -10,6 +10,7 @@ final class SortUtils {
 
     /**
      * Swaps two elements at the given positions in an array.
+      * Swaps two elements at the given positions in an 数组.
      *
      * @param array the array in which to swap elements
      * @param i     the index of the first element to swap
@@ -26,6 +27,7 @@ final class SortUtils {
 
     /**
      * Compares two elements to see if the first is less than the second.
+      * 翻译：Compares two elements to see if the first is less than the second.
      *
      * @param firstElement  the first element to compare
      * @param secondElement the second element to compare
@@ -37,6 +39,7 @@ final class SortUtils {
 
     /**
      * Compares two elements to see if the first is greater than the second.
+      * 翻译：Compares two elements to see if the first is greater than the second.
      *
      * @param firstElement  the first element to compare
      * @param secondElement the second element to compare
@@ -48,6 +51,7 @@ final class SortUtils {
 
     /**
      * Compares two elements to see if the first is greater than or equal to the second.
+      * 翻译：Compares two elements to see if the first is greater than or equal to the second.
      *
      * @param firstElement  the first element to compare
      * @param secondElement the second element to compare
@@ -59,6 +63,7 @@ final class SortUtils {
 
     /**
      * Prints the elements of a list to standard output.
+      * Prints the elements of a 列表 to standard output.
      *
      * @param listToPrint the list to print
      */
@@ -69,6 +74,7 @@ final class SortUtils {
 
     /**
      * Prints the elements of an array to standard output.
+      * Prints the elements of an 数组 to standard output.
      *
      * @param array the array to print
      */
@@ -78,6 +84,7 @@ final class SortUtils {
 
     /**
      * Flips the order of elements in the specified range of an array.
+      * Flips the order of elements in the specified range of an 数组.
      *
      * @param array the array whose elements are to be flipped
      * @param left  the left boundary of the range to be flipped (inclusive)
@@ -91,6 +98,7 @@ final class SortUtils {
 
     /**
      * Checks whether the array is sorted in ascending order.
+      * Checks whether the 数组 is sorted in ascending order.
      *
      * @param array the array to check
      * @return true if the array is sorted in ascending order, false otherwise
@@ -106,6 +114,7 @@ final class SortUtils {
 
     /**
      * Checks whether the list is sorted in ascending order.
+      * Checks whether the 列表 is sorted in ascending order.
      *
      * @param list the list to check
      * @return true if the list is sorted in ascending order, false otherwise

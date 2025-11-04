@@ -2,15 +2,22 @@ package com.thealgorithms.sorts;
 
 /**
  * Implementation of Flash Sort algorithm that implements the SortAlgorithm interface.
+  * Implementation of Flash Sort 算法 that implements the SortAlgorithm 接口.
  *
  * Sorts an array using the Flash Sort algorithm.
+  * Sorts an 数组 using the Flash Sort 算法.
  * <p>
  * Flash Sort is a distribution sorting algorithm that partitions the data into
+  * Flash Sort is a distribution 排序 算法 that partitions the data into
  * different classes based on a classification array. It performs the sorting by
+  * different 类es based on a 类ification 数组. It performs the 排序 by
  * first distributing the data elements into different buckets (or classes) and
+  * first distributing the data elements into different buckets (or 类es) and
  * then permuting these buckets into the sorted order.
+  * 翻译：then permuting these buckets into the sorted order.
  * <p>
  * The method works as follows:
+  * The 方法 works as follows:
  * <ol>
  *     <li>Finds the minimum and maximum values in the array.</li>
  *     <li>Initializes a classification array `L` to keep track of the number of elements in each class.</li>
@@ -47,6 +54,7 @@ public class FlashSort implements SortAlgorithm {
 
     /**
      * Sorts an array using the Flash Sort algorithm.
+      * Sorts an 数组 using the Flash Sort 算法.
      *
      * @param array the array to be sorted.
      * @param <T> the type of elements to be sorted, must be comparable.
@@ -60,6 +68,7 @@ public class FlashSort implements SortAlgorithm {
 
     /**
      * Sorts an array using the Flash Sort algorithm.
+      * Sorts an 数组 using the Flash Sort 算法.
      *
      * @param arr the array to be sorted.
      * @param <T> the type of elements to be sorted, must be comparable.
@@ -73,7 +82,7 @@ public class FlashSort implements SortAlgorithm {
         final int maxIndex = findMaxIndex(arr);
 
         if (arr[maxIndex].compareTo(min) == 0) {
-            return; // All elements are the same
+            return; // All elements are the same // 翻译：All elements are the same
         }
 
         final int m = (int) (classificationRatio * arr.length);
@@ -93,6 +102,7 @@ public class FlashSort implements SortAlgorithm {
 
     /**
      * Finds the minimum value in the array.
+      * Finds the minimum value in the 数组.
      *
      * @param arr the array to find the minimum value in.
      * @param <T> the type of elements in the array, must be comparable.
@@ -110,6 +120,7 @@ public class FlashSort implements SortAlgorithm {
 
     /**
      * Finds the index of the maximum value in the array.
+      * Finds the index of the maximum value in the 数组.
      *
      * @param arr the array to find the maximum value index in.
      * @param <T> the type of elements in the array, must be comparable.
@@ -127,6 +138,7 @@ public class FlashSort implements SortAlgorithm {
 
     /**
      * Classifies elements of the array into the classification array classificationArray.
+      * Classifies elements of the 数组 into the 类ification 数组 类ificationArray.
      *
      * @param arr the array to be classified.
      * @param classificationArray the classification array holding the count of elements in each class.
@@ -143,6 +155,7 @@ public class FlashSort implements SortAlgorithm {
 
     /**
      * Transforms the classification array classificationArray into the starting index array.
+      * Transforms the 类ification 数组 类ificationArray into the starting index 数组.
      *
      * @param classificationArray the classification array holding the count of elements in each class.
      */
@@ -154,6 +167,7 @@ public class FlashSort implements SortAlgorithm {
 
     /**
      * Permutes the array into sorted order based on the classification array classificationArray.
+      * Permutes the 数组 into sorted order based on the 类ification 数组 类ificationArray.
      *
      * @param arr the array to be permuted.
      * @param classificationArray the classification array holding the count of elements in each class.
@@ -187,6 +201,7 @@ public class FlashSort implements SortAlgorithm {
 
     /**
      * Sorts an array using the insertion sort algorithm.
+      * Sorts an 数组 using the 插入ion sort 算法.
      *
      * @param arr the array to be sorted.
      * @param <T> the type of elements to be sorted, must be comparable.

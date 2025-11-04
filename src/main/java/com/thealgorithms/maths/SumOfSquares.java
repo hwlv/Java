@@ -2,7 +2,9 @@ package com.thealgorithms.maths;
 
 /**
  * Implementation of Lagrange's Four Square Theorem
+  * 翻译：Implementation of Lagrange's Four Square Theorem
  * Find minimum number of perfect squares that sum to given number
+  * 翻译：Find minimum number of perfect squares that sum to given number
  *
  * @see <a href="https://en.wikipedia.org/wiki/Lagrange%27s_four-square_theorem">Lagrange's Four Square Theorem</a>
  * @author BEASTSHRIRAM
@@ -15,6 +17,7 @@ public final class SumOfSquares {
 
     /**
      * Find minimum number of perfect squares that sum to n
+      * 翻译：Find minimum number of perfect squares that sum to n
      *
      * @param n the target number
      * @return minimum number of squares needed

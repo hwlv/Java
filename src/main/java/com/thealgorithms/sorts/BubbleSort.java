@@ -9,6 +9,7 @@ class BubbleSort implements SortAlgorithm {
 
     /**
      * Implements generic bubble sort algorithm.
+      * Implements generic bubble sort 算法.
      *
      * @param array the array to be sorted.
      * @param <T> the type of elements in the array.

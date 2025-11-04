@@ -4,10 +4,14 @@ import com.thealgorithms.datastructures.trees.BinaryTree.Node;
 
 /**
  * Given a sorted array. Create a balanced binary search tree from it.
+  * Given a sorted 数组. Create a balanced binary search 树 from it.
  *
  * Steps: 1. Find the middle element of array. This will act as root 2. Use the
+  * Steps: 1. Find the middle element of 数组. This will act as root 2. Use the
  * left half recursively to create left subtree 3. Use the right half
+  * left half recursively to create left sub树 3. Use the right half
  * recursively to create right subtree
+  * recursively to create right sub树
  */
 public final class BSTFromSortedArray {
     private BSTFromSortedArray() {

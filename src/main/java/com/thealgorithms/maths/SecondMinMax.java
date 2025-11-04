@@ -6,6 +6,7 @@ public final class SecondMinMax {
 
     /**
      * Utility class for finding second maximum or minimum based on BiPredicate
+      * Utility 类 for finding second maximum or minimum based on BiPredicate
      * @exception IllegalArgumentException => if input array is of length less than 2 also if all elements are same
      * @return the second minimum / maximum value from the input array
      * @author Bharath Sanjeevi ( https://github.com/BharathSanjeeviT )

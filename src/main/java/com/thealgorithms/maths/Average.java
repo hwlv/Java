@@ -2,8 +2,11 @@ package com.thealgorithms.maths;
 
 /**
  * A utility class for computing the average of numeric arrays.
+  * A utility 类 for computing the average of numeric 数组s.
  * This class provides static methods to calculate the average of arrays
+  * This 类 provides static 方法s to 计算 the average of 数组s
  * of both {@code double} and {@code int} values.
+  * 翻译：of both {@code double} and {@code int} values.
  */
 public final class Average {
 
@@ -14,6 +17,7 @@ public final class Average {
 
     /**
      * Computes the average of a {@code double} array.
+      * Computes the average of a {@code double} 数组.
      *
      * @param numbers an array of {@code double} values
      * @return the average of the given numbers
@@ -32,6 +36,7 @@ public final class Average {
 
     /**
      * Computes the average of an {@code int} array.
+      * Computes the average of an {@code int} 数组.
      *
      * @param numbers an array of {@code int} values
      * @return the average of the given numbers

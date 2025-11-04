@@ -3,8 +3,11 @@ import java.util.Arrays;
 
 /**
  * SpreadSort is a highly efficient sorting algorithm suitable for large datasets.
+  * SpreadSort is a highly efficient 排序 算法 suitable for large datasets.
  * It distributes elements into buckets and recursively sorts these buckets.
+  * It distributes elements into buckets and recursively 排序 these buckets.
  * This implementation is generic and can sort any array of elements that extend Comparable.
+  * This implementation is generic and can sort any 数组 of elements that extend Comparable.
  */
 @SuppressWarnings("rawtypes")
 public class SpreadSort implements SortAlgorithm {
@@ -18,6 +21,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Constructor to initialize the SpreadSort algorithm with custom parameters.
+      * Constructor to 初始化 the SpreadSort 算法 with custom 参数eters.
      *
      * @param insertionSortThreshold the threshold for using insertion sort for small segments (1-1000)
      * @param initialBucketCapacity  the initial capacity for each bucket (1-1000)
@@ -41,6 +45,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Default constructor with predefined values.
+      * 翻译：Default constructor with predefined values.
      */
     public SpreadSort() {
         this(16, 16, 2);
@@ -48,6 +53,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Sorts an array using the SpreadSort algorithm.
+      * Sorts an 数组 using the SpreadSort 算法.
      *
      * @param array the array to be sorted
      * @param <T>   the type of elements in the array
@@ -64,6 +70,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Internal method to sort an array segment using the SpreadSort algorithm.
+      * Internal 方法 to sort an 数组 segment using the SpreadSort 算法.
      *
      * @param array the array to be sorted
      * @param left  the left boundary of the segment
@@ -85,7 +92,7 @@ public class SpreadSort implements SortAlgorithm {
         T max = findMax(array, left, right);
 
         if (min.equals(max)) {
-            return; // All elements are the same
+            return; // All elements are the same // 翻译：All elements are the same
         }
 
         int numBuckets = calculateNumBuckets(right - left + 1);
@@ -97,6 +104,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Finds the minimum element in the specified segment of the array.
+      * Finds the minimum element in the specified segment of the 数组.
      *
      * @param array the array to search
      * @param left  the left boundary of the segment
@@ -116,6 +124,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Finds the maximum element in the specified segment of the array.
+      * Finds the maximum element in the specified segment of the 数组.
      *
      * @param array the array to search
      * @param left  the left boundary of the segment
@@ -135,6 +144,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Calculates the number of buckets needed based on the size of the segment.
+      * 翻译：Calculates the number of buckets needed based on the size of the segment.
      *
      * @param segmentSize the size of the segment
      * @return the number of buckets
@@ -146,6 +156,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Creates an array of buckets.
+      * Creates an 数组 of buckets.
      *
      * @param numBuckets the number of buckets to create
      * @param <T>        the type of elements in the buckets
@@ -162,6 +173,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Distributes elements of the array segment into buckets.
+      * Distributes elements of the 数组 segment into buckets.
      *
      * @param array      the array to be sorted
      * @param left       the left boundary of the segment
@@ -183,6 +195,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Collects elements from the buckets back into the array.
+      * Collects elements from the buckets back into the 数组.
      *
      * @param array   the array to be sorted
      * @param left    the left boundary of the segment
@@ -204,6 +217,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Insertion sort implementation for small segments.
+      * 翻译：Insertion sort implementation for small segments.
      *
      * @param array the array to be sorted
      * @param left  the left boundary of the segment
@@ -224,6 +238,7 @@ public class SpreadSort implements SortAlgorithm {
 
     /**
      * Bucket class to hold elements during sorting.
+      * Bucket 类 to hold elements during 排序.
      *
      * @param <T> the type of elements in the bucket
      */
@@ -233,6 +248,7 @@ public class SpreadSort implements SortAlgorithm {
 
         /**
          * Constructs a new bucket with initial capacity.
+          * 翻译：Constructs a new bucket with initial capacity.
          */
         @SuppressWarnings("unchecked")
         Bucket(int initialBucketCapacity) {
@@ -242,6 +258,7 @@ public class SpreadSort implements SortAlgorithm {
 
         /**
          * Adds an element to the bucket.
+          * 翻译：Adds an element to the bucket.
          *
          * @param element the element to add
          */
@@ -254,6 +271,7 @@ public class SpreadSort implements SortAlgorithm {
 
         /**
          * Returns the number of elements in the bucket.
+          * 翻译：Returns the number of elements in the bucket.
          *
          * @return the size of the bucket
          */
@@ -263,6 +281,7 @@ public class SpreadSort implements SortAlgorithm {
 
         /**
          * Returns an array containing all elements in the bucket.
+          * Returns an 数组 containing all elements in the bucket.
          *
          * @return an array containing all elements in the bucket
          */

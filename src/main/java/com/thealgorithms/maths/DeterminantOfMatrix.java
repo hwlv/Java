@@ -10,6 +10,7 @@ public final class DeterminantOfMatrix {
 
     /**
      * Calculates the determinant of a given matrix.
+      * 翻译：Calculates the determinant of a given matrix.
      *
      * @param a the input matrix
      * @param n the size of the matrix

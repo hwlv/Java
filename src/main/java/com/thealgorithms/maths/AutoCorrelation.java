@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * Class for linear auto-correlation of a discrete signal
+  * 翻译：Class for linear auto-correlation of a discrete signal
  *
  * @author Athina-Frederiki Swinkels
  * @version 2.0
@@ -13,7 +14,9 @@ public final class AutoCorrelation {
 
     /**
      * Discrete linear auto-correlation function.
+      * Discrete linear auto-correlation 函数.
      * Input and output signals have starting index 0.
+      * 翻译：Input and output signals have starting index 0.
      *
      * @param x The discrete signal
      * @return The result of the auto-correlation of signals x. The result is also a signal.

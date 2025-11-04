@@ -6,6 +6,7 @@ public final class AbsoluteMax {
 
     /**
      * Finds the absolute maximum value among the given numbers.
+      * 翻译：Finds the absolute maximum value among the given numbers.
      *
      * @param numbers The numbers to compare.
      * @return The absolute maximum value.

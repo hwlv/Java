@@ -5,12 +5,18 @@ import java.util.BitSet;
 
 /**
  * A generic BloomFilter implementation for probabilistic membership checking.
+  * A generic BloomFilter implementation for probabi列表ic membership checking.
  * <p>
  * Bloom filters are space-efficient data structures that provide a fast way to
+  * 翻译：Bloom filters are space-efficient data structures that provide a fast way to
  * test whether an
+  * 翻译：test whether an
  * element is a member of a set. They may produce false positives, indicating an
+  * 翻译：element is a member of a set. They may produce false positives, indicating an
  * element is
+  * 翻译：element is
  * in the set when it is not, but they will never produce false negatives.
+  * 翻译：in the set when it is not, but they will never produce false negatives.
  * </p>
  *
  * @param <T> The type of elements to be stored in the Bloom filter.
@@ -24,13 +30,17 @@ public class BloomFilter<T> {
 
     /**
      * Constructs a BloomFilter with a specified number of hash functions and bit
+      * Constructs a BloomFilter with a specified number of hash 函数s and bit
      * array size.
+      * 数组 size.
      *
      * @param numberOfHashFunctions the number of hash functions to use
      * @param bitArraySize          the size of the bit array, which determines the
      *                              capacity of the filter
+      * 翻译：capacity of the filter
      * @throws IllegalArgumentException if numberOfHashFunctions or bitArraySize is
      *                                  less than 1
+      * 翻译：less than 1
      */
     @SuppressWarnings("unchecked")
     public BloomFilter(int numberOfHashFunctions, int bitArraySize) {
@@ -45,7 +55,9 @@ public class BloomFilter<T> {
 
     /**
      * Initializes the hash functions with unique indices to ensure different
+      * Initializes the hash 函数s with unique indices to ensure different
      * hashing.
+      * 翻译：hashing.
      */
     private void initializeHashFunctions() {
         for (int i = 0; i < numberOfHashFunctions; i++) {
@@ -55,10 +67,14 @@ public class BloomFilter<T> {
 
     /**
      * Inserts an element into the Bloom filter.
+      * 翻译：Inserts an element into the Bloom filter.
      * <p>
      * This method hashes the element using all defined hash functions and sets the
+      * 此方法 hashes the element using all defined hash 函数s and sets the
      * corresponding
+      * 翻译：corresponding
      * bits in the bit array.
+      * bits in the bit 数组.
      * </p>
      *
      * @param key the element to insert into the Bloom filter
@@ -72,17 +88,24 @@ public class BloomFilter<T> {
 
     /**
      * Checks if an element might be in the Bloom filter.
+      * 翻译：Checks if an element might be in the Bloom filter.
      * <p>
      * This method checks the bits at the positions computed by each hash function.
+      * 此方法 checks the bits at the positions computed by each hash 函数.
      * If any of these
+      * 翻译：If any of these
      * bits are not set, the element is definitely not in the filter. If all bits
+      * 翻译：bits are not set, the element is definitely not in the filter. If all bits
      * are set, the element
+      * 翻译：are set, the element
      * might be in the filter.
+      * 翻译：might be in the filter.
      * </p>
      *
      * @param key the element to check for membership in the Bloom filter
      * @return {@code true} if the element might be in the Bloom filter,
      *         {@code false} if it is definitely not
+      * 翻译：{@code false} if it is definitely not
      */
     public boolean contains(T key) {
         for (Hash<T> hash : hashFunctions) {
@@ -96,9 +119,12 @@ public class BloomFilter<T> {
 
     /**
      * Inner class representing a hash function used by the Bloom filter.
+      * Inner 类 representing a hash 函数 used by the Bloom filter.
      * <p>
      * Each instance of this class represents a different hash function based on its
+      * Each instance of this 类 represents a different hash 函数 based on its
      * index.
+      * 翻译：index.
      * </p>
      *
      * @param <T> The type of elements to be hashed.
@@ -109,6 +135,7 @@ public class BloomFilter<T> {
 
         /**
          * Constructs a Hash function with a specified index.
+          * Constructs a Hash 函数 with a specified index.
          *
          * @param index the index of this hash function, used to create a unique hash
          */
@@ -118,9 +145,12 @@ public class BloomFilter<T> {
 
         /**
          * Computes the hash of the given key.
+          * 翻译：Computes the hash of the given key.
          * <p>
          * The hash value is calculated by multiplying the index of the hash function
+          * The hash value is 计算d by multiplying the index of the hash 函数
          * with the ASCII sum of the string representation of the key.
+          * with the ASCII sum of the 字符串 representation of the key.
          * </p>
          *
          * @param key the element to hash
@@ -132,9 +162,12 @@ public class BloomFilter<T> {
 
         /**
          * Computes the ASCII value sum of the characters in a string.
+          * Computes the ASCII value sum of the characters in a 字符串.
          * <p>
          * This method iterates through each character of the string and accumulates
+          * 此方法 iterates through each character of the 字符串 and accumulates
          * their ASCII values to produce a single integer value.
+          * 翻译：their ASCII values to produce a single integer value.
          * </p>
          *
          * @param word the string to compute
@@ -150,6 +183,7 @@ public class BloomFilter<T> {
 
         /**
          * Computes a content-based hash for arrays; falls back to ASCII-sum of String value otherwise.
+          * Computes a content-based hash for 数组s; falls back to ASCII-sum of String value otherwise.
          */
         private int contentHash(Object key) {
             if (key instanceof int[]) {

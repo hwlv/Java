@@ -6,10 +6,13 @@ import java.util.Objects;
 
 /**
  * A utility class for calculating the day of the week for a given date using Zeller's Congruence.
+  * A utility 类 for calculating the day of the week for a given date using Zeller's Congruence.
  *
  * <p>Zeller's Congruence is an algorithm devised by Christian Zeller in the 19th century to calculate
  * the day of the week for any Julian or Gregorian calendar date. The input date must be in the format
+  * 翻译：the day of the week for any Julian or Gregorian calendar date. The input date must be in the format
  * "MM-DD-YYYY" or "MM/DD/YYYY".
+  * 翻译："MM-DD-YYYY" or "MM/DD/YYYY".
  *
  * <p>This class is final and cannot be instantiated.
  *
@@ -25,14 +28,17 @@ public final class ZellersCongruence {
 
     /**
      * Calculates the day of the week for a given date using Zeller's Congruence.
+      * 翻译：Calculates the day of the week for a given date using Zeller's Congruence.
      *
      * <p>The algorithm works for both Julian and Gregorian calendar dates. The input date must be
      * in the format "MM-DD-YYYY" or "MM/DD/YYYY".
+      * 翻译：in the format "MM-DD-YYYY" or "MM/DD/YYYY".
      *
      * @param input the date in the format "MM-DD-YYYY" or "MM/DD/YYYY"
      * @return a string indicating the day of the week for the given date
      * @throws IllegalArgumentException if the input format is invalid, the date is invalid,
      *                                  or the year is out of range
+      * 翻译：or the year is out of range
      */
     public static String calculateDay(String input) {
         if (input == null || input.length() != 10) {
@@ -73,6 +79,7 @@ public final class ZellersCongruence {
 
     /**
      * Parses a part of the date string and validates its range.
+      * Parses a part of the date 字符串 and 验证s its range.
      *
      * @param part  the substring to parse
      * @param min   the minimum valid value
@@ -95,6 +102,7 @@ public final class ZellersCongruence {
 
     /**
      * Validates the separator character in the date string.
+      * Validates the separator character in the date 字符串.
      *
      * @param sep the separator character
      * @throws IllegalArgumentException if the separator is not '-' or '/'

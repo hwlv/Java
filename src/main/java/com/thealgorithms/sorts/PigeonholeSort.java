@@ -10,6 +10,7 @@ public final class PigeonholeSort {
 
     /**
      * Sorts the given array using the pigeonhole sort algorithm.
+      * Sorts the given 数组 using the pigeonhole sort 算法.
      *
      * @param array the array to be sorted
      * @throws IllegalArgumentException if any negative integers are found
@@ -34,6 +35,7 @@ public final class PigeonholeSort {
 
     /**
      * Checks if the array contains any negative integers.
+      * Checks if the 数组 contains any negative integers.
      *
      * @param array the array to be checked
      * @throws IllegalArgumentException if any negative integers are found
@@ -48,6 +50,7 @@ public final class PigeonholeSort {
 
     /**
      * Creates pigeonholes for sorting using an ArrayList of ArrayLists.
+      * Creates pigeonholes for 排序 using an ArrayList of ArrayLists.
      *
      * @param maxElement the maximum element in the array
      * @return an ArrayList of ArrayLists
@@ -62,6 +65,7 @@ public final class PigeonholeSort {
 
     /**
      * Populates the pigeonholes with elements from the array.
+      * Populates the pigeonholes with elements from the 数组.
      *
      * @param array the array to be sorted
      * @param pigeonHoles the pigeonholes to be populated
@@ -74,6 +78,7 @@ public final class PigeonholeSort {
 
     /**
      * Collects sorted elements from the pigeonholes back into the array.
+      * Collects sorted elements from the pigeonholes back into the 数组.
      *
      * @param array the array to be sorted
      * @param pigeonHoles the populated pigeonholes

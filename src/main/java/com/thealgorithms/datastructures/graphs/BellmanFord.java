@@ -45,7 +45,7 @@ class BellmanFord /*
      * @param i   Current vertex under consideration
      */
     void printPath(int[] p, int i) {
-        if (p[i] == -1) { // Found the path back to parent
+        if (p[i] == -1) { // Found the path back to parent // 翻译：Found the path back to parent
             return;
         }
         printPath(p, p[i]);
@@ -53,7 +53,7 @@ class BellmanFord /*
     }
 
     public static void main(String[] args) {
-        BellmanFord obj = new BellmanFord(0, 0); // Dummy object to call nonstatic variables
+        BellmanFord obj = new BellmanFord(0, 0); // Dummy object to call nonstatic variables // 翻译：Dummy object to call nonstatic variables
         obj.go();
     }
 
@@ -73,7 +73,7 @@ class BellmanFord /*
             System.out.println("Enter no. of vertices and edges please");
             v = sc.nextInt();
             e = sc.nextInt();
-            Edge[] arr = new Edge[e]; // Array of edges
+            Edge[] arr = new Edge[e]; // Array of edges // Array of 边s
             System.out.println("Input edges");
             for (i = 0; i < e; i++) {
                 u = sc.nextInt();
@@ -81,19 +81,19 @@ class BellmanFord /*
                 w = sc.nextInt();
                 arr[i] = new Edge(u, ve, w);
             }
-            int[] dist = new int[v]; // Distance array for holding the finalized shortest path distance
+            int[] dist = new int[v]; // Distance array for holding the finalized shortest path distance // Distance 数组 for holding the finalized shortest path distance
                                      // between source
             // and all vertices
-            int[] p = new int[v]; // Parent array for holding the paths
+            int[] p = new int[v]; // Parent array for holding the paths // Parent 数组 for holding the paths
             for (i = 0; i < v; i++) {
-                dist[i] = Integer.MAX_VALUE; // Initializing distance values
+                dist[i] = Integer.MAX_VALUE; // Initializing distance values // 翻译：Initializing distance values
             }
             dist[0] = 0;
             p[0] = -1;
             for (i = 0; i < v - 1; i++) {
                 for (j = 0; j < e; j++) {
                     if (dist[arr[j].u] != Integer.MAX_VALUE && dist[arr[j].v] > dist[arr[j].u] + arr[j].w) {
-                        dist[arr[j].v] = dist[arr[j].u] + arr[j].w; // Update
+                        dist[arr[j].v] = dist[arr[j].u] + arr[j].w; // Update // 翻译：Update
                         p[arr[j].v] = arr[j].u;
                     }
                 }
@@ -106,7 +106,7 @@ class BellmanFord /*
                     break;
                 }
             }
-            if (neg == 0) { // Go ahead and show results of computation
+            if (neg == 0) { // Go ahead and show results of computation // 翻译：Go ahead and show results of computation
                 System.out.println("Distances are: ");
                 for (i = 0; i < v; i++) {
                     System.out.println(i + " " + dist[i]);
@@ -127,7 +127,7 @@ class BellmanFord /*
      * @param Edge   Array of edges
      */
     public void show(int source, int end,
-        Edge[] arr) { // be created by using addEdge() method and passed by calling getEdgeArray()
+        Edge[] arr) { // be created by using addEdge() method and passed by calling getEdgeArray() // be created by using addEdge() 方法 and passed by calling getEdgeArray()
                       // method // Just shows results of computation, if graph is passed to it. The
                       // graph should
         int i;
@@ -135,19 +135,19 @@ class BellmanFord /*
         int v = vertex;
         int e = edge;
         int neg = 0;
-        double[] dist = new double[v]; // Distance array for holding the finalized shortest path
+        double[] dist = new double[v]; // Distance array for holding the finalized shortest path // Distance 数组 for holding the finalized shortest path
                                        // distance between source
         // and all vertices
-        int[] p = new int[v]; // Parent array for holding the paths
+        int[] p = new int[v]; // Parent array for holding the paths // Parent 数组 for holding the paths
         for (i = 0; i < v; i++) {
-            dist[i] = Integer.MAX_VALUE; // Initializing distance values
+            dist[i] = Integer.MAX_VALUE; // Initializing distance values // 翻译：Initializing distance values
         }
         dist[source] = 0;
         p[source] = -1;
         for (i = 0; i < v - 1; i++) {
             for (j = 0; j < e; j++) {
                 if ((int) dist[arr[j].u] != Integer.MAX_VALUE && dist[arr[j].v] > dist[arr[j].u] + arr[j].w) {
-                    dist[arr[j].v] = dist[arr[j].u] + arr[j].w; // Update
+                    dist[arr[j].v] = dist[arr[j].u] + arr[j].w; // Update // 翻译：Update
                     p[arr[j].v] = arr[j].u;
                 }
             }
@@ -160,7 +160,7 @@ class BellmanFord /*
                 break;
             }
         }
-        if (neg == 0) { // Go ahead and show results of computaion
+        if (neg == 0) { // Go ahead and show results of computaion // 翻译：Go ahead and show results of computaion
             System.out.println("Distance is: " + dist[end]);
             System.out.println("Path followed:");
             System.out.print(source + " ");
@@ -174,7 +174,7 @@ class BellmanFord /*
      * @param y End vertex
      * @param z Weight
      */
-    public void addEdge(int x, int y, int z) { // Adds unidirectional edge
+    public void addEdge(int x, int y, int z) { // Adds unidirectional edge // Adds unidirectional 边
         edges[index++] = new Edge(x, y, z);
     }
 

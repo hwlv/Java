@@ -5,12 +5,17 @@ import java.util.Queue;
 
 /*
  * This entire class is used to build a Binary Tree data structure. There is the
+  * This entire 类 is used to build a Binary Tree data structure. There is the
  * Node Class and the Tree Class, both explained below.
+  * 翻译：Node Class and the Tree Class, both explained below.
  */
 /**
  * A binary tree is a data structure in which an element has two
+  * A binary 树 is a data structure in which an element has two
  * successors(children). The left child is usually smaller than the parent, and
+  * 翻译：successors(children). The left child is usually smaller than the parent, and
  * the right child is usually bigger.
+  * 翻译：the right child is usually bigger.
  *
  * @author Unknown
  */
@@ -18,8 +23,11 @@ public class BinaryTree {
 
     /**
      * This class implements the nodes that will go on the Binary Tree. They
+      * This 类 implements the 节点s that will go on the Binary Tree. They
      * consist of the data in them, the node to the left, the node to the right,
+      * consist of the data in them, the 节点 to the left, the 节点 to the right,
      * and the parent from which they came from.
+      * 翻译：and the parent from which they came from.
      *
      * @author Unknown
      */
@@ -27,23 +35,28 @@ public class BinaryTree {
 
         /**
          * Data for the node
+          * Data for the 节点
          */
         public int data;
         /**
          * The Node to the left of this one
+          * 翻译：The Node to the left of this one
          */
         public Node left;
         /**
          * The Node to the right of this one
+          * 翻译：The Node to the right of this one
          */
         public Node right;
         /**
          * The parent of this node
+          * The parent of this 节点
          */
         public Node parent;
 
         /**
          * Constructor of Node
+          * 翻译：Constructor of Node
          *
          * @param value Value to put in the node
          */
@@ -57,11 +70,13 @@ public class BinaryTree {
 
     /**
      * The root of the Binary Tree
+      * 翻译：The root of the Binary Tree
      */
     private Node root;
 
     /**
      * Constructor
+      * 翻译：Constructor
      */
     public BinaryTree() {
         root = null;
@@ -69,6 +84,7 @@ public class BinaryTree {
 
     /**
      * Parameterized Constructor
+      * 翻译：Parameterized Constructor
      */
     public BinaryTree(Node root) {
         this.root = root;
@@ -76,6 +92,7 @@ public class BinaryTree {
 
     /**
      * Method to find a Node with a certain value
+      * 翻译：Method to find a Node with a certain value
      *
      * @param key Value being looked for
      * @return The node if it finds it, otherwise returns the parent
@@ -85,7 +102,7 @@ public class BinaryTree {
         while (current != null) {
             if (key < current.data) {
                 if (current.left == null) {
-                    return current; // The key isn't exist, returns the parent
+                    return current; // The key isn't exist, returns the parent // The key isn't exist, 返回s the parent
                 }
                 current = current.left;
             } else if (key > current.data) {
@@ -93,7 +110,7 @@ public class BinaryTree {
                     return current;
                 }
                 current = current.right;
-            } else { // If you find the value return it
+            } else { // If you find the value return it // If you find the value 返回 it
                 return current;
             }
         }
@@ -102,6 +119,7 @@ public class BinaryTree {
 
     /**
      * Inserts certain value into the Binary Tree
+      * 翻译：Inserts certain value into the Binary Tree
      *
      * @param value Value to be inserted
      */
@@ -126,6 +144,7 @@ public class BinaryTree {
 
     /**
      * Deletes a given value from the Binary Tree
+      * 翻译：Deletes a given value from the Binary Tree
      *
      * @param value Value to be deleted
      * @return If the value was deleted
@@ -143,7 +162,7 @@ public class BinaryTree {
         if (temp.right == null && temp.left == null) {
             if (temp == root) {
                 root = null;
-            } // This if/else assigns the new node to be either the left or right child of the
+            } // This if/else assigns the new node to be either the left or right child of the // This if/else assigns the new 节点 to be either the left or right child of the
             // parent
             else if (temp.parent.data < temp.data) {
                 temp.parent.right = null;
@@ -151,7 +170,7 @@ public class BinaryTree {
                 temp.parent.left = null;
             }
             return true;
-        } // Two children
+        } // Two children // 翻译：Two children
         else if (temp.left != null && temp.right != null) {
             Node successor = findSuccessor(temp);
 
@@ -174,7 +193,7 @@ public class BinaryTree {
             if (temp == root) {
                 successor.parent = null;
                 root = successor;
-            } // If you're not deleting the root
+            } // If you're not deleting the root // 翻译：If you're not deleting the root
             else {
                 successor.parent = temp.parent;
 
@@ -187,7 +206,7 @@ public class BinaryTree {
                 }
             }
             return true;
-        } // One child
+        } // One child // 翻译：One child
         else {
             // If it has a right child
             if (temp.right != null) {
@@ -204,7 +223,7 @@ public class BinaryTree {
                 } else {
                     temp.parent.right = temp.right;
                 }
-            } // If it has a left child
+            } // If it has a left child // 翻译：If it has a left child
             else {
                 if (temp == root) {
                     root = temp.left;
@@ -226,7 +245,9 @@ public class BinaryTree {
 
     /**
      * This method finds the Successor to the Node given. Move right once and go
+      * 此方法 finds the Successor to the Node given. Move right once and go
      * left down the tree as far as you can
+      * left down the 树 as far as you can
      *
      * @param n Node that you want to find the Successor of
      * @return The Successor of the node
@@ -246,6 +267,7 @@ public class BinaryTree {
 
     /**
      * Returns the root of the Binary Tree
+      * 翻译：Returns the root of the Binary Tree
      *
      * @return the root of the Binary Tree
      */
@@ -255,7 +277,9 @@ public class BinaryTree {
 
     /**
      * Prints leftChild - root - rightChild This is the equivalent of a depth
+      * 翻译：Prints leftChild - root - rightChild This is the equivalent of a depth
      * first search
+      * 翻译：first search
      *
      * @param localRoot The local root of the binary tree
      */
@@ -269,6 +293,7 @@ public class BinaryTree {
 
     /**
      * Prints root - leftChild - rightChild
+      * 翻译：Prints root - leftChild - rightChild
      *
      * @param localRoot The local root of the binary tree
      */
@@ -282,6 +307,7 @@ public class BinaryTree {
 
     /**
      * Prints leftChild - rightChild - root
+      * 翻译：Prints leftChild - rightChild - root
      *
      * @param localRoot The local root of the binary tree
      */
@@ -295,8 +321,11 @@ public class BinaryTree {
 
     /**
      * Prints the tree in a breadth first search order This is similar to
+      * Prints the 树 in a breadth first search order This is similar to
      * pre-order traversal, but instead of being implemented with a stack (or
+      * pre-order traversal, but instead of being implemented with a 栈 (or
      * recursion), it is implemented with a queue
+      * 递归), it is implemented with a 队列
      *
      * @param localRoot The local root of the binary tree
      */

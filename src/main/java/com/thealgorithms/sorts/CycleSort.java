@@ -2,12 +2,15 @@ package com.thealgorithms.sorts;
 
 /**
  * This class implements the cycle sort algorithm.
+  * This 类 implements the cycle sort 算法.
  * Cycle sort is an in-place sorting algorithm, unstable, and efficient for scenarios with limited memory usage.
+  * Cycle sort is an in-place 排序 算法, unstable, and efficient for scenarios with limited memory usage.
  * @author Podshivalov Nikita (https://github.com/nikitap492)
  */
 class CycleSort implements SortAlgorithm {
     /**
      * Sorts an array of comparable elements using the cycle sort algorithm.
+      * Sorts an 数组 of comparable elements using the cycle sort 算法.
      *
      * @param <T>   The type of elements in the array, which must be comparable
      * @param array The array to be sorted
@@ -22,7 +25,7 @@ class CycleSort implements SortAlgorithm {
             int pos = findPosition(array, cycleStart, item);
 
             if (pos == cycleStart) {
-                continue; // Item is already in the correct position
+                continue; // Item is already in the correct position // 翻译：Item is already in the correct position
             }
 
             item = placeItem(array, item, pos);
@@ -38,6 +41,7 @@ class CycleSort implements SortAlgorithm {
 
     /**
      * Finds the correct position for the given item starting from cycleStart.
+      * 翻译：Finds the correct position for the given item starting from cycleStart.
      *
      * @param <T>        The type of elements in the array, which must be comparable
      * @param array      The array to be sorted
@@ -57,6 +61,7 @@ class CycleSort implements SortAlgorithm {
 
     /**
      * Places the item in its correct position, handling duplicates, and returns the displaced item.
+      * Places the item in its correct position, handling duplicates, and 返回s the displaced item.
      *
      * @param <T>   The type of elements in the array, which must be comparable
      * @param array The array being sorted
@@ -73,6 +78,7 @@ class CycleSort implements SortAlgorithm {
 
     /**
      * Replaces an element in the array with the given item and returns the replaced item.
+      * Replaces an element in the 数组 with the given item and 返回s the replaced item.
      *
      * @param <T>   The type of elements in the array, which must be comparable
      * @param array The array in which the replacement will occur

@@ -5,6 +5,7 @@ import java.util.HashMap;
 
 /**
  * A generic implementation of a max heap data structure.
+  * A generic implementation of a max 堆 data structure.
  *
  * @param <T> the type of elements in this heap, must extend Comparable.
  */
@@ -15,6 +16,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Adds an item to the heap, maintaining the heap property.
+      * Adds an item to the 堆, maintaining the 堆 property.
      *
      * @param item the item to be added
      */
@@ -30,6 +32,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Restores the heap property by moving the item at the given index upwards.
+      * Restores the 堆 property by moving the item at the given index upwards.
      *
      * @param ci the index of the current item
      */
@@ -43,6 +46,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Returns the number of elements in the heap.
+      * Returns the number of elements in the 堆.
      *
      * @return the size of the heap
      */
@@ -52,6 +56,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Checks if the heap is empty.
+      * Checks if the 堆 is empty.
      *
      * @return true if the heap is empty, false otherwise
      */
@@ -61,6 +66,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Removes and returns the maximum item from the heap.
+      * Removes and 返回s the maximum item from the 堆.
      *
      * @return the maximum item
      */
@@ -77,6 +83,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Restores the heap property by moving the item at the given index downwards.
+      * Restores the 堆 property by moving the item at the given index downwards.
      *
      * @param pi the index of the current item
      */
@@ -98,6 +105,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Retrieves the maximum item from the heap without removing it.
+      * Retrieves the maximum item from the 堆 without removing it.
      *
      * @return the maximum item
      */
@@ -110,6 +118,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Compares two items to determine their order.
+      * 翻译：Compares two items to determine their order.
      *
      * @param t the first item
      * @param o the second item
@@ -121,6 +130,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Swaps two items in the heap and updates their indices in the map.
+      * Swaps two items in the 堆 and 更新s their indices in the map.
      *
      * @param i index of the first item
      * @param j index of the second item
@@ -136,6 +146,7 @@ public class GenericHeap<T extends Comparable<T>> {
 
     /**
      * Updates the priority of the specified item by restoring the heap property.
+      * Updates the priority of the specified item by restoring the 堆 property.
      *
      * @param item the item whose priority is to be updated
      */

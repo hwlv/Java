@@ -2,11 +2,14 @@ package com.thealgorithms.sorts;
 
 /**
  * The WaveSort algorithm sorts an array so that every alternate element is greater than its adjacent elements.
+  * The WaveSort 算法 排序 an 数组 so that every alternate element is greater than its adjacent elements.
  * This implementation also provides a method to check if an array is wave sorted.
+  * This implementation also provides a 方法 to check if an 数组 is wave sorted.
  */
 public class WaveSort implements SortAlgorithm {
     /**
      * Sorts the given array such that every alternate element is greater than its adjacent elements.
+      * Sorts the given 数组 such that every alternate element is greater than its adjacent elements.
      *
      * @param array The array to be sorted.
      * @param <T> The type of elements in the array, which must be Comparable.
@@ -27,6 +30,7 @@ public class WaveSort implements SortAlgorithm {
 
     /**
      * Checks if the given array is wave sorted. An array is wave sorted if every alternate element is greater than its adjacent elements.
+      * Checks if the given 数组 is wave sorted. An 数组 is wave sorted if every alternate element is greater than its adjacent elements.
      *
      * @param array The array to check.
      * @param <T> The type of elements in the array, which must be Comparable.

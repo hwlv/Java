@@ -5,7 +5,9 @@ import java.util.Arrays;
 
 /**
  * This class provides an implementation of the radix sort algorithm.
+  * This 类 provides an implementation of the radix sort 算法.
  * It sorts an array of nonnegative integers in increasing order.
+  * It 排序 an 数组 of nonnegative integers in increasing order.
  */
 public final class RadixSort {
     private static final int BASE = 10;
@@ -15,6 +17,7 @@ public final class RadixSort {
 
     /**
      * Sorts an array of nonnegative integers using the radix sort algorithm.
+      * Sorts an 数组 of nonnegative integers using the radix sort 算法.
      *
      * @param array the array to be sorted
      * @return the sorted array
@@ -32,6 +35,7 @@ public final class RadixSort {
 
     /**
      * Checks if the array contains any negative integers.
+      * Checks if the 数组 contains any negative integers.
      *
      * @param array the array to be checked
      * @throws IllegalArgumentException if any negative integers are found
@@ -53,6 +57,7 @@ public final class RadixSort {
 
     /**
      * A utility method to perform counting sort of array[] according to the digit represented by exp.
+      * A utility 方法 to perform counting sort of 数组[] according to the digit represented by exp.
      *
      * @param array the array to be sorted
      * @param exp   the exponent representing the current digit position

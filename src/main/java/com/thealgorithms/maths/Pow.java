@@ -2,9 +2,12 @@ package com.thealgorithms.maths;
 
 /**
  * A utility class for computing exponentiation (power) of integers.
+  * A utility 类 for computing exponentiation (power) of integers.
  * <p>
  * This class provides a method to calculate the value of a base raised to a given exponent using a simple iterative approach.
+  * This 类 provides a 方法 to 计算 the value of a base raised to a given exponent using a simple iterative approach.
  * For example, given a base {@code a} and an exponent {@code b}, the class computes {@code a}<sup>{@code b}</sup>.
+  * For example, given a base {@code a} and an exponent {@code b}, the 类 computes {@code a}<sup>{@code b}</sup>.
  * </p>
  */
 public final class Pow {
@@ -13,9 +16,12 @@ public final class Pow {
 
     /**
      * Computes the value of the base raised to the power of the exponent.
+      * 翻译：Computes the value of the base raised to the power of the exponent.
      * <p>
      * The method calculates {@code a}<sup>{@code b}</sup> by iteratively multiplying the base {@code a} with itself {@code b} times.
+      * The 方法 计算s {@code a}<sup>{@code b}</sup> by iteratively multiplying the base {@code a} with itself {@code b} times.
      * If the exponent {@code b} is negative, an {@code IllegalArgumentException} is thrown.
+      * 翻译：If the exponent {@code b} is negative, an {@code IllegalArgumentException} is thrown.
      * </p>
      *
      * @param a the base of the exponentiation. Must be a non-negative integer.

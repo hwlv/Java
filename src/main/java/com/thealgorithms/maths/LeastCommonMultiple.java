@@ -2,7 +2,9 @@ package com.thealgorithms.maths;
 
 /**
  * Is a common mathematics concept to find the smallest value number
+  * 翻译：Is a common mathematics concept to find the smallest value number
  * that can be divide using either number without having the remainder.
+  * 翻译：that can be divide using either number without having the remainder.
  * https://maticschool.blogspot.com/2013/11/find-least-common-multiple-lcm.html
  * @author LauKinHoong
  */
@@ -12,6 +14,7 @@ public final class LeastCommonMultiple {
 
     /**
      * Finds the least common multiple of two numbers.
+      * Finds the 最小公倍数 of two numbers.
      *
      * @param num1 The first number.
      * @param num2 The second number.

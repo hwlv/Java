@@ -8,18 +8,22 @@ public final class MillerRabinPrimalityCheck {
 
     /**
      * Check whether the given number is prime or not
+      * 翻译：Check whether the given number is prime or not
      * MillerRabin algorithm is probabilistic. There is also an altered version which is deterministic.
+      * MillerRabin 算法 is probabi列表ic. There is also an altered 版本 which is deterministic.
      * https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test
      * https://cp-algorithms.com/algebra/primality_tests.html
      *
      * @param n Whole number which is tested on primality
      * @param k Number of iterations
      *       If n is composite then running k iterations of the Miller–Rabin
+      * If n is composite then running k 迭代s of the Miller–Rabin
      *       test will declare n probably prime with a probability at most 4^(−k)
+      * 翻译：test will declare n probably prime with a probability at most 4^(−k)
      * @return true or false whether the given number is probably prime or not
      */
 
-    public static boolean millerRabin(long n, int k) { // returns true if n is probably prime, else returns false.
+    public static boolean millerRabin(long n, int k) { // returns true if n is probably prime, else returns false. // 返回s true if n is probably prime, else 返回s false.
         if (n < 4) {
             return n == 2 || n == 3;
         }
@@ -40,7 +44,7 @@ public final class MillerRabinPrimalityCheck {
         return true;
     }
 
-    public static boolean deterministicMillerRabin(long n) { // returns true if n is prime, else returns false.
+    public static boolean deterministicMillerRabin(long n) { // returns true if n is prime, else returns false. // 返回s true if n is prime, else 返回s false.
         if (n < 2) {
             return false;
         }
@@ -65,6 +69,7 @@ public final class MillerRabinPrimalityCheck {
 
     /**
      * Check if number n is composite (probabilistic)
+      * Check if number n is composite (probabi列表ic)
      *
      * @param n Whole number which is tested for compositeness
      * @param a Random number (prime base) to check if it holds certain equality
@@ -73,6 +78,7 @@ public final class MillerRabinPrimalityCheck {
      *
      * @return true or false whether the numbers hold the equation or not
      *          the equations are described on the websites mentioned at the beginning of the class
+      * the equations are described on the websites mentioned at the beginning of the 类
      */
     private static boolean checkComposite(long n, long a, long d, int s) {
         long x = powerModP(a, d, n);
@@ -89,12 +95,12 @@ public final class MillerRabinPrimalityCheck {
     }
 
     private static long powerModP(long x, long y, long p) {
-        long res = 1; // Initialize result
+        long res = 1; // Initialize result // 翻译：Initialize result
 
-        x = x % p; // Update x if it is more than or equal to p
+        x = x % p; // Update x if it is more than or equal to p // 翻译：Update x if it is more than or equal to p
 
         if (x == 0) {
-            return 0; // In case x is divisible by p;
+            return 0; // In case x is divisible by p; // 翻译：In case x is divisible by p;
         }
         while (y > 0) {
             // If y is odd, multiply x with result
@@ -103,7 +109,7 @@ public final class MillerRabinPrimalityCheck {
             }
 
             // y must be even now
-            y = y >> 1; // y = y/2
+            y = y >> 1; // y = y/2 // 翻译：y = y/2
             x = multiplyModP(x, x, p);
         }
         return res;

@@ -5,6 +5,7 @@ import java.util.List;
 
 /*
  * Java program for printing juggler sequence
+  * 翻译：Java program for printing juggler sequence
  * Wikipedia: https://en.wikipedia.org/wiki/Juggler_sequence
  *
  * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
@@ -17,6 +18,7 @@ public final class JugglerSequence {
 
     /**
      * This method prints juggler sequence starting with the number in the parameter
+      * 此方法 prints juggler sequence starting with the number in the 参数eter
      *
      * @param inputNumber Number from which juggler sequence is to be started
      */

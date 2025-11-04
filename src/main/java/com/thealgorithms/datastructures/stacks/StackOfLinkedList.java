@@ -4,9 +4,11 @@ import java.util.NoSuchElementException;
 
 /**
  * A stack implementation using a singly linked list.
+  * A 栈 implementation using a singly linked 列表.
  *
  * <p>This class provides methods to push, pop, and peek elements in a Last-In-First-Out (LIFO) manner.
  * It keeps track of the number of elements in the stack and allows checking if the stack is empty.
+  * It keeps track of the number of elements in the 栈 and allows checking if the 栈 is empty.
  *
  * <p>This implementation does not allow null elements to be pushed onto the stack.
  */
@@ -28,6 +30,7 @@ class Node {
 
 /**
  * A class that implements a stack using a linked list.
+  * A 类 that implements a 栈 using a linked 列表.
  *
  * <p>This stack supports basic operations:
  * <ul>
@@ -40,11 +43,12 @@ class Node {
  */
 class LinkedListStack {
 
-    private Node head; // Top of the stack
-    private int size; // Number of elements in the stack
+    private Node head; // Top of the stack // Top of the 栈
+    private int size; // Number of elements in the stack // Number of elements in the 栈
 
     /**
      * Initializes an empty stack.
+      * Initializes an empty 栈.
      */
     LinkedListStack() {
         head = null;
@@ -53,6 +57,7 @@ class LinkedListStack {
 
     /**
      * Adds an element to the top of the stack.
+      * Adds an element to the top of the 栈.
      *
      * @param x the element to be added
      * @return <tt>true</tt> if the element is added successfully
@@ -67,6 +72,7 @@ class LinkedListStack {
 
     /**
      * Removes and returns the top element of the stack.
+      * Removes and 返回s the top element of the 栈.
      *
      * @return the element at the top of the stack
      * @throws NoSuchElementException if the stack is empty
@@ -78,13 +84,14 @@ class LinkedListStack {
         Node destroy = head;
         head = head.next;
         int retValue = destroy.data;
-        destroy = null; // Help garbage collection
+        destroy = null; // Help garbage collection // 翻译：Help garbage collection
         size--;
         return retValue;
     }
 
     /**
      * Returns the top element of the stack without removing it.
+      * Returns the top element of the 栈 without removing it.
      *
      * @return the element at the top of the stack
      * @throws NoSuchElementException if the stack is empty
@@ -104,11 +111,12 @@ class LinkedListStack {
             builder.append(cur.data).append("->");
             cur = cur.next;
         }
-        return builder.replace(builder.length() - 2, builder.length(), "").toString(); // Remove the last "->"
+        return builder.replace(builder.length() - 2, builder.length(), "").toString(); // Remove the last "->" // 翻译：Remove the last "->"
     }
 
     /**
      * Checks if the stack is empty.
+      * Checks if the 栈 is empty.
      *
      * @return <tt>true</tt> if the stack is empty, <tt>false</tt> otherwise
      */
@@ -118,6 +126,7 @@ class LinkedListStack {
 
     /**
      * Returns the current size of the stack.
+      * Returns the current size of the 栈.
      *
      * @return the number of elements in the stack
      */
@@ -127,6 +136,7 @@ class LinkedListStack {
 
     /**
      * Removes all elements from the stack.
+      * Removes all elements from the 栈.
      */
     public void makeEmpty() {
         head = null;

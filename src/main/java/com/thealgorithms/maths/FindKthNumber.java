@@ -6,6 +6,7 @@ import java.util.Random;
 
 /**
  * Use a quicksort-based approach to identify the k-th largest or k-th max element within the provided array.
+  * Use a quicksort-based approach to identify the k-th largest or k-th max element within the provided 数组.
  */
 public final class FindKthNumber {
     private FindKthNumber() {
@@ -69,12 +70,12 @@ public final class FindKthNumber {
         if (k <= 0 || k > array.length) {
             throw new IllegalArgumentException("k must be between 1 and the size of the array");
         }
-        PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder()); // using max-heap to store numbers.
+        PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder()); // using max-heap to store numbers. // using max-堆 to store numbers.
         for (int num : array) {
             maxHeap.add(num);
         }
         while (k > 1) {
-            maxHeap.poll(); // removing max number from heap
+            maxHeap.poll(); // removing max number from heap // removing max number from 堆
             k--;
         }
         return maxHeap.peek();

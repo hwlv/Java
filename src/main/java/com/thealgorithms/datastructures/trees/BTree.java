@@ -4,10 +4,14 @@ import java.util.ArrayList;
 
 /**
  * Implementation of a B-Tree, a self-balancing tree data structure that maintains sorted data
+  * Implementation of a B-Tree, a self-balancing 树 data structure that maintains sorted data
  * and allows searches, sequential access, insertions, and deletions in logarithmic time.
+  * and allows searches, sequential access, 插入ions, and deletions in logarithmic time.
  *
  * B-Trees are generalizations of binary search trees in that a node can have more than two children.
+  * B-Trees are generalizations of binary search 树s in that a 节点 can have more than two children.
  * They're widely used in databases and file systems.
+  * 翻译：They're widely used in databases and file systems.
  *
  * For more information: https://en.wikipedia.org/wiki/B-tree
  */
@@ -15,9 +19,9 @@ import java.util.ArrayList;
 public class BTree {
     static class BTreeNode {
         int[] keys;
-        int t; // Minimum degree (defines range for number of keys)
+        int t; // Minimum degree (defines range for number of keys) // 翻译：Minimum degree (defines range for number of keys)
         BTreeNode[] children;
-        int n; // Current number of keys
+        int n; // Current number of keys // 翻译：Current number of keys
         boolean leaf;
 
         BTreeNode(int t, boolean leaf) {
@@ -110,7 +114,7 @@ public class BTree {
                 }
             } else {
                 if (leaf) {
-                    return; // Key not found
+                    return; // Key not found // 翻译：Key not found
                 }
 
                 boolean flag = idx == n;

@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * Find the area of various geometric shapes
+  * 翻译：Find the area of various geometric shapes
  */
 public final class Area {
     private Area() {
@@ -9,21 +10,25 @@ public final class Area {
 
     /**
      * String of IllegalArgumentException for radius
+      * 翻译：String of IllegalArgumentException for radius
      */
     private static final String POSITIVE_RADIUS = "Must be a positive radius";
 
     /**
      * String of IllegalArgumentException for height
+      * 翻译：String of IllegalArgumentException for height
      */
     private static final String POSITIVE_HEIGHT = "Must be a positive height";
 
     /**
      * String of IllegalArgumentException for base
+      * 翻译：String of IllegalArgumentException for base
      */
     private static final String POSITIVE_BASE = "Must be a positive base";
 
     /**
      * Calculate the surface area of a cube.
+      * 翻译：Calculate the surface area of a cube.
      *
      * @param sideLength side length of cube
      * @return surface area of given cube
@@ -37,6 +42,7 @@ public final class Area {
 
     /**
      * Calculate the surface area of a sphere.
+      * 翻译：Calculate the surface area of a sphere.
      *
      * @param radius radius of sphere
      * @return surface area of given sphere
@@ -50,6 +56,7 @@ public final class Area {
 
     /**
      * Calculate the surface area of a pyramid with a square base.
+      * 翻译：Calculate the surface area of a pyramid with a square base.
      *
      * @param sideLength side length of the square base
      * @param slantHeight slant height of the pyramid
@@ -69,6 +76,7 @@ public final class Area {
 
     /**
      * Calculate the area of a rectangle.
+      * 翻译：Calculate the area of a rectangle.
      *
      * @param length length of a rectangle
      * @param width  width of a rectangle
@@ -86,6 +94,7 @@ public final class Area {
 
     /**
      * Calculate surface area of a cylinder.
+      * 翻译：Calculate surface area of a cylinder.
      *
      * @param radius radius of the floor
      * @param height height of the cylinder.
@@ -103,6 +112,7 @@ public final class Area {
 
     /**
      * Calculate the area of a square.
+      * 翻译：Calculate the area of a square.
      *
      * @param sideLength side length of square
      * @return area of given square
@@ -116,6 +126,7 @@ public final class Area {
 
     /**
      * Calculate the area of a triangle.
+      * 翻译：Calculate the area of a triangle.
      *
      * @param base   base of triangle
      * @param height height of triangle
@@ -133,6 +144,7 @@ public final class Area {
 
     /**
      * Calculate the area of a parallelogram.
+      * 翻译：Calculate the area of a parallelogram.
      *
      * @param base   base of a parallelogram
      * @param height height of a parallelogram
@@ -150,6 +162,7 @@ public final class Area {
 
     /**
      * Calculate the area of a trapezium.
+      * 翻译：Calculate the area of a trapezium.
      *
      * @param base1  upper base of trapezium
      * @param base2  bottom base of trapezium
@@ -171,6 +184,7 @@ public final class Area {
 
     /**
      * Calculate the area of a circle.
+      * 翻译：Calculate the area of a circle.
      *
      * @param radius radius of circle
      * @return area of given circle
@@ -184,6 +198,7 @@ public final class Area {
 
     /**
      * Calculate the surface area of a hemisphere.
+      * 翻译：Calculate the surface area of a hemisphere.
      *
      * @param radius radius of hemisphere
      * @return surface area of given hemisphere
@@ -197,6 +212,7 @@ public final class Area {
 
     /**
      * Calculate the surface area of a cone.
+      * 翻译：Calculate the surface area of a cone.
      *
      * @param radius radius of cone.
      * @param height of cone.

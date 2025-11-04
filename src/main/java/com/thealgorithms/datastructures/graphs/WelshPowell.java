@@ -7,10 +7,13 @@ import java.util.stream.IntStream;
 
 /**
  * The Welsh-Powell algorithm is a graph coloring algorithm that aims to color a graph
+  * The Welsh-Powell 算法 is a 图 coloring 算法 that aims to color a 图
  * using the minimum number of colors such that no two adjacent vertices share the same color.
+  * 翻译：using the minimum number of colors such that no two adjacent vertices share the same color.
  *
  * <p>
  * The algorithm works by:
+  * The 算法 works by:
  * <ol>
  * <li>Sorting the vertices in descending order based on their degrees (number of edges connected).</li>
  * <li>Iterating through each vertex and assigning it the smallest available color that has not been used by its adjacent vertices.</li>
@@ -24,19 +27,21 @@ import java.util.stream.IntStream;
  */
 @SuppressWarnings({"rawtypes", "unchecked"})
 public final class WelshPowell {
-    private static final int BLANK_COLOR = -1; // Constant representing an uncolored state
+    private static final int BLANK_COLOR = -1; // Constant representing an uncolored state // 翻译：Constant representing an uncolored state
 
     private WelshPowell() {
     }
 
     /**
      * Represents a graph using an adjacency list.
+      * Represents a 图 using an adjacency 列表.
      */
     static final class Graph {
         private final HashSet<Integer>[] adjacencyLists;
 
         /**
          * Initializes a graph with a specified number of vertices.
+          * Initializes a 图 with a specified number of vertices.
          *
          * @param vertices the number of vertices in the graph
          * @throws IllegalArgumentException if the number of vertices is negative
@@ -52,6 +57,7 @@ public final class WelshPowell {
 
         /**
          * Adds an edge between two vertices in the graph.
+          * Adds an 边 between two vertices in the 图.
          *
          * @param nodeA one end of the edge
          * @param nodeB the other end of the edge
@@ -69,6 +75,7 @@ public final class WelshPowell {
 
         /**
          * Validates that the vertex index is within the bounds of the graph.
+          * Validates that the 顶点 index is within the bounds of the 图.
          *
          * @param vertex the index of the vertex to validate
          * @throws IllegalArgumentException if the vertex is out of bounds
@@ -81,6 +88,7 @@ public final class WelshPowell {
 
         /**
          * Returns the adjacency list for a specific vertex.
+          * Returns the adjacency 列表 for a specific 顶点.
          *
          * @param vertex the index of the vertex
          * @return the set of adjacent vertices
@@ -91,6 +99,7 @@ public final class WelshPowell {
 
         /**
          * Returns the number of vertices in the graph.
+          * Returns the number of vertices in the 图.
          *
          * @return the number of vertices
          */
@@ -101,6 +110,7 @@ public final class WelshPowell {
 
     /**
      * Creates a graph with the specified number of vertices and edges.
+      * Creates a 图 with the specified number of vertices and 边s.
      *
      * @param numberOfVertices the total number of vertices
      * @param listOfEdges a 2D array representing edges where each inner array contains two vertex indices
@@ -120,6 +130,7 @@ public final class WelshPowell {
 
     /**
      * Finds the coloring of the given graph using the Welsh-Powell algorithm.
+      * Finds the coloring of the given 图 using the Welsh-Powell 算法.
      *
      * @param graph the input graph to color
      * @return an array of integers where each index represents a vertex and the value represents the color assigned
@@ -144,6 +155,7 @@ public final class WelshPowell {
 
     /**
      * Helper method to check if a color is unassigned
+      * Helper 方法 to check if a color is unassigned
      *
      * @param color the color to check
      * @return {@code true} if the color is unassigned, {@code false} otherwise
@@ -154,6 +166,7 @@ public final class WelshPowell {
 
     /**
      * Checks if a vertex has adjacent colored vertices
+      * Checks if a 顶点 has adjacent colored vertices
      *
      * @param graph the input graph
      * @param vertex the vertex to check
@@ -166,6 +179,7 @@ public final class WelshPowell {
 
     /**
      * Initializes the colors array with blank color
+      * Initializes the colors 数组 with blank color
      *
      * @param numberOfVertices the number of vertices in the graph
      * @return an array of integers representing the colors assigned to the vertices
@@ -178,6 +192,7 @@ public final class WelshPowell {
 
     /**
      * Sorts the vertices by their degree in descending order
+      * 翻译：Sorts the vertices by their degree in descending order
      *
      * @param graph the input graph
      * @return an array of integers representing the vertices sorted by degree
@@ -188,6 +203,7 @@ public final class WelshPowell {
 
     /**
      * Computes the colors already used by the adjacent vertices
+      * 翻译：Computes the colors already used by the adjacent vertices
      *
      * @param graph the input graph
      * @param vertex the vertex to check
@@ -202,6 +218,7 @@ public final class WelshPowell {
 
     /**
      * Finds the first unused color
+      * 翻译：Finds the first unused color
      *
      * @param usedColors the array of colors used by the adjacent vertices
      * @return the first unused color

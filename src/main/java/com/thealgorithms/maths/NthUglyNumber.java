@@ -10,11 +10,15 @@ import org.apache.commons.lang3.tuple.MutablePair;
  * @brief class computing the n-th ugly number (when they are sorted)
  * @details the ugly numbers with base [2, 3, 5] are all numbers of the form 2^a*3^b^5^c,
  *   where the exponents a, b, c are non-negative integers.
+  * 翻译：where the exponents a, b, c are non-negative integers.
  *   Some properties of ugly numbers:
+  * 翻译：Some properties of ugly numbers:
  *     - base [2, 3, 5] ugly numbers are the 5-smooth numbers, cf. https://oeis.org/A051037
  *     - base [2, 3, 5, 7] ugly numbers are 7-smooth numbers, cf. https://oeis.org/A002473
  *     - base [2] ugly numbers are the non-negative powers of 2,
+  * 翻译：- base [2] ugly numbers are the non-negative powers of 2,
  *     - the base [2, 3, 5] ugly numbers are the same as base [5, 6, 2, 3, 5] ugly numbers
+  * 翻译：- the base [2, 3, 5] ugly numbers are the same as base [5, 6, 2, 3, 5] ugly numbers
  */
 public class NthUglyNumber {
     private ArrayList<Long> uglyNumbers = new ArrayList<>(singletonList(1L));

@@ -2,20 +2,26 @@ package com.thealgorithms.maths;
 
 /**
  *  This class provides methods to compute the Greatest Common Divisor (GCD) of two or more integers.
+  * This 类 provides 方法s to compute the Greatest Common Divisor (GCD) of two or more integers.
  *
  * The Greatest Common Divisor (GCD) of two or more integers is the largest positive integer that divides each of the integers without leaving a remainder.
+  * 翻译：The Greatest Common Divisor (GCD) of two or more integers is the largest positive integer that divides each of the integers without leaving a remainder.
  *
  * The GCD can be computed using the Euclidean algorithm, which is based on the principle that the GCD of two numbers also divides their difference.
+  * The GCD can be computed using the Euclidean 算法, which is based on the principle that the GCD of two numbers also divides their difference.
  *
  * For more information, refer to the
+  * 翻译：For more information, refer to the
  * <a href="https://en.wikipedia.org/wiki/Greatest_common_divisor">Greatest Common Divisor</a> Wikipedia page.
  *
  * <b>Example usage:</b>
  * <pre>
  * int result1 = GCD.gcd(48, 18);
+  * 翻译：int result1 = GCD.gcd(48, 18);
  * System.out.println("GCD of 48 and 18: " + result1); // Output: 6
  *
  * int result2 = GCD.gcd(48, 18, 30);
+  * 翻译：int result2 = GCD.gcd(48, 18, 30);
  * System.out.println("GCD of 48, 18, and 30: " + result2); // Output: 6
  * </pre>
  * @author Oskar Enmalm 3/10/17
@@ -26,6 +32,7 @@ public final class GCD {
 
     /**
      * get the greatest common divisor
+      * get the 最大公约数
      *
      * @param num1 the first number
      * @param num2 the second number

@@ -4,20 +4,30 @@ import java.util.LinkedList;
 
 /**
  * A generic implementation of a hash map using an array of linked lists for collision resolution.
+  * A generic implementation of a hash map using an 数组 of linked 列表s for collision resolution.
  * This class provides a way to store key-value pairs efficiently, allowing for average-case
+  * This 类 provides a way to store key-value pairs efficiently, allowing for average-case
  * constant time complexity for insertion, deletion, and retrieval operations.
+  * constant 时间复杂度 for 插入ion, deletion, and retrieval operations.
  *
  * <p>
  * The hash map uses separate chaining for collision resolution. Each bucket in the hash map is a
+  * 翻译：The hash map uses separate chaining for collision resolution. Each bucket in the hash map is a
  * linked list that stores nodes containing key-value pairs. When a collision occurs (i.e., when
+  * linked 列表 that stores 节点s containing key-value pairs. When a collision occurs (i.e., when
  * two keys hash to the same index), the new key-value pair is simply added to the corresponding
+  * 翻译：two keys hash to the same index), the new key-value pair is simply added to the corresponding
  * linked list.
+  * linked 列表.
  * </p>
  *
  * <p>
  * The hash map automatically resizes itself when the load factor exceeds 0.75. The load factor is
+  * 翻译：The hash map automatically resizes itself when the load factor exceeds 0.75. The load factor is
  * defined as the ratio of the number of entries to the number of buckets. When resizing occurs,
+  * 翻译：defined as the ratio of the number of entries to the number of buckets. When resizing occurs,
  * all existing entries are rehashed and inserted into the new buckets.
+  * all existing entries are rehashed and 插入ed into the new buckets.
  * </p>
  *
  * @param <K> the type of keys maintained by this hash map
@@ -26,11 +36,12 @@ import java.util.LinkedList;
 @SuppressWarnings({"rawtypes", "unchecked"})
 public class GenericHashMapUsingArray<K, V> {
 
-    private int size; // Total number of key-value pairs
-    private LinkedList<Node>[] buckets; // Array of linked lists (buckets) for storing entries
+    private int size; // Total number of key-value pairs // 翻译：Total number of key-value pairs
+    private LinkedList<Node>[] buckets; // Array of linked lists (buckets) for storing entries // Array of linked 列表s (buckets) for storing entries
 
     /**
      * Constructs a new empty hash map with an initial capacity of 16.
+      * 翻译：Constructs a new empty hash map with an initial capacity of 16.
      */
     public GenericHashMapUsingArray() {
         initBuckets(16);
@@ -39,6 +50,7 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * Initializes the buckets for the hash map with the specified number of buckets.
+      * 翻译：Initializes the buckets for the hash map with the specified number of buckets.
      *
      * @param n the number of buckets to initialize
      */
@@ -51,7 +63,9 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * Associates the specified value with the specified key in this map.
+      * 翻译：Associates the specified value with the specified key in this map.
      * If the map previously contained a mapping for the key, the old value is replaced.
+      * 翻译：If the map previously contained a mapping for the key, the old value is replaced.
      *
      * @param key the key with which the specified value is to be associated
      * @param value the value to be associated with the specified key
@@ -81,6 +95,7 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * Returns the index of the bucket in which the key would be stored.
+      * 翻译：Returns the index of the bucket in which the key would be stored.
      *
      * @param key the key whose bucket index is to be computed
      * @return the bucket index
@@ -91,6 +106,7 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * Rehashes the map by doubling the number of buckets and re-inserting all entries.
+      * Rehashes the map by doubling the number of buckets and re-插入ing all entries.
      */
     private void reHash() {
         LinkedList<Node>[] oldBuckets = buckets;
@@ -106,6 +122,7 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * Removes the mapping for the specified key from this map if present.
+      * 翻译：Removes the mapping for the specified key from this map if present.
      *
      * @param key the key whose mapping is to be removed from the map
      */
@@ -129,6 +146,7 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * Returns the number of key-value pairs in this map.
+      * 翻译：Returns the number of key-value pairs in this map.
      *
      * @return the number of key-value pairs
      */
@@ -138,6 +156,7 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
+      * 翻译：Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
      *
      * @param key the key whose associated value is to be returned
      * @return the value associated with the specified key, or null if no mapping exists
@@ -175,6 +194,7 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * Returns true if this map contains a mapping for the specified key.
+      * 翻译：Returns true if this map contains a mapping for the specified key.
      *
      * @param key the key whose presence in this map is to be tested
      * @return true if this map contains a mapping for the specified key
@@ -185,6 +205,7 @@ public class GenericHashMapUsingArray<K, V> {
 
     /**
      * A private class representing a key-value pair (node) in the hash map.
+      * A private 类 representing a key-value pair (节点) in the hash map.
      */
     public class Node {
         K key;
@@ -192,6 +213,7 @@ public class GenericHashMapUsingArray<K, V> {
 
         /**
          * Constructs a new Node with the specified key and value.
+          * 翻译：Constructs a new Node with the specified key and value.
          *
          * @param key the key of the key-value pair
          * @param value the value of the key-value pair

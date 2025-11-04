@@ -5,6 +5,7 @@ public final class FactorialRecursion {
     }
     /**
      * Recursive FactorialRecursion Method
+      * 翻译：Recursive FactorialRecursion Method
      *
      * @param n The number to factorial
      * @return The factorial of the number

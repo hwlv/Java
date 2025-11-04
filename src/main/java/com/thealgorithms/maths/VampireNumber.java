@@ -4,11 +4,17 @@ import java.util.ArrayList;
 
 /**
  * In number theory, a vampire number (or true vampire number) is a composite
+  * 翻译：In number theory, a vampire number (or true vampire number) is a composite
  * natural number with an even number of digits, that can be factored into two
+  * 翻译：natural number with an even number of digits, that can be factored into two
  * natural numbers each with half as many digits as the original number and not
+  * 翻译：natural numbers each with half as many digits as the original number and not
  * both with trailing zeroes, where the two factors contain precisely all the
+  * 翻译：both with trailing zeroes, where the two factors contain precisely all the
  * digits of the original number, in any order, counting multiplicity. The first
+  * 翻译：digits of the original number, in any order, counting multiplicity. The first
  * vampire number is 1260 = 21 × 60.
+  * 翻译：vampire number is 1260 = 21 × 60.
  *
  * @see <a href='https://en.wikipedia.org/wiki/Vampire_number'>Vampire number on Wikipedia</a>
  */

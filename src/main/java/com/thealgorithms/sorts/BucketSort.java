@@ -6,7 +6,9 @@ import java.util.List;
 
 /**
  * BucketSort class provides a method to sort an array of elements using the Bucket Sort algorithm
+  * BucketSort 类 provides a 方法 to sort an 数组 of elements using the Bucket Sort 算法
  * and implements the SortAlgorithm interface.
+  * and implements the SortAlgorithm 接口.
  */
 public class BucketSort implements SortAlgorithm {
 
@@ -31,6 +33,7 @@ public class BucketSort implements SortAlgorithm {
 
     /**
      * Calculates the number of buckets to use based on the size of the array.
+      * Calculates the number of buckets to use based on the size of the 数组.
      *
      * @param arrayLength the length of the array
      * @return the number of buckets
@@ -41,6 +44,7 @@ public class BucketSort implements SortAlgorithm {
 
     /**
      * Initializes a list of empty buckets.
+      * Initializes a 列表 of empty buckets.
      *
      * @param numberOfBuckets the number of buckets to initialize
      * @param <T> the type of elements to be sorted
@@ -56,6 +60,7 @@ public class BucketSort implements SortAlgorithm {
 
     /**
      * Distributes elements from the array into the appropriate buckets.
+      * Distributes elements from the 数组 into the appropriate buckets.
      *
      * @param array the array of elements to distribute
      * @param buckets the list of buckets
@@ -73,6 +78,7 @@ public class BucketSort implements SortAlgorithm {
 
     /**
      * Concatenates the sorted buckets back into the original array.
+      * Concatenates the sorted buckets back into the original 数组.
      *
      * @param buckets the list of sorted buckets
      * @param array the original array
@@ -92,8 +98,11 @@ public class BucketSort implements SortAlgorithm {
 
     /**
      * The method computes the index of the bucket in which a given element should be placed.
+      * The 方法 computes the index of the bucket in which a given element should be placed.
      * This is done by "normalizing" the element within the range of the array's minimum (min) and maximum (max) values,
+      * This is done by "normalizing" the element within the range of the 数组's minimum (min) and maximum (max) values,
      * and then mapping this normalized value to a specific bucket index.
+      * 翻译：and then mapping this normalized value to a specific bucket index.
      *
      * @param element the element of the array
      * @param min the minimum value in the array

@@ -2,8 +2,11 @@ package com.thealgorithms.datastructures.disjointsetunion;
 
 /**
  * Disjoint Set Union (DSU) with Union by Size.
+  * 翻译：Disjoint Set Union (DSU) with Union by Size.
  * This data structure tracks a set of elements partitioned into disjoint (non-overlapping) subsets.
+  * 翻译：This data structure tracks a set of elements partitioned into disjoint (non-overlapping) subsets.
  * It supports two primary operations efficiently:
+  * 翻译：It supports two primary operations efficiently:
  *
  * <ul>
  *     <li>Find: Determine which subset a particular element belongs to.</li>
@@ -11,29 +14,34 @@ package com.thealgorithms.datastructures.disjointsetunion;
  * </ul>
  *
  * Union by size always attaches the smaller tree under the root of the larger tree.
+  * Union by size always attaches the smaller 树 under the root of the larger 树.
  * This helps keep the tree shallow, improving the efficiency of find operations.
+  * This helps keep the 树 shallow, improving the efficiency of find operations.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Disjoint-set_data_structure">Disjoint Set Union (Wikipedia)</a>
  */
 public class DisjointSetUnionBySize<T> {
     /**
      * Node class for DSU by size.
+      * Node 类 for DSU by size.
      * Each node keeps track of its parent and the size of the set it represents.
+      * Each 节点 keeps track of its parent and the size of the set it represents.
      */
     public static class Node<T> {
         public T value;
         public Node<T> parent;
-        public int size; // size of the set
+        public int size; // size of the set // 翻译：size of the set
 
         public Node(T value) {
             this.value = value;
             this.parent = this;
-            this.size = 1; // initially, the set size is 1
+            this.size = 1; // initially, the set size is 1 // 翻译：initially, the set size is 1
         }
     }
 
     /**
      * Creates a new disjoint set containing the single specified element.
+      * 翻译：Creates a new disjoint set containing the single specified element.
      * @param value the element to be placed in a new singleton set
      * @return a node representing the new set
      */
@@ -43,20 +51,24 @@ public class DisjointSetUnionBySize<T> {
 
     /**
      * Finds and returns the representative (root) of the set containing the given node.
+      * Finds and 返回s the representative (root) of the set containing the given 节点.
      * This method applies path compression to flatten the tree structure for future efficiency.
+      * 此方法 applies path compression to flatten the 树 structure for future efficiency.
      * @param node the node whose set representative is to be found
      * @return the representative (root) node of the set
      */
     public Node<T> findSet(Node<T> node) {
         if (node != node.parent) {
-            node.parent = findSet(node.parent); // path compression
+            node.parent = findSet(node.parent); // path compression // 翻译：path compression
         }
         return node.parent;
     }
 
     /**
      * Merges the sets containing the two given nodes using union by size.
+      * Merges the sets containing the two given 节点s using union by size.
      * The root of the smaller set is attached to the root of the larger set.
+      * 翻译：The root of the smaller set is attached to the root of the larger set.
      * @param x a node in the first set
      * @param y a node in the second set
      */
@@ -65,15 +77,15 @@ public class DisjointSetUnionBySize<T> {
         Node<T> rootY = findSet(y);
 
         if (rootX == rootY) {
-            return; // They are already in the same set
+            return; // They are already in the same set // 翻译：They are already in the same set
         }
         // Union by size: attach smaller tree under the larger one
         if (rootX.size < rootY.size) {
             rootX.parent = rootY;
-            rootY.size += rootX.size; // update size
+            rootY.size += rootX.size; // update size // 更新 size
         } else {
             rootY.parent = rootX;
-            rootX.size += rootY.size; // update size
+            rootX.size += rootY.size; // update size // 更新 size
         }
     }
 }

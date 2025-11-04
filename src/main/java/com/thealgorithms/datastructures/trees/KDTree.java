@@ -7,6 +7,7 @@ import java.util.Optional;
 
 /*
  * K-D Tree Implementation
+  * 翻译：K-D Tree Implementation
  * Wikipedia: https://en.wikipedia.org/wiki/K-d_tree
  *
  * Author: Amir Hosseini (https://github.com/itsamirhn)
@@ -17,10 +18,11 @@ public class KDTree {
 
     private Node root;
 
-    private final int k; // Dimensions of the points
+    private final int k; // Dimensions of the points // 翻译：Dimensions of the points
 
     /**
      * Constructor for empty KDTree
+      * 翻译：Constructor for empty KDTree
      *
      * @param k Number of dimensions
      */
@@ -30,6 +32,7 @@ public class KDTree {
 
     /**
      * Builds the KDTree from the specified points
+      * 翻译：Builds the KDTree from the specified points
      *
      * @param points Array of initial points
      */
@@ -48,6 +51,7 @@ public class KDTree {
 
     /**
      * Builds the KDTree from the specified coordinates of the points
+      * 翻译：Builds the KDTree from the specified coordinates of the points
      *
      * @param pointsCoordinates Array of initial points coordinates
      *
@@ -102,6 +106,7 @@ public class KDTree {
 
         /**
          * Find the comparable distance between two points (without SQRT)
+          * 翻译：Find the comparable distance between two points (without SQRT)
          *
          * @param p1 First point
          * @param p2 Second point
@@ -119,6 +124,7 @@ public class KDTree {
 
         /**
          * Find the comparable distance between two points with ignoring specified axis
+          * 翻译：Find the comparable distance between two points with ignoring specified axis
          *
          * @param p1 First point
          * @param p2 Second point
@@ -142,10 +148,10 @@ public class KDTree {
     static class Node {
 
         private Point point;
-        private int axis; // 0 for x, 1 for y, 2 for z, etc.
+        private int axis; // 0 for x, 1 for y, 2 for z, etc. // 翻译：0 for x, 1 for y, 2 for z, etc.
 
-        private Node left = null; // Left child
-        private Node right = null; // Right child
+        private Node left = null; // Left child // 翻译：Left child
+        private Node right = null; // Right child // 翻译：Right child
 
         Node(Point point, int axis) {
             this.point = point;
@@ -170,6 +176,7 @@ public class KDTree {
 
         /**
          * Get the nearest child according to the specified point
+          * 翻译：Get the nearest child according to the specified point
          *
          * @param point The point to find the nearest child to
          *
@@ -185,6 +192,7 @@ public class KDTree {
 
         /**
          * Get the farthest child according to the specified point
+          * 翻译：Get the farthest child according to the specified point
          *
          * @param point The point to find the farthest child to
          *
@@ -200,6 +208,7 @@ public class KDTree {
 
         /**
          * Get the node axis coordinate of point
+          * Get the 节点 axis coordinate of point
          *
          * @return The axis coordinate of the point
          */
@@ -214,6 +223,7 @@ public class KDTree {
 
     /**
      * Builds the KDTree from the specified points
+      * 翻译：Builds the KDTree from the specified points
      *
      * @param points Array of initial points
      * @param depth The current depth of the tree
@@ -238,6 +248,7 @@ public class KDTree {
 
     /**
      * Insert a point into the KDTree
+      * 翻译：Insert a point into the KDTree
      *
      * @param point The point to insert
      *
@@ -251,6 +262,7 @@ public class KDTree {
 
     /**
      * Insert a point into a subtree
+      * Insert a point into a sub树
      *
      * @param root The root of the subtree
      * @param point The point to insert
@@ -274,6 +286,7 @@ public class KDTree {
 
     /**
      * Search for Node corresponding to the specified point in the KDTree
+      * 翻译：Search for Node corresponding to the specified point in the KDTree
      *
      * @param point The point to search for
      *
@@ -288,6 +301,7 @@ public class KDTree {
 
     /**
      * Search for Node corresponding to the specified point in a subtree
+      * Search for Node corresponding to the specified point in a sub树
      *
      * @param root The root of the subtree to search in
      * @param point The point to search for
@@ -306,6 +320,7 @@ public class KDTree {
 
     /**
      * Find a point with minimum value in specified axis in the KDTree
+      * 翻译：Find a point with minimum value in specified axis in the KDTree
      *
      * @param axis The axis to find the minimum value in
      *
@@ -317,6 +332,7 @@ public class KDTree {
 
     /**
      * Find a point with minimum value in specified axis in a subtree
+      * Find a point with minimum value in specified axis in a sub树
      *
      * @param root The root of the subtree to search in
      * @param axis The axis to find the minimum value in
@@ -342,6 +358,7 @@ public class KDTree {
 
     /**
      * Find a point with maximum value in specified axis in the KDTree
+      * 翻译：Find a point with maximum value in specified axis in the KDTree
      *
      * @param axis The axis to find the maximum value in
      *
@@ -353,6 +370,7 @@ public class KDTree {
 
     /**
      * Find a point with maximum value in specified axis in a subtree
+      * Find a point with maximum value in specified axis in a sub树
      *
      * @param root The root of the subtree to search in
      * @param axis The axis to find the maximum value in
@@ -378,6 +396,7 @@ public class KDTree {
 
     /**
      * Delete the node with the given point.
+      * Delete the 节点 with the given point.
      *
      * @param point the point to delete
      * */
@@ -388,6 +407,7 @@ public class KDTree {
 
     /**
      * Delete the specified node from a subtree.
+      * Delete the specified 节点 from a sub树.
      *
      * @param root The root of the subtree to delete from
      * @param node The node to delete
@@ -421,6 +441,7 @@ public class KDTree {
 
     /**
      * Finds the nearest point in the tree to the given point.
+      * Finds the nearest point in the 树 to the given point.
      *
      * @param point The point to find the nearest neighbor to.
      * */
@@ -430,6 +451,7 @@ public class KDTree {
 
     /**
      * Finds the nearest point in a subtree to the given point.
+      * Finds the nearest point in a sub树 to the given point.
      *
      * @param root The root of the subtree to search in.
      * @param point The point to find the nearest neighbor to.

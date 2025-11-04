@@ -12,14 +12,20 @@ import java.util.function.BiConsumer;
 
 /**
  * A thread-safe generic cache implementation using the Random Replacement (RR) eviction policy.
+  * 翻译：A thread-safe generic cache implementation using the Random Replacement (RR) eviction policy.
  * <p>
  * The cache holds a fixed number of entries, defined by its capacity. When the cache is full and a
+  * 翻译：The cache holds a fixed number of entries, defined by its capacity. When the cache is full and a
  * new entry is added, one of the existing entries is selected at random and evicted to make space.
+  * 翻译：new entry is added, one of the existing entries is selected at random and evicted to make space.
  * <p>
  * Optionally, entries can have a time-to-live (TTL) in milliseconds. If a TTL is set, entries will
+  * 翻译：Optionally, entries can have a time-to-live (TTL) in milliseconds. If a TTL is set, entries will
  * automatically expire and be removed upon access or insertion attempts.
+  * automatically expire and be removed upon access or 插入ion attempts.
  * <p>
  * Features:
+  * 翻译：Features:
  * <ul>
  *     <li>Random eviction when capacity is exceeded</li>
  *     <li>Optional TTL (time-to-live in milliseconds) per entry or default TTL for all entries</li>
@@ -49,6 +55,7 @@ public final class RRCache<K, V> {
 
     /**
      * Internal structure to store value + expiry timestamp.
+      * 翻译：Internal structure to store value + expiry timestamp.
      *
      * @param <V> the type of the value being cached
      */
@@ -58,6 +65,7 @@ public final class RRCache<K, V> {
 
         /**
          * Constructs a new {@code CacheEntry} with the specified value and time-to-live (TTL).
+          * 翻译：Constructs a new {@code CacheEntry} with the specified value and time-to-live (TTL).
          *
          * @param value     the value to cache
          * @param ttlMillis the time-to-live in milliseconds
@@ -69,6 +77,7 @@ public final class RRCache<K, V> {
 
         /**
          * Checks if the cache entry has expired.
+          * 翻译：Checks if the cache entry has expired.
          *
          * @return {@code true} if the current time is past the expiration time; {@code false} otherwise
          */
@@ -79,10 +88,13 @@ public final class RRCache<K, V> {
 
     /**
      * Constructs a new {@code RRCache} instance using the provided {@link Builder}.
+      * 翻译：Constructs a new {@code RRCache} instance using the provided {@link Builder}.
      *
      * <p>This constructor initializes the cache with the specified capacity and default TTL,
      * sets up internal data structures (a {@code HashMap} for cache entries and an {@code ArrayList}
+      * 翻译：sets up internal data structures (a {@code HashMap} for cache entries and an {@code ArrayList}
      * for key tracking), and configures eviction and randomization behavior.
+      * 翻译：for key tracking), and configures eviction and randomization behavior.
      *
      * @param builder the {@code Builder} object containing configuration parameters
      */
@@ -99,11 +111,15 @@ public final class RRCache<K, V> {
 
     /**
      * Retrieves the value associated with the specified key from the cache.
+      * 翻译：Retrieves the value associated with the specified key from the cache.
      *
      * <p>If the key is not present or the corresponding entry has expired, this method
      * returns {@code null}. If an expired entry is found, it will be removed and the
+      * 返回s {@code null}. If an expired entry is found, it will be removed and the
      * eviction listener (if any) will be notified. Cache hit-and-miss statistics are
+      * eviction 列表ener (if any) will be notified. Cache hit-and-miss statistics are
      * also updated accordingly.
+      * also 更新d accordingly.
      *
      * @param key the key whose associated value is to be returned; must not be {@code null}
      * @return the cached value associated with the key, or {@code null} if not present or expired
@@ -136,9 +152,11 @@ public final class RRCache<K, V> {
 
     /**
      * Adds a key-value pair to the cache using the default time-to-live (TTL).
+      * 翻译：Adds a key-value pair to the cache using the default time-to-live (TTL).
      *
      * <p>The key may overwrite an existing entry. The actual insertion is delegated
      * to the overloaded {@link #put(K, V, long)} method.
+      * to the overloaded {@link #put(K, V, long)} 方法.
      *
      * @param key   the key to cache the value under
      * @param value the value to be cached
@@ -149,11 +167,15 @@ public final class RRCache<K, V> {
 
     /**
      * Adds a key-value pair to the cache with a specified time-to-live (TTL).
+      * 翻译：Adds a key-value pair to the cache with a specified time-to-live (TTL).
      *
      * <p>If the key already exists, its value is updated and its TTL is reset. If the key
      * does not exist and the cache is full, a random entry is evicted to make space.
+      * 翻译：does not exist and the cache is full, a random entry is evicted to make space.
      * Expired entries are also cleaned up prior to any eviction. The eviction listener
+      * Expired entries are also cleaned up prior to any eviction. The eviction 列表ener
      * is notified when an entry gets evicted.
+      * 翻译：is notified when an entry gets evicted.
      *
      * @param key        the key to associate with the cached value; must not be {@code null}
      * @param value      the value to be cached; must not be {@code null}
@@ -193,10 +215,13 @@ public final class RRCache<K, V> {
 
     /**
      * Removes all expired entries from the cache.
+      * 翻译：Removes all expired entries from the cache.
      *
      * <p>This method iterates through the list of cached keys and checks each associated
      * entry for expiration. Expired entries are removed from both the key tracking list
+      * entry for expiration. Expired entries are removed from both the key tracking 列表
      * and the cache map. For each eviction, the eviction listener is notified.
+      * and the cache map. For each eviction, the eviction 列表ener is notified.
      */
     private int evictExpired() {
         Iterator<K> it = keys.iterator();
@@ -217,6 +242,7 @@ public final class RRCache<K, V> {
 
     /**
      * Removes the specified key and its associated entry from the cache.
+      * 翻译：Removes the specified key and its associated entry from the cache.
      *
      * <p>This method deletes the key from both the cache map and the key tracking list.
      *
@@ -229,10 +255,13 @@ public final class RRCache<K, V> {
 
     /**
      * Notifies the eviction listener, if one is registered, that a key-value pair has been evicted.
+      * Notifies the eviction 列表ener, if one is registered, that a key-value pair has been evicted.
      *
      * <p>If the {@code evictionListener} is not {@code null}, it is invoked with the provided key
      * and value. Any exceptions thrown by the listener are caught and logged to standard error,
+      * and value. Any 异常s thrown by the 列表ener are caught and logged to standard error,
      * preventing them from disrupting cache operations.
+      * 翻译：preventing them from disrupting cache operations.
      *
      * @param key   the key that was evicted
      * @param value the value that was associated with the evicted key
@@ -249,6 +278,7 @@ public final class RRCache<K, V> {
 
     /**
      * Returns the number of successful cache lookups (hits).
+      * 翻译：Returns the number of successful cache lookups (hits).
      *
      * @return the number of cache hits
      */
@@ -263,6 +293,7 @@ public final class RRCache<K, V> {
 
     /**
      * Returns the number of failed cache lookups (misses), including expired entries.
+      * 翻译：Returns the number of failed cache lookups (misses), including expired entries.
      *
      * @return the number of cache misses
      */
@@ -277,6 +308,7 @@ public final class RRCache<K, V> {
 
     /**
      * Returns the current number of entries in the cache, excluding expired ones.
+      * 翻译：Returns the current number of entries in the cache, excluding expired ones.
      *
      * @return the current cache size
      */
@@ -304,6 +336,7 @@ public final class RRCache<K, V> {
 
     /**
      * Returns the current {@link EvictionStrategy} used by this cache instance.
+      * 翻译：Returns the current {@link EvictionStrategy} used by this cache instance.
 
      * @return the eviction strategy currently assigned to this cache
      */
@@ -313,10 +346,13 @@ public final class RRCache<K, V> {
 
     /**
      * Returns a string representation of the cache, including metadata and current non-expired entries.
+      * Returns a 字符串 representation of the cache, including metadata and current non-expired entries.
      *
      * <p>The returned string includes the cache's capacity, current size (excluding expired entries),
      * hit-and-miss counts, and a map of all non-expired key-value pairs. This method acquires a lock
+      * hit-and-miss counts, and a map of all non-expired key-value pairs. 此方法 acquires a lock
      * to ensure thread-safe access.
+      * 翻译：to ensure thread-safe access.
      *
      * @return a string summarizing the state of the cache
      */
@@ -338,10 +374,13 @@ public final class RRCache<K, V> {
 
     /**
      * A strategy interface for controlling when expired entries are evicted from the cache.
+      * A strategy 接口 for controlling when expired entries are evicted from the cache.
      *
      * <p>Implementations decide whether and when to trigger {@link RRCache#evictExpired()} based
      * on cache usage patterns. This allows for flexible eviction behaviour such as periodic cleanup,
+      * 翻译：on cache usage patterns. This allows for flexible eviction behaviour such as periodic cleanup,
      * or no automatic cleanup.
+      * 翻译：or no automatic cleanup.
      *
      * @param <K> the type of keys maintained by the cache
      * @param <V> the type of cached values
@@ -349,6 +388,7 @@ public final class RRCache<K, V> {
     public interface EvictionStrategy<K, V> {
         /**
          * Called on each cache access (e.g., {@link RRCache#get(Object)}) to optionally trigger eviction.
+          * 翻译：Called on each cache access (e.g., {@link RRCache#get(Object)}) to optionally trigger eviction.
          *
          * @param cache the cache instance on which this strategy is applied
          * @return the number of expired entries evicted during this access
@@ -358,6 +398,7 @@ public final class RRCache<K, V> {
 
     /**
      * An eviction strategy that performs eviction of expired entries on each call.
+      * 翻译：An eviction strategy that performs eviction of expired entries on each call.
      *
      * @param <K> the type of keys
      * @param <V> the type of values
@@ -371,9 +412,11 @@ public final class RRCache<K, V> {
 
     /**
      * An eviction strategy that triggers eviction every fixed number of accesses.
+      * 翻译：An eviction strategy that triggers eviction every fixed number of accesses.
      *
      * <p>This deterministic strategy ensures cleanup occurs at predictable intervals,
      * ideal for moderately active caches where memory usage is a concern.
+      * 翻译：ideal for moderately active caches where memory usage is a concern.
      *
      * @param <K> the type of keys
      * @param <V> the type of values
@@ -384,6 +427,7 @@ public final class RRCache<K, V> {
 
         /**
          * Constructs a periodic eviction strategy.
+          * 翻译：Constructs a periodic eviction strategy.
          *
          * @param interval the number of accesses between evictions; must be > 0
          * @throws IllegalArgumentException if {@code interval} is less than or equal to 0
@@ -407,9 +451,11 @@ public final class RRCache<K, V> {
 
     /**
      * A builder for constructing an {@link RRCache} instance with customizable settings.
+      * 翻译：A builder for constructing an {@link RRCache} instance with customizable settings.
      *
      * <p>Allows configuring capacity, default TTL, random eviction behavior, eviction listener,
      * and a pluggable eviction strategy. Call {@link #build()} to create the configured cache instance.
+      * 翻译：and a pluggable eviction strategy. Call {@link #build()} to create the configured cache instance.
      *
      * @param <K> the type of keys maintained by the cache
      * @param <V> the type of values stored in the cache
@@ -422,6 +468,7 @@ public final class RRCache<K, V> {
         private EvictionStrategy<K, V> evictionStrategy = new RRCache.PeriodicEvictionStrategy<>(100);
         /**
          * Creates a new {@code Builder} with the specified cache capacity.
+          * 翻译：Creates a new {@code Builder} with the specified cache capacity.
          *
          * @param capacity the maximum number of entries the cache can hold; must be > 0
          * @throws IllegalArgumentException if {@code capacity} is less than or equal to 0
@@ -435,6 +482,7 @@ public final class RRCache<K, V> {
 
         /**
          * Sets the default time-to-live (TTL) in milliseconds for cache entries.
+          * 翻译：Sets the default time-to-live (TTL) in milliseconds for cache entries.
          *
          * @param ttlMillis the TTL duration in milliseconds; must be >= 0
          * @return this builder instance for chaining
@@ -450,6 +498,7 @@ public final class RRCache<K, V> {
 
         /**
          * Sets the {@link Random} instance to be used for random eviction selection.
+          * 翻译：Sets the {@link Random} instance to be used for random eviction selection.
          *
          * @param r a non-null {@code Random} instance
          * @return this builder instance for chaining
@@ -465,6 +514,7 @@ public final class RRCache<K, V> {
 
         /**
          * Sets an eviction listener to be notified when entries are evicted from the cache.
+          * Sets an eviction 列表ener to be notified when entries are evicted from the cache.
          *
          * @param listener a {@link BiConsumer} that accepts evicted keys and values; must not be {@code null}
          * @return this builder instance for chaining
@@ -480,6 +530,7 @@ public final class RRCache<K, V> {
 
         /**
          * Builds and returns a new {@link RRCache} instance with the configured parameters.
+          * Builds and 返回s a new {@link RRCache} instance with the configured 参数eters.
          *
          * @return a fully configured {@code RRCache} instance
          */
@@ -489,6 +540,7 @@ public final class RRCache<K, V> {
 
         /**
          * Sets the eviction strategy used to determine when to clean up expired entries.
+          * 翻译：Sets the eviction strategy used to determine when to clean up expired entries.
          *
          * @param strategy an {@link EvictionStrategy} implementation; must not be {@code null}
          * @return this builder instance

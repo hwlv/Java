@@ -16,6 +16,7 @@ public final class SortUtilsRandomGenerator {
 
     /**
      * Function to generate array of double values, with predefined size.
+      * Function to 生成 数组 of double values, with predefined size.
      *
      * @param size result array size
      * @return array of Double values, randomly generated, each element is between [0, 1)
@@ -30,6 +31,7 @@ public final class SortUtilsRandomGenerator {
 
     /**
      * Function to generate Double value.
+      * Function to 生成 Double value.
      *
      * @return Double value [0, 1)
      */
@@ -39,6 +41,7 @@ public final class SortUtilsRandomGenerator {
 
     /**
      * Function to generate int value.
+      * Function to 生成 int value.
      *
      * @return int value [0, n)
      */

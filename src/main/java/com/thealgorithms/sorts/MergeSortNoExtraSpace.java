@@ -4,7 +4,9 @@ import java.util.Arrays;
 
 /**
  * Implementation of Merge Sort without using extra space for merging.
+  * Implementation of 归并排序 without using extra space for merging.
  * This implementation performs in-place merging to sort the array of integers.
+  * This implementation performs in-place merging to sort the 数组 of integers.
  */
 public final class MergeSortNoExtraSpace {
     private MergeSortNoExtraSpace() {
@@ -12,6 +14,7 @@ public final class MergeSortNoExtraSpace {
 
     /**
      * Sorts the array using in-place merge sort algorithm.
+      * Sorts the 数组 using in-place merge sort 算法.
      *
      * @param array the array to be sorted
      * @return the sorted array
@@ -32,6 +35,7 @@ public final class MergeSortNoExtraSpace {
 
     /**
      * Recursively divides the array into two halves, sorts and merges them.
+      * Recursively divides the 数组 into two halves, 排序 and merges them.
      *
      * @param array  the array to be sorted
      * @param start  the starting index of the array
@@ -49,6 +53,7 @@ public final class MergeSortNoExtraSpace {
 
     /**
      * Merges two sorted subarrays [start...middle] and [middle+1...end] in place.
+      * Merges two sorted sub数组s [start...middle] and [middle+1...end] in place.
      *
      * @param array  the array containing the subarrays to be merged
      * @param start  the starting index of the first subarray

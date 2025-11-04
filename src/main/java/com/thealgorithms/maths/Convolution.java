@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * Class for linear convolution of two discrete signals
+  * 翻译：Class for linear convolution of two discrete signals
  *
  * @author Ioannis Karavitsis
  * @version 1.0
@@ -12,8 +13,11 @@ public final class Convolution {
 
     /**
      * Discrete linear convolution function. Both input signals and the output
+      * Discrete linear convolution 函数. Both input signals and the output
      * signal must start from 0. If you have a signal that has values before 0
+      * 翻译：signal must start from 0. If you have a signal that has values before 0
      * then shift it to start from 0.
+      * 翻译：then shift it to start from 0.
      *
      * @param a The first discrete signal
      * @param b The second discrete signal
@@ -24,8 +28,11 @@ public final class Convolution {
 
         /*
          * Discrete convolution formula:
+          * 翻译：Discrete convolution formula:
          * C[i] = Σ A[k] * B[i - k]
+          * 翻译：C[i] = Σ A[k] * B[i - k]
          * where k ranges over valid indices so that both A[k] and B[i-k] are in bounds.
+          * 翻译：where k ranges over valid indices so that both A[k] and B[i-k] are in bounds.
          */
 
         for (int i = 0; i < convolved.length; i++) {

@@ -6,6 +6,7 @@ public final class SumOfDigits {
 
     /**
      * Calculate the sum of digits of a number
+      * 翻译：Calculate the sum of digits of a number
      *
      * @param number the number contains digits
      * @return sum of digits of given {@code number}
@@ -23,6 +24,7 @@ public final class SumOfDigits {
 
     /**
      * Calculate the sum of digits of a number using recursion
+      * Calculate the sum of digits of a number using 递归
      *
      * @param number the number contains digits
      * @return sum of digits of given {@code number}
@@ -35,6 +37,7 @@ public final class SumOfDigits {
 
     /**
      * Calculate the sum of digits of a number using char array
+      * Calculate the sum of digits of a number using char 数组
      *
      * @param number the number contains digits
      * @return sum of digits of given {@code number}

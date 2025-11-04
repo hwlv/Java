@@ -2,20 +2,27 @@ package com.thealgorithms.datastructures.lists;
 
 /**
  * Utility class for merging two sorted singly linked lists.
+  * Utility 类 for merging two sorted singly linked 列表s.
  *
  * <p>This class extends the {@link SinglyLinkedList} class to support the merging of two sorted linked lists.
  * It provides a static method, `merge`, that takes two sorted singly linked lists, merges them into a single sorted linked list,
+  * It provides a static 方法, `merge`, that takes two sorted singly linked 列表s, merges them into a single sorted linked 列表,
  * and returns the result.</p>
  *
  * <p>Example usage:</p>
  * <pre>
  * SinglyLinkedList listA = new SinglyLinkedList();
+  * SinglyLinkedList 列表A = new SinglyLinkedList();
  * SinglyLinkedList listB = new SinglyLinkedList();
+  * SinglyLinkedList 列表B = new SinglyLinkedList();
  * for (int i = 2; i <= 10; i += 2) {
+  * 翻译：for (int i = 2; i <= 10; i += 2) {
  *     listA.insert(i);   // listA: 2->4->6->8->10
  *     listB.insert(i - 1); // listB: 1->3->5->7->9
  * }
+  * 翻译：}
  * SinglyLinkedList mergedList = MergeSortedSinglyLinkedList.merge(listA, listB);
+  * SinglyLinkedList mergedList = MergeSortedSinglyLinkedList.merge(列表A, 列表B);
  * System.out.println(mergedList); // Output: 1->2->3->4->5->6->7->8->9->10
  * </pre>
  *
@@ -28,6 +35,7 @@ public class MergeSortedSinglyLinkedList extends SinglyLinkedList {
 
     /**
      * Merges two sorted singly linked lists into a single sorted singly linked list.
+      * Merges two sorted singly linked 列表s into a single sorted singly linked 列表.
      *
      * <p>This method does not modify the input lists; instead, it creates a new merged linked list
      * containing all elements from both lists in sorted order.</p>

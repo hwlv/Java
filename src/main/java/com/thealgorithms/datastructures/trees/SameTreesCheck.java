@@ -5,30 +5,52 @@ import java.util.Deque;
 
 /**
  * Given 2 binary trees.
+  * Given 2 binary 树s.
  * This code checks whether they are the same (structurally identical and have the same values) or
+  * 翻译：This code checks whether they are the same (structurally identical and have the same values) or
  * not. <p> Example:
+  * 翻译：not. <p> Example:
  * 1. Binary trees:
+  * 1. Binary 树s:
  *      1                 1
+  * 翻译：1                 1
  *     / \               / \
+  * 翻译：/ \               / \
  *    2   3             2   3
+  * 翻译：2   3             2   3
  *   /\   /\           /\   /\
+  * 翻译：/\   /\           /\   /\
  *  4  5 6  7         4  5 6  7
+  * 翻译：4  5 6  7         4  5 6  7
  * These trees are the same, so the code returns 'true'.
+  * These 树s are the same, so the code 返回s 'true'.
  * <p>
  * 2. Binary trees:
+  * 2. Binary 树s:
  *      1   1
+  * 翻译：1   1
  *     /     \
+  * 翻译：/     \
  *    2       2
+  * 翻译：2       2
  * These trees are NOT the same (the structure differs), so the code returns 'false'.
+  * These 树s are NOT the same (the structure differs), so the code 返回s 'false'.
  * <p>
  * This solution implements the breadth-first search (BFS) algorithm.
+  * This solution implements the breadth-first search (BFS) 算法.
  * For each tree we create a queue and iterate the trees using these queues.
+  * For each 树 we create a 队列 and iterate the 树s using these 队列s.
  * On each step we check the nodes for equality, and if the nodes are not the same, return false.
+  * On each step we check the 节点s for equality, and if the 节点s are not the same, 返回 false.
  * Otherwise, add children nodes to the queues and continue traversing the trees.
+  * Otherwise, add children 节点s to the 队列s and continue traversing the 树s.
  * <p>
  * Complexities:
+  * 翻译：Complexities:
  * O(N) - time, where N is the number of nodes in a binary tree,
+  * O(N) - time, where N is the number of 节点s in a binary 树,
  * O(N) - space, where N is the number of nodes in a binary tree.
+  * O(N) - space, where N is the number of 节点s in a binary 树.
  *
  * @author Albina Gimaletdinova on 13/01/2023
  */

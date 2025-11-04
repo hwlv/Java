@@ -6,15 +6,25 @@ import java.util.UUID;
 
 /**
  * ORSet (Observed-Removed Set) is a state-based CRDT (Conflict-free Replicated Data Type)
+  * 翻译：ORSet (Observed-Removed Set) is a state-based CRDT (Conflict-free Replicated Data Type)
  * that supports both addition and removal of elements. This particular implementation follows
+  * 翻译：that supports both addition and removal of elements. This particular implementation follows
  * the Add-Wins strategy, meaning that in case of conflicting add and remove operations,
+  * 翻译：the Add-Wins strategy, meaning that in case of conflicting add and remove operations,
  * the add operation takes precedence. The merge operation of two OR-Sets ensures that
+  * 翻译：the add operation takes precedence. The merge operation of two OR-Sets ensures that
  * elements added at any replica are eventually observed at all replicas. Removed elements,
+  * 翻译：elements added at any replica are eventually observed at all replicas. Removed elements,
  * once observed, are never reintroduced.
+  * 翻译：once observed, are never reintroduced.
  * This OR-Set implementation provides methods for adding elements, removing elements,
+  * This OR-Set implementation provides 方法s for adding elements, removing elements,
  * checking for element existence, retrieving the set of elements, comparing with other OR-Sets,
+  * 翻译：checking for element existence, retrieving the set of elements, comparing with other OR-Sets,
  * and merging with another OR-Set to create a new OR-Set containing all unique elements
+  * 翻译：and merging with another OR-Set to create a new OR-Set containing all unique elements
  * from both sets.
+  * 翻译：from both sets.
  *
  * @author itakurah (Niklas Hoefflin) (https://github.com/itakurah)
  * @see <a href="https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type">Conflict-free_replicated_data_type</a>
@@ -28,6 +38,7 @@ public class ORSet<T> {
 
     /**
      * Constructs an empty OR-Set.
+      * 翻译：Constructs an empty OR-Set.
      */
     public ORSet() {
         this.elements = new HashSet<>();
@@ -36,6 +47,7 @@ public class ORSet<T> {
 
     /**
      * Checks if the set contains the specified element.
+      * 翻译：Checks if the set contains the specified element.
      *
      * @param element the element to check for
      * @return true if the set contains the element, false otherwise
@@ -46,6 +58,7 @@ public class ORSet<T> {
 
     /**
      * Retrieves the elements in the set.
+      * 翻译：Retrieves the elements in the set.
      *
      * @return a set containing the elements
      */
@@ -57,6 +70,7 @@ public class ORSet<T> {
 
     /**
      * Adds the specified element to the set.
+      * 翻译：Adds the specified element to the set.
      *
      * @param element the element to add
      */
@@ -67,6 +81,7 @@ public class ORSet<T> {
 
     /**
      * Removes the specified element from the set.
+      * 翻译：Removes the specified element from the set.
      *
      * @param element the element to remove
      */
@@ -77,6 +92,7 @@ public class ORSet<T> {
 
     /**
      * Collect all pairs with the specified element.
+      * 翻译：Collect all pairs with the specified element.
      *
      * @param element the element to collect pairs for
      * @return a set of pairs with the specified element to be removed
@@ -93,6 +109,7 @@ public class ORSet<T> {
 
     /**
      * Generates a unique tag for the element.
+      * 翻译：Generates a unique tag for the element.
      *
      * @return the unique tag
      */
@@ -102,6 +119,7 @@ public class ORSet<T> {
 
     /**
      * Adds the element with the specified unique tag to the set.
+      * 翻译：Adds the element with the specified unique tag to the set.
      *
      * @param element the element to add
      * @param n       the unique tag associated with the element
@@ -114,6 +132,7 @@ public class ORSet<T> {
 
     /**
      * Removes the specified pairs from the set.
+      * 翻译：Removes the specified pairs from the set.
      *
      * @param pairsToRemove the pairs to remove
      */
@@ -124,6 +143,7 @@ public class ORSet<T> {
 
     /**
      * Generates a unique tag.
+      * 翻译：Generates a unique tag.
      *
      * @return the unique tag
      */
@@ -133,6 +153,7 @@ public class ORSet<T> {
 
     /**
      * Compares this Add-Wins OR-Set with another OR-Set to check if elements and tombstones are a subset.
+      * 翻译：Compares this Add-Wins OR-Set with another OR-Set to check if elements and tombstones are a subset.
      *
      * @param other the other OR-Set to compare
      * @return true if the sets are subset, false otherwise
@@ -149,6 +170,7 @@ public class ORSet<T> {
 
     /**
      * Merges this Add-Wins OR-Set with another OR-Set.
+      * 翻译：Merges this Add-Wins OR-Set with another OR-Set.
      *
      * @param other the other OR-Set to merge
      */
@@ -161,6 +183,7 @@ public class ORSet<T> {
 
     /**
      * Represents a pair containing an element and a unique tag.
+      * 翻译：Represents a pair containing an element and a unique tag.
      *
      * @param <T> the type of the element in the pair
      */
@@ -170,6 +193,7 @@ public class ORSet<T> {
 
         /**
          * Constructs a pair with the specified element and unique tag.
+          * 翻译：Constructs a pair with the specified element and unique tag.
          *
          * @param element   the element in the pair
          * @param uniqueTag the unique tag associated with the element
@@ -181,6 +205,7 @@ public class ORSet<T> {
 
         /**
          * Gets the element from the pair.
+          * 翻译：Gets the element from the pair.
          *
          * @return the element
          */

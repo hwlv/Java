@@ -5,9 +5,13 @@ import java.util.List;
 
 /**
  * Represents an AVL Tree, a self-balancing binary search tree.
+  * Represents an AVL Tree, a self-balancing binary search 树.
  * In an AVL tree, the heights of the two child subtrees of any node
+  * In an AVL 树, the heights of the two child sub树s of any 节点
  * differ by at most one. If they differ by more than one at any time,
+  * 翻译：differ by at most one. If they differ by more than one at any time,
  * rebalancing is performed to restore this property.
+  * 翻译：rebalancing is performed to restore this property.
  */
 public class AVLTree {
 
@@ -33,6 +37,7 @@ public class AVLTree {
 
     /**
      * Inserts a new key into the AVL tree.
+      * Inserts a new key into the AVL 树.
      *
      * @param key the key to be inserted
      * @return {@code true} if the key was inserted, {@code false} if the key already exists
@@ -68,6 +73,7 @@ public class AVLTree {
 
     /**
      * Deletes a key from the AVL tree.
+      * Deletes a key from the AVL 树.
      *
      * @param delKey the key to be deleted
      */
@@ -125,6 +131,7 @@ public class AVLTree {
 
     /**
      * Returns a list of balance factors for each node in the tree.
+      * Returns a 列表 of balance factors for each 节点 in the 树.
      *
      * @return a list of integers representing the balance factors of the nodes
      */
@@ -144,6 +151,7 @@ public class AVLTree {
 
     /**
      * Searches for a key in the AVL tree.
+      * Searches for a key in the AVL 树.
      *
      * @param key the key to be searched
      * @return true if the key is found, false otherwise

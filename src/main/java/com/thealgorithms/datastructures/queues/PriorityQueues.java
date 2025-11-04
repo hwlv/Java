@@ -2,12 +2,17 @@ package com.thealgorithms.datastructures.queues;
 
 /**
  * This class implements a PriorityQueue.
+  * This 类 implements a PriorityQueue.
  *
  * <p>
  * A priority queue adds elements into positions based on their priority. So the
+  * A priority 队列 adds elements into positions based on their priority. So the
  * most important elements are placed at the front/on the top. In this example I
+  * 翻译：most important elements are placed at the front/on the top. In this example I
  * give numbers that are bigger, a higher priority. Queues in theory have no
+  * 翻译：give numbers that are bigger, a higher priority. Queues in theory have no
  * fixed size but when using an array implementation it does.
+  * fixed size but when using an 数组 implementation it does.
  * <p>
  * Additional contibutions made by: PuneetTri(https://github.com/PuneetTri)
  */
@@ -15,30 +20,39 @@ class PriorityQueue {
 
     /**
      * The max size of the queue
+      * The max size of the 队列
      */
     private int maxSize;
     /**
      * The array for the queue
+      * The 数组 for the 队列
      */
     private int[] queueArray;
     /**
      * How many items are in the queue
+      * How many items are in the 队列
      */
     private int nItems;
 
     /**
      * Default Constructor
+      * 翻译：Default Constructor
      */
 
     PriorityQueue() {
         /* If capacity is not defined, default size of 11 would be used
          *  capacity=max+1 because we cant access 0th element of PQ, and to
+          * 翻译：capacity=max+1 because we cant access 0th element of PQ, and to
          *  accomodate (max)th elements we need capacity to be max+1.
+          * 翻译：accomodate (max)th elements we need capacity to be max+1.
          *  Parent is at position k, child at position (k*2,k*2+1), if we
+          * 翻译：Parent is at position k, child at position (k*2,k*2+1), if we
          *  use position 0 in our queue, its child would be at:
+          * use position 0 in our 队列, its child would be at:
          *  (0*2, 0*2+1) -> (0,0). This is why we start at position 1
+          * 翻译：(0*2, 0*2+1) -> (0,0). This is why we start at position 1
          */
-        int size = 11; // Default value of 11
+        int size = 11; // Default value of 11 // 翻译：Default value of 11
         maxSize = size + 1;
         queueArray = new int[maxSize];
         nItems = 0;
@@ -46,6 +60,7 @@ class PriorityQueue {
 
     /**
      * Parameterized Constructor
+      * 翻译：Parameterized Constructor
      *
      * @param size Size of the queue
      */
@@ -58,8 +73,11 @@ class PriorityQueue {
 
     /**
      * Helper function for the max-heap implementation of PQ
+      * Helper 函数 for the max-堆 implementation of PQ
      * Function would help demote parent node to their correct
+      * Function would help demote parent 节点 to their correct
      * position
+      * 翻译：position
      *
      * @param pos Position of newly added element at bottom
      */
@@ -70,22 +88,25 @@ class PriorityQueue {
             int temp = queueArray[pos];
             queueArray[pos] = queueArray[pos / 2];
             queueArray[pos / 2] = temp;
-            pos = pos / 2; // Jump to position of parent node
+            pos = pos / 2; // Jump to position of parent node // Jump to position of parent 节点
         }
         // Promotion of child node will go on until it becomes smaller than the parent
     }
 
     /**
      * Helper function for the max-heap implementation of PQ
+      * Helper 函数 for the max-堆 implementation of PQ
      * Function would help demote parent node to their correct
+      * Function would help demote parent 节点 to their correct
      * position
+      * 翻译：position
      *
      * @param pos Position of element at top
      */
     private void sink(int pos) {
         // Check if node's position is that of parent node
         while (2 * pos <= nItems) {
-            int current = 2 * pos; // Jump to the positon of child node
+            int current = 2 * pos; // Jump to the positon of child node // Jump to the positon of child 节点
             // Compare both the children for the greater one
             if (current < nItems && queueArray[current] < queueArray[current + 1]) {
                 current++;
@@ -99,12 +120,13 @@ class PriorityQueue {
             int temp = queueArray[pos];
             queueArray[pos] = queueArray[current];
             queueArray[current] = temp;
-            pos = current; // Exchange parent position to child position in the array
+            pos = current; // Exchange parent position to child position in the array // Exchange parent position to child position in the 数组
         }
     }
 
     /**
      * Inserts an element in it's appropriate place
+      * 翻译：Inserts an element in it's appropriate place
      *
      * @param value Value to be inserted
      */
@@ -114,12 +136,13 @@ class PriorityQueue {
             throw new RuntimeException("Queue is full");
         } else {
             queueArray[++nItems] = value;
-            swim(nItems); // Swim up the element to its correct position
+            swim(nItems); // Swim up the element to its correct position // 翻译：Swim up the element to its correct position
         }
     }
 
     /**
      * Dequeue the element with the max priority from PQ
+      * De队列 the element with the max priority from PQ
      *
      * @return The element removed
      */
@@ -127,15 +150,15 @@ class PriorityQueue {
         if (isEmpty()) {
             throw new RuntimeException("Queue is Empty");
         } else {
-            int max = queueArray[1]; // By defintion of our max-heap, value at queueArray[1] pos is
+            int max = queueArray[1]; // By defintion of our max-heap, value at queueArray[1] pos is // By defintion of our max-堆, value at 队列Array[1] pos is
                                      // the greatest
 
             // Swap max and last element
             int temp = queueArray[1];
             queueArray[1] = queueArray[nItems];
             queueArray[nItems] = temp;
-            queueArray[nItems--] = 0; // Nullify the last element from the priority queue
-            sink(1); // Sink the element in order
+            queueArray[nItems--] = 0; // Nullify the last element from the priority queue // Nullify the last element from the priority 队列
+            sink(1); // Sink the element in order // 翻译：Sink the element in order
 
             return max;
         }
@@ -143,6 +166,7 @@ class PriorityQueue {
 
     /**
      * Checks what's at the front of the queue
+      * Checks what's at the front of the 队列
      *
      * @return element at the front of the queue
      */
@@ -152,6 +176,7 @@ class PriorityQueue {
 
     /**
      * Returns true if the queue is empty
+      * Returns true if the 队列 is empty
      *
      * @return true if the queue is empty
      */
@@ -161,6 +186,7 @@ class PriorityQueue {
 
     /**
      * Returns true if the queue is full
+      * Returns true if the 队列 is full
      *
      * @return true if the queue is full
      */
@@ -170,6 +196,7 @@ class PriorityQueue {
 
     /**
      * Returns the number of elements in the queue
+      * Returns the number of elements in the 队列
      *
      * @return number of elements in the queue
      */

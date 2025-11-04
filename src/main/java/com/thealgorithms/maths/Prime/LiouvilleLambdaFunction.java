@@ -2,10 +2,15 @@ package com.thealgorithms.maths.Prime;
 
 /*
  * Java program for liouville lambda function
+  * Java program for liouville lambda 函数
  * For any positive integer n, define λ(n) as the sum of the primitive nth roots of unity.
+  * 翻译：For any positive integer n, define λ(n) as the sum of the primitive nth roots of unity.
  * It has values in {−1, 1} depending on the factorization of n into prime factors:
+  * 翻译：It has values in {−1, 1} depending on the factorization of n into prime factors:
  *   λ(n) = +1 if n is a positive integer with an even number of prime factors.
+  * 翻译：λ(n) = +1 if n is a positive integer with an even number of prime factors.
  *   λ(n) = −1 if n is a positive integer with an odd number of prime factors.
+  * 翻译：λ(n) = −1 if n is a positive integer with an odd number of prime factors.
  * Wikipedia: https://en.wikipedia.org/wiki/Liouville_function
  *
  * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
@@ -18,10 +23,12 @@ public final class LiouvilleLambdaFunction {
 
     /**
      * This method returns λ(n) of given number n
+      * 此方法 返回s λ(n) of given number n
      *
      * @param number Integer value which λ(n) is to be calculated
      * @return  1 when number has even number of prime factors
      *         -1 when number has odd number of prime factors
+      * 翻译：-1 when number has odd number of prime factors
      * @throws IllegalArgumentException when number is negative
      */
     public static int liouvilleLambda(int number) {

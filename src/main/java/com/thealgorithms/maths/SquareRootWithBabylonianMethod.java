@@ -6,6 +6,7 @@ public final class SquareRootWithBabylonianMethod {
 
     /**
      * get the value, return the square root
+      * get the value, 返回 the square root
      *
      * @param num contains elements
      * @return the square root of num

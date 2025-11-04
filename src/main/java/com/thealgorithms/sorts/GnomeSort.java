@@ -2,6 +2,7 @@ package com.thealgorithms.sorts;
 
 /**
  * Implementation of gnome sort
+  * 翻译：Implementation of gnome sort
  *
  * @author Podshivalov Nikita (https://github.com/nikitap492)
  * @since 2018-04-10

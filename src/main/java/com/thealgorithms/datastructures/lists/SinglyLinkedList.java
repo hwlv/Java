@@ -11,16 +11,19 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Head refer to the front of the list
+      * Head refer to the front of the 列表
      */
     private SinglyLinkedListNode head;
 
     /**
      * Size of SinglyLinkedList
+      * 翻译：Size of SinglyLinkedList
      */
     private int size;
 
     /**
      * Init SinglyLinkedList
+      * 翻译：Init SinglyLinkedList
      */
     public SinglyLinkedList() {
         head = null;
@@ -29,6 +32,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Init SinglyLinkedList with specified head node and size
+      * Init SinglyLinkedList with specified head 节点 and size
      *
      * @param head the head node of list
      * @param size the size of list
@@ -40,7 +44,9 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Detects if there is a loop in the singly linked list using floy'd turtle
+      * Detects if there is a loop in the singly linked 列表 using floy'd turtle
      * and hare algorithm.
+      * and hare 算法.
      *
      */
     public boolean detectLoop() {
@@ -58,7 +64,9 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Return the node in the middle of the list
+      * Return the 节点 in the middle of the 列表
      * If the length of the list is even then return item number length/2
+      * If the length of the 列表 is even then 返回 item number length/2
      * @return middle node of the list
      */
     public SinglyLinkedListNode middle() {
@@ -76,6 +84,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Swaps nodes of two given values a and b.
+      * Swaps 节点s of two given values a and b.
      *
      */
     public void swapNodes(int valueFirst, int valueSecond) {
@@ -124,6 +133,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Reverse a singly linked list[Iterative] from a given node till the end
+      * Reverse a singly linked 列表[Iterative] from a given 节点 till the end
      *
      */
     public SinglyLinkedListNode reverseListIter(SinglyLinkedListNode node) {
@@ -147,6 +157,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
     }
     /**
      * Reverse a singly linked list[Recursive] from a given node till the end
+      * Reverse a singly linked 列表[Recursive] from a given 节点 till the end
      *
      */
     public SinglyLinkedListNode reverseListRec(SinglyLinkedListNode head) {
@@ -165,6 +176,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Clear all nodes in the list
+      * Clear all 节点s in the 列表
      */
     public void clear() {
         SinglyLinkedListNode cur = head;
@@ -177,6 +189,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Checks if the list is empty
+      * Checks if the 列表 is empty
      *
      * @return {@code true} if list is empty, otherwise {@code false}.
      */
@@ -186,6 +199,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Returns the size of the linked list.
+      * Returns the size of the linked 列表.
      *
      * @return the size of the list.
      */
@@ -195,6 +209,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Get head of the list.
+      * Get head of the 列表.
      *
      * @return head of the list.
      */
@@ -204,6 +219,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Set head of the list.
+      * Set head of the 列表.
      *
      */
     public void setHead(SinglyLinkedListNode head) {
@@ -212,6 +228,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Calculate the count of the list manually
+      * Calculate the count of the 列表 manually
      *
      * @return count of the list
      */
@@ -225,10 +242,12 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Test if the value key is present in the list.
+      * Test if the value key is present in the 列表.
      *
      * @param key the value to be searched.
      * @return {@code true} if key is present in the list, otherwise
      * {@code false}.
+      * 翻译：{@code false}.
      */
     public boolean search(final int key) {
         for (final var element : this) {
@@ -286,6 +305,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Inserts an element at the head of the list
+      * Inserts an element at the head of the 列表
      *
      * @param x element to be added
      */
@@ -295,6 +315,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Insert an element at the tail of the list
+      * Insert an element at the tail of the 列表
      *
      * @param data element to be added
      */
@@ -304,6 +325,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Inserts a new node at a specified position of the list
+      * Inserts a new 节点 at a specified position of the 列表
      *
      * @param data data to be stored in a new node
      * @param position position at which a new node is to be inserted
@@ -336,6 +358,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Deletes a node at the head
+      * Deletes a 节点 at the head
      */
     public void deleteHead() {
         deleteNth(0);
@@ -343,6 +366,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Deletes an element at the tail
+      * 翻译：Deletes an element at the tail
      */
     public void delete() {
         deleteNth(size - 1);
@@ -350,6 +374,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Deletes an element at Nth position
+      * 翻译：Deletes an element at Nth position
      */
     public void deleteNth(int position) {
         checkBounds(position, 0, size - 1);
@@ -370,6 +395,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Return element at special index.
+      * 翻译：Return element at special index.
      *
      * @param index given index of element
      * @return element at special index.
@@ -389,6 +415,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
      * @param high high index
      * @throws IndexOutOfBoundsException if {@code position} not in range
      * {@code low} to {@code high}
+      * 翻译：{@code low} to {@code high}
      */
     public void checkBounds(int position, int low, int high) {
         if (position > high || position < low) {
@@ -398,6 +425,7 @@ public class SinglyLinkedList implements Iterable<Integer> {
 
     /**
      * Driver Code
+      * 翻译：Driver Code
      */
     public static void main(String[] arg) {
         SinglyLinkedList list = new SinglyLinkedList();

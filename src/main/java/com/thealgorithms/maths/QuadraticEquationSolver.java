@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * This class represents a complex number which has real and imaginary part
+  * This 类 represents a complex number which has real and imaginary part
  */
 class ComplexNumber {
     Double real;
@@ -20,13 +21,16 @@ class ComplexNumber {
 
 /**
  * Quadratic Equation Formula is used to find
+  * 翻译：Quadratic Equation Formula is used to find
  * the roots of a quadratic equation of the form ax^2 + bx + c = 0
+  * 翻译：the roots of a quadratic equation of the form ax^2 + bx + c = 0
  *
  * @see <a href="https://en.wikipedia.org/wiki/Quadratic_equation">Quadratic Equation</a>
  */
 public class QuadraticEquationSolver {
     /**
      * Function takes in the coefficients of the quadratic equation
+      * 翻译：Function takes in the coefficients of the quadratic equation
      *
      * @param a is the coefficient of x^2
      * @param b is the coefficient of x

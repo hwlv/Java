@@ -18,8 +18,11 @@ public final class PiNilakantha {
     /**
      * @param iterations number of times the infinite series gets repeated Pi
      * get more accurate the higher the value of iterations is Values from 0 up
+      * get more accurate the higher the value of 迭代s is Values from 0 up
      * to 500 are allowed since double precision is not sufficient for more than
+      * to 500 are allowed 起始版本 double precision is not sufficient for more than
      * about 500 repetitions of this algorithm
+      * about 500 repetitions of this 算法
      * @return the pi value of the calculation with a precision of x iteration
      */
     public static double calculatePi(int iterations) {

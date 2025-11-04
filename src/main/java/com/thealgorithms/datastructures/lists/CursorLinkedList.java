@@ -4,9 +4,13 @@ import java.util.Objects;
 
 /**
  * CursorLinkedList is an array-based implementation of a singly linked list.
+  * CursorLinkedList is an 数组-based implementation of a singly linked 列表.
  * Each node in the array simulates a linked list node, storing an element and
+  * Each 节点 in the 数组 simulates a linked 列表 节点, storing an element and
  * the index of the next node. This structure allows for efficient list operations
+  * the index of the next 节点. This structure allows for efficient 列表 operations
  * without relying on traditional pointers.
+  * 翻译：without relying on traditional pointers.
  *
  * @param <T> the type of elements in this list
  */
@@ -15,7 +19,9 @@ public class CursorLinkedList<T> {
 
     /**
      * Node represents an individual element in the list, containing the element
+      * Node represents an individual element in the 列表, containing the element
      * itself and a pointer (index) to the next node.
+      * itself and a pointer (index) to the next 节点.
      */
     private static class Node<T> {
         T element;
@@ -44,6 +50,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Constructs an empty CursorLinkedList with the default capacity.
+      * 翻译：Constructs an empty CursorLinkedList with the default capacity.
      */
     public CursorLinkedList() {
         os = 0;
@@ -53,6 +60,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Prints all elements in the list in their current order.
+      * Prints all elements in the 列表 in their current order.
      */
     public void printList() {
         if (head != -1) {
@@ -67,6 +75,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Finds the logical index of a specified element in the list.
+      * Finds the logical index of a specified element in the 列表.
      *
      * @param element the element to search for in the list
      * @return the logical index of the element, or -1 if not found
@@ -93,6 +102,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Retrieves an element at a specified logical index in the list.
+      * Retrieves an element at a specified logical index in the 列表.
      *
      * @param position the logical index of the element
      * @return the element at the specified position, or null if index is out of bounds
@@ -115,6 +125,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Removes the element at a specified logical index from the list.
+      * Removes the element at a specified logical index from the 列表.
      *
      * @param index the logical index of the element to remove
      */
@@ -127,6 +138,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Removes a specified element from the list.
+      * Removes a specified element from the 列表.
      *
      * @param element the element to be removed
      * @throws NullPointerException if element is null
@@ -157,6 +169,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Allocates a new node index for storing an element.
+      * Allocates a new 节点 index for storing an element.
      *
      * @return the index of the newly allocated node
      * @throws OutOfMemoryError if no space is available in cursor space
@@ -173,6 +186,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Releases a node back to the free list.
+      * Releases a 节点 back to the free 列表.
      *
      * @param index the index of the node to release
      */
@@ -186,6 +200,7 @@ public class CursorLinkedList<T> {
 
     /**
      * Appends an element to the end of the list.
+      * Appends an element to the end of the 列表.
      *
      * @param element the element to append
      * @throws NullPointerException if element is null

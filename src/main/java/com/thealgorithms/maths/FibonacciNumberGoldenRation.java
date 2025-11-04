@@ -2,7 +2,9 @@ package com.thealgorithms.maths;
 
 /**
  * This class provides methods for calculating Fibonacci numbers using Binet's formula.
+  * This 类 provides 方法s for calculating Fibonacci numbers using Binet's formula.
  * Binet's formula is based on the golden ratio and allows computing Fibonacci numbers efficiently.
+  * 翻译：Binet's formula is based on the golden ratio and allows computing Fibonacci numbers efficiently.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Fibonacci_sequence#Binet's_formula">Binet's formula on Wikipedia</a>
  */
@@ -13,13 +15,17 @@ public final class FibonacciNumberGoldenRation {
 
     /**
      * Compute the limit for 'n' that fits in a long data type.
+      * 翻译：Compute the limit for 'n' that fits in a long data type.
      * Reducing the limit to 70 due to potential floating-point arithmetic errors
+      * 翻译：Reducing the limit to 70 due to potential floating-point arithmetic errors
      * that may result in incorrect results for larger inputs.
+      * 翻译：that may result in incorrect results for larger inputs.
      */
     public static final int MAX_ARG = 70;
 
     /**
      * Calculates the nth Fibonacci number using Binet's formula.
+      * 翻译：Calculates the nth Fibonacci number using Binet's formula.
      *
      * @param n The index of the Fibonacci number to calculate.
      * @return The nth Fibonacci number as a long.

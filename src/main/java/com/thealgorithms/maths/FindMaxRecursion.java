@@ -6,6 +6,7 @@ public final class FindMaxRecursion {
     }
     /**
      * Get max of an array using divide and conquer algorithm
+      * Get max of an 数组 using 分治法 算法
      *
      * @param array contains elements
      * @param low the index of the first element
@@ -17,19 +18,20 @@ public final class FindMaxRecursion {
             throw new IllegalArgumentException("Array must be non-empty.");
         }
         if (low == high) {
-            return array[low]; // or array[high]
+            return array[low]; // or array[high] // or 数组[high]
         }
 
         int mid = (low + high) >>> 1;
 
-        int leftMax = max(array, low, mid); // get max in [low, mid]
-        int rightMax = max(array, mid + 1, high); // get max in [mid+1, high]
+        int leftMax = max(array, low, mid); // get max in [low, mid] // 翻译：get max in [low, mid]
+        int rightMax = max(array, mid + 1, high); // get max in [mid+1, high] // 翻译：get max in [mid+1, high]
 
         return Math.max(leftMax, rightMax);
     }
 
     /**
      * Get max of an array using recursion algorithm
+      * Get max of an 数组 using 递归 算法
      *
      * @param array contains elements
      * @return max value of {@code array}

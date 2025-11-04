@@ -2,9 +2,13 @@ package com.thealgorithms.sorts;
 
 /**
  * CocktailShakerSort class implements the Cocktail Shaker Sort algorithm,
+  * CocktailShakerSort 类 implements the Cocktail Shaker Sort 算法,
  * which is a bidirectional bubble sort. It sorts the array by passing
+  * which is a bidirectional bubble sort. It 排序 the 数组 by passing
  * through it back and forth, progressively moving the largest elements
+  * 翻译：through it back and forth, progressively moving the largest elements
  * to the end and the smallest elements to the beginning.
+  * 翻译：to the end and the smallest elements to the beginning.
  *
  * @author Mateus Bizzo (https://github.com/MattBizzo)
  * @author Podshivalov Nikita (https://github.com/nikitap492)
@@ -13,6 +17,7 @@ class CocktailShakerSort implements SortAlgorithm {
 
     /**
      * Sorts the given array using the Cocktail Shaker Sort algorithm.
+      * Sorts the given 数组 using the Cocktail Shaker Sort 算法.
      *
      * @param <T> The type of elements in the array, which must be comparable
      * @param array The array to be sorted
@@ -37,6 +42,7 @@ class CocktailShakerSort implements SortAlgorithm {
 
     /**
      * Performs a forward pass through the array, moving larger elements to the end.
+      * Performs a forward pass through the 数组, moving larger elements to the end.
      *
      * @param <T>   The type of elements in the array, which must be comparable
      * @param array The array being sorted
@@ -59,6 +65,7 @@ class CocktailShakerSort implements SortAlgorithm {
 
     /**
      * Performs a backward pass through the array, moving smaller elements to the beginning.
+      * Performs a backward pass through the 数组, moving smaller elements to the beginning.
      *
      * @param <T>   The type of elements in the array, which must be comparable
      * @param array The array being sorted

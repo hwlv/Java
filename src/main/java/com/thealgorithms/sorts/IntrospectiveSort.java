@@ -2,6 +2,7 @@ package com.thealgorithms.sorts;
 
 /**
  * Introspective Sort Algorithm Implementation
+  * Introspective 排序算法 Implementation
  *
  * @see <a href="https://en.wikipedia.org/wiki/Introsort">IntroSort Algorithm</a>
  */
@@ -11,6 +12,7 @@ public class IntrospectiveSort implements SortAlgorithm {
 
     /**
      * Sorts the given array using Introspective Sort, which combines quicksort, heapsort, and insertion sort.
+      * Sorts the given 数组 using Introspective Sort, which combines quicksort, 堆sort, and 插入ion sort.
      *
      * @param array The array to be sorted
      * @param <T>   The type of elements in the array, which must be comparable
@@ -28,6 +30,7 @@ public class IntrospectiveSort implements SortAlgorithm {
 
     /**
      * Performs introspective sort on the specified subarray.
+      * Performs introspective sort on the specified sub数组.
      *
      * @param array The array to be sorted
      * @param low   The starting index of the subarray
@@ -50,6 +53,7 @@ public class IntrospectiveSort implements SortAlgorithm {
 
     /**
      * Partitions the array around a pivot.
+      * Partitions the 数组 around a pivot.
      *
      * @param array The array to be partitioned
      * @param low   The starting index of the subarray
@@ -74,6 +78,7 @@ public class IntrospectiveSort implements SortAlgorithm {
 
     /**
      * Sorts a subarray using insertion sort.
+      * Sorts a sub数组 using 插入ion sort.
      *
      * @param array The array to be sorted
      * @param low   The starting index of the subarray
@@ -94,6 +99,7 @@ public class IntrospectiveSort implements SortAlgorithm {
 
     /**
      * Sorts a subarray using heapsort.
+      * Sorts a sub数组 using 堆sort.
      *
      * @param array The array to be sorted
      * @param low   The starting index of the subarray
@@ -113,6 +119,7 @@ public class IntrospectiveSort implements SortAlgorithm {
 
     /**
      * Maintains the heap property for a subarray.
+      * Maintains the 堆 property for a sub数组.
      *
      * @param array The array to be heapified
      * @param i     The index to be heapified

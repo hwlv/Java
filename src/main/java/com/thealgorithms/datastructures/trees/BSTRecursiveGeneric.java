@@ -8,6 +8,7 @@ import java.util.List;
  *
  * <p>
  * A recursive implementation of generic type BST.
+  * 翻译：A recursive implementation of generic type BST.
  *
  * Reference: <a href="https://en.wikipedia.org/wiki/Binary_search_tree">Wiki links for BST</a>
  * </p>
@@ -19,11 +20,13 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * only data member is root of BST
+      * 翻译：only data member is root of BST
      */
     private Node<T> root;
 
     /**
      * Constructor use to initialize node as null
+      * Constructor use to 初始化 节点 as null
      */
     public BSTRecursiveGeneric() {
         root = null;
@@ -31,6 +34,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * Displays the tree is a structed format
+      * Displays the 树 is a structed format
      */
     public void prettyDisplay() {
         prettyDisplay(root, 0);
@@ -54,6 +58,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * main function for testing
+      * main 函数 for testing
      */
     public static void main(String[] args) {
         System.out.println("Testing for integer data...");
@@ -127,6 +132,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * Recursive method to delete a data if present in BST.
+      * Recursive 方法 to 删除 a data if present in BST.
      *
      * @param node the node under which to (recursively) search for data
      * @param data the value to be deleted
@@ -140,17 +146,17 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
         } else if (node.data.compareTo(data) < 0) {
             node.right = delete(node.right, data);
         } else {
-            if (node.right == null && node.left == null) { // If it is leaf node
+            if (node.right == null && node.left == null) { // If it is leaf node // If it is leaf 节点
                 node = null;
-            } else if (node.left == null) { // If only right node is present
+            } else if (node.left == null) { // If only right node is present // If only right 节点 is present
                 Node<T> temp = node.right;
                 node.right = null;
                 node = temp;
-            } else if (node.right == null) { // Only left node is present
+            } else if (node.right == null) { // Only left node is present // Only left 节点 is present
                 Node<T> temp = node.left;
                 node.left = null;
                 node = temp;
-            } else { // both child are present
+            } else { // both child are present // 翻译：both child are present
                 Node<T> temp = node.right;
                 // Find leftmost child of right subtree
                 while (temp.left != null) {
@@ -165,9 +171,11 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * Recursive insertion of value in BST.
+      * Recursive 插入ion of value in BST.
      *
      * @param node to check if the data can be inserted in current node or its
      * subtree
+      * sub树
      * @param data the value to be inserted
      * @return the modified value of the root parameter after insertion
      */
@@ -184,6 +192,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * Recursively print Preorder traversal of the BST
+      * 翻译：Recursively print Preorder traversal of the BST
      *
      * @param node the root node
      */
@@ -202,6 +211,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * Recursively print Postorder traversal of BST.
+      * 翻译：Recursively print Postorder traversal of BST.
      *
      * @param node the root node
      */
@@ -220,6 +230,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * Recursively print Inorder traversal of BST.
+      * 翻译：Recursively print Inorder traversal of BST.
      *
      * @param node the root node
      */
@@ -238,7 +249,9 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * Recursively traverse the tree using inorder traversal and keep adding
+      * Recursively traverse the 树 using inorder traversal and keep adding
      * elements to argument list.
+      * elements to argument 列表.
      *
      * @param node the root node
      * @param sortedList the list to add the srted elements into
@@ -258,6 +271,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * Search recursively if the given value is present in BST or not.
+      * 翻译：Search recursively if the given value is present in BST or not.
      *
      * @param node the node under which to check
      * @param data the value to be checked
@@ -277,7 +291,9 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * add in BST. if the value is not already present it is inserted or else no
+      * add in BST. if the value is not already present it is 插入ed or else no
      * change takes place.
+      * 翻译：change takes place.
      *
      * @param data the value to be inserted
      */
@@ -287,6 +303,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * If data is present in BST delete it else do nothing.
+      * If data is present in BST 删除 it else do nothing.
      *
      * @param data the value to be removed
      */
@@ -296,16 +313,19 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * To call inorder traversal on tree
+      * To call inorder traversal on 树
      */
     public void inorder() {
         System.out.println("Inorder traversal of this tree is:");
         inOrder(this.root);
-        System.out.println(); // for next line
+        System.out.println(); // for next line // 翻译：for next line
     }
 
     /**
      * return a sorted list by traversing the tree elements using inorder
+      * 返回 a sorted 列表 by traversing the 树 elements using inorder
      * traversal
+      * 翻译：traversal
      */
     public List<T> inorderSort() {
         List<T> sortedList = new ArrayList<>();
@@ -315,24 +335,27 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * To call postorder traversal on tree
+      * To call postorder traversal on 树
      */
     public void postorder() {
         System.out.println("Postorder traversal of this tree is:");
         postOrder(this.root);
-        System.out.println(); // for next line
+        System.out.println(); // for next line // 翻译：for next line
     }
 
     /**
      * To call preorder traversal on tree.
+      * To call preorder traversal on 树.
      */
     public void preorder() {
         System.out.println("Preorder traversal of this tree is:");
         preOrder(this.root);
-        System.out.println(); // for next line
+        System.out.println(); // for next line // 翻译：for next line
     }
 
     /**
      * To check if given value is present in tree or not.
+      * To check if given value is present in 树 or not.
      *
      * @param data the data to be found for
      */
@@ -347,6 +370,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
     /**
      * The generic Node class used for building binary search tree
+      * The generic Node 类 used for building binary search 树
      */
     private static class Node<T> {
 
@@ -356,6 +380,7 @@ public class BSTRecursiveGeneric<T extends Comparable<T>> {
 
         /**
          * Constructor with data as parameter
+          * Constructor with data as 参数eter
          */
         Node(T d) {
             data = d;

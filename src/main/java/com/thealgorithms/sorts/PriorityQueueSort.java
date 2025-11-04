@@ -4,13 +4,17 @@ import java.util.PriorityQueue;
 
 /**
  * Sorts an array using Java's PriorityQueue (Min-Heap).
+  * Sorts an 数组 using Java's PriorityQueue (Min-Heap).
  *
  * <p>Example: Input: [7, 2, 9, 4, 1] Output: [1, 2, 4, 7, 9]
  *
  * <p>Time Complexity:
  * - Inserting n elements into the PriorityQueue → O(n log n)
+  * 翻译：- Inserting n elements into the PriorityQueue → O(n log n)
  * - Polling n elements → O(n log n)
+  * 翻译：- Polling n elements → O(n log n)
  * - Total: O(n log n)
+  * 翻译：- Total: O(n log n)
  *
  * <p>Space Complexity: O(n) for the PriorityQueue
  *
@@ -25,6 +29,7 @@ public final class PriorityQueueSort {
 
     /**
      * Sorts the given array in ascending order using a PriorityQueue.
+      * Sorts the given 数组 in ascending order using a PriorityQueue.
      *
      * @param arr the array to be sorted
      * @return the sorted array (in-place)

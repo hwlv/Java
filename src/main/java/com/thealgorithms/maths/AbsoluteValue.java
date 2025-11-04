@@ -6,6 +6,7 @@ public final class AbsoluteValue {
 
     /**
      * Returns the absolute value of a number.
+      * 翻译：Returns the absolute value of a number.
      *
      * @param number The number to be transformed
      * @return The absolute value of the {@code number}

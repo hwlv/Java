@@ -5,12 +5,18 @@ import java.util.Stack;
 
 /**
  * This class will check if a BinaryTree is balanced. A balanced binary tree is
+  * This 类 will check if a BinaryTree is balanced. A balanced binary 树 is
  * defined as a binary tree where the difference in height between the left and
+  * defined as a binary 树 where the difference in height between the left and
  * right subtree of each node differs by at most one.
+  * right sub树 of each 节点 differs by at most one.
  * <p>
  * This can be done in both an iterative and recursive fashion. Below,
+  * 翻译：This can be done in both an iterative and recursive fashion. Below,
  * `isBalancedRecursive()` is implemented in a recursive fashion, and
+  * 翻译：`isBalancedRecursive()` is implemented in a recursive fashion, and
  * `isBalancedIterative()` is implemented in an iterative fashion.
+  * 翻译：`isBalancedIterative()` is implemented in an iterative fashion.
  *
  * @author [Ian Cowan](<a href="https://github.com/iccowan">Git-Ian Cowan</a>)
  */
@@ -19,6 +25,7 @@ public final class CheckIfBinaryTreeBalanced {
     }
     /**
      * Recursive is BT balanced implementation
+      * 翻译：Recursive is BT balanced implementation
      *
      * @param root The binary tree to check if balanced
      */
@@ -38,8 +45,11 @@ public final class CheckIfBinaryTreeBalanced {
 
     /**
      * Private helper method to keep track of the depth and balance during
+      * Private helper 方法 to keep track of the depth and balance during
      * recursion. We effectively perform a modified post-order traversal where
+      * 递归. We effectively perform a modified post-order traversal where
      * we are looking at the heights of both children of each node in the tree
+      * we are looking at the heights of both children of each 节点 in the 树
      *
      * @param node       The current node to explore
      * @param depth      The current depth of the node
@@ -70,6 +80,7 @@ public final class CheckIfBinaryTreeBalanced {
 
     /**
      * Iterative is BT balanced implementation
+      * 翻译：Iterative is BT balanced implementation
      */
     public static boolean isBalancedIterative(BinaryTree.Node root) {
         if (root == null) {

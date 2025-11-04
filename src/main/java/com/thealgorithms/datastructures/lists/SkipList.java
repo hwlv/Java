@@ -11,19 +11,31 @@ import java.util.stream.IntStream;
 
 /**
  * Skip list is a data structure that allows {@code O(log n)} search complexity
+  * Skip 列表 is a data structure that allows {@code O(log n)} search complexity
  * as well as {@code O(log n)} insertion complexity within an ordered sequence
+  * as well as {@code O(log n)} 插入ion complexity within an ordered sequence
  * of {@code n} elements. Thus it can get the best features of a sorted array
+  * of {@code n} elements. Thus it can get the best features of a sorted 数组
  * (for searching) while maintaining a linked list-like structure that allows
+  * (for searching) while maintaining a linked 列表-like structure that allows
  * insertion, which is not possible with a static array.
+  * 插入ion, which is not possible with a static 数组.
  * <p>
  * A skip list is built in layers. The bottom layer is an ordinary ordered
+  * A skip 列表 is built in layers. The bottom layer is an ordinary ordered
  * linked list. Each higher layer acts as an "express lane" for the lists
+  * linked 列表. Each higher layer acts as an "express lane" for the 列表s
  * below.
+  * 翻译：below.
  * <pre>
  * [ ] ------> [ ] --> [ ]
+  * 翻译：[ ] ------> [ ] --> [ ]
  * [ ] --> [ ] [ ] --> [ ]
+  * 翻译：[ ] --> [ ] [ ] --> [ ]
  * [ ] [ ] [ ] [ ] [ ] [ ]
+  * 翻译：[ ] [ ] [ ] [ ] [ ] [ ]
  *  H   0   1   2   3   4
+  * 翻译：H   0   1   2   3   4
  * </pre>
  *
  * @param <E> type of elements
@@ -34,23 +46,28 @@ public class SkipList<E extends Comparable<E>> {
 
     /**
      * Node before first node.
+      * Node before first 节点.
      */
     private final Node<E> head;
 
     /**
      * Maximum layers count.
+      * 翻译：Maximum layers count.
      * Calculated by {@link #heightStrategy}.
+      * 翻译：Calculated by {@link #heightStrategy}.
      */
     private final int height;
 
     /**
      * Function for determining height of new nodes.
+      * Function for determining height of new 节点s.
      * @see HeightStrategy
      */
     private final HeightStrategy heightStrategy;
 
     /**
      * Current count of elements in list.
+      * Current count of elements in 列表.
      */
     private int size;
 
@@ -97,7 +114,7 @@ public class SkipList<E extends Comparable<E>> {
     }
 
     public E get(int index) {
-        int counter = -1; // head index
+        int counter = -1; // head index // 翻译：head index
         Node<E> current = head;
         while (counter != index) {
             current = current.next(0);
@@ -132,12 +149,19 @@ public class SkipList<E extends Comparable<E>> {
 
     /**
      * A search for a target element begins at the head element in the top
+      * 翻译：A search for a target element begins at the head element in the top
      * list, and proceeds horizontally until the current element is greater
+      * 列表, and proceeds horizontally until the current element is greater
      * than or equal to the target. If the current element is equal to the
+      * 翻译：than or equal to the target. If the current element is equal to the
      * target, it has been found. If the current element is greater than the
+      * 翻译：target, it has been found. If the current element is greater than the
      * target, or the search reaches the end of the linked list, the procedure
+      * target, or the search reaches the end of the linked 列表, the procedure
      * is repeated after returning to the previous element and dropping down
+      * is repeated after 返回ing to the previous element and dropping down
      * vertically to the next lower list.
+      * vertically to the next lower 列表.
      *
      * @param e element whose presence in this list is to be tested
      * @return true if this list contains the specified element
@@ -166,13 +190,19 @@ public class SkipList<E extends Comparable<E>> {
 
     /**
      * Print height distribution of the nodes in a manner:
+      * Print height distribution of the 节点s in a manner:
      * <pre>
      * [ ] --- --- [ ] --- [ ]
+      * 翻译：[ ] --- --- [ ] --- [ ]
      * [ ] --- [ ] [ ] --- [ ]
+      * 翻译：[ ] --- [ ] [ ] --- [ ]
      * [ ] [ ] [ ] [ ] [ ] [ ]
+      * 翻译：[ ] [ ] [ ] [ ] [ ] [ ]
      *  H   0   1   2   3   4
+      * 翻译：H   0   1   2   3   4
      * </pre>
      * Values of nodes is not presented.
+      * Values of 节点s is not presented.
      *
      * @return string representation
      */
@@ -216,8 +246,11 @@ public class SkipList<E extends Comparable<E>> {
 
     /**
      * Value container.
+      * 翻译：Value container.
      * Each node have pointers to the closest nodes left and right from current
+      * Each 节点 have pointers to the closest 节点s left and right from current
      * on each layer of nodes height.
+      * on each layer of 节点s height.
      * @param <E> type of elements
      */
     private static class Node<E> {
@@ -268,7 +301,9 @@ public class SkipList<E extends Comparable<E>> {
 
     /**
      * Height strategy is a way of calculating maximum height for skip list
+      * Height strategy is a way of calculating maximum height for skip 列表
      * and height for each node.
+      * and height for each 节点.
      * @see BernoulliHeightStrategy
      */
     public interface HeightStrategy {
@@ -278,14 +313,20 @@ public class SkipList<E extends Comparable<E>> {
 
     /**
      * In most common skip list realisation element in layer {@code i} appears
+      * In most common skip 列表 realisation element in layer {@code i} appears
      * in layer {@code i+1} with some fixed probability {@code p}.
+      * 翻译：in layer {@code i+1} with some fixed probability {@code p}.
      * Two commonly used values for {@code p} are 1/2 and 1/4.
+      * 翻译：Two commonly used values for {@code p} are 1/2 and 1/4.
      * Probability of appearing element in layer {@code i} could be calculated
+      * Probability of appearing element in layer {@code i} could be 计算d
      * with <code>P = p<sup>i</sup>(1 - p)</code>
      * <p>
      * Maximum height that would give the best search complexity
+      * 翻译：Maximum height that would give the best search complexity
      * calculated by <code>log<sub>1/p</sub>n</code>
      * where {@code n} is an expected count of elements in list.
+      * where {@code n} is an expected count of elements in 列表.
      */
     public static class BernoulliHeightStrategy implements HeightStrategy {
 

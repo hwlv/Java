@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * Class for linear cross-correlation of two discrete signals
+  * 翻译：Class for linear cross-correlation of two discrete signals
  *
  * @author Athina-Frederiki Swinkels
  * @version 1.0
@@ -13,7 +14,9 @@ public final class CrossCorrelation {
 
     /**
      * Discrete linear cross-correlation function.
+      * Discrete linear cross-correlation 函数.
      * Input and output signals have starting index 0.
+      * 翻译：Input and output signals have starting index 0.
      *
      * @param x The first discrete signal
      * @param y The second discrete signal

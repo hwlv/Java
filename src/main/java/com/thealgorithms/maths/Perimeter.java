@@ -7,8 +7,11 @@ public final class Perimeter {
 
     /**
      * Calculate the Perimeter of regular polygon (equals sides)
+      * 翻译：Calculate the Perimeter of regular polygon (equals sides)
      * Examples of regular polygon are Equilateral Triangle, Square, Regular Pentagon, Regular
+      * 翻译：Examples of regular polygon are Equilateral Triangle, Square, Regular Pentagon, Regular
      * Hexagon.
+      * 翻译：Hexagon.
      *
      * @param n for number of sides.
      * @param side for length of each side.
@@ -20,8 +23,11 @@ public final class Perimeter {
 
     /**
      * Calculate the Perimeter of irregular polygon (unequals sides)
+      * 翻译：Calculate the Perimeter of irregular polygon (unequals sides)
      * Examples of irregular polygon are scalent triangle, irregular quadrilateral, irregular
+      * 翻译：Examples of irregular polygon are scalent triangle, irregular quadrilateral, irregular
      * Pentagon, irregular Hexagon.
+      * 翻译：Pentagon, irregular Hexagon.
      *
      * @param side1 for length of side 1
      * @param side2 for length of side 2
@@ -39,6 +45,7 @@ public final class Perimeter {
 
     /**
      * Calculate the Perimeter of rectangle
+      * 翻译：Calculate the Perimeter of rectangle
      *
      * @param length for length of rectangle
      * @param breadth for breadth of rectangle
@@ -50,6 +57,7 @@ public final class Perimeter {
 
     /**
      * Calculate the Perimeter or Circumference of circle.
+      * 翻译：Calculate the Perimeter or Circumference of circle.
      *
      * @param r for radius of circle.
      * @return circumference of given circle.

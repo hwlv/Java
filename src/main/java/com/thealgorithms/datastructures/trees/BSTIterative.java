@@ -9,9 +9,13 @@ import com.thealgorithms.datastructures.trees.BinaryTree.Node;
  *
  * <p>
  * An implementation of BST iteratively. Binary Search Tree is a binary tree
+  * An implementation of BST iteratively. Binary Search Tree is a binary 树
  * which satisfies three properties: left child is less than root node, right
+  * which satisfies three properties: left child is less than root 节点, right
  * child is grater than root node, both left and right child must themselves be
+  * child is grater than root 节点, both left and right child must themselves be
  * a BST.
+  * 翻译：a BST.
  *
  * @author [Lakhan Nad](<a href="https://github.com/Lakhan-Nad">git-Lakhan Nad</a>)
  */
@@ -20,11 +24,13 @@ public class BSTIterative {
 
     /**
      * Reference for the node of BST.
+      * Reference for the 节点 of BST.
      */
     private Node root;
 
     /**
      * Default Constructor Initializes the root of BST with null.
+      * 翻译：Default Constructor Initializes the root of BST with null.
      */
     BSTIterative() {
         root = null;
@@ -36,7 +42,9 @@ public class BSTIterative {
 
     /**
      * A method to insert a new value in BST. If the given value is already
+      * A 方法 to 插入 a new value in BST. If the given value is already
      * present in BST the insertion is ignored.
+      * present in BST the 插入ion is ignored.
      *
      * @param data the value to be inserted
      */
@@ -46,6 +54,7 @@ public class BSTIterative {
         int rightOrLeft = -1;
         /* Finds the proper place this node can
          * be placed in according to rules of BST.
+          * 翻译：be placed in according to rules of BST.
          */
         while (temp != null) {
             if (temp.data > data) {
@@ -58,22 +67,26 @@ public class BSTIterative {
                 rightOrLeft = 1;
             } else {
                 System.out.println(data + " is already present in BST.");
-                return; // if data already present we ignore insertion
+                return; // if data already present we ignore insertion // if data already present we ignore 插入ion
             }
         }
         /* Creates a newNode with the value passed
          * Since this data doesn't already exists
+          * 翻译：Since this data doesn't already exists
          */
         Node newNode = new Node(data);
         /* If the parent node is null
          * then the insertion is to be done in
+          * then the 插入ion is to be done in
          * root itself.
+          * 翻译：root itself.
          */
         if (parent == null) {
             this.root = newNode;
         } else {
             /* Check if insertion is to be made in
              * left or right subtree.
+              * left or right sub树.
              */
             if (rightOrLeft == 0) {
                 parent.left = newNode;
@@ -85,6 +98,7 @@ public class BSTIterative {
 
     /**
      * A method to delete the node in BST. If node is present it will be deleted
+      * A 方法 to 删除 the 节点 in BST. If 节点 is present it will be 删除d
      *
      * @param data the value that needs to be deleted
      */
@@ -94,10 +108,15 @@ public class BSTIterative {
         int rightOrLeft = -1;
         /* Find the parent of the node and node itself
          * That is to be deleted.
+          * That is to be 删除d.
          * parent variable store parent
+          * 翻译：parent variable store parent
          * temp stores node itself.
+          * temp stores 节点 itself.
          * rightOrLeft use to keep track weather child
+          * 翻译：rightOrLeft use to keep track weather child
          * is left or right subtree
+          * is left or right sub树
          */
         while (temp != null) {
             if (temp.data == data) {
@@ -114,23 +133,28 @@ public class BSTIterative {
         }
         /* If temp is null than node with given value is not
          * present in our tree.
+          * present in our 树.
          */
         if (temp != null) {
-            Node replacement; // used to store the new values for replacing nodes
-            if (temp.right == null && temp.left == null) { // Leaf node Case
+            Node replacement; // used to store the new values for replacing nodes // used to store the new values for replacing 节点s
+            if (temp.right == null && temp.left == null) { // Leaf node Case // Leaf 节点 Case
                 replacement = null;
-            } else if (temp.right == null) { // Node with only right child
+            } else if (temp.right == null) { // Node with only right child // 翻译：Node with only right child
                 replacement = temp.left;
                 temp.left = null;
-            } else if (temp.left == null) { // Node with only left child
+            } else if (temp.left == null) { // Node with only left child // 翻译：Node with only left child
                 replacement = temp.right;
                 temp.right = null;
             } else {
                 /* If both left and right child are present
                  * we replace this nodes data with
+                  * we replace this 节点s data with
                  * leftmost node's data in its right subtree
+                  * leftmost 节点's data in its right sub树
                  * to maintain the balance of BST.
+                  * 翻译：to maintain the balance of BST.
                  * And then delete that node
+                  * And then 删除 that 节点
                  */
                 if (temp.right.left == null) {
                     temp.data = temp.right.data;
@@ -150,6 +174,7 @@ public class BSTIterative {
             }
             /* Change references of parent after
              * deleting the child.
+              * 翻译：deleting the child.
              */
             if (parent == null) {
                 this.root = replacement;
@@ -165,6 +190,7 @@ public class BSTIterative {
 
     /**
      * A method to check if given data exists in out Binary Search Tree.
+      * A 方法 to check if given data exists in out Binary Search Tree.
      *
      * @param data the value that needs to be searched for
      * @return boolean representing if the value was find

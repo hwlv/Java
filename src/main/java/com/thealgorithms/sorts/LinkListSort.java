@@ -4,6 +4,7 @@ import java.util.Arrays;
 /**
  * @author <a href="https://github.com/siddhant2002">Siddhant Swarup Mallick</a>
  * Program description - To sort the LinkList as per sorting technique
+  * Program description - To sort the LinkList as per 排序 technique
  */
 public class LinkListSort {
 
@@ -24,8 +25,8 @@ public class LinkListSort {
             Node ptr;
             for (int i = 0; i < a.length; i++) {
                 // New nodes are created and values are added
-                fresh = new Node(); // Node class is called
-                fresh.val = a[i]; // Node val is stored
+                fresh = new Node(); // Node class is called // Node 类 is called
+                fresh.val = a[i]; // Node val is stored // 翻译：Node val is stored
                 if (start == null) {
                     start = fresh;
                 } else {
@@ -53,8 +54,8 @@ public class LinkListSort {
             Node ptr1;
             for (int i1 = 0; i1 < a.length; i1++) {
                 // New nodes are created and values are added
-                fresh1 = new Node(); // New node is created
-                fresh1.val = a[i1]; // Value is stored in the value part of the node
+                fresh1 = new Node(); // New node is created // New 节点 is created
+                fresh1.val = a[i1]; // Value is stored in the value part of the node // Value is stored in the value part of the 节点
                 if (start1 == null) {
                     start1 = fresh1;
                 } else {
@@ -83,8 +84,8 @@ public class LinkListSort {
             Node ptr2;
             for (int i2 = 0; i2 < a.length; i2++) {
                 // New nodes are created and values are added
-                fresh2 = new Node(); // Node class is created
-                fresh2.val = a[i2]; // Value is stored in the value part of the Node
+                fresh2 = new Node(); // Node class is created // Node 类 is created
+                fresh2.val = a[i2]; // Value is stored in the value part of the Node // 翻译：Value is stored in the value part of the Node
                 if (start2 == null) {
                     start2 = fresh2;
                 } else {
@@ -114,14 +115,23 @@ public class LinkListSort {
     }
     /**
      * OUTPUT :
+      * 翻译：OUTPUT :
      * Input - {89,56,98,123,26,75,12,40,39,68,91} is same for all the 3 classes
+      * Input - {89,56,98,123,26,75,12,40,39,68,91} is same for all the 3 类es
      * Output: [12 26 39 40 56 68 75 89 91 98 123] is same for all the 3 classes
+      * Output: [12 26 39 40 56 68 75 89 91 98 123] is same for all the 3 类es
      * 1st approach Time Complexity : O(n logn)
+      * 翻译：1st approach Time Complexity : O(n logn)
      * Auxiliary Space Complexity : O(n)
+      * 翻译：Auxiliary Space Complexity : O(n)
      * 2nd approach Time Complexity : O(n^2)
+      * 翻译：2nd approach Time Complexity : O(n^2)
      * Auxiliary Space Complexity : O(n)
+      * 翻译：Auxiliary Space Complexity : O(n)
      * 3rd approach Time Complexity : O(n logn)
+      * 翻译：3rd approach Time Complexity : O(n logn)
      * Auxiliary Space Complexity : O(n)
+      * 翻译：Auxiliary Space Complexity : O(n)
      */
     boolean compare(int[] a, int[] b) {
         for (int i = 0; i < a.length; i++) {

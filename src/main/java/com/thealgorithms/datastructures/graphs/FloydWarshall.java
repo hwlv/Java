@@ -2,14 +2,21 @@ package com.thealgorithms.datastructures.graphs;
 
 /**
  * The {@code FloydWarshall} class provides an implementation of the Floyd-Warshall algorithm
+  * The {@code FloydWarshall} 类 provides an implementation of the Floyd-Warshall 算法
  * to compute the shortest paths between all pairs of vertices in a weighted graph.
+  * to compute the shortest paths between all pairs of vertices in a weighted 图.
  * It handles both positive and negative edge weights but does not support negative cycles.
+  * It handles both positive and negative 边 weights but does not support negative cycles.
  * The algorithm is based on dynamic programming and runs in O(V^3) time complexity,
+  * The 算法 is based on 动态规划 and runs in O(V^3) 时间复杂度,
  * where V is the number of vertices in the graph.
+  * where V is the number of vertices in the 图.
  *
  * <p>
  * The distance matrix is updated iteratively to find the shortest distance between any two vertices
+  * The distance matrix is 更新d iteratively to find the shortest distance between any two vertices
  * by considering each vertex as an intermediate step.
+  * by considering each 顶点 as an intermediate step.
  * </p>
  *
  * Reference: <a href="https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm">Floyd-Warshall Algorithm</a>
@@ -22,7 +29,9 @@ public class FloydWarshall {
 
     /**
      * Constructs a Floyd-Warshall instance for a graph with the given number of vertices.
+      * Constructs a Floyd-Warshall instance for a 图 with the given number of vertices.
      * Initializes the distance matrix for the graph.
+      * Initializes the distance matrix for the 图.
      *
      * @param numberofvertices The number of vertices in the graph.
      */
@@ -34,10 +43,13 @@ public class FloydWarshall {
 
     /**
      * Executes the Floyd-Warshall algorithm to compute the shortest path between all pairs of vertices.
+      * Executes the Floyd-Warshall 算法 to compute the shortest path between all pairs of vertices.
      * It uses an adjacency matrix to calculate the distance matrix by considering each vertex as an intermediate point.
+      * It uses an adjacency matrix to 计算 the distance matrix by considering each 顶点 as an intermediate point.
      *
      * @param adjacencyMatrix The weighted adjacency matrix representing the graph.
      *                        A value of 0 means no direct edge between the vertices, except for diagonal elements which are 0 (distance to self).
+      * A value of 0 means no direct 边 between the vertices, except for diagonal elements which are 0 (distance to self).
      */
     public void floydwarshall(int[][] adjacencyMatrix) {
         // Initialize the distance matrix with the adjacency matrix.
@@ -60,7 +72,9 @@ public class FloydWarshall {
 
     /**
      * Prints the distance matrix representing the shortest paths between all pairs of vertices.
+      * 翻译：Prints the distance matrix representing the shortest paths between all pairs of vertices.
      * The rows and columns correspond to the source and destination vertices.
+      * 翻译：The rows and columns correspond to the source and destination vertices.
      */
     private void printDistanceMatrix() {
         // Print header for vertices

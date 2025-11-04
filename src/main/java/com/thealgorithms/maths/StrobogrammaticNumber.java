@@ -5,13 +5,18 @@ import java.util.Map;
 
 /**
  * A strobogrammatic number is a number that remains the same when rotated 180 degrees.
+  * 翻译：A strobogrammatic number is a number that remains the same when rotated 180 degrees.
  * In other words, the number looks the same when rotated upside down.
+  * 翻译：In other words, the number looks the same when rotated upside down.
  * Examples of strobogrammatic numbers are "69", "88", "818", and "101".
+  * 翻译：Examples of strobogrammatic numbers are "69", "88", "818", and "101".
  * Numbers like "609" or "120" are not strobogrammatic because they do not look the same when rotated.
+  * 翻译：Numbers like "609" or "120" are not strobogrammatic because they do not look the same when rotated.
  */
 public class StrobogrammaticNumber {
     /**
      * Check if a number is strobogrammatic
+      * 翻译：Check if a number is strobogrammatic
      * @param number the number to be checked
      * @return true if the number is strobogrammatic, false otherwise
      */

@@ -2,15 +2,19 @@ package com.thealgorithms.maths;
 
 /**
  * This class provides a method to perform fast exponentiation (exponentiation by squaring),
+  * This 类 provides a 方法 to perform fast exponentiation (exponentiation by squaring),
  * which calculates (base^exp) % mod efficiently.
+  * which 计算s (base^exp) % mod efficiently.
  *
  * <p>The algorithm works by repeatedly squaring the base and reducing the exponent
  * by half at each step. It exploits the fact that:
+  * 翻译：by half at each step. It exploits the fact that:
  * <ul>
  *   <li>If exp is even, (base^exp) = (base^(exp/2))^2</li>
  *   <li>If exp is odd, (base^exp) = base * (base^(exp-1))</li>
  * </ul>
  * The result is computed modulo `mod` at each step to avoid overflow and keep the result within bounds.
+  * 翻译：The result is computed modulo `mod` at each step to avoid overflow and keep the result within bounds.
  * </p>
  *
  * <p><strong>Time complexity:</strong> O(log(exp)) — much faster than naive exponentiation (O(exp)).</p>
@@ -21,16 +25,20 @@ public final class FastExponentiation {
 
     /**
      * Private constructor to hide the implicit public one.
+      * 翻译：Private constructor to hide the implicit public one.
      */
     private FastExponentiation() {
     }
 
     /**
      * Performs fast exponentiation to calculate (base^exp) % mod using the method
+      * Performs fast exponentiation to 计算 (base^exp) % mod using the 方法
      * of exponentiation by squaring.
+      * 翻译：of exponentiation by squaring.
      *
      * <p>This method efficiently computes the result by squaring the base and halving
      * the exponent at each step. It multiplies the base to the result when the exponent is odd.
+      * 翻译：the exponent at each step. It multiplies the base to the result when the exponent is odd.
      *
      * @param base the base number to be raised to the power of exp
      * @param exp the exponent to which the base is raised
@@ -49,17 +57,17 @@ public final class FastExponentiation {
         }
 
         long result = 1;
-        base = base % mod; // Take the modulus of the base to handle large base values
+        base = base % mod; // Take the modulus of the base to handle large base values // 翻译：Take the modulus of the base to handle large base values
 
         // Fast exponentiation by squaring algorithm
         while (exp > 0) {
             // If exp is odd, multiply the base to the result
-            if ((exp & 1) == 1) { // exp & 1 checks if exp is odd
+            if ((exp & 1) == 1) { // exp & 1 checks if exp is odd // 翻译：exp & 1 checks if exp is odd
                 result = result * base % mod;
             }
             // Square the base and halve the exponent
-            base = base * base % mod; // base^2 % mod to avoid overflow
-            exp >>= 1; // Right shift exp to divide it by 2
+            base = base * base % mod; // base^2 % mod to avoid overflow // 翻译：base^2 % mod to avoid overflow
+            exp >>= 1; // Right shift exp to divide it by 2 // 翻译：Right shift exp to divide it by 2
         }
 
         return result;

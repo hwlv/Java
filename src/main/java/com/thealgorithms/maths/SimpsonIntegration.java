@@ -6,13 +6,19 @@ public class SimpsonIntegration {
 
     /*
      * Calculate definite integrals by using Composite Simpson's rule.
+      * 翻译：Calculate definite integrals by using Composite Simpson's rule.
      * Wiki: https://en.wikipedia.org/wiki/Simpson%27s_rule#Composite_Simpson's_rule
      * Given f a function and an even number N of intervals that divide the integration interval
+      * Given f a 函数 and an even number N of intervals that divide the integration interval
      * e.g. [a, b], we calculate the step h = (b-a)/N and create a table that contains all the x
+      * e.g. [a, b], we 计算 the step h = (b-a)/N and create a table that contains all the x
      * points of the real axis xi = x0 + i*h and the value f(xi) that corresponds to these xi.
+      * 翻译：points of the real axis xi = x0 + i*h and the value f(xi) that corresponds to these xi.
      *
      * To evaluate the integral i use the formula below:
+      * 翻译：To evaluate the integral i use the formula below:
      * I = h/3 * {f(x0) + 4*f(x1) + 2*f(x2) + 4*f(x3) + ... + 2*f(xN-2) + 4*f(xN-1) + f(xN)}
+      * 翻译：I = h/3 * {f(x0) + 4*f(x1) + 2*f(x2) + 4*f(x3) + ... + 2*f(xN-2) + 4*f(xN-1) + f(xN)}
      *
      */
     public static void main(String[] args) {
@@ -42,19 +48,20 @@ public class SimpsonIntegration {
      * @param b: Ending point of the interval
      *
      * The interpolation points xi = x0 + i*h are stored the treeMap data
+      * The interpolation points xi = x0 + i*h are stored the 树Map data
      *
      * @return result of the integral evaluation
      */
     public double simpsonsMethod(int n, double h, double a) {
-        TreeMap<Integer, Double> data = new TreeMap<>(); // Key: i, Value: f(xi)
+        TreeMap<Integer, Double> data = new TreeMap<>(); // Key: i, Value: f(xi) // 翻译：Key: i, Value: f(xi)
         double temp;
-        double xi = a; // Initialize the variable xi = x0 + 0*h
+        double xi = a; // Initialize the variable xi = x0 + 0*h // 翻译：Initialize the variable xi = x0 + 0*h
 
         // Create the table of xi and yi points
         for (int i = 0; i <= n; i++) {
-            temp = f(xi); // Get the value of the function at that point
+            temp = f(xi); // Get the value of the function at that point // Get the value of the 函数 at that point
             data.put(i, temp);
-            xi += h; // Increase the xi to the next point
+            xi += h; // Increase the xi to the next point // 翻译：Increase the xi to the next point
         }
 
         // Apply the formula

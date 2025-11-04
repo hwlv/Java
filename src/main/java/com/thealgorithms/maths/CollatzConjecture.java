@@ -10,6 +10,7 @@ public class CollatzConjecture {
 
     /**
      * Calculate the next number of the sequence.
+      * 翻译：Calculate the next number of the sequence.
      *
      * @param n current number of the sequence
      * @return next number of the sequence
@@ -23,6 +24,7 @@ public class CollatzConjecture {
 
     /**
      * Calculate the Collatz sequence of any natural number.
+      * 翻译：Calculate the Collatz sequence of any natural number.
      *
      * @param firstNumber starting number of the sequence
      * @return sequence of the Collatz Conjecture

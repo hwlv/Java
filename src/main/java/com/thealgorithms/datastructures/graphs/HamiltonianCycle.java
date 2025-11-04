@@ -4,8 +4,11 @@ import java.util.Arrays;
 
 /**
  * Java program to find a Hamiltonian Cycle in a graph.
+  * Java program to find a Hamiltonian Cycle in a 图.
  * A Hamiltonian Cycle is a cycle that visits every vertex exactly once
+  * A Hamiltonian Cycle is a cycle that visits every 顶点 exactly once
  * and returns to the starting vertex.
+  * and 返回s to the starting 顶点.
  *
  * <p>For more details, see the
  * <a href="https://en.wikipedia.org/wiki/Hamiltonian_path">Wikipedia article</a>.
@@ -21,11 +24,14 @@ public class HamiltonianCycle {
 
     /**
      * Finds a Hamiltonian Cycle for the given graph.
+      * Finds a Hamiltonian Cycle for the given 图.
      *
      * @param graph Adjacency matrix representing the graph G(V, E), where V is
      *              the set of vertices and E is the set of edges.
+      * the set of vertices and E is the set of 边s.
      * @return An array representing the Hamiltonian cycle if found, otherwise an
      *         array filled with -1 indicating no Hamiltonian cycle exists.
+      * 数组 filled with -1 indicating no Hamiltonian cycle exists.
      */
     public int[] findHamiltonianCycle(int[][] graph) {
         // Single vertex graph
@@ -53,6 +59,7 @@ public class HamiltonianCycle {
 
     /**
      * Recursively searches for a Hamiltonian cycle from the given vertex.
+      * Recursively searches for a Hamiltonian cycle from the given 顶点.
      *
      * @param vertex The current vertex from which to explore paths.
      * @return {@code true} if a Hamiltonian cycle is found, otherwise {@code false}.
@@ -69,8 +76,8 @@ public class HamiltonianCycle {
         }
 
         for (int v = 0; v < this.vertex; v++) {
-            if (this.graph[vertex][v] == 1) { // Check if there is an edge
-                this.cycle[this.pathCount++] = v; // Add the vertex to the cycle
+            if (this.graph[vertex][v] == 1) { // Check if there is an edge // Check if there is an 边
+                this.cycle[this.pathCount++] = v; // Add the vertex to the cycle // Add the 顶点 to the cycle
                 this.graph[vertex][v] = 0;
                 this.graph[v][vertex] = 0;
 
@@ -91,6 +98,7 @@ public class HamiltonianCycle {
 
     /**
      * Checks if a vertex is already part of the current Hamiltonian path.
+      * Checks if a 顶点 is already part of the current Hamiltonian path.
      *
      * @param vertex The vertex to check.
      * @return {@code true} if the vertex is already in the path, otherwise {@code false}.

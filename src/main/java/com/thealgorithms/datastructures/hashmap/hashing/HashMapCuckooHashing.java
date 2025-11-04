@@ -4,23 +4,29 @@ import java.util.Objects;
 
 /**
  * This class implements a hash table using Cuckoo Hashing.
+  * This 类 implements a hash table using Cuckoo Hashing.
  * Cuckoo hashing is a type of open-addressing hash table that resolves collisions
+  * 翻译：Cuckoo hashing is a type of open-addressing hash table that resolves collisions
  * by relocating existing keys. It utilizes two hash functions to minimize collisions
+  * by relocating existing keys. It utilizes two hash 函数s to minimize collisions
  * and automatically resizes the table when the load factor exceeds 0.7.
+  * 翻译：and automatically resizes the table when the load factor exceeds 0.7.
  *
  * For more information on cuckoo hashing, refer to
+  * 翻译：For more information on cuckoo hashing, refer to
  * <a href="https://en.wikipedia.org/wiki/Cuckoo_hashing">this Wikipedia page</a>.
  */
 public class HashMapCuckooHashing {
 
-    private int tableSize; // Size of the hash table
-    private Integer[] buckets; // Array representing the hash table
-    private final Integer emptySlot; // Placeholder for deleted slots
-    private int size; // Number of elements in the hash table
-    private int thresh; // Threshold for detecting infinite loops during insertion
+    private int tableSize; // Size of the hash table // 翻译：Size of the hash table
+    private Integer[] buckets; // Array representing the hash table // 翻译：Array representing the hash table
+    private final Integer emptySlot; // Placeholder for deleted slots // Placeholder for 删除d slots
+    private int size; // Number of elements in the hash table // 翻译：Number of elements in the hash table
+    private int thresh; // Threshold for detecting infinite loops during insertion // Threshold for detecting infinite loops during 插入ion
 
     /**
      * Constructs a HashMapCuckooHashing object with the specified initial table size.
+      * 翻译：Constructs a HashMapCuckooHashing object with the specified initial table size.
      *
      * @param tableSize the initial size of the hash map
      */
@@ -34,6 +40,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Computes the first hash index for a given key using the modulo operation.
+      * 翻译：Computes the first hash index for a given key using the modulo operation.
      *
      * @param key the key for which the hash index is computed
      * @return an integer index corresponding to the key
@@ -48,6 +55,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Computes the second hash index for a given key using integer division.
+      * 翻译：Computes the second hash index for a given key using integer division.
      *
      * @param key the key for which the hash index is computed
      * @return an integer index corresponding to the key
@@ -63,9 +71,13 @@ public class HashMapCuckooHashing {
 
     /**
      * Inserts a key into the hash table using cuckoo hashing.
+      * 翻译：Inserts a key into the hash table using cuckoo hashing.
      * If the target bucket is occupied, it relocates the existing key and attempts to insert
+      * If the target bucket is occupied, it relocates the existing key and attempts to 插入
      * it into its alternate location. If the insertion process exceeds the threshold,
+      * it into its alternate location. If the 插入ion 处理 exceeds the threshold,
      * the table is resized.
+      * 翻译：the table is resized.
      *
      * @param key the key to be inserted into the hash table
      * @throws IllegalArgumentException if the key already exists in the table
@@ -123,6 +135,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Rehashes the current table to a new size (double the current size) and reinserts existing keys.
+      * Rehashes the current table to a new size (double the current size) and re插入s existing keys.
      */
     public void reHashTableIncreasesTableSize() {
         HashMapCuckooHashing newT = new HashMapCuckooHashing(tableSize * 2);
@@ -138,6 +151,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Deletes a key from the hash table, marking its position as available.
+      * 翻译：Deletes a key from the hash table, marking its position as available.
      *
      * @param key the key to be deleted from the hash table
      * @throws IllegalArgumentException if the table is empty or if the key is not found
@@ -166,6 +180,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Displays the hash table contents, bucket by bucket.
+      * 翻译：Displays the hash table contents, bucket by bucket.
      */
     public void displayHashtable() {
         for (int i = 0; i < tableSize; i++) {
@@ -180,6 +195,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Finds the index of a given key in the hash table.
+      * 翻译：Finds the index of a given key in the hash table.
      *
      * @param key the key to be found
      * @return the index where the key is located
@@ -207,6 +223,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Checks if the given key is present in the hash table.
+      * 翻译：Checks if the given key is present in the hash table.
      *
      * @param key the key to be checked
      * @return true if the key exists, false otherwise
@@ -217,7 +234,9 @@ public class HashMapCuckooHashing {
 
     /**
      * Checks the load factor of the hash table. If the load factor exceeds 0.7,
+      * 翻译：Checks the load factor of the hash table. If the load factor exceeds 0.7,
      * the table is resized to prevent further collisions.
+      * 翻译：the table is resized to prevent further collisions.
      *
      * @return the current load factor of the hash table
      */
@@ -232,6 +251,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Checks if the hash map is full.
+      * 翻译：Checks if the hash map is full.
      *
      * @return true if the hash map is full, false otherwise
      */
@@ -246,6 +266,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Checks if the hash map is empty.
+      * 翻译：Checks if the hash map is empty.
      *
      * @return true if the hash map is empty, false otherwise
      */
@@ -260,6 +281,7 @@ public class HashMapCuckooHashing {
 
     /**
      * Returns the current number of keys in the hash table.
+      * 翻译：Returns the current number of keys in the hash table.
      *
      * @return the number of keys present in the hash table
      */

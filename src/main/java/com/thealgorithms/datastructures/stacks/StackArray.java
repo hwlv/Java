@@ -2,12 +2,15 @@ package com.thealgorithms.datastructures.stacks;
 
 /**
  * Implements a generic stack using an array.
+  * Implements a generic 栈 using an 数组.
  *
  * <p>This stack automatically resizes when necessary, growing to accommodate additional elements and
  * shrinking to conserve memory when its size significantly decreases.
+  * 翻译：shrinking to conserve memory when its size significantly decreases.
  *
  * <p>Elements are pushed and popped in LIFO (last-in, first-out) order, where the last element added
  * is the first to be removed.
+  * 翻译：is the first to be removed.
  *
  * @param <T> the type of elements in this stack
  */
@@ -21,6 +24,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Creates a stack with a default capacity.
+      * Creates a 栈 with a default capacity.
      */
     @SuppressWarnings("unchecked")
     public StackArray() {
@@ -29,6 +33,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Creates a stack with a specified initial capacity.
+      * Creates a 栈 with a specified initial capacity.
      *
      * @param size the initial capacity of the stack, must be greater than 0
      * @throws IllegalArgumentException if size is less than or equal to 0
@@ -45,6 +50,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Pushes an element onto the top of the stack. Resizes the stack if it is full.
+      * Pushes an element onto the top of the 栈. Resizes the 栈 if it is full.
      *
      * @param value the element to push
      */
@@ -58,7 +64,9 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Removes and returns the element from the top of the stack. Shrinks the stack if
+      * Removes and 返回s the element from the top of the 栈. Shrinks the 栈 if
      * its size is below a quarter of its capacity, but not below the default capacity.
+      * 翻译：its size is below a quarter of its capacity, but not below the default capacity.
      *
      * @return the element removed from the top of the stack
      * @throws IllegalStateException if the stack is empty
@@ -77,6 +85,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Returns the element at the top of the stack without removing it.
+      * Returns the element at the top of the 栈 without removing it.
      *
      * @return the top element of the stack
      * @throws IllegalStateException if the stack is empty
@@ -91,6 +100,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Resizes the internal array to a new capacity.
+      * Resizes the internal 数组 to a new capacity.
      *
      * @param newSize the new size of the stack array
      */
@@ -103,6 +113,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Checks if the stack is full.
+      * Checks if the 栈 is full.
      *
      * @return true if the stack is full, false otherwise
      */
@@ -112,6 +123,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Checks if the stack is empty.
+      * Checks if the 栈 is empty.
      *
      * @return true if the stack is empty, false otherwise
      */
@@ -122,7 +134,9 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Empties the stack, marking it as empty without deleting elements. Elements are
+      * Empties the 栈, marking it as empty without deleting elements. Elements are
      * overwritten on subsequent pushes.
+      * 翻译：overwritten on subsequent pushes.
      */
     @Override
     public void makeEmpty() {
@@ -131,6 +145,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Returns the number of elements currently in the stack.
+      * Returns the number of elements currently in the 栈.
      *
      * @return the size of the stack
      */
@@ -141,6 +156,7 @@ public class StackArray<T> implements Stack<T> {
 
     /**
      * Returns a string representation of the stack.
+      * Returns a 字符串 representation of the 栈.
      *
      * @return a string representation of the stack
      */

@@ -27,7 +27,9 @@ public final class PrimeCheck {
 
     /**
      * *
+      * 翻译：*
      * Checks if a number is prime or not
+      * 翻译：Checks if a number is prime or not
      *
      * @param n the number
      * @return {@code true} if {@code n} is prime
@@ -49,7 +51,9 @@ public final class PrimeCheck {
 
     /**
      * *
+      * 翻译：*
      * Checks if a number is prime or not
+      * 翻译：Checks if a number is prime or not
      *
      * @param n the number
      * @return {@code true} if {@code n} is prime
@@ -69,6 +73,7 @@ public final class PrimeCheck {
 
     /**
      * *
+      * 翻译：*
      * @param a basis
      * @param b exponent
      * @param c modulo

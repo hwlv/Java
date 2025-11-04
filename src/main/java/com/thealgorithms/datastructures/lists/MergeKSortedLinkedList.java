@@ -5,19 +5,29 @@ import java.util.PriorityQueue;
 
 /**
  * The MergeKSortedLinkedList class provides a method to merge multiple sorted linked lists
+  * The MergeKSortedLinkedList 类 provides a 方法 to merge multiple sorted linked 列表s
  * into a single sorted linked list.
+  * into a single sorted linked 列表.
  * This implementation uses a min-heap (priority queue) to efficiently
+  * This implementation uses a min-堆 (priority 队列) to efficiently
  * find the smallest node across all lists, thus optimizing the merge process.
+  * find the smallest 节点 across all 列表s, thus optimizing the merge 处理.
  *
  * <p>Example usage:
  * <pre>
  * Node list1 = new Node(1, new Node(4, new Node(5)));
+  * Node 列表1 = new Node(1, new Node(4, new Node(5)));
  * Node list2 = new Node(1, new Node(3, new Node(4)));
+  * Node 列表2 = new Node(1, new Node(3, new Node(4)));
  * Node list3 = new Node(2, new Node(6));
+  * Node 列表3 = new Node(2, new Node(6));
  * Node[] lists = { list1, list2, list3 };
+  * Node[] 列表s = { 列表1, 列表2, 列表3 };
  *
  * MergeKSortedLinkedList merger = new MergeKSortedLinkedList();
+  * 翻译：MergeKSortedLinkedList merger = new MergeKSortedLinkedList();
  * Node mergedHead = merger.mergeKList(lists, lists.length);
+  * Node mergedHead = merger.mergeKList(列表s, 列表s.length);
  * </pre>
  * </p>
  *
@@ -29,9 +39,11 @@ public class MergeKSortedLinkedList {
 
     /**
      * Merges K sorted linked lists into a single sorted linked list.
+      * Merges K sorted linked 列表s into a single sorted linked 列表.
      *
      * <p>This method uses a priority queue (min-heap) to repeatedly extract the smallest node from the heads of all the lists,
      * then inserts the next node from that list into the heap. The process continues until all nodes have been processed,
+      * then 插入s the next 节点 from that 列表 into the 堆. The 处理 continues until all 节点s have been 处理ed,
      * resulting in a fully merged and sorted linked list.</p>
      *
      * @param a Array of linked list heads to be merged.
@@ -54,7 +66,7 @@ public class MergeKSortedLinkedList {
         }
 
         // Start merging process
-        Node head = minHeap.poll(); // Smallest head is the initial head of the merged list
+        Node head = minHeap.poll(); // Smallest head is the initial head of the merged list // Smallest head is the initial head of the merged 列表
         if (head != null && head.next != null) {
             minHeap.add(head.next);
         }
@@ -76,6 +88,7 @@ public class MergeKSortedLinkedList {
 
     /**
      * Represents a node in the linked list.
+      * Represents a 节点 in the linked 列表.
      */
     static class Node {
         int data;

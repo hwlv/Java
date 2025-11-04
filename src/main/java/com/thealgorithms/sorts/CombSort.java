@@ -2,13 +2,17 @@ package com.thealgorithms.sorts;
 
 /**
  * Comb Sort algorithm implementation
+  * Comb Sort 算法 implementation
  *
  * <p>
  * Best-case performance O(n * log(n)) Worst-case performance O(n ^ 2)
+  * 翻译：Best-case performance O(n * log(n)) Worst-case performance O(n ^ 2)
  * Worst-case space complexity O(1)
+  * Worst-case 空间复杂度 O(1)
  *
  * <p>
  * Comb sort improves on bubble sort.
+  * 翻译：Comb sort improves on bubble sort.
  *
  * @author Sandeep Roy (https://github.com/sandeeproy99)
  * @author Podshivalov Nikita (https://github.com/nikitap492)
@@ -20,6 +24,7 @@ class CombSort implements SortAlgorithm {
 
     /**
      * Method to find the next gap
+      * 翻译：Method to find the next gap
      *
      * @param gap the current gap
      * @return the next gap value
@@ -31,6 +36,7 @@ class CombSort implements SortAlgorithm {
 
     /**
      * Method to sort the array using CombSort
+      * Method to sort the 数组 using CombSort
      *
      * @param arr the array to be sorted
      * @param <T> the type of elements in the array
@@ -51,6 +57,7 @@ class CombSort implements SortAlgorithm {
 
     /**
      * Method to perform the swapping of elements in the array based on the current gap
+      * Method to perform the 交换ping of elements in the 数组 based on the current gap
      *
      * @param arr the array to be sorted
      * @param gap the current gap

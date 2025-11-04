@@ -5,15 +5,23 @@ import java.util.Random;
 
 /**
  * The {@code EulerPseudoprime} class implements the Euler primality test.
+  * The {@code EulerPseudoprime} 类 implements the Euler primality test.
  *
  * It is based on Euler’s criterion:
+  * 翻译：It is based on Euler’s criterion:
  * For an odd prime number {@code n} and any integer {@code a} coprime to {@code n}:
+  * For an odd 质数 {@code n} and any integer {@code a} coprime to {@code n}:
  *   a^((n-1)/2) ≡ (a/n) (mod n)
+  * 翻译：a^((n-1)/2) ≡ (a/n) (mod n)
  * where (a/n) is the Jacobi symbol.
+  * 翻译：where (a/n) is the Jacobi symbol.
  *
  * This algorithm is a stronger probabilistic test than Fermat’s test.
+  * This 算法 is a stronger probabi列表ic test than Fermat’s test.
  * It may still incorrectly identify a composite as “probably prime” (Euler pseudoprime),
+  * 翻译：It may still incorrectly identify a composite as “probably prime” (Euler pseudoprime),
  * but such cases are rare.
+  * 翻译：but such cases are rare.
  */
 public final class EulerPseudoprime {
 
@@ -25,11 +33,13 @@ public final class EulerPseudoprime {
 
     /**
      * Performs the Euler primality test for a given number.
+      * 翻译：Performs the Euler primality test for a given number.
      *
      * @param n     number to test (must be > 2 and odd)
      * @param trials number of random bases to test
      * @return {@code true} if {@code n} passes all Euler tests (probably prime),
      *         {@code false} if composite.
+      * 翻译：{@code false} if composite.
      */
     public static boolean isProbablePrime(BigInteger n, int trials) {
         if (n.compareTo(BigInteger.TWO) < 0) {
@@ -54,15 +64,17 @@ public final class EulerPseudoprime {
 
             // Euler's criterion: a^((n-1)/2) ≡ (a/n) (mod n)
             if (!modExp.equals(jacobi.mod(n))) {
-                return false; // definitely composite
+                return false; // definitely composite // 翻译：definitely composite
             }
         }
-        return true; // probably prime
+        return true; // probably prime // 翻译：probably prime
     }
 
     /**
      * Computes the Jacobi symbol (a/n).
+      * 翻译：Computes the Jacobi symbol (a/n).
      * Assumes n is positive and odd.
+      * 翻译：Assumes n is positive and odd.
      */
     public static int jacobiSymbol(BigInteger a, BigInteger n) {
         if (n.signum() <= 0 || n.mod(BigInteger.TWO).equals(BigInteger.ZERO)) {
@@ -97,6 +109,7 @@ public final class EulerPseudoprime {
 
     /**
      * Generates a random BigInteger between {@code min} and {@code max}, inclusive.
+      * 翻译：Generates a random BigInteger between {@code min} and {@code max}, inclusive.
      */
     private static BigInteger uniformRandom(BigInteger min, BigInteger max) {
         BigInteger result;

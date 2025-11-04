@@ -9,6 +9,7 @@ public final class Combinations {
 
     /**
      * Calculate of factorial
+      * Calculate of 阶乘
      *
      * @param n the number
      * @return factorial of given number
@@ -22,6 +23,7 @@ public final class Combinations {
 
     /**
      * Calculate combinations
+      * 翻译：Calculate combinations
      *
      * @param n first number
      * @param k second number
@@ -33,12 +35,19 @@ public final class Combinations {
 
     /**
      * The above method can exceed limit of long (overflow) when factorial(n) is
+      * The above 方法 can exceed limit of long (overflow) when 阶乘(n) is
      * larger than limits of long variable. Thus even if nCk is within range of
+      * 翻译：larger than limits of long variable. Thus even if nCk is within range of
      * long variable above reason can lead to incorrect result. This is an
+      * 翻译：long variable above reason can lead to incorrect result. This is an
      * optimized version of computing combinations. Observations: nC(k + 1) = (n
+      * optimized 版本 of computing combinations. Observations: nC(k + 1) = (n
      * - k) * nCk / (k + 1) We know the value of nCk when k = 1 which is nCk = n
+      * 翻译：- k) * nCk / (k + 1) We know the value of nCk when k = 1 which is nCk = n
      * Using this base value and above formula we can compute the next term
+      * 翻译：Using this base value and above formula we can compute the next term
      * nC(k+1)
+      * 翻译：nC(k+1)
      *
      * @param n
      * @param k

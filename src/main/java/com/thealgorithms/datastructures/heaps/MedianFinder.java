@@ -4,15 +4,23 @@ import java.util.PriorityQueue;
 
 /**
  * This class maintains the median of a dynamically changing data stream using
+  * This 类 maintains the median of a dynamically changing data stream using
  * two heaps: a max-heap and a min-heap. The max-heap stores the smaller half
+  * two 堆s: a max-堆 and a min-堆. The max-堆 stores the smaller half
  * of the numbers, and the min-heap stores the larger half.
+  * of the numbers, and the min-堆 stores the larger half.
  * This data structure ensures that retrieving the median is efficient.
+  * 翻译：This data structure ensures that retrieving the median is efficient.
  *
  * Time Complexity:
+  * 翻译：Time Complexity:
  * - Adding a number: O(log n) due to heap insertion.
+  * - Adding a number: O(log n) due to 堆 插入ion.
  * - Finding the median: O(1).
+  * 翻译：- Finding the median: O(1).
  *
  * Space Complexity: O(n), where n is the total number of elements added.
+  * 翻译：Space Complexity: O(n), where n is the total number of elements added.
  *
  * @author Hardvan
  */
@@ -25,7 +33,9 @@ public final class MedianFinder {
 
     /**
      * Adds a new number to the data stream. The number is placed in the appropriate
+      * 翻译：Adds a new number to the data stream. The number is placed in the appropriate
      * heap to maintain the balance between the two heaps.
+      * 堆 to maintain the balance between the two 堆s.
      *
      * @param num the number to be added to the data stream
      */
@@ -45,8 +55,11 @@ public final class MedianFinder {
 
     /**
      * Finds the median of the numbers added so far. If the total number of elements
+      * 翻译：Finds the median of the numbers added so far. If the total number of elements
      * is even, the median is the average of the two middle elements. If odd, the
+      * 翻译：is even, the median is the average of the two middle elements. If odd, the
      * median is the middle element from the max-heap.
+      * median is the middle element from the max-堆.
      *
      * @return the median of the numbers in the data stream
      */

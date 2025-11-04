@@ -2,14 +2,18 @@ package com.thealgorithms.maths;
 
 /**
  * Fibonacci: 0 1 1 2 3 5 8 13 21 ...
+  * 翻译：Fibonacci: 0 1 1 2 3 5 8 13 21 ...
  * This code checks Fibonacci Numbers up to 45th number.
+  * 翻译：This code checks Fibonacci Numbers up to 45th number.
  * Other checks fail because of 'long'-type overflow.
+  * 翻译：Other checks fail because of 'long'-type overflow.
  */
 public final class FibonacciNumberCheck {
     private FibonacciNumberCheck() {
     }
     /**
      * Check if a number is perfect square number
+      * 翻译：Check if a number is perfect square number
      *
      * @param number the number to be checked
      * @return <tt>true</tt> if {@code number} is a perfect square, otherwise
@@ -22,7 +26,9 @@ public final class FibonacciNumberCheck {
 
     /**
      * Check if a number is a Fibonacci number. This is true if and only if at
+      * 翻译：Check if a number is a Fibonacci number. This is true if and only if at
      * least one of 5x^2+4 or 5x^2-4 is a perfect square
+      * 翻译：least one of 5x^2+4 or 5x^2-4 is a perfect square
      *
      * @param number the number
      * @return <tt>true</tt> if {@code number} is a Fibonacci number, otherwise

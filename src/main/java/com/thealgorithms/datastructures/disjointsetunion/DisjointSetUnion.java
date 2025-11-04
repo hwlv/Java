@@ -2,7 +2,9 @@ package com.thealgorithms.datastructures.disjointsetunion;
 
 /**
  * Disjoint Set Union (DSU), also known as Union-Find, is a data structure that tracks a set of elements
+  * 翻译：Disjoint Set Union (DSU), also known as Union-Find, is a data structure that tracks a set of elements
  * partitioned into disjoint (non-overlapping) subsets. It supports two primary operations efficiently:
+  * 翻译：partitioned into disjoint (non-overlapping) subsets. It supports two primary operations efficiently:
  *
  * <ul>
  *     <li>Find: Determine which subset a particular element belongs to.</li>
@@ -15,6 +17,7 @@ public class DisjointSetUnion<T> {
 
     /**
      * Creates a new disjoint set containing the single specified element.
+      * 翻译：Creates a new disjoint set containing the single specified element.
      *
      * @param value the element to be placed in a new singleton set
      * @return a node representing the new set
@@ -25,7 +28,9 @@ public class DisjointSetUnion<T> {
 
     /**
      * Finds and returns the representative (root) of the set containing the given node.
+      * Finds and 返回s the representative (root) of the set containing the given 节点.
      * This method applies path compression to flatten the tree structure for future efficiency.
+      * 此方法 applies path compression to flatten the 树 structure for future efficiency.
      *
      * @param node the node whose set representative is to be found
      * @return the representative (root) node of the set
@@ -39,7 +44,9 @@ public class DisjointSetUnion<T> {
 
     /**
      * Merges the sets containing the two given nodes. Union by rank is used to attach the smaller tree under the larger one.
+      * Merges the sets containing the two given 节点s. Union by rank is used to attach the smaller 树 under the larger one.
      * If both sets have the same rank, one becomes the parent and its rank is incremented.
+      * 翻译：If both sets have the same rank, one becomes the parent and its rank is incremented.
      *
      * @param x a node in the first set
      * @param y a node in the second set
@@ -49,7 +56,7 @@ public class DisjointSetUnion<T> {
         Node<T> rootY = findSet(y);
 
         if (rootX == rootY) {
-            return; // They are already in the same set
+            return; // They are already in the same set // 翻译：They are already in the same set
         }
         // Merging happens based on rank of node, this is done to avoid long chaining of nodes and reduce time
         // to find root of the component. Idea is to attach small components in big, instead of other way around.

@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * A utility class for calculating the persistence of a number.
+  * A utility 类 for calculating the persistence of a number.
  *
  * <p>This class provides methods to calculate:
  * <ul>
@@ -21,9 +22,11 @@ public final class NumberPersistence {
 
     /**
      * Calculates the multiplicative persistence of a given number.
+      * 翻译：Calculates the multiplicative persistence of a given number.
      *
      * <p>Multiplicative persistence is the number of steps required to reduce a number to a single digit
      * by multiplying its digits repeatedly.
+      * 翻译：by multiplying its digits repeatedly.
      *
      * @param num the number to calculate persistence for; must be non-negative
      * @return the multiplicative persistence of the number
@@ -50,9 +53,11 @@ public final class NumberPersistence {
 
     /**
      * Calculates the additive persistence of a given number.
+      * 翻译：Calculates the additive persistence of a given number.
      *
      * <p>Additive persistence is the number of steps required to reduce a number to a single digit
      * by summing its digits repeatedly.
+      * 翻译：by summing its digits repeatedly.
      *
      * @param num the number to calculate persistence for; must be non-negative
      * @return the additive persistence of the number

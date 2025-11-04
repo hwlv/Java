@@ -6,11 +6,13 @@ import java.util.List;
 
 /**
  * StrandSort class implementing the SortAlgorithm interface using arrays.
+  * StrandSort 类 implementing the SortAlgorithm 接口 using 数组s.
  */
 public final class StrandSort implements SortAlgorithm {
 
     /**
      * Sorts the given array using the Strand Sort algorithm.
+      * Sorts the given 数组 using the Strand Sort 算法.
      *
      * @param <T> The type of elements to be sorted, must be Comparable.
      * @param array The array to be sorted.
@@ -25,6 +27,7 @@ public final class StrandSort implements SortAlgorithm {
 
     /**
      * Strand Sort algorithm that sorts a list.
+      * Strand Sort 算法 that 排序 a 列表.
      *
      * @param <T> The type of elements to be sorted, must be Comparable.
      * @param list The list to be sorted.
@@ -53,6 +56,7 @@ public final class StrandSort implements SortAlgorithm {
 
     /**
      * Merges two sorted lists into one sorted list.
+      * Merges two sorted 列表s into one sorted 列表.
      *
      * @param <T> The type of elements to be sorted, must be Comparable.
      * @param left The first sorted list.

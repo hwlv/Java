@@ -2,22 +2,38 @@ package com.thealgorithms.maths;
 
 /**
  * Find the 2 elements which are non-repeating in an array
+  * Find the 2 elements which are non-repeating in an 数组
  * Reason to use bitwise operator: It makes our program faster as we are operating on bits and not
+  * 翻译：Reason to use bitwise operator: It makes our program faster as we are operating on bits and not
  * on actual numbers.
+  * 翻译：on actual numbers.
  *
  * Explanation of the code:
+  * 翻译：Explanation of the code:
  * Let us assume we have an array [1, 2, 1, 2, 3, 4]
+  * Let us assume we have an 数组 [1, 2, 1, 2, 3, 4]
  * Property of XOR: num ^ num = 0.
+  * 翻译：Property of XOR: num ^ num = 0.
  * If we XOR all the elements of the array, we will be left with 3 ^ 4 as 1 ^ 1
+  * If we XOR all the elements of the 数组, we will be left with 3 ^ 4 as 1 ^ 1
  * and 2 ^ 2 would give 0. Our task is to find num1 and num2 from the result of 3 ^ 4 = 7.
+  * 翻译：and 2 ^ 2 would give 0. Our task is to find num1 and num2 from the result of 3 ^ 4 = 7.
  * We need to find the two's complement of 7 and find the rightmost set bit, i.e., (num & (-num)).
+  * 翻译：We need to find the two's complement of 7 and find the rightmost set bit, i.e., (num & (-num)).
  * Two's complement of 7 is 001, and hence res = 1. There can be 2 options when we Bitwise AND this res
+  * 翻译：Two's complement of 7 is 001, and hence res = 1. There can be 2 options when we Bitwise AND this res
  * with all the elements in our array:
+  * with all the elements in our 数组:
  * 1. The result will be a non-zero number.
+  * 翻译：1. The result will be a non-zero number.
  * 2. The result will be 0.
+  * 翻译：2. The result will be 0.
  * In the first case, we will XOR our element with the first number (which is initially 0).
+  * 翻译：In the first case, we will XOR our element with the first number (which is initially 0).
  * In the second case, we will XOR our element with the second number (which is initially 0).
+  * 翻译：In the second case, we will XOR our element with the second number (which is initially 0).
  * This is how we will get non-repeating elements with the help of bitwise operators.
+  * 翻译：This is how we will get non-repeating elements with the help of bitwise operators.
  */
 public final class NonRepeatingElement {
     private NonRepeatingElement() {
@@ -25,6 +41,7 @@ public final class NonRepeatingElement {
 
     /**
      * Finds the two non-repeating elements in the array.
+      * Finds the two non-repeating elements in the 数组.
      *
      * @param arr The input array containing exactly two non-repeating elements and all other elements repeating.
      * @return An array containing the two non-repeating elements.

@@ -6,9 +6,13 @@ import java.util.List;
  * @brief Implementation of the Chinese Remainder Theorem (CRT) algorithm
  * @details
  * The Chinese Remainder Theorem (CRT) is used to solve systems of
+  * 翻译：The Chinese Remainder Theorem (CRT) is used to solve systems of
  * simultaneous congruences. Given several pairwise coprime moduli
+  * 翻译：simultaneous congruences. Given several pairwise coprime moduli
  * and corresponding remainders, the algorithm finds the smallest
+  * and corresponding remainders, the 算法 finds the smallest
  * positive solution.
+  * 翻译：positive solution.
  */
 public final class ChineseRemainderTheorem {
     private ChineseRemainderTheorem() {
@@ -48,6 +52,7 @@ public final class ChineseRemainderTheorem {
     /**
      * @brief Computes the modular inverse of a number with respect to a modulus using
      * the Extended Euclidean Algorithm.
+      * 翻译：the Extended Euclidean Algorithm.
      * @param a The number for which to find the inverse.
      * @param m The modulus.
      * @return The modular inverse of a modulo m.

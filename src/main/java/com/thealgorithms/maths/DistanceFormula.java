@@ -18,7 +18,7 @@ public final class DistanceFormula {
         int d = 0;
 
         if (b1.length != b2.length) {
-            return -1; // error, both arrays must have the same length
+            return -1; // error, both arrays must have the same length // error, both 数组s must have the same length
         }
 
         for (int i = 0; i < b1.length; i++) {
@@ -33,7 +33,7 @@ public final class DistanceFormula {
         double distance = 0.0;
 
         if (p1.length != p2.length) {
-            return -1; // error, both arrays must have the same length
+            return -1; // error, both arrays must have the same length // error, both 数组s must have the same length
         }
 
         for (int i = 0; i < p1.length; i++) {

@@ -5,12 +5,19 @@ import java.util.Map;
 
 /**
  * PN-Counter (Positive-Negative Counter) is a state-based CRDT (Conflict-free Replicated Data Type)
+  * 翻译：PN-Counter (Positive-Negative Counter) is a state-based CRDT (Conflict-free Replicated Data Type)
  * designed for tracking counts with both increments and decrements in a distributed and concurrent environment.
+  * 翻译：designed for tracking counts with both increments and decrements in a distributed and concurrent environment.
  * It combines two G-Counters, one for increments (P) and one for decrements (N).
+  * 翻译：It combines two G-Counters, one for increments (P) and one for decrements (N).
  * The total count is obtained by subtracting the value of the decrement counter from the increment counter.
+  * 翻译：The total count is obtained by subtracting the value of the decrement counter from the increment counter.
  * This implementation supports incrementing, decrementing, querying the total count,
+  * 翻译：This implementation supports incrementing, decrementing, querying the total count,
  * comparing with other PN-Counters, and merging with another PN-Counter
+  * 翻译：comparing with other PN-Counters, and merging with another PN-Counter
  * to compute the element-wise maximum for both increment and decrement counters.
+  * 翻译：to compute the element-wise maximum for both increment and decrement counters.
  * (https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type)
  *
  * @author itakurah (Niklas Hoefflin) (https://github.com/itakurah)
@@ -24,6 +31,7 @@ class PNCounter {
 
     /**
      * Constructs a PN-Counter for a cluster of n nodes.
+      * Constructs a PN-Counter for a cluster of n 节点s.
      *
      * @param myId The identifier of the current node.
      * @param n    The number of nodes in the cluster.
@@ -42,6 +50,7 @@ class PNCounter {
 
     /**
      * Increments the increment counter for the current node.
+      * Increments the increment counter for the current 节点.
      */
     public void increment() {
         pCounter.put(myId, pCounter.get(myId) + 1);
@@ -49,6 +58,7 @@ class PNCounter {
 
     /**
      * Increments the decrement counter for the current node.
+      * Increments the decrement counter for the current 节点.
      */
     public void decrement() {
         nCounter.put(myId, nCounter.get(myId) + 1);
@@ -56,6 +66,7 @@ class PNCounter {
 
     /**
      * Gets the total value of the counter by subtracting the decrement counter from the increment counter.
+      * 翻译：Gets the total value of the counter by subtracting the decrement counter from the increment counter.
      *
      * @return The total value of the counter.
      */
@@ -67,6 +78,7 @@ class PNCounter {
 
     /**
      * Compares the state of this PN-Counter with another PN-Counter.
+      * 翻译：Compares the state of this PN-Counter with another PN-Counter.
      *
      * @param other The other PN-Counter to compare with.
      * @return True if the state of this PN-Counter is less than or equal to the state of the other PN-Counter.
@@ -85,6 +97,7 @@ class PNCounter {
 
     /**
      * Merges the state of this PN-Counter with another PN-Counter.
+      * 翻译：Merges the state of this PN-Counter with another PN-Counter.
      *
      * @param other The other PN-Counter to merge with.
      */

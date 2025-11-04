@@ -5,7 +5,9 @@ import java.util.List;
 
 /**
  * Class for calculating the Fast Fourier Transform (FFT) of a discrete signal
+  * 翻译：Class for calculating the Fast Fourier Transform (FFT) of a discrete signal
  * using the Bluestein's algorithm.
+  * using the Bluestein's 算法.
  *
  * @author Ioannis Karavitsis
  * @version 1.0
@@ -16,14 +18,17 @@ public final class FFTBluestein {
 
     /**
      * Bluestein's FFT Algorithm.
+      * 翻译：Bluestein's FFT Algorithm.
      *
      * <p>
      * More info:
+      * 翻译：More info:
      * https://en.wikipedia.org/wiki/Chirp_Z-transform#Bluestein.27s_algorithm
      * http://tka4.org/materials/lib/Articles-Books/Numerical%20Algorithms/Hartley_Trasform/Bluestein%27s%20FFT%20algorithm%20-%20Wikipedia,%20the%20free%20encyclopedia.htm
      *
      * @param x The discrete signal which is then converted to the FFT or the
      * IFFT of signal x.
+      * 翻译：IFFT of signal x.
      * @param inverse True if you want to find the inverse FFT.
      */
     public static void fftBluestein(List<FFT.Complex> x, boolean inverse) {

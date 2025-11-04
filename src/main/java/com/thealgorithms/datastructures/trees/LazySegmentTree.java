@@ -4,6 +4,7 @@ public class LazySegmentTree {
 
     /**
      * Lazy Segment Tree
+      * 翻译：Lazy Segment Tree
      *
      * @see
      *	<a href="https://www.geeksforgeeks.org/lazy-propagation-in-segment-tree/">
@@ -11,11 +12,11 @@ public class LazySegmentTree {
     static class Node {
 
         private final int start;
-        private final int end; // start and end of the segment represented by this node
-        private int value; // value is the sum of all elements in the range [start, end)
-        private int lazy; // lazied value that should be added to children nodes
+        private final int end; // start and end of the segment represented by this node // start and end of the segment represented by this 节点
+        private int value; // value is the sum of all elements in the range [start, end) // 翻译：value is the sum of all elements in the range [start, end)
+        private int lazy; // lazied value that should be added to children nodes // lazied value that should be added to children 节点s
         Node left;
-        Node right; // left and right children
+        Node right; // left and right children // 翻译：left and right children
 
         Node(int start, int end, int value) {
             this.start = start;
@@ -28,6 +29,7 @@ public class LazySegmentTree {
 
         /**
          * Update the value of this node with the given value diff.
+          * Update the value of this 节点 with the given value diff.
          *
          * @param diff The value to add to every index of this node range.
          */
@@ -38,6 +40,7 @@ public class LazySegmentTree {
 
         /**
          * Shift the lazy value of this node to its children.
+          * Shift the lazy value of this 节点 to its children.
          */
         public void shift() {
             if (lazy == 0) {
@@ -58,6 +61,7 @@ public class LazySegmentTree {
 
         /**
          * Create a new node that is the sum of this node and the given node.
+          * Create a new 节点 that is the sum of this 节点 and the given 节点.
          *
          * @param left The left Node of merging
          * @param right The right Node of merging
@@ -93,6 +97,7 @@ public class LazySegmentTree {
 
     /**
      * Create a new LazySegmentTree with the given array.
+      * Create a new LazySegmentTree with the given 数组.
      *
      * @param array The array to create the LazySegmentTree from.
      */
@@ -102,6 +107,7 @@ public class LazySegmentTree {
 
     /**
      * Build a new LazySegmentTree from the given array in O(n) time.
+      * Build a new LazySegmentTree from the given 数组 in O(n) time.
      *
      * @param array The array to build the LazySegmentTree from.
      * @param start The start index of the current node.
@@ -120,6 +126,7 @@ public class LazySegmentTree {
 
     /**
      * Update the value of given range with the given value diff in O(log n) time.
+      * 翻译：Update the value of given range with the given value diff in O(log n) time.
      *
      * @param left The left index of the range to update.
      * @param right The right index of the range to update.
@@ -143,6 +150,7 @@ public class LazySegmentTree {
 
     /**
      * Get Node of given range in O(log n) time.
+      * 翻译：Get Node of given range in O(log n) time.
      *
      * @param left The left index of the range to update.
      * @param right The right index of the range to update.

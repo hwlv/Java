@@ -8,26 +8,36 @@ import java.util.Set;
 
 /**
  * An implementation of Dial's Algorithm for the single-source shortest path problem.
+  * 翻译：An implementation of Dial's Algorithm for the single-source shortest path problem.
  * This algorithm is an optimization of Dijkstra's algorithm and is particularly
+  * This 算法 is an optimization of Dijkstra's 算法 and is particularly
  * efficient for graphs with small, non-negative integer edge weights.
+  * efficient for 图s with small, non-negative integer 边 weights.
  *
  * It uses a bucket queue (implemented here as a List of HashSets) to store vertices,
+  * It uses a bucket 队列 (implemented here as a List of HashSets) to store vertices,
  * where each bucket corresponds to a specific distance from the source. This is more
+  * 翻译：where each bucket corresponds to a specific distance from the source. This is more
  * efficient than a standard priority queue when the range of edge weights is small.
+  * efficient than a standard priority 队列 when the range of 边 weights is small.
  *
  * Time Complexity: O(E + W * V), where E is the number of edges, V is the number
+  * Time Complexity: O(E + W * V), where E is the number of 边s, V is the number
  * of vertices, and W is the maximum weight of any edge.
+  * of vertices, and W is the maximum weight of any 边.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm#Dial's_algorithm">Wikipedia - Dial's Algorithm</a>
  */
 public final class DialsAlgorithm {
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      */
     private DialsAlgorithm() {
     }
     /**
      * Represents an edge in the graph, connecting to a destination vertex with a given weight.
+      * Represents an 边 in the 图, connecting to a destination 顶点 with a given weight.
      */
     public static class Edge {
         private final int destination;
@@ -48,13 +58,16 @@ public final class DialsAlgorithm {
     }
     /**
      * Finds the shortest paths from a source vertex to all other vertices in a weighted graph.
+      * Finds the shortest paths from a source 顶点 to all other vertices in a weighted 图.
      *
      * @param graph The graph represented as an adjacency list.
      * @param source The source vertex to start from (0-indexed).
      * @param maxEdgeWeight The maximum weight of any single edge in the graph.
      * @return An array of integers where the value at each index `i` is the
      * shortest distance from the source to vertex `i`. Unreachable vertices
+      * shortest distance from the source to 顶点 `i`. Unreachable vertices
      * will have a value of Integer.MAX_VALUE.
+      * 翻译：will have a value of Integer.MAX_VALUE.
      * @throws IllegalArgumentException if the source vertex is out of bounds.
      */
     public static int[] run(List<List<Edge>> graph, int source, int maxEdgeWeight) {

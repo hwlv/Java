@@ -5,6 +5,7 @@ import java.util.List;
 
 /**
  * Boruvka's algorithm to find Minimum Spanning Tree
+  * Boruvka's 算法 to find Minimum Spanning Tree
  * (https://en.wikipedia.org/wiki/Bor%C5%AFvka%27s_algorithm)
  *
  * @author itakurah (https://github.com/itakurah)
@@ -16,6 +17,7 @@ final class BoruvkaAlgorithm {
 
     /**
      * Represents an edge in the graph
+      * Represents an 边 in the 图
      */
     static class Edge {
         final int src;
@@ -31,6 +33,7 @@ final class BoruvkaAlgorithm {
 
     /**
      * Represents the graph
+      * Represents the 图
      */
     static class Graph {
         final int vertex;
@@ -38,6 +41,7 @@ final class BoruvkaAlgorithm {
 
         /**
          * Constructor for the graph
+          * Constructor for the 图
          *
          * @param vertex number of vertices
          * @param edges  list of edges
@@ -61,6 +65,7 @@ final class BoruvkaAlgorithm {
 
     /**
      * Represents a subset for Union-Find operations
+      * 翻译：Represents a subset for Union-Find operations
      */
     private static class Component {
         int parent;
@@ -74,6 +79,7 @@ final class BoruvkaAlgorithm {
 
     /**
      * Represents the state of Union-Find components and the result list
+      * Represents the state of Union-Find components and the result 列表
      */
     private static class BoruvkaState {
         List<Edge> result;
@@ -88,6 +94,7 @@ final class BoruvkaAlgorithm {
 
         /**
          * Adds the cheapest edges to the result list and performs Union operation on the subsets.
+          * Adds the c堆est 边s to the result 列表 and performs Union operation on the subsets.
          *
          * @param cheapest Array containing the cheapest edge for each subset.
          */
@@ -107,6 +114,7 @@ final class BoruvkaAlgorithm {
 
         /**
          * Checks if there are more edges to add to the result list
+          * Checks if there are more 边s to add to the result 列表
          *
          * @return true if there are more edges to add, false otherwise
          */
@@ -116,6 +124,7 @@ final class BoruvkaAlgorithm {
 
         /**
          * Computes the cheapest edges for each subset in the Union-Find structure.
+          * Computes the c堆est 边s for each subset in the Union-Find structure.
          *
          * @return an array containing the cheapest edge for each subset.
          */
@@ -139,6 +148,7 @@ final class BoruvkaAlgorithm {
 
         /**
          * Initializes subsets for Union-Find
+          * 翻译：Initializes subsets for Union-Find
          *
          * @param graph the graph
          * @return the initialized subsets
@@ -154,6 +164,7 @@ final class BoruvkaAlgorithm {
 
     /**
      * Finds the parent of the subset using path compression
+      * 翻译：Finds the parent of the subset using path compression
      *
      * @param components array of subsets
      * @param i          index of the subset
@@ -168,6 +179,7 @@ final class BoruvkaAlgorithm {
 
     /**
      * Performs the Union operation for Union-Find
+      * 翻译：Performs the Union operation for Union-Find
      *
      * @param components array of subsets
      * @param x          index of the first subset
@@ -189,6 +201,7 @@ final class BoruvkaAlgorithm {
 
     /**
      * Boruvka's algorithm to find the Minimum Spanning Tree
+      * Boruvka's 算法 to find the Minimum Spanning Tree
      *
      * @param graph the graph
      * @return list of edges in the Minimum Spanning Tree
@@ -205,6 +218,7 @@ final class BoruvkaAlgorithm {
 
     /**
      * Checks if the edge vertices are in a valid range
+      * Checks if the 边 vertices are in a valid range
      *
      * @param vertex     the vertex to check
      * @param upperBound the upper bound for the vertex range

@@ -2,11 +2,13 @@ package com.thealgorithms.sorts;
 
 /**
  * Class that implements the Selection Sort algorithm using recursion.
+  * Class that implements the 选择排序 算法 using 递归.
  */
 public class SelectionSortRecursive implements SortAlgorithm {
 
     /**
      * Sorts an array using recursive selection sort.
+      * Sorts an 数组 using recursive selection sort.
      *
      * @param array the array to be sorted
      * @param <T>   the type of elements in the array (must be Comparable)
@@ -22,6 +24,7 @@ public class SelectionSortRecursive implements SortAlgorithm {
 
     /**
      * Recursively sorts the array using selection sort.
+      * Recursively 排序 the 数组 using selection sort.
      *
      * @param array the array to be sorted
      * @param index the current index to start sorting from
@@ -40,6 +43,7 @@ public class SelectionSortRecursive implements SortAlgorithm {
 
     /**
      * Finds the index of the minimum element in the array starting from the given index.
+      * Finds the index of the minimum element in the 数组 starting from the given index.
      *
      * @param array the array to search
      * @param start the starting index for the search

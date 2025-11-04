@@ -2,6 +2,7 @@ package com.thealgorithms.sorts;
 
 /**
  * Dual Pivot Quick Sort Algorithm
+  * Dual Pivot 快速排序 Algorithm
  *
  * @author Debasish Biswas (https://github.com/debasishbsws) *
  * @see SortAlgorithm
@@ -10,6 +11,7 @@ public class DualPivotQuickSort implements SortAlgorithm {
 
     /**
      * Sorts an array using the Dual Pivot QuickSort algorithm.
+      * Sorts an 数组 using the Dual Pivot QuickSort 算法.
      *
      * @param array The array to be sorted
      * @param <T>   The type of elements in the array, which must be comparable
@@ -27,6 +29,7 @@ public class DualPivotQuickSort implements SortAlgorithm {
 
     /**
      * Recursively applies the Dual Pivot QuickSort algorithm to subarrays.
+      * Recursively applies the Dual Pivot QuickSort 算法 to sub数组s.
      *
      * @param array The array to be sorted
      * @param left  The starting index of the subarray
@@ -45,6 +48,7 @@ public class DualPivotQuickSort implements SortAlgorithm {
 
     /**
      * Partitions the array into three parts using two pivots.
+      * Partitions the 数组 into three parts using two pivots.
      *
      * @param array The array to be partitioned
      * @param left  The starting index for partitioning

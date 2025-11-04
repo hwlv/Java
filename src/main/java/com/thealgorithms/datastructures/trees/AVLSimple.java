@@ -2,9 +2,13 @@ package com.thealgorithms.datastructures.trees;
 
 /*
 * Avl is algo that balance itself while adding new alues to tree
+ * Avl is algo that balance itself while adding new alues to 树
 * by rotating branches of binary tree and make itself Binary seaarch tree
+ * by rotating branches of binary 树 and make itself Binary seaarch 树
 * there are four cases which has to tackle
+ * 翻译：there are four cases which has to tackle
 * rotating - left right ,left left,right right,right left
+ * 翻译：rotating - left right ,left left,right right,right left
 
 Test Case:
 

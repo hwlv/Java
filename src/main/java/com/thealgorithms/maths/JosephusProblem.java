@@ -2,9 +2,13 @@ package com.thealgorithms.maths;
 
 /**
  * There are n friends that are playing a game. The friends are sitting in a circle and are
+  * 翻译：There are n friends that are playing a game. The friends are sitting in a circle and are
  * numbered from 1 to n in clockwise order. More formally, moving clockwise from the ith friend
+  * 翻译：numbered from 1 to n in clockwise order. More formally, moving clockwise from the ith friend
  * brings you to the (i+1)th friend for 1 <= i < n, and moving clockwise from the nth friend brings
+  * 翻译：brings you to the (i+1)th friend for 1 <= i < n, and moving clockwise from the nth friend brings
  * you to the 1st friend.
+  * 翻译：you to the 1st friend.
 
    The rules of the game are as follows:
 
@@ -23,6 +27,7 @@ public final class JosephusProblem {
 
     /**
      * Find the Winner of the Circular Game.
+      * 翻译：Find the Winner of the Circular Game.
      *
      * @param number of friends, n, and an integer k
      * @return return the winner of the game

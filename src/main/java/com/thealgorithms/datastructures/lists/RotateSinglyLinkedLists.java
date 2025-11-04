@@ -2,18 +2,26 @@ package com.thealgorithms.datastructures.lists;
 
 /**
  * The RotateSinglyLinkedLists class provides a method to rotate a singly linked list
+  * The RotateSinglyLinkedLists 类 provides a 方法 to rotate a singly linked 列表
  * to the right by a specified number of positions.
+  * 翻译：to the right by a specified number of positions.
  * <p>
  * In a right rotation by `k` steps, each node in the list moves `k` positions to the right.
+  * In a right rotation by `k` steps, each 节点 in the 列表 moves `k` positions to the right.
  * Nodes that are rotated off the end of the list are placed back at the beginning.
+  * Nodes that are rotated off the end of the 列表 are placed back at the beginning.
  * </p>
  * <p>
  * Example:
+  * 翻译：Example:
  * Given linked list: 1 -> 2 -> 3 -> 4 -> 5 and k = 2, the output will be:
+  * Given linked 列表: 1 -> 2 -> 3 -> 4 -> 5 and k = 2, the output will be:
  * 4 -> 5 -> 1 -> 2 -> 3.
+  * 翻译：4 -> 5 -> 1 -> 2 -> 3.
  * </p>
  * <p>
  * Edge Cases:
+  * 翻译：Edge Cases:
  * <ul>
  *   <li>If the list is empty, returns null.</li>
  *   <li>If `k` is 0 or a multiple of the list length, the list remains unchanged.</li>
@@ -21,6 +29,7 @@ package com.thealgorithms.datastructures.lists;
  * </p>
  * <p>
  * Complexity:
+  * 翻译：Complexity:
  * <ul>
  *   <li>Time Complexity: O(n), where n is the number of nodes in the linked list.</li>
  *   <li>Space Complexity: O(1), as we only use a constant amount of additional space.</li>
@@ -33,6 +42,7 @@ public class RotateSinglyLinkedLists {
 
     /**
      * Rotates a singly linked list to the right by `k` positions.
+      * Rotates a singly linked 列表 to the right by `k` positions.
      *
      * @param head The head node of the singly linked list.
      * @param k The number of positions to rotate the list to the right.

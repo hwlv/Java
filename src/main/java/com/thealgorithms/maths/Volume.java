@@ -7,6 +7,7 @@ public final class Volume {
 
     /**
      * Calculate the volume of a cube.
+      * 翻译：Calculate the volume of a cube.
      *
      * @param sideLength length of the given cube's sides
      * @return volume of the given cube
@@ -17,6 +18,7 @@ public final class Volume {
 
     /**
      * Calculate the volume of a cuboid.
+      * 翻译：Calculate the volume of a cuboid.
      *
      * @param width  width of given cuboid
      * @param height height of given cuboid
@@ -29,6 +31,7 @@ public final class Volume {
 
     /**
      * Calculate the volume of a sphere.
+      * 翻译：Calculate the volume of a sphere.
      *
      * @param radius radius of given sphere
      * @return volume of given sphere
@@ -39,6 +42,7 @@ public final class Volume {
 
     /**
      * Calculate volume of a cylinder
+      * 翻译：Calculate volume of a cylinder
      *
      * @param radius radius of the given cylinder's floor
      * @param height height of the given cylinder
@@ -50,6 +54,7 @@ public final class Volume {
 
     /**
      * Calculate the volume of a hemisphere.
+      * 翻译：Calculate the volume of a hemisphere.
      *
      * @param radius radius of given hemisphere
      * @return volume of given hemisphere
@@ -60,6 +65,7 @@ public final class Volume {
 
     /**
      * Calculate the volume of a cone.
+      * 翻译：Calculate the volume of a cone.
      *
      * @param radius radius of given cone
      * @param height of given cone
@@ -71,6 +77,7 @@ public final class Volume {
 
     /**
      * Calculate the volume of a prism.
+      * 翻译：Calculate the volume of a prism.
      *
      * @param baseArea  area of the given prism's base
      * @param height of given prism
@@ -82,6 +89,7 @@ public final class Volume {
 
     /**
      * Calculate the volume of a pyramid.
+      * 翻译：Calculate the volume of a pyramid.
      *
      * @param baseArea   of the given pyramid's base
      * @param height of given pyramid
@@ -93,6 +101,7 @@ public final class Volume {
 
     /**
      * Calculate the volume of a frustum of a cone.
+      * 翻译：Calculate the volume of a frustum of a cone.
      *
      * @param r1 radius of the top of the frustum
      * @param r2 radius of the bottom of the frustum

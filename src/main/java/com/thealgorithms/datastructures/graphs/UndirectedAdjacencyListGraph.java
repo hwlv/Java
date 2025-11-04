@@ -9,6 +9,7 @@ public class UndirectedAdjacencyListGraph {
 
     /**
      * Adds a new node to the graph by adding an empty HashMap for its neighbors.
+      * Adds a new 节点 to the 图 by adding an empty HashMap for its neighbors.
      * @return the index of the newly added node in the adjacency list
      */
     public int addNode() {
@@ -18,7 +19,9 @@ public class UndirectedAdjacencyListGraph {
 
     /**
      * Adds an undirected edge between the origin node (@orig) and the destination node (@dest) with the specified weight.
+      * Adds an undirected 边 between the origin 节点 (@orig) and the destination 节点 (@dest) with the specified weight.
      * If the edge already exists, no changes are made.
+      * If the 边 already exists, no changes are made.
      * @param orig the index of the origin node
      * @param dest the index of the destination node
      * @param weight the weight of the edge between @orig and @dest
@@ -41,6 +44,7 @@ public class UndirectedAdjacencyListGraph {
 
     /**
      * Returns the set of all adjacent nodes (neighbors) for the given node.
+      * Returns the set of all adjacent 节点s (neighbors) for the given 节点.
      * @param node the index of the node whose neighbors are to be retrieved
      * @return a HashSet containing the indices of all neighboring nodes
      */
@@ -50,7 +54,9 @@ public class UndirectedAdjacencyListGraph {
 
     /**
      * Returns the weight of the edge between the origin node (@orig) and the destination node (@dest).
+      * Returns the weight of the 边 between the origin 节点 (@orig) and the destination 节点 (@dest).
      * If no edge exists, returns null.
+      * If no 边 exists, 返回s null.
      * @param orig the index of the origin node
      * @param dest the index of the destination node
      * @return the weight of the edge between @orig and @dest, or null if no edge exists
@@ -61,6 +67,7 @@ public class UndirectedAdjacencyListGraph {
 
     /**
      * Returns the number of nodes currently in the graph.
+      * Returns the number of 节点s currently in the 图.
      * @return the number of nodes in the graph
      */
     public int size() {

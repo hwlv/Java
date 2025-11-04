@@ -5,8 +5,11 @@ public final class MaxValue {
     }
     /**
      * Returns the greater of two {@code int} values. That is, the result is the
+      * 翻译：Returns the greater of two {@code int} values. That is, the result is the
      * argument closer to the value of {@link Integer#MAX_VALUE}. If the
+      * 翻译：argument closer to the value of {@link Integer#MAX_VALUE}. If the
      * arguments have the same value, the result is that same value.
+      * 翻译：arguments have the same value, the result is that same value.
      *
      * @param a an argument.
      * @param b another argument.

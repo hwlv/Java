@@ -4,6 +4,7 @@ import com.thealgorithms.maths.Prime.PrimeCheck;
 
 /**
  * A utility class to check whether a number is a Germain prime or a Safe prime.
+  * A utility 类 to check whether a number is a Germain prime or a Safe prime.
  *
  * <p>This class provides methods to:
  * <ul>
@@ -29,6 +30,7 @@ public final class GermainPrimeAndSafePrime {
 
     /**
      * Checks if a number is a Germain prime.
+      * 翻译：Checks if a number is a Germain prime.
      *
      * <p>A Germain prime is a prime number p such that 2p + 1 is also prime.
      *
@@ -46,6 +48,7 @@ public final class GermainPrimeAndSafePrime {
 
     /**
      * Checks if a number is a Safe prime.
+      * 翻译：Checks if a number is a Safe prime.
      *
      * <p>A Safe prime is a prime number p such that (p - 1) / 2 is also prime.
      *

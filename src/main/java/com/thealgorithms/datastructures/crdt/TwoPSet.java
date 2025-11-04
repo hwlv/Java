@@ -5,11 +5,17 @@ import java.util.Set;
 
 /**
  * TwoPhaseSet (2P-Set) is a state-based CRDT (Conflict-free Replicated Data Type) designed for managing sets
+  * 翻译：TwoPhaseSet (2P-Set) is a state-based CRDT (Conflict-free Replicated Data Type) designed for managing sets
  * with support for both addition and removal operations in a distributed and concurrent environment.
+  * 翻译：with support for both addition and removal operations in a distributed and concurrent environment.
  * It combines two G-Sets (grow-only sets) - one set for additions and another set (tombstone set) for removals.
+  * 翻译：It combines two G-Sets (grow-only sets) - one set for additions and another set (tombstone set) for removals.
  * Once an element is removed and placed in the tombstone set, it cannot be re-added, adhering to "remove-wins" semantics.
+  * 翻译：Once an element is removed and placed in the tombstone set, it cannot be re-added, adhering to "remove-wins" semantics.
  * This implementation supports querying the presence of elements, adding elements, removing elements,
+  * 翻译：This implementation supports querying the presence of elements, adding elements, removing elements,
  * comparing with other 2P-Sets, and merging two 2P-Sets while preserving the remove-wins semantics.
+  * 翻译：comparing with other 2P-Sets, and merging two 2P-Sets while preserving the remove-wins semantics.
  * (https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type)
  *
  * @author itakurah (Niklas Hoefflin) (https://github.com/itakurah)
@@ -21,6 +27,7 @@ public class TwoPSet<T> {
 
     /**
      * Constructs an empty Two-Phase Set.
+      * 翻译：Constructs an empty Two-Phase Set.
      */
     public TwoPSet() {
         this.setA = new HashSet<>();
@@ -29,6 +36,7 @@ public class TwoPSet<T> {
 
     /**
      * Checks if an element is in the set and has not been removed.
+      * 翻译：Checks if an element is in the set and has not been removed.
      *
      * @param element The element to be checked.
      * @return True if the element is in the set and has not been removed, otherwise false.
@@ -39,6 +47,7 @@ public class TwoPSet<T> {
 
     /**
      * Adds an element to the set.
+      * 翻译：Adds an element to the set.
      *
      * @param element The element to be added.
      */
@@ -48,6 +57,7 @@ public class TwoPSet<T> {
 
     /**
      * Removes an element from the set. The element will be placed in the tombstone set.
+      * 翻译：Removes an element from the set. The element will be placed in the tombstone set.
      *
      * @param element The element to be removed.
      */
@@ -59,6 +69,7 @@ public class TwoPSet<T> {
 
     /**
      * Compares the current 2P-Set with another 2P-Set.
+      * 翻译：Compares the current 2P-Set with another 2P-Set.
      *
      * @param otherSet The other 2P-Set to compare with.
      * @return True if both SetA and SetR are subset, otherwise false.
@@ -69,6 +80,7 @@ public class TwoPSet<T> {
 
     /**
      * Merges the current 2P-Set with another 2P-Set.
+      * 翻译：Merges the current 2P-Set with another 2P-Set.
      *
      * @param otherSet The other 2P-Set to merge with.
      * @return A new 2P-Set containing the merged elements.

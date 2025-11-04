@@ -2,16 +2,24 @@ package com.thealgorithms.maths;
 
 /*
  *To learn about the method, visit the link below :
+  * To learn about the 方法, visit the link below :
  * https://en.wikipedia.org/wiki/Newton%27s_method
  *
  * To obtain the square root, no built-in functions should be used
+  * To obtain the square root, no built-in 函数s should be used
  *
  * The formula to calculate the root is : root = 0.5(x + n/x),
+  * The formula to 计算 the root is : root = 0.5(x + n/x),
  * here, n is the no. whose square root has to be calculated and
+  * here, n is the no. whose square root has to be 计算d and
  * x has to be guessed such that, the calculation should result into
+  * 翻译：x has to be guessed such that, the calculation should result into
  * the square root of n.
+  * 翻译：the square root of n.
  * And the root will be obtained when the error < 0.5 or the precision value can also
+  * 翻译：And the root will be obtained when the error < 0.5 or the precision value can also
  * be changed according to the user preference.
+  * 翻译：be changed according to the user preference.
  */
 
 public final class SquareRootWithNewtonRaphsonMethod {
@@ -19,12 +27,12 @@ public final class SquareRootWithNewtonRaphsonMethod {
     }
 
     public static double squareRoot(int n) {
-        double x = n; // initially taking a guess that x = n.
-        double root = 0.5 * (x + n / x); // applying Newton-Raphson Method.
+        double x = n; // initially taking a guess that x = n. // 翻译：initially taking a guess that x = n.
+        double root = 0.5 * (x + n / x); // applying Newton-Raphson Method. // 翻译：applying Newton-Raphson Method.
 
-        while (Math.abs(root - x) > 0.0000001) { // root - x = error and error < 0.0000001, 0.0000001
+        while (Math.abs(root - x) > 0.0000001) { // root - x = error and error < 0.0000001, 0.0000001 // 翻译：root - x = error and error < 0.0000001, 0.0000001
                                                  // is the precision value taken over here.
-            x = root; // decreasing the value of x to root, i.e. decreasing the guess.
+            x = root; // decreasing the value of x to root, i.e. decreasing the guess. // 翻译：decreasing the value of x to root, i.e. decreasing the guess.
             root = 0.5 * (x + n / x);
         }
 

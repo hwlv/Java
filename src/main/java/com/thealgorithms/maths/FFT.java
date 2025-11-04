@@ -6,7 +6,9 @@ import java.util.Collections;
 
 /**
  * Class for calculating the Fast Fourier Transform (FFT) of a discrete signal
+  * 翻译：Class for calculating the Fast Fourier Transform (FFT) of a discrete signal
  * using the Cooley-Tukey algorithm.
+  * using the Cooley-Tukey 算法.
  *
  * @author Ioannis Karavitsis
  * @version 1.0
@@ -17,10 +19,13 @@ public final class FFT {
 
     /**
      * This class represents a complex number and has methods for basic
+      * This 类 represents a complex number and has 方法s for basic
      * operations.
+      * 翻译：operations.
      *
      * <p>
      * More info:
+      * 翻译：More info:
      * https://introcs.cs.princeton.edu/java/32class/Complex.java.html
      */
     static class Complex {
@@ -30,6 +35,7 @@ public final class FFT {
 
         /**
          * Default Constructor. Creates the complex number 0.
+          * 翻译：Default Constructor. Creates the complex number 0.
          */
         Complex() {
             real = 0;
@@ -38,6 +44,7 @@ public final class FFT {
 
         /**
          * Constructor. Creates a complex number.
+          * 翻译：Constructor. Creates a complex number.
          *
          * @param r The real part of the number.
          * @param i The imaginary part of the number.
@@ -49,6 +56,7 @@ public final class FFT {
 
         /**
          * Returns the real part of the complex number.
+          * 翻译：Returns the real part of the complex number.
          *
          * @return The real part of the complex number.
          */
@@ -58,6 +66,7 @@ public final class FFT {
 
         /**
          * Returns the imaginary part of the complex number.
+          * 翻译：Returns the imaginary part of the complex number.
          *
          * @return The imaginary part of the complex number.
          */
@@ -67,6 +76,7 @@ public final class FFT {
 
         /**
          * Adds this complex number to another.
+          * 翻译：Adds this complex number to another.
          *
          * @param z The number to be added.
          * @return The sum.
@@ -80,6 +90,7 @@ public final class FFT {
 
         /**
          * Subtracts a number from this complex number.
+          * 翻译：Subtracts a number from this complex number.
          *
          * @param z The number to be subtracted.
          * @return The difference.
@@ -93,6 +104,7 @@ public final class FFT {
 
         /**
          * Multiplies this complex number by another.
+          * 翻译：Multiplies this complex number by another.
          *
          * @param z The number to be multiplied.
          * @return The product.
@@ -106,6 +118,7 @@ public final class FFT {
 
         /**
          * Multiplies this complex number by a scalar.
+          * 翻译：Multiplies this complex number by a scalar.
          *
          * @param n The real number to be multiplied.
          * @return The product.
@@ -119,6 +132,7 @@ public final class FFT {
 
         /**
          * Finds the conjugate of this complex number.
+          * 翻译：Finds the conjugate of this complex number.
          *
          * @return The conjugate.
          */
@@ -131,6 +145,7 @@ public final class FFT {
 
         /**
          * Finds the magnitude of the complex number.
+          * 翻译：Finds the magnitude of the complex number.
          *
          * @return The magnitude.
          */
@@ -140,6 +155,7 @@ public final class FFT {
 
         /**
          * Divides this complex number by another.
+          * 翻译：Divides this complex number by another.
          *
          * @param z The divisor.
          * @return The quotient.
@@ -155,6 +171,7 @@ public final class FFT {
 
         /**
          * Divides this complex number by a scalar.
+          * 翻译：Divides this complex number by a scalar.
          *
          * @param n The divisor which is a real number.
          * @return The quotient.
@@ -177,18 +194,24 @@ public final class FFT {
 
     /**
      * Iterative In-Place Radix-2 Cooley-Tukey Fast Fourier Transform Algorithm
+      * 翻译：Iterative In-Place Radix-2 Cooley-Tukey Fast Fourier Transform Algorithm
      * with Bit-Reversal. The size of the input signal must be a power of 2. If
+      * 翻译：with Bit-Reversal. The size of the input signal must be a power of 2. If
      * it isn't then it is padded with zeros and the output FFT will be bigger
+      * 翻译：it isn't then it is padded with zeros and the output FFT will be bigger
      * than the input signal.
+      * 翻译：than the input signal.
      *
      * <p>
      * More info:
+      * 翻译：More info:
      * https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html
      * https://www.geeksforgeeks.org/iterative-fast-fourier-transformation-polynomial-multiplication/
      * https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm
      * https://cp-algorithms.com/algebra/fft.html
      *  @param x The discrete signal which is then converted to the FFT or the
      * IFFT of signal x.
+      * 翻译：IFFT of signal x.
      * @param inverse True if you want to find the inverse FFT.
      * @return
      */
@@ -253,11 +276,15 @@ public final class FFT {
 
     /**
      * This function reverses the bits of a number. It is used in Cooley-Tukey
+      * This 函数 reverses the bits of a number. It is used in Cooley-Tukey
      * FFT algorithm.
+      * FFT 算法.
      *
      * <p>
      * E.g. num = 13 = 00001101 in binary log2n = 8 Then reversed = 176 =
+      * 翻译：E.g. num = 13 = 00001101 in binary log2n = 8 Then reversed = 176 =
      * 10110000 in binary
+      * 翻译：10110000 in binary
      *
      * <p>
      * More info: https://cp-algorithms.com/algebra/fft.html
@@ -279,7 +306,9 @@ public final class FFT {
 
     /**
      * This method pads an ArrayList with zeros in order to have a size equal to
+      * 此方法 pads an ArrayList with zeros in order to have a size equal to
      * the next power of two of the previous size.
+      * 翻译：the next power of two of the previous size.
      *
      * @param x The ArrayList to be padded.
      */

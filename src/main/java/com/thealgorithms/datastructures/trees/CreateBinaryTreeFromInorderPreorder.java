@@ -6,16 +6,26 @@ import java.util.Map;
 
 /**
  * Approach: Naive Solution: Create root node from first value present in
+  * Approach: Naive Solution: Create root 节点 from first value present in
  * preorder traversal. Look for the index of root node's value in inorder
+  * preorder traversal. Look for the index of root 节点's value in inorder
  * traversal. That will tell total nodes present in left subtree and right
+  * traversal. That will tell total 节点s present in left sub树 and right
  * subtree. Based on that index create left and right subtree. Complexity: Time:
+  * sub树. Based on that index create left and right sub树. Complexity: Time:
  * O(n^2) for each node there is iteration to find index in inorder array Space:
+  * O(n^2) for each 节点 there is 迭代 to find index in inorder 数组 Space:
  * Stack size = O(height) = O(lg(n))
+  * 翻译：Stack size = O(height) = O(lg(n))
  * <p>
  * Optimized Solution: Instead of iterating over inorder array to find index of
+  * Optimized Solution: Instead of iterating over inorder 数组 to find index of
  * root value, create a hashmap and find out the index of root value.
+  * 翻译：root value, create a hashmap and find out the index of root value.
  * Complexity: Time: O(n) hashmap reduced iteration to find index in inorder
+  * Complexity: Time: O(n) hashmap reduced 迭代 to find index in inorder
  * array Space: O(n) space taken by hashmap
+  * 数组 Space: O(n) space taken by hashmap
  */
 public final class CreateBinaryTreeFromInorderPreorder {
     private CreateBinaryTreeFromInorderPreorder() {

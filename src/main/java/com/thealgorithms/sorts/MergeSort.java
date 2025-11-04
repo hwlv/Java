@@ -4,6 +4,7 @@ import static com.thealgorithms.sorts.SortUtils.less;
 
 /**
  * Generic merge sort algorithm.
+  * Generic merge sort 算法.
  *
  * @see SortAlgorithm
  */
@@ -14,6 +15,7 @@ class MergeSort implements SortAlgorithm {
 
     /**
      * Generic merge sort algorithm implements.
+      * Generic merge sort 算法 implements.
      *
      * @param unsorted the array which should be sorted.
      * @param <T> Comparable class.
@@ -42,12 +44,14 @@ class MergeSort implements SortAlgorithm {
 
     /**
      * Merges two parts of an array.
+      * Merges two parts of an 数组.
      *
      * @param arr the array to be merged.
      * @param left the first index of the array.
      * @param mid the middle index of the array.
      * @param right the last index of the array merges two parts of an array in
      * increasing order.
+      * 翻译：increasing order.
      */
     @SuppressWarnings("unchecked")
     private <T extends Comparable<T>> void merge(T[] arr, int left, int mid, int right) {

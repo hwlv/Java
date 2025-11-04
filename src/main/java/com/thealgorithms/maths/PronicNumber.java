@@ -2,8 +2,11 @@ package com.thealgorithms.maths;
 
 /*
  * Java program for Pronic Number
+  * 翻译：Java program for Pronic Number
  * Pronic Number: A number n is a pronic number if
+  * 翻译：Pronic Number: A number n is a pronic number if
  * it is equal to product of two consecutive numbers m and m+1.
+  * 翻译：it is equal to product of two consecutive numbers m and m+1.
  * Wikipedia: https://en.wikipedia.org/wiki/Pronic_number
  *
  * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
@@ -16,6 +19,7 @@ public final class PronicNumber {
 
     /**
      * This method checks if the given number is pronic number or non-pronic number
+      * 此方法 checks if the given number is pronic number or non-pronic number
      *
      * @param inputNumber Integer value which is to be checked if is a pronic number or not
      * @return true if input number is a pronic number, false otherwise
@@ -40,12 +44,13 @@ public final class PronicNumber {
 
     /**
      * This method checks if the given number is pronic number or non-pronic number using square root of number for finding divisors
+      * 此方法 checks if the given number is pronic number or non-pronic number using square root of number for finding divisors
      *
      * @param number Integer value which is to be checked if is a pronic number or not
      * @return true if input number is a pronic number, false otherwise
      */
     public static boolean isPronicNumber(int number) {
-        int squareRoot = (int) Math.sqrt(number); // finding just smaller divisor of the number than its square root.
+        int squareRoot = (int) Math.sqrt(number); // finding just smaller divisor of the number than its square root. // 翻译：finding just smaller divisor of the number than its square root.
         return squareRoot * (squareRoot + 1) == number;
     }
 }

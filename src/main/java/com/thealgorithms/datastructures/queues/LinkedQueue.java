@@ -7,6 +7,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Node class representing each element in the queue.
+      * Node 类 representing each element in the 队列.
      */
     private static class Node<T> {
         T data;
@@ -18,12 +19,13 @@ public class LinkedQueue<T> implements Iterable<T> {
         }
     }
 
-    private Node<T> front; // Front of the queue
-    private Node<T> rear; // Rear of the queue
-    private int size; // Size of the queue
+    private Node<T> front; // Front of the queue // Front of the 队列
+    private Node<T> rear; // Rear of the queue // Rear of the 队列
+    private int size; // Size of the queue // Size of the 队列
 
     /**
      * Initializes an empty LinkedQueue.
+      * 翻译：Initializes an empty LinkedQueue.
      */
     public LinkedQueue() {
         front = null;
@@ -33,6 +35,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Checks if the queue is empty.
+      * Checks if the 队列 is empty.
      *
      * @return true if the queue is empty, otherwise false.
      */
@@ -42,6 +45,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Adds an element to the rear of the queue.
+      * Adds an element to the rear of the 队列.
      *
      * @param data the element to insert.
      * @throws IllegalArgumentException if data is null.
@@ -64,6 +68,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Removes and returns the element at the front of the queue.
+      * Removes and 返回s the element at the front of the 队列.
      *
      * @return the element at the front of the queue.
      * @throws NoSuchElementException if the queue is empty.
@@ -86,6 +91,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Returns the element at the front of the queue without removing it.
+      * Returns the element at the front of the 队列 without removing it.
      *
      * @return the element at the front of the queue.
      * @throws NoSuchElementException if the queue is empty.
@@ -99,6 +105,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Returns the element at the rear of the queue without removing it.
+      * Returns the element at the rear of the 队列 without removing it.
      *
      * @return the element at the rear of the queue.
      * @throws NoSuchElementException if the queue is empty.
@@ -112,6 +119,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Returns the element at the specified position (1-based index).
+      * 翻译：Returns the element at the specified position (1-based index).
      *
      * @param pos the position to peek at (1-based index).
      * @return the element at the specified position.
@@ -131,6 +139,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Returns an iterator over the elements in the queue.
+      * Returns an iterator over the elements in the 队列.
      *
      * @return an iterator over the elements in the queue.
      */
@@ -159,6 +168,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Returns the size of the queue.
+      * Returns the size of the 队列.
      *
      * @return the size of the queue.
      */
@@ -168,6 +178,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Clears all elements from the queue.
+      * Clears all elements from the 队列.
      */
     public void clear() {
         front = null;
@@ -177,6 +188,7 @@ public class LinkedQueue<T> implements Iterable<T> {
 
     /**
      * Returns a string representation of the queue.
+      * Returns a 字符串 representation of the 队列.
      *
      * @return a string representation of the queue.
      */

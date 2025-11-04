@@ -5,12 +5,19 @@ import java.util.Map;
 
 /**
  * G-Counter (Grow-only Counter) is a state-based CRDT (Conflict-free Replicated Data Type)
+  * 翻译：G-Counter (Grow-only Counter) is a state-based CRDT (Conflict-free Replicated Data Type)
  * designed for tracking counts in a distributed and concurrent environment.
+  * 翻译：designed for tracking counts in a distributed and concurrent environment.
  * Each process maintains its own counter, allowing only increments. The total count
+  * Each 处理 maintains its own counter, allowing only increments. The total count
  * is obtained by summing individual process counts.
+  * is obtained by summing individual 处理 counts.
  * This implementation supports incrementing, querying the total count,
+  * 翻译：This implementation supports incrementing, querying the total count,
  * comparing with other G-Counters, and merging with another G-Counter
+  * 翻译：comparing with other G-Counters, and merging with another G-Counter
  * to compute the element-wise maximum.
+  * 翻译：to compute the element-wise maximum.
  * (https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type)
  *
  * @author itakurah (https://github.com/itakurah)
@@ -23,6 +30,7 @@ class GCounter {
 
     /**
      * Constructs a G-Counter for a cluster of n nodes.
+      * Constructs a G-Counter for a cluster of n 节点s.
      *
      * @param n The number of nodes in the cluster.
      */
@@ -38,6 +46,7 @@ class GCounter {
 
     /**
      * Increments the counter for the current node.
+      * Increments the counter for the current 节点.
      */
     public void increment() {
         counterMap.put(myId, counterMap.get(myId) + 1);
@@ -45,6 +54,7 @@ class GCounter {
 
     /**
      * Gets the total value of the counter by summing up values from all nodes.
+      * Gets the total value of the counter by summing up values from all 节点s.
      *
      * @return The total value of the counter.
      */
@@ -58,6 +68,7 @@ class GCounter {
 
     /**
      * Compares the state of this G-Counter with another G-Counter.
+      * 翻译：Compares the state of this G-Counter with another G-Counter.
      *
      * @param other The other G-Counter to compare with.
      * @return True if the state of this G-Counter is less than or equal to the state of the other G-Counter.
@@ -73,6 +84,7 @@ class GCounter {
 
     /**
      * Merges the state of this G-Counter with another G-Counter.
+      * 翻译：Merges the state of this G-Counter with another G-Counter.
      *
      * @param other The other G-Counter to merge with.
      */

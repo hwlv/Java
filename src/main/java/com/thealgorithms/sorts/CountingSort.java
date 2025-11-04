@@ -4,14 +4,21 @@ import java.util.Arrays;
 
 /**
  * A standard implementation of the Counting Sort algorithm for integer arrays.
+  * A standard implementation of the Counting Sort 算法 for integer 数组s.
  * This implementation has a time complexity of O(n + k), where n is the number
+  * This implementation has a 时间复杂度 of O(n + k), where n is the number
  * of elements in the input array and k is the range of the input.
+  * of elements in the input 数组 and k is the range of the input.
  * It works only with integer arrays.
+  * It works only with integer 数组s.
  *
  * The space complexity is O(k), where k is the range of the input integers.
+  * The 空间复杂度 is O(k), where k is the range of the input integers.
  *
  * Note: This implementation handles negative integers as it
+  * 翻译：Note: This implementation handles negative integers as it
  * calculates the range based on the minimum and maximum values of the array.
+  * 计算s the range based on the minimum and maximum values of the 数组.
  *
  */
 public final class CountingSort {
@@ -20,6 +27,7 @@ public final class CountingSort {
 
     /**
      * Sorts an array of integers using the Counting Sort algorithm.
+      * Sorts an 数组 of integers using the Counting Sort 算法.
      *
      * @param array the array to be sorted
      * @return the sorted array

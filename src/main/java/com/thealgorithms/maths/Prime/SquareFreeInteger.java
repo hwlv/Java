@@ -1,10 +1,15 @@
 package com.thealgorithms.maths.Prime;
 /*
  * Java program for Square free integer
+  * 翻译：Java program for Square free integer
  * This class has a function which checks
+  * This 类 has a 函数 which checks
  * if an integer has repeated prime factors
+  * 翻译：if an integer has repeated prime factors
  * and will return false if the number has repeated prime factors.
+  * and will 返回 false if the number has repeated prime factors.
  * true otherwise
+  * 翻译：true otherwise
  * Wikipedia: https://en.wikipedia.org/wiki/Square-free_integer
  *
  * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
@@ -19,10 +24,12 @@ public final class SquareFreeInteger {
     }
     /**
      * This method returns whether an integer is square free
+      * 此方法 返回s whether an integer is square free
      *
      * @param number Integer value which is to be checked
      * @return false when number has repeated prime factors
      *         true when number has non repeated prime factors
+      * 翻译：true when number has non repeated prime factors
      * @throws IllegalArgumentException when number is negative or zero
      */
     public static boolean isSquareFreeInteger(int number) {

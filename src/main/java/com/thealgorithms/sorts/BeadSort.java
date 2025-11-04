@@ -7,6 +7,7 @@ public class BeadSort {
 
     /**
      * Sorts the given array using the BeadSort algorithm.
+      * Sorts the given 数组 using the BeadSort 算法.
      *
      * @param array The array of non-negative integers to be sorted.
      * @return The sorted array.

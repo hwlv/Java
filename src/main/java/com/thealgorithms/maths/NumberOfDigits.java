@@ -2,12 +2,14 @@ package com.thealgorithms.maths;
 
 /**
  * Find the number of digits in a number.
+  * 翻译：Find the number of digits in a number.
  */
 public final class NumberOfDigits {
     private NumberOfDigits() {
     }
     /**
      * Find the number of digits in a number.
+      * 翻译：Find the number of digits in a number.
      *
      * @param number number to find
      * @return number of digits of given number
@@ -23,6 +25,7 @@ public final class NumberOfDigits {
 
     /**
      * Find the number of digits in a number fast version.
+      * Find the number of digits in a number fast 版本.
      *
      * @param number number to find
      * @return number of digits of given number
@@ -33,6 +36,7 @@ public final class NumberOfDigits {
 
     /**
      * Find the number of digits in a number faster version.
+      * Find the number of digits in a number faster 版本.
      *
      * @param number number to find
      * @return number of digits of given number
@@ -43,6 +47,7 @@ public final class NumberOfDigits {
 
     /**
      * Find the number of digits in a number using recursion.
+      * Find the number of digits in a number using 递归.
      *
      * @param number number to find
      * @return number of digits of given number

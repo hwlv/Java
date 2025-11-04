@@ -2,10 +2,13 @@ package com.thealgorithms.datastructures.heaps;
 
 /**
  * A MinPriorityQueue is a specialized data structure that maintains the
+  * 翻译：A MinPriorityQueue is a specialized data structure that maintains the
  * min-heap property, where the smallest element has the highest priority.
+  * min-堆 property, where the smallest element has the highest priority.
  *
  * <p>In a min-priority queue, every parent node is less than or equal
  * to its child nodes, which ensures that the smallest element can
+  * to its child 节点s, which ensures that the smallest element can
  * always be efficiently retrieved.</p>
  *
  * <p>Functions:</p>
@@ -27,6 +30,7 @@ public class MinPriorityQueue {
 
     /**
      * Initializes a new MinPriorityQueue with a specified capacity.
+      * 翻译：Initializes a new MinPriorityQueue with a specified capacity.
      *
      * @param c the maximum number of elements the queue can hold
      */
@@ -38,6 +42,7 @@ public class MinPriorityQueue {
 
     /**
      * Inserts a new key into the min-priority queue.
+      * Inserts a new key into the min-priority 队列.
      *
      * @param key the value to be inserted
      */
@@ -60,6 +65,7 @@ public class MinPriorityQueue {
 
     /**
      * Retrieves the highest priority value (the minimum) without removing it.
+      * 翻译：Retrieves the highest priority value (the minimum) without removing it.
      *
      * @return the minimum value in the queue
      * @throws IllegalStateException if the queue is empty
@@ -73,6 +79,7 @@ public class MinPriorityQueue {
 
     /**
      * Checks whether the queue is empty.
+      * Checks whether the 队列 is empty.
      *
      * @return true if the queue is empty, false otherwise
      */
@@ -82,6 +89,7 @@ public class MinPriorityQueue {
 
     /**
      * Checks whether the queue is full.
+      * Checks whether the 队列 is full.
      *
      * @return true if the queue is full, false otherwise
      */
@@ -91,6 +99,7 @@ public class MinPriorityQueue {
 
     /**
      * Prints the elements of the queue.
+      * Prints the elements of the 队列.
      */
     public void print() {
         for (int i = 1; i <= this.size; i++) {
@@ -101,6 +110,7 @@ public class MinPriorityQueue {
 
     /**
      * Sorts the elements in the queue using heap sort.
+      * Sorts the elements in the 队列 using 堆 sort.
      */
     public void heapSort() {
         for (int i = 1; i <= this.size; i++) {
@@ -110,21 +120,22 @@ public class MinPriorityQueue {
 
     /**
      * Reorders the heap after a deletion to maintain the heap property.
+      * Reorders the 堆 after a deletion to maintain the 堆 property.
      */
     private void sink() {
         int k = 1;
         while (2 * k <= this.size) {
-            int minIndex = k; // Assume current index is the minimum
+            int minIndex = k; // Assume current index is the minimum // 翻译：Assume current index is the minimum
 
             if (2 * k <= this.size && this.heap[2 * k] < this.heap[minIndex]) {
-                minIndex = 2 * k; // Left child is smaller
+                minIndex = 2 * k; // Left child is smaller // 翻译：Left child is smaller
             }
             if (2 * k + 1 <= this.size && this.heap[2 * k + 1] < this.heap[minIndex]) {
-                minIndex = 2 * k + 1; // Right child is smaller
+                minIndex = 2 * k + 1; // Right child is smaller // 翻译：Right child is smaller
             }
 
             if (minIndex == k) {
-                break; // No swap needed, heap property is satisfied
+                break; // No swap needed, heap property is satisfied // No 交换 needed, 堆 property is satisfied
             }
 
             // Swap with the smallest child
@@ -132,12 +143,13 @@ public class MinPriorityQueue {
             this.heap[k] = this.heap[minIndex];
             this.heap[minIndex] = temp;
 
-            k = minIndex; // Move down to the smallest child
+            k = minIndex; // Move down to the smallest child // 翻译：Move down to the smallest child
         }
     }
 
     /**
      * Deletes and returns the highest priority value (the minimum) from the queue.
+      * Deletes and 返回s the highest priority value (the minimum) from the 队列.
      *
      * @return the minimum value from the queue
      * @throws IllegalStateException if the queue is empty
@@ -147,7 +159,7 @@ public class MinPriorityQueue {
             throw new IllegalStateException("MinPriorityQueue is empty. Cannot delete.");
         }
         int min = this.heap[1];
-        this.heap[1] = this.heap[this.size]; // Move last element to the root
+        this.heap[1] = this.heap[this.size]; // Move last element to the root // 翻译：Move last element to the root
         this.size--;
         this.sink();
         return min;

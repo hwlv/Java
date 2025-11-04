@@ -1,4 +1,4 @@
-package com.thealgorithms.datastructures.trees; // Java program to print top view of Binary tree
+package com.thealgorithms.datastructures.trees; // Java program to print top view of Binary tree // Java program to print top view of Binary 树
 
 import java.util.HashSet;
 import java.util.LinkedList;
@@ -61,7 +61,7 @@ class Tree {
 
         // Create a queue and add root to it
         Queue<QItem> queue = new LinkedList<QItem>();
-        queue.add(new QItem(root, 0)); // Horizontal distance of root is 0
+        queue.add(new QItem(root, 0)); // Horizontal distance of root is 0 // 翻译：Horizontal distance of root is 0
 
         // Standard BFS or level order traversal loop
         while (!queue.isEmpty()) {

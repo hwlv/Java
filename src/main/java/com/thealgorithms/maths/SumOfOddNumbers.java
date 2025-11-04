@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * This program calculates the sum of the first n odd numbers.
+  * This program 计算s the sum of the first n odd numbers.
  *
  * https://www.cuemath.com/algebra/sum-of-odd-numbers/
  */
@@ -12,6 +13,7 @@ public final class SumOfOddNumbers {
 
     /**
      * Calculate sum of the first n odd numbers
+      * 翻译：Calculate sum of the first n odd numbers
      *
      * @param n the number of odd numbers to sum
      * @return sum of the first n odd numbers

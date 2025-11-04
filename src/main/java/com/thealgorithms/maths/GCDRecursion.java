@@ -18,6 +18,7 @@ public final class GCDRecursion {
 
     /**
      * get greatest common divisor
+      * get 最大公约数
      *
      * @param a the first number
      * @param b the second number

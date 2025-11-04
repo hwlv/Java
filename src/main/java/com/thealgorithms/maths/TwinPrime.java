@@ -1,8 +1,11 @@
 package com.thealgorithms.maths;
 /*
  * Java program to find 'twin prime' of a prime number
+  * Java program to find 'twin prime' of a 质数
  * Twin Prime: Twin prime of a number n is (n+2)
+  * 翻译：Twin Prime: Twin prime of a number n is (n+2)
  * if and only if n & (n+2) are prime.
+  * 翻译：if and only if n & (n+2) are prime.
  * Wikipedia: https://en.wikipedia.org/wiki/Twin_prime
  *
  * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
@@ -17,6 +20,7 @@ public final class TwinPrime {
 
     /**
      * This method returns twin prime of the integer value passed as argument
+      * 此方法 返回s twin prime of the integer value passed as argument
      *
      * @param inputNumber Integer value of which twin prime is to be found
      * @return (number + 2) if number and (number + 2) are prime, -1 otherwise

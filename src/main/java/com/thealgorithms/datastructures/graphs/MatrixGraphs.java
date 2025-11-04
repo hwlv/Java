@@ -7,7 +7,9 @@ import java.util.Queue;
 
 /**
  * Implementation of a graph in a matrix form Also known as an adjacency matrix
+  * Implementation of a 图 in a matrix form Also known as an adjacency matrix
  * representation [Adjacency matrix -
+  * 翻译：representation [Adjacency matrix -
  * Wikipedia](https://en.wikipedia.org/wiki/Adjacency_matrix)
  *
  * @author Unknown
@@ -42,33 +44,40 @@ public final class MatrixGraphs {
 
 /**
  * AdjacencyMatrixGraph Implementation
+  * 翻译：AdjacencyMatrixGraph Implementation
  */
 class AdjacencyMatrixGraph {
 
     /**
      * The number of vertices in the graph
+      * The number of vertices in the 图
      */
     private int vertexCount;
 
     /**
      * The number of edges in the graph
+      * The number of 边s in the 图
      */
     private int edgeCount;
 
     /**
      * The adjacency matrix for the graph
+      * The adjacency matrix for the 图
      */
     private int[][] adjMatrix;
 
     /**
      * Static variables to define whether or not an edge exists in the adjacency
+      * Static variables to define whether or not an 边 exists in the adjacency
      * matrix
+      * 翻译：matrix
      */
     static final int EDGE_EXIST = 1;
     static final int EDGE_NONE = 0;
 
     /**
      * Constructor
+      * 翻译：Constructor
      */
     AdjacencyMatrixGraph(int givenNumberOfVertices) {
         this.setNumberOfVertices(givenNumberOfVertices);
@@ -83,6 +92,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Updates the number of vertices in the graph
+      * Updates the number of vertices in the 图
      *
      * @param newNumberOfVertices the new number of vertices
      */
@@ -92,6 +102,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Getter for `this.vertexCount`
+      * Getter for `this.顶点Count`
      *
      * @return the number of vertices in the graph
      */
@@ -101,6 +112,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Updates the number of edges in the graph
+      * Updates the number of 边s in the 图
      *
      * @param newNumberOfEdges the new number of edges
      *
@@ -111,6 +123,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Getter for `this.edgeCount`
+      * Getter for `this.边Count`
      *
      * @return the number of edges
      */
@@ -120,6 +133,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Sets a new matrix as the adjacency matrix
+      * 翻译：Sets a new matrix as the adjacency matrix
      *
      * @param newAdjacency the new adjaceny matrix
      */
@@ -129,6 +143,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Getter for the adjacency matrix
+      * 翻译：Getter for the adjacency matrix
      *
      * @return the adjacency matrix
      */
@@ -138,6 +153,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Checks if two vertices are connected by an edge
+      * Checks if two vertices are connected by an 边
      *
      * @param from the parent vertex to check for adjacency
      * @param to the child vertex to check for adjacency
@@ -149,6 +165,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Checks if a particular vertex exists in a graph
+      * Checks if a particular 顶点 exists in a 图
      *
      * @param aVertex the vertex to check for existence
      * @return whether or not the vertex exists
@@ -159,6 +176,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * Checks if two vertices are connected by an edge
+      * Checks if two vertices are connected by an 边
      *
      * @param from the parent vertex to check for adjacency
      * @param to the child vertex to check for adjacency
@@ -174,11 +192,13 @@ class AdjacencyMatrixGraph {
 
     /**
      * This method adds an edge to the graph between two specified vertices
+      * 此方法 adds an 边 to the 图 between two specified vertices
      *
      * @param from the data of the vertex the edge is from
      * @param to the data of the vertex the edge is going to
      * @return returns true if the edge did not exist, return false if it
      * already did
+      * 翻译：already did
      */
     public boolean addEdge(int from, int to) {
         if (this.vertexDoesExist(from) && this.vertexDoesExist(to)) {
@@ -195,11 +215,13 @@ class AdjacencyMatrixGraph {
 
     /**
      * this method removes an edge from the graph between two specified vertices
+      * this 方法 removes an 边 from the 图 between two specified vertices
      *
      * @param from the data of the vertex the edge is from
      * @param to the data of the vertex the edge is going to
      * @return returns false if the edge doesn't exist, returns true if the edge
      * exists and is removed
+      * 翻译：exists and is removed
      */
     public boolean removeEdge(int from, int to) {
         if (this.vertexDoesExist(from) && this.vertexDoesExist(to)) {
@@ -215,7 +237,9 @@ class AdjacencyMatrixGraph {
 
     /**
      * This method returns a list of the vertices in a depth first order
+      * 此方法 返回s a 列表 of the vertices in a depth first order
      * beginning with the specified vertex
+      * beginning with the specified 顶点
      *
      * @param startVertex the vertex to begin the traversal
      * @return the list of the ordered vertices
@@ -240,11 +264,14 @@ class AdjacencyMatrixGraph {
 
     /**
      * Helper method for public depthFirstOrder(int) that will perform a depth
+      * Helper 方法 for public depthFirstOrder(int) that will perform a depth
      * first traversal recursively on the graph
+      * first traversal recursively on the 图
      *
      * @param currentVertex the currently exploring vertex
      * @param visited the array of values denoting whether or not that vertex
      * has been visited
+      * 翻译：has been visited
      * @param orderList the list to add vertices to as they are visited
      */
     private void depthFirstOrder(int currentVertex, boolean[] visited, List<Integer> orderList) {
@@ -260,7 +287,7 @@ class AdjacencyMatrixGraph {
 
         // Get the adjacency array for this vertex
         int[] adjacent = adjMatrix[currentVertex];
-        for (int i = 0; i < adjacent.length; i++) { // we are considering exploring, recurse on it // If an edge exists between the
+        for (int i = 0; i < adjacent.length; i++) { // we are considering exploring, recurse on it // If an edge exists between the // If an 边 exists between the
                                                     // currentVertex and the vertex
             if (adjacent[i] == AdjacencyMatrixGraph.EDGE_EXIST) {
                 depthFirstOrder(i, visited, orderList);
@@ -270,7 +297,9 @@ class AdjacencyMatrixGraph {
 
     /**
      * This method returns a list of the vertices in a breadth first order
+      * 此方法 返回s a 列表 of the vertices in a breadth first order
      * beginning with the specified vertex
+      * beginning with the specified 顶点
      *
      * @param startVertex the vertext to begin the traversal
      * @return the list of the ordered vertices
@@ -310,7 +339,7 @@ class AdjacencyMatrixGraph {
             // Get the adjacency array for the currentVertex and
             // check each node
             int[] adjacent = adjMatrix[currentVertex];
-            for (int vertex = 0; vertex < adjacent.length; vertex++) { // vertex we are considering exploring, we add it to the queue // If an
+            for (int vertex = 0; vertex < adjacent.length; vertex++) { // vertex we are considering exploring, we add it to the queue // If an // 翻译：If an
                                                                        // edge exists between the current vertex and the
                 if (adjacent[vertex] == AdjacencyMatrixGraph.EDGE_EXIST) {
                     queue.add(vertex);
@@ -323,6 +352,7 @@ class AdjacencyMatrixGraph {
 
     /**
      * this gives a list of vertices in the graph and their adjacencies
+      * this gives a 列表 of vertices in the 图 and their adjacencies
      *
      * @return returns a string describing this graph
      */

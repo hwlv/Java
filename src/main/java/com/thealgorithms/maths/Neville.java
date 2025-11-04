@@ -5,9 +5,13 @@ import java.util.Set;
 
 /**
  * In numerical analysis, Neville's algorithm is an algorithm used for
+  * In numerical analysis, Neville's 算法 is an 算法 used for
  * polynomial interpolation. Given n+1 points, there is a unique polynomial of
+  * 翻译：polynomial interpolation. Given n+1 points, there is a unique polynomial of
  * degree at most n that passes through all the points. Neville's algorithm
+  * degree at most n that passes through all the points. Neville's 算法
  * computes the value of this polynomial at a given point.
+  * 翻译：computes the value of this polynomial at a given point.
  *
  * <p>
  * Wikipedia: https://en.wikipedia.org/wiki/Neville%27s_algorithm
@@ -21,7 +25,9 @@ public final class Neville {
 
     /**
      * Evaluates the polynomial that passes through the given points at a
+      * 翻译：Evaluates the polynomial that passes through the given points at a
      * specific x-coordinate.
+      * 翻译：specific x-coordinate.
      *
      * @param x The x-coordinates of the points. Must be the same length as y.
      * @param y The y-coordinates of the points. Must be the same length as x.
@@ -29,6 +35,7 @@ public final class Neville {
      * @return The interpolated y-value at the target x-coordinate.
      * @throws IllegalArgumentException if the lengths of x and y arrays are
      * different, if the arrays are empty, or if x-coordinates are not unique.
+      * different, if the 数组s are empty, or if x-coordinates are not unique.
      */
     public static double interpolate(double[] x, double[] y, double target) {
         if (x.length != y.length) {
@@ -48,7 +55,7 @@ public final class Neville {
 
         int n = x.length;
         double[] p = new double[n];
-        System.arraycopy(y, 0, p, 0, n); // Initialize p with y values
+        System.arraycopy(y, 0, p, 0, n); // Initialize p with y values // 翻译：Initialize p with y values
 
         for (int k = 1; k < n; k++) {
             for (int i = 0; i < n - k; i++) {

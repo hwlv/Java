@@ -51,6 +51,7 @@ public final class LCA {
 
     /**
      * Depth first search to calculate parent and depth of every vertex
+      * Depth first search to 计算 parent and depth of every 顶点
      *
      * @param adj The adjacency list representation of the tree
      * @param s The source vertex
@@ -70,6 +71,7 @@ public final class LCA {
 
     /**
      * Method to calculate Lowest Common Ancestor
+      * Method to 计算 Lowest Common Ancestor
      *
      * @param v1 The first vertex
      * @param v2 The second vertex
@@ -98,17 +100,31 @@ public final class LCA {
 }
 /*
  * Input:
+  * 翻译：Input:
  * 10
+  * 翻译：10
  * 0 1
+  * 翻译：0 1
  * 0 2
+  * 翻译：0 2
  * 1 5
+  * 翻译：1 5
  * 5 6
+  * 翻译：5 6
  * 2 4
+  * 翻译：2 4
  * 2 3
+  * 翻译：2 3
  * 3 7
+  * 翻译：3 7
  * 7 9
+  * 翻译：7 9
  * 7 8
+  * 翻译：7 8
  * 9 4
+  * 翻译：9 4
  * Output:
+  * 翻译：Output:
  * 2
+  * 翻译：2
  */

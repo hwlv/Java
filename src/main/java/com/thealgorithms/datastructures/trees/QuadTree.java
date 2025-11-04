@@ -5,6 +5,7 @@ import java.util.List;
 
 /**
  * Point is a simple class that represents a point in 2D space.
+  * Point is a simple 类 that represents a point in 2D space.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Point_(geometry)">Point</a>
  * @author <a href="https://github.com/sailok">Sailok Chinta</a>
@@ -21,6 +22,7 @@ class Point {
 
 /**
  * BoundingBox is a simple class that represents a bounding box in 2D space.
+  * BoundingBox is a simple 类 that represents a bounding box in 2D space.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Bounding_box">Bounding Box</a>
  * @author <a href="https://github.com/sailok">Sailok Chinta</a>
@@ -36,6 +38,7 @@ class BoundingBox {
 
     /**
      * Checks if the point is inside the bounding box
+      * 翻译：Checks if the point is inside the bounding box
      *
      * @param point The point to check
      * @return true if the point is inside the bounding box, false otherwise
@@ -46,6 +49,7 @@ class BoundingBox {
 
     /**
      * Checks if the bounding box intersects with the other bounding box
+      * 翻译：Checks if the bounding box intersects with the other bounding box
      *
      * @param otherBoundingBox The other bounding box
      * @return true if the bounding box intersects with the other bounding box, false otherwise
@@ -58,9 +62,12 @@ class BoundingBox {
 
 /**
  * QuadTree is a tree data structure that is used to store spatial information
+  * QuadTree is a 树 data structure that is used to store spatial information
  * in an efficient way.
+  * 翻译：in an efficient way.
  *
  * This implementation is specific to Point QuadTrees
+  * 翻译：This implementation is specific to Point QuadTrees
  *
  * @see <a href="https://en.wikipedia.org/wiki/Quadtree">Quad Tree</a>
  * @author <a href="https://github.com/sailok">Sailok Chinta</a>
@@ -90,6 +97,7 @@ public class QuadTree {
 
     /**
      * Inserts a point into the tree
+      * Inserts a point into the 树
      *
      * @param point The point to insert
      * @return true if the point is successfully inserted, false otherwise
@@ -137,6 +145,7 @@ public class QuadTree {
 
     /**
      * Create four children that fully divide this quad into four quads of equal area
+      * 翻译：Create four children that fully divide this quad into four quads of equal area
      */
     private void subDivide() {
         double quadrantHalfWidth = boundary.halfWidth / 2;
@@ -150,6 +159,7 @@ public class QuadTree {
 
     /**
      * Queries all the points that intersect with the other bounding box
+      * 翻译：Queries all the points that intersect with the other bounding box
      *
      * @param otherBoundingBox The other bounding box
      * @return List of points that intersect with the other bounding box

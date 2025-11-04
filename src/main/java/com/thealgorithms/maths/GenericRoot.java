@@ -2,12 +2,17 @@ package com.thealgorithms.maths;
 
 /**
  * Calculates the generic root (repeated digital sum) of a non-negative integer.
+  * 翻译：Calculates the generic root (repeated digital sum) of a non-negative integer.
  * <p>
  * For example, the generic root of 12345 is calculated as:
+  * For example, the generic root of 12345 is 计算d as:
  * 1 + 2 + 3 + 4 + 5 = 15,
+  * 翻译：1 + 2 + 3 + 4 + 5 = 15,
  * then 1 + 5 = 6, so the generic root is 6.
+  * 翻译：then 1 + 5 = 6, so the generic root is 6.
  * <p>
  * Reference:
+  * 翻译：Reference:
  * https://technotip.com/6774/c-program-to-find-generic-root-of-a-number/
  */
 public final class GenericRoot {
@@ -19,6 +24,7 @@ public final class GenericRoot {
 
     /**
      * Computes the sum of the digits of a non-negative integer in base 10.
+      * 翻译：Computes the sum of the digits of a non-negative integer in base 10.
      *
      * @param n non-negative integer
      * @return sum of digits of {@code n}
@@ -33,7 +39,9 @@ public final class GenericRoot {
 
     /**
      * Computes the generic root (repeated digital sum) of an integer.
+      * 翻译：Computes the generic root (repeated digital sum) of an integer.
      * For negative inputs, the absolute value is used.
+      * 翻译：For negative inputs, the absolute value is used.
      *
      * @param n integer input
      * @return generic root of {@code n}

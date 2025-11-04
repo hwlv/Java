@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * Utility class for computing
+  * Utility 类 for computing
  * <a href="https://en.wikipedia.org/wiki/Euler%27s_totient_function">Euler's totient function</a>.
  */
 public final class EulersFunction {
@@ -10,6 +11,7 @@ public final class EulersFunction {
 
     /**
      * Validates that the input is a positive integer.
+      * 翻译：Validates that the input is a positive integer.
      *
      * @param n the input number to validate
      * @throws IllegalArgumentException if {@code n} is non-positive
@@ -22,7 +24,9 @@ public final class EulersFunction {
 
     /**
      * Computes the value of Euler's totient function for a given input.
+      * Computes the value of Euler's totient 函数 for a given input.
      * This function has a time complexity of O(sqrt(n)).
+      * This 函数 has a 时间复杂度 of O(sqrt(n)).
      *
      * @param n the input number
      * @return the value of Euler's totient function for the given input

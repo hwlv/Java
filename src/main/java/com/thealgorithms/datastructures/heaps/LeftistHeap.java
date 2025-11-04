@@ -4,19 +4,28 @@ import java.util.ArrayList;
 
 /**
  * This class implements a Leftist Heap, which is a type of priority queue
+  * This 类 implements a Leftist Heap, which is a type of priority 队列
  * that follows similar operations to a binary min-heap but allows for
+  * that follows similar operations to a binary min-堆 but allows for
  * unbalanced structures based on the leftist property.
+  * 翻译：unbalanced structures based on the leftist property.
  *
  * <p>
  * A Leftist Heap maintains the leftist property, which ensures that the
+  * 翻译：A Leftist Heap maintains the leftist property, which ensures that the
  * left subtree is heavier than the right subtree based on the
+  * left sub树 is heavier than the right sub树 based on the
  * null-path length (npl) values. This allows for efficient merging
+  * 翻译：null-path length (npl) values. This allows for efficient merging
  * of heaps and supports operations like insertion, extraction of
+  * of 堆s and supports operations like 插入ion, extraction of
  * the minimum element, and in-order traversal.
+  * 翻译：the minimum element, and in-order traversal.
  * </p>
  *
  * <p>
  * For more information on Leftist Heaps, visit:
+  * 翻译：For more information on Leftist Heaps, visit:
  * <a href="https://iq.opengenus.org/leftist-heap/">OpenGenus</a>
  * </p>
  */
@@ -46,6 +55,7 @@ public class LeftistHeap {
 
     /**
      * Checks if the heap is empty.
+      * Checks if the 堆 is empty.
      *
      * @return true if the heap is empty; false otherwise
      */
@@ -55,13 +65,15 @@ public class LeftistHeap {
 
     /**
      * Resets the heap to its initial state, effectively clearing all elements.
+      * Resets the 堆 to its initial state, effectively clearing all elements.
      */
     public void clear() {
-        root = null; // Set root to null to clear the heap
+        root = null; // Set root to null to clear the heap // Set root to null to clear the 堆
     }
 
     /**
      * Merges the contents of another Leftist Heap into this one.
+      * 翻译：Merges the contents of another Leftist Heap into this one.
      *
      * @param h1 the LeftistHeap to be merged into this heap
      */
@@ -73,6 +85,7 @@ public class LeftistHeap {
 
     /**
      * Merges two nodes, maintaining the leftist property.
+      * Merges two 节点s, maintaining the leftist property.
      *
      * @param a the first node
      * @param b the second node
@@ -114,6 +127,7 @@ public class LeftistHeap {
 
     /**
      * Inserts a new element into the Leftist Heap.
+      * 翻译：Inserts a new element into the Leftist Heap.
      *
      * @param a the element to be inserted
      */
@@ -123,6 +137,7 @@ public class LeftistHeap {
 
     /**
      * Extracts and removes the minimum element from the heap.
+      * Extracts and removes the minimum element from the 堆.
      *
      * @return the minimum element in the heap, or -1 if the heap is empty
      */
@@ -138,6 +153,7 @@ public class LeftistHeap {
 
     /**
      * Returns a list of the elements in the heap in in-order traversal.
+      * Returns a 列表 of the elements in the 堆 in in-order traversal.
      *
      * @return an ArrayList containing the elements in in-order
      */
@@ -149,6 +165,7 @@ public class LeftistHeap {
 
     /**
      * Auxiliary function for in-order traversal
+      * Auxiliary 函数 for in-order traversal
      *
      * @param n the current node
      * @param lst the list to store the elements in in-order

@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * Calculate Catalan Numbers
+  * 翻译：Calculate Catalan Numbers
  */
 public final class CatalanNumbers {
     private CatalanNumbers() {
@@ -9,6 +10,7 @@ public final class CatalanNumbers {
 
     /**
      * Calculate the nth Catalan number using a recursive formula.
+      * 翻译：Calculate the nth Catalan number using a recursive formula.
      *
      * @param n the index of the Catalan number to compute
      * @return the nth Catalan number
@@ -22,6 +24,7 @@ public final class CatalanNumbers {
 
     /**
      * Calculate the factorial of a number.
+      * Calculate the 阶乘 of a number.
      *
      * @param n the number to compute the factorial for
      * @return the factorial of n

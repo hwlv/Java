@@ -4,6 +4,7 @@ class InsertionSort implements SortAlgorithm {
 
     /**
      * Sorts the given array using the standard Insertion Sort algorithm.
+      * Sorts the given 数组 using the standard 插入排序 算法.
      *
      * @param array The array to be sorted
      * @param <T>   The type of elements in the array, which must be comparable
@@ -16,6 +17,7 @@ class InsertionSort implements SortAlgorithm {
 
     /**
      * Sorts a subarray of the given array using the standard Insertion Sort algorithm.
+      * Sorts a sub数组 of the given 数组 using the standard 插入排序 算法.
      *
      * @param array The array to be sorted
      * @param lo    The starting index of the subarray
@@ -43,9 +45,13 @@ class InsertionSort implements SortAlgorithm {
 
     /**
      * Sentinel sort is a function which on the first step finds the minimal element in the provided
+      * Sentinel sort is a 函数 which on the first step finds the minimal element in the provided
      * array and puts it to the zero position, such a trick gives us an ability to avoid redundant
+      * 数组 and puts it to the zero position, such a trick gives us an ability to avoid redundant
      * comparisons like `j > 0` and swaps (we can move elements on position right, until we find
+      * comparisons like `j > 0` and 交换s (we can move elements on position right, until we find
      * the right position for the chosen element) on further step.
+      * 翻译：the right position for the chosen element) on further step.
      *
      * @param array The array to be sorted
      * @param <T>   The type of elements in the array, which must be comparable
@@ -74,6 +80,7 @@ class InsertionSort implements SortAlgorithm {
 
     /**
      * Finds the index of the minimum element in the array.
+      * Finds the index of the minimum element in the 数组.
      *
      * @param array The array to be searched
      * @param <T>   The type of elements in the array, which must be comparable

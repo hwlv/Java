@@ -8,7 +8,9 @@ import java.util.function.Function;
 /**
  * Author: Sadiul Hakim : https://github.com/sadiul-hakim
  * Profession: Backend Engineer
+  * 翻译：Profession: Backend Engineer
  * Date: Oct 20, 2024
+  * 翻译：Date: Oct 20, 2024
  */
 public final class MathBuilder {
     private final double result;

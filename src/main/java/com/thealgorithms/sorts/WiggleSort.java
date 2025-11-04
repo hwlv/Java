@@ -8,12 +8,17 @@ import java.util.Arrays;
 
 /**
  * A wiggle sort implementation based on John L.s' answer in
+  * 翻译：A wiggle sort implementation based on John L.s' answer in
  * https://cs.stackexchange.com/questions/125372/how-to-wiggle-sort-an-array-in-linear-time-complexity
  * Also have a look at:
+  * 翻译：Also have a look at:
  * https://cs.stackexchange.com/questions/125372/how-to-wiggle-sort-an-array-in-linear-time-complexity?noredirect=1&lq=1
  * Not all arrays are wiggle-sortable. This algorithm will find some obviously not wiggle-sortable
+  * Not all 数组s are wiggle-sortable. This 算法 will find some obviously not wiggle-sortable
  * arrays and throw an error, but there are some exceptions that won't be caught, for example [1, 2,
+  * 数组s and throw an error, but there are some 异常s that won't be caught, for example [1, 2,
  * 2].
+  * 翻译：2].
  */
 public class WiggleSort implements SortAlgorithm {
 
@@ -28,6 +33,7 @@ public class WiggleSort implements SortAlgorithm {
 
     /**
      * Modified Dutch National Flag Sort. See also: sorts/DutchNationalFlagSort
+      * Modified Dutch National Flag Sort. 另请参阅: 排序/DutchNationalFlagSort
      *
      * @param sortThis array to sort into group "greater", "equal" and "smaller" than median
      * @param median   defines the groups

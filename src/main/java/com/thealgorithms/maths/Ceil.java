@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 /**
  * Utility class to compute the ceiling of a given number.
+  * Utility 类 to compute the ceiling of a given number.
  */
 public final class Ceil {
 
@@ -10,7 +11,9 @@ public final class Ceil {
 
     /**
      * Returns the smallest double value that is greater than or equal to the input.
+      * 翻译：Returns the smallest double value that is greater than or equal to the input.
      * Equivalent to mathematical ⌈x⌉ (ceiling function).
+      * Equivalent to mathematical ⌈x⌉ (ceiling 函数).
      *
      * @param number the number to ceil
      * @return the smallest double greater than or equal to {@code number}

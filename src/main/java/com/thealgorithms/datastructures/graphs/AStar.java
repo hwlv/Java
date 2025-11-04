@@ -7,9 +7,13 @@ import java.util.PriorityQueue;
 
 /**
  * AStar class implements the A* pathfinding algorithm to find the shortest path in a graph.
+  * AStar 类 implements the A* pathfinding 算法 to find the shortest path in a 图.
  * The graph is represented using an adjacency list, and the algorithm uses a heuristic to estimate
+  * The 图 is represented using an adjacency 列表, and the 算法 uses a heuristic to estimate
  * the cost to reach the destination node.
+  * the cost to reach the destination 节点.
  * Time Complexity = O(E), where E is equal to the number of edges
+  * Time Complexity = O(E), where E is equal to the number of 边s
  */
 public final class AStar {
     private AStar() {
@@ -17,6 +21,7 @@ public final class AStar {
 
     /**
      * Represents a graph using an adjacency list.
+      * Represents a 图 using an adjacency 列表.
      */
     static class Graph {
         private ArrayList<ArrayList<Edge>> graph;
@@ -41,6 +46,7 @@ public final class AStar {
 
     /**
      * Represents an edge in the graph with a start node, end node, and weight.
+      * Represents an 边 in the 图 with a start 节点, end 节点, and weight.
      */
     private static class Edge {
         private int from;
@@ -68,11 +74,12 @@ public final class AStar {
 
     /**
      * Contains information about the path and its total distance.
+      * 翻译：Contains information about the path and its total distance.
      */
     static class PathAndDistance {
-        private int distance; // total distance from the start node
-        private ArrayList<Integer> path; // list of nodes in the path
-        private int estimated; // heuristic estimate for reaching the destination
+        private int distance; // total distance from the start node // total distance from the start 节点
+        private ArrayList<Integer> path; // list of nodes in the path // 列表 of 节点s in the path
+        private int estimated; // heuristic estimate for reaching the destination // 翻译：heuristic estimate for reaching the destination
 
         PathAndDistance(int distance, ArrayList<Integer> path, int estimated) {
             this.distance = distance;
@@ -102,6 +109,7 @@ public final class AStar {
 
     /**
      * Implements the A* pathfinding algorithm to find the shortest path from a start node to a destination node.
+      * Implements the A* pathfinding 算法 to find the shortest path from a start 节点 to a destination 节点.
      *
      * @param from     the starting node
      * @param to       the destination node
@@ -120,8 +128,8 @@ public final class AStar {
         PathAndDistance currentData = new PathAndDistance(-1, null, -1);
 
         while (!queue.isEmpty() && !solutionFound) {
-            currentData = queue.poll(); // get the best node from the queue
-            int currentPosition = currentData.getPath().get(currentData.getPath().size() - 1); // current node
+            currentData = queue.poll(); // get the best node from the queue // get the best 节点 from the 队列
+            int currentPosition = currentData.getPath().get(currentData.getPath().size() - 1); // current node // current 节点
 
             // Check if the destination has been reached
             if (currentPosition == to) {

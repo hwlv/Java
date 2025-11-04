@@ -6,24 +6,34 @@ import org.apache.commons.lang3.tuple.Pair;
 
 /**
  * Amicable numbers are two different natural numbers that the sum of the
+  * 翻译：Amicable numbers are two different natural numbers that the sum of the
  * proper divisors of each is equal to the other number.
+  * 翻译：proper divisors of each is equal to the other number.
  * (A proper divisor of a number is a positive factor of that number other than the number itself.
+  * 翻译：(A proper divisor of a number is a positive factor of that number other than the number itself.
  * For example, the proper divisors of 6 are 1, 2, and 3.)
+  * 翻译：For example, the proper divisors of 6 are 1, 2, and 3.)
  * A pair of amicable numbers constitutes an aliquot sequence of period 2.
+  * 翻译：A pair of amicable numbers constitutes an aliquot sequence of period 2.
  * It is unknown if there are infinitely many pairs of amicable numbers.
+  * 翻译：It is unknown if there are infinitely many pairs of amicable numbers.
  *
  * <p>
  * link: https://en.wikipedia.org/wiki/Amicable_numbers
  * <p>
  * Simple Example: (220, 284)
+  * 翻译：Simple Example: (220, 284)
  * 220 is divisible by {1,2,4,5,10,11,20,22,44,55,110} <-SUM = 284
+  * 翻译：220 is divisible by {1,2,4,5,10,11,20,22,44,55,110} <-SUM = 284
  * 284 is divisible by {1,2,4,71,142} <-SUM = 220.
+  * 翻译：284 is divisible by {1,2,4,71,142} <-SUM = 220.
  */
 public final class AmicableNumber {
     private AmicableNumber() {
     }
     /**
      * Finds all the amicable numbers in a given range.
+      * 翻译：Finds all the amicable numbers in a given range.
      *
      * @param from range start value
      * @param to   range end value (inclusive)
@@ -48,6 +58,7 @@ public final class AmicableNumber {
 
     /**
      * Checks whether 2 numbers are AmicableNumbers or not.
+      * 翻译：Checks whether 2 numbers are AmicableNumbers or not.
      */
     public static boolean isAmicableNumber(int a, int b) {
         if (a <= 0 || b <= 0) {
@@ -58,6 +69,7 @@ public final class AmicableNumber {
 
     /**
      * Recursively calculates the sum of all dividers for a given number excluding the divider itself.
+      * Recursively 计算s the sum of all dividers for a given number excluding the divider itself.
      */
     private static int sumOfDividers(int number, int divisor) {
         if (divisor == 1) {

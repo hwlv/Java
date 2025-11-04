@@ -2,11 +2,17 @@ package com.thealgorithms.maths;
 
 /**
  * Utility class for calculating Lucas numbers.
+  * Utility 类 for calculating Lucas numbers.
  * The Lucas sequence is similar to the Fibonacci sequence but starts with 2 and
+  * 翻译：The Lucas sequence is similar to the Fibonacci sequence but starts with 2 and
  * 1.
+  * 翻译：1.
  * The sequence follows: L(n) = L(n-1) + L(n-2)
+  * 翻译：The sequence follows: L(n) = L(n-1) + L(n-2)
  * Starting values: L(1) = 2, L(2) = 1
+  * 翻译：Starting values: L(1) = 2, L(2) = 1
  * Sequence: 2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123, ...
+  * 翻译：Sequence: 2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123, ...
  *
  * @see <a href="https://en.wikipedia.org/wiki/Lucas_number">Lucas Number</a>
  * @author TheAlgorithms Contributors
@@ -17,8 +23,11 @@ public final class LucasSeries {
 
     /**
      * Calculate the nth Lucas number using recursion.
+      * Calculate the nth Lucas number using 递归.
      * Time Complexity: O(2^n) - exponential due to recursive calls
+      * 翻译：Time Complexity: O(2^n) - exponential due to recursive calls
      * Space Complexity: O(n) - recursion depth
+      * Space Complexity: O(n) - 递归 depth
      *
      * @param n the position in the Lucas sequence (1-indexed, must be positive)
      * @return the nth Lucas number
@@ -39,8 +48,11 @@ public final class LucasSeries {
 
     /**
      * Calculate the nth Lucas number using iteration.
+      * Calculate the nth Lucas number using 迭代.
      * Time Complexity: O(n) - single loop through n iterations
+      * Time Complexity: O(n) - single loop through n 迭代s
      * Space Complexity: O(1) - constant space usage
+      * 翻译：Space Complexity: O(1) - constant space usage
      *
      * @param n the position in the Lucas sequence (1-indexed, must be positive)
      * @return the nth Lucas number

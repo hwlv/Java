@@ -5,13 +5,21 @@ import java.util.function.BiFunction;
 
 /**
  * In mathematics and computational science, the Euler method (also called
+  * In mathematics and computational science, the Euler 方法 (also called
  * forward Euler method) is a first-order numerical procedure for solving
+  * forward Euler 方法) is a first-order numerical procedure for solving
  * ordinary differential equations (ODEs) with a given initial value. It is the
+  * 翻译：ordinary differential equations (ODEs) with a given initial value. It is the
  * most basic explicit method for numerical integration of ordinary differential
+  * most basic explicit 方法 for numerical integration of ordinary differential
  * equations. The method proceeds in a series of steps. At each step the y-value
+  * equations. The 方法 proceeds in a series of steps. At each step the y-value
  * is calculated by evaluating the differential equation at the previous step,
+  * is 计算d by evaluating the differential equation at the previous step,
  * multiplying the result with the step-size and adding it to the last y-value:
+  * 翻译：multiplying the result with the step-size and adding it to the last y-value:
  * y_n+1 = y_n + stepSize * f(x_n, y_n). (description adapted from
+  * 翻译：y_n+1 = y_n + stepSize * f(x_n, y_n). (description adapted from
  * https://en.wikipedia.org/wiki/Euler_method ) (see also:
  * https://www.geeksforgeeks.org/euler-method-solving-differential-equation/ )
  */
@@ -21,7 +29,9 @@ public final class EulerMethod {
 
     /**
      * Illustrates how the algorithm is used in 3 examples and prints the
+      * Illustrates how the 算法 is used in 3 examples and prints the
      * results to the console.
+      * 翻译：results to the console.
      */
     public static void main(String[] args) {
         System.out.println("example 1:");
@@ -47,7 +57,9 @@ public final class EulerMethod {
 
     /**
      * calculates the next y-value based on the current value of x, y and the
+      * 计算s the next y-value based on the current value of x, y and the
      * stepSize the console.
+      * 翻译：stepSize the console.
      *
      * @param xCurrent Current x-value.
      * @param stepSize Step-size on the x-axis.
@@ -64,7 +76,9 @@ public final class EulerMethod {
 
     /**
      * Loops through all the steps until xEnd is reached, adds a point for each
+      * 翻译：Loops through all the steps until xEnd is reached, adds a point for each
      * step and then returns all the points
+      * step and then 返回s all the points
      *
      * @param xStart First x-value.
      * @param xEnd Last x-value.
@@ -73,6 +87,7 @@ public final class EulerMethod {
      * @param differentialEquation The differential equation to be solved.
      * @return The points constituting the solution of the differential
      * equation.
+      * 翻译：equation.
      */
     public static ArrayList<double[]> eulerFull(double xStart, double xEnd, double stepSize, double yStart, BiFunction<Double, Double, Double> differentialEquation) {
         if (xStart >= xEnd) {

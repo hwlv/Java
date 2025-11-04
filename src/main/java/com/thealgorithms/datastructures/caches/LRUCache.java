@@ -5,9 +5,11 @@ import java.util.Map;
 
 /**
  * A Least Recently Used (LRU) Cache implementation.
+  * 翻译：A Least Recently Used (LRU) Cache implementation.
  *
  * <p>An LRU cache is a fixed-size cache that maintains items in order of use. When the cache reaches
  * its capacity and a new item needs to be added, it removes the least recently used item first.
+  * 翻译：its capacity and a new item needs to be added, it removes the least recently used item first.
  * This implementation provides O(1) time complexity for both get and put operations.</p>
  *
  * <p>Features:</p>
@@ -57,6 +59,7 @@ public class LRUCache<K, V> {
 
     /**
      * Returns the current capacity of the cache.
+      * 翻译：Returns the current capacity of the cache.
      *
      * @param newCapacity the new capacity of the cache
      */
@@ -71,6 +74,7 @@ public class LRUCache<K, V> {
 
     /**
      * Evicts the least recently used item from the cache.
+      * 翻译：Evicts the least recently used item from the cache.
      *
      * @return the evicted entry
      */
@@ -87,6 +91,7 @@ public class LRUCache<K, V> {
 
     /**
      * Checks if the capacity is valid.
+      * 翻译：Checks if the capacity is valid.
      *
      * @param capacity the capacity to check
      */
@@ -98,11 +103,14 @@ public class LRUCache<K, V> {
 
     /**
      * Returns the value to which the specified key is mapped, or null if this cache contains no
+      * 翻译：Returns the value to which the specified key is mapped, or null if this cache contains no
      * mapping for the key.
+      * 翻译：mapping for the key.
      *
      * @param key the key whose associated value is to be returned
      * @return the value to which the specified key is mapped, or null if this cache contains no
      * mapping for the key
+      * 翻译：mapping for the key
      */
     public V get(K key) {
         if (!data.containsKey(key)) {
@@ -115,6 +123,7 @@ public class LRUCache<K, V> {
 
     /**
      * Moves the specified entry to the end of the list.
+      * Moves the specified entry to the end of the 列表.
      *
      * @param entry the entry to move
      */
@@ -141,6 +150,7 @@ public class LRUCache<K, V> {
 
     /**
      * Associates the specified value with the specified key in this cache.
+      * 翻译：Associates the specified value with the specified key in this cache.
      *
      * @param key the key with which the specified value is to be associated
      * @param value the value to be associated with the specified key
@@ -168,6 +178,7 @@ public class LRUCache<K, V> {
 
     /**
      * Adds a new entry to the end of the list.
+      * Adds a new entry to the end of the 列表.
      *
      * @param newEntry the entry to add
      */

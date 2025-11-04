@@ -2,7 +2,9 @@ package com.thealgorithms.datastructures.graphs;
 
 /**
  * A Java program for Prim's Minimum Spanning Tree (MST) algorithm.
+  * A Java program for Prim's Minimum Spanning Tree (MST) 算法.
  * Adjacency matrix representation of the graph.
+  * Adjacency matrix representation of the 图.
  */
 public class PrimMST {
 
@@ -27,9 +29,9 @@ public class PrimMST {
 
     // Function to construct MST for a graph using adjacency matrix representation
     public int[] primMST(int[][] graph) {
-        int[] parent = new int[V]; // Array to store constructed MST
-        int[] key = new int[V]; // Key values to pick minimum weight edge
-        Boolean[] mstSet = new Boolean[V]; // Vertices not yet included in MST
+        int[] parent = new int[V]; // Array to store constructed MST // 翻译：Array to store constructed MST
+        int[] key = new int[V]; // Key values to pick minimum weight edge // Key values to pick minimum weight 边
+        Boolean[] mstSet = new Boolean[V]; // Vertices not yet included in MST // 翻译：Vertices not yet included in MST
 
         // Initialize all keys as INFINITE and mstSet[] as false
         for (int i = 0; i < V; i++) {
@@ -38,8 +40,8 @@ public class PrimMST {
         }
 
         // Always include the first vertex in MST
-        key[0] = 0; // Make key 0 to pick the first vertex
-        parent[0] = -1; // First node is always root of MST
+        key[0] = 0; // Make key 0 to pick the first vertex // Make key 0 to pick the first 顶点
+        parent[0] = -1; // First node is always root of MST // First 节点 is always root of MST
 
         // The MST will have V vertices
         for (int count = 0; count < V - 1; count++) {
@@ -56,6 +58,6 @@ public class PrimMST {
             }
         }
 
-        return parent; // Return the MST parent array
+        return parent; // Return the MST parent array // Return the MST parent 数组
     }
 }

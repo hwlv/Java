@@ -2,20 +2,27 @@ package com.thealgorithms.maths;
 
 /**
  * Utility class for checking if a number is a Krishnamurthy number.
+  * Utility 类 for checking if a number is a Krishnamurthy number.
  *
  * <p>
  * A Krishnamurthy number (also known as a Strong number or Factorion) is a
+  * 翻译：A Krishnamurthy number (also known as a Strong number or Factorion) is a
  * number
+  * 翻译：number
  * whose sum of the factorials of its digits is equal to the number itself.
+  * whose sum of the 阶乘s of its digits is equal to the number itself.
  * </p>
  *
  * <p>
  * For example, 145 is a Krishnamurthy number because 1! + 4! + 5! = 1 + 24 +
+  * 翻译：For example, 145 is a Krishnamurthy number because 1! + 4! + 5! = 1 + 24 +
  * 120 = 145.
+  * 翻译：120 = 145.
  * </p>
  *
  * <p>
  * The only Krishnamurthy numbers in base 10 are: 1, 2, 145, and 40585.
+  * 翻译：The only Krishnamurthy numbers in base 10 are: 1, 2, 145, and 40585.
  * </p>
  *
  * <p>
@@ -24,9 +31,11 @@ package com.thealgorithms.maths;
  *
  * <pre>
  * boolean isKrishnamurthy = KrishnamurthyNumber.isKrishnamurthy(145);
+  * 翻译：boolean isKrishnamurthy = KrishnamurthyNumber.isKrishnamurthy(145);
  * System.out.println(isKrishnamurthy); // Output: true
  *
  * isKrishnamurthy = KrishnamurthyNumber.isKrishnamurthy(123);
+  * 翻译：isKrishnamurthy = KrishnamurthyNumber.isKrishnamurthy(123);
  * System.out.println(isKrishnamurthy); // Output: false
  * </pre>
  *
@@ -43,10 +52,13 @@ public final class KrishnamurthyNumber {
 
     /**
      * Checks if a number is a Krishnamurthy number.
+      * 翻译：Checks if a number is a Krishnamurthy number.
      *
      * <p>
      * A number is a Krishnamurthy number if the sum of the factorials of its digits
+      * A number is a Krishnamurthy number if the sum of the 阶乘s of its digits
      * equals the number itself.
+      * 翻译：equals the number itself.
      * </p>
      *
      * @param n the number to check

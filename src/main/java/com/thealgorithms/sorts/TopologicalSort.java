@@ -8,13 +8,17 @@ import java.util.LinkedList;
 
 /**
  * The Topological Sorting algorithm linearly orders a DAG or Directed Acyclic Graph into
+  * The Topological Sorting 算法 linearly orders a DAG or Directed Acyclic Graph into
  * a linked list. A Directed Graph is proven to be acyclic when a DFS or Depth First Search is
+  * a linked 列表. A Directed Graph is proven to be acyclic when a DFS or Depth First Search is
  * performed, yielding no back-edges.
+  * performed, yielding no back-边s.
  *
  * https://en.wikipedia.org/wiki/Topological_sorting
  *
  * @author Jonathan Taylor (https://github.com/Jtmonument)
  * Based on Introduction to Algorithms 3rd Edition
+  * 翻译：Based on Introduction to Algorithms 3rd Edition
  */
 public final class TopologicalSort {
     private TopologicalSort() {
@@ -22,6 +26,7 @@ public final class TopologicalSort {
 
     /*
      * Enum to represent the colors for the depth first search
+      * 翻译：Enum to represent the colors for the depth first search
      * */
     private enum Color {
         WHITE,
@@ -31,21 +36,25 @@ public final class TopologicalSort {
 
     /*
      * Class to represent vertices
+      * 翻译：Class to represent vertices
      * */
     private static class Vertex {
 
         /*
          * Name of vertex
+          * Name of 顶点
          * */
         public final String label;
 
         /*
          * Represents the category of visit in DFS
+          * 翻译：Represents the category of visit in DFS
          * */
         public Color color = Color.WHITE;
 
         /*
          * The array of names of descendant vertices
+          * The 数组 of names of descendant vertices
          * */
         public final ArrayList<String> next = new ArrayList<>();
 
@@ -56,16 +65,19 @@ public final class TopologicalSort {
 
     /*
      * Graph class uses the adjacency list representation
+      * Graph 类 uses the adjacency 列表 representation
      * */
     static class Graph {
 
         /*
          * Adjacency list representation
+          * Adjacency 列表 representation
          * */
         private final HashMap<String, Vertex> adj = new LinkedHashMap<>();
 
         /*
          * Function to add an edge to the graph
+          * Function to add an 边 to the 图
          * */
         public void addEdge(String label, String... next) {
             adj.put(label, new Vertex(label));
@@ -77,17 +89,27 @@ public final class TopologicalSort {
 
     /*
      * Depth First Search
+      * 翻译：Depth First Search
      *
      * DFS(G)
+      * 翻译：DFS(G)
      *   for each vertex u ∈ G.V
+      * for each 顶点 u ∈ G.V
      *       u.color = WHITE
+      * 翻译：u.color = WHITE
      *       u.π = NIL
+      * 翻译：u.π = NIL
      *   time = 0
+      * 翻译：time = 0
      *   for each vertex u ∈ G.V
+      * for each 顶点 u ∈ G.V
      *   if u.color == WHITE
+      * 翻译：if u.color == WHITE
      *       DFS-VISIT(G, u)
+      * 翻译：DFS-VISIT(G, u)
      *
      * Performed in Θ(V + E) time
+      * 翻译：Performed in Θ(V + E) time
      * */
     public static LinkedList<String> sort(Graph graph) {
         LinkedList<String> list = new LinkedList<>();
@@ -101,18 +123,30 @@ public final class TopologicalSort {
 
     /*
      * Depth First Search Visit
+      * 翻译：Depth First Search Visit
      *
      * DFS-Visit(G, u)
+      * 翻译：DFS-Visit(G, u)
      *   time = time + 1
+      * 翻译：time = time + 1
      *   u.d = time
+      * 翻译：u.d = time
      *   u.color = GRAY
+      * 翻译：u.color = GRAY
      *   for each v ∈ G.Adj[u]
+      * 翻译：for each v ∈ G.Adj[u]
      *       if v.color == WHITE
+      * 翻译：if v.color == WHITE
      *           v.π = u
+      * 翻译：v.π = u
      *           DFS-Visit(G, u)
+      * 翻译：DFS-Visit(G, u)
      *   u.color = BLACK
+      * 翻译：u.color = BLACK
      *   time = time + 1
+      * 翻译：time = time + 1
      *   u.f = time
+      * 翻译：u.f = time
      * */
     private static String sort(Graph graph, Vertex u, LinkedList<String> list) {
         u.color = Color.GRAY;
@@ -122,9 +156,12 @@ public final class TopologicalSort {
             } else if (graph.adj.get(label).color == Color.GRAY) {
                 /*
                  * A back edge exists if an edge (u, v) connects a vertex u to its ancestor vertex v
+                  * A back 边 exists if an 边 (u, v) connects a 顶点 u to its ancestor 顶点 v
                  * in a depth first tree. If v.d ≤ u.d < u.f ≤ v.f
+                  * in a depth first 树. If v.d ≤ u.d < u.f ≤ v.f
                  *
                  * In many cases, we will not know u.f, but v.color denotes the type of edge
+                  * In many cases, we will not know u.f, but v.color denotes the type of 边
                  * */
                 throw new RuntimeException("This graph contains a cycle. No linear ordering is possible. Back edge: " + u.label + " -> " + label);
             }

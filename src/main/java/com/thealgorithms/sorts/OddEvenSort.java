@@ -2,15 +2,20 @@ package com.thealgorithms.sorts;
 
 /**
  * OddEvenSort class implements the SortAlgorithm interface using the odd-even sort technique.
+  * OddEvenSort 类 implements the SortAlgorithm 接口 using the odd-even sort technique.
  * Odd-even sort is a comparison sort related to bubble sort.
+  * 翻译：Odd-even sort is a comparison sort related to bubble sort.
  * It operates by comparing all (odd, even)-indexed pairs of adjacent elements in the list and, if a pair is in the wrong order, swapping them.
+  * It operates by comparing all (odd, even)-indexed pairs of adjacent elements in the 列表 and, if a pair is in the wrong order, 交换ping them.
  * The next step repeats this process for (even, odd)-indexed pairs. This process continues until the list is sorted.
+  * The next step repeats this 处理 for (even, odd)-indexed pairs. This 处理 continues until the 列表 is sorted.
  *
  */
 public final class OddEvenSort implements SortAlgorithm {
 
     /**
      * Sorts the given array using the Odd-Even Sort algorithm.
+      * Sorts the given 数组 using the Odd-Even Sort 算法.
      *
      * @param <T> the type of elements in the array, which must implement the Comparable interface
      * @param array the array to be sorted

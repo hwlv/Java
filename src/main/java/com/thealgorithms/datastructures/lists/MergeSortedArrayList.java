@@ -5,17 +5,23 @@ import java.util.List;
 
 /**
  * Utility class for merging two sorted ArrayLists of integers into a single sorted collection.
+  * Utility 类 for merging two sorted ArrayLists of integers into a single sorted collection.
  *
  * <p>This class provides a static `merge` method to combine two pre-sorted lists of integers into a
  * single sorted list. It does so without modifying the input lists by adding elements from both lists in sorted order
+  * single sorted 列表. It does so without modifying the input 列表s by adding elements from both 列表s in sorted order
  * into the result list.</p>
  *
  * <p>Example usage:</p>
  * <pre>
  * List<Integer> listA = Arrays.asList(1, 3, 5, 7, 9);
+  * List<Integer> 列表A = Arrays.asList(1, 3, 5, 7, 9);
  * List<Integer> listB = Arrays.asList(2, 4, 6, 8, 10);
+  * List<Integer> 列表B = Arrays.asList(2, 4, 6, 8, 10);
  * List<Integer> result = new ArrayList<>();
+  * 翻译：List<Integer> result = new ArrayList<>();
  * MergeSortedArrayList.merge(listA, listB, result);
+  * MergeSortedArrayList.merge(列表A, 列表B, result);
  * </pre>
  *
  * <p>The resulting `result` list will be [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].</p>
@@ -34,6 +40,7 @@ public final class MergeSortedArrayList {
 
     /**
      * Merges two sorted lists of integers into a single sorted collection.
+      * Merges two sorted 列表s of integers into a single sorted collection.
      *
      * <p>This method does not alter the original lists (`listA` and `listB`). Instead, it inserts elements from both
      * lists into `listC` in a way that maintains ascending order.</p>

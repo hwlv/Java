@@ -9,6 +9,7 @@ public final class PerfectSquare {
 
     /**
      * Check if a number is perfect square number
+      * 翻译：Check if a number is perfect square number
      *
      * @param number the number to be checked
      * @return <tt>true</tt> if {@code number} is perfect square, otherwise
@@ -21,10 +22,12 @@ public final class PerfectSquare {
 
     /**
      * Check if a number is perfect square or not
+      * 翻译：Check if a number is perfect square or not
      *
      * @param number number to be checked
      * @return {@code true} if {@code number} is perfect square, otherwise
      * {@code false}
+      * 翻译：{@code false}
      */
     public static boolean isPerfectSquareUsingPow(long number) {
         long a = (long) Math.pow(number, 1.0 / 2);

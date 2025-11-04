@@ -5,6 +5,7 @@ import java.util.function.BiPredicate;
 
 /**
  * BitonicSort class implements the SortAlgorithm interface using the bitonic sort technique.
+  * BitonicSort 类 implements the SortAlgorithm 接口 using the bitonic sort technique.
  */
 public class BitonicSort implements SortAlgorithm {
     private enum Direction {
@@ -14,6 +15,7 @@ public class BitonicSort implements SortAlgorithm {
 
     /**
      * Sorts the given array using the Bitonic Sort algorithm.
+      * Sorts the given 数组 using the Bitonic Sort 算法.
      *
      * @param <T> the type of elements in the array, which must implement the Comparable interface
      * @param array the array to be sorted
@@ -53,6 +55,7 @@ public class BitonicSort implements SortAlgorithm {
 
     /**
      * Merges the bitonic sequence in the specified direction.
+      * 翻译：Merges the bitonic sequence in the specified direction.
      *
      * @param <T> the type of elements in the array, which must be Comparable
      * @param array the array containing the bitonic sequence to be merged
@@ -78,6 +81,7 @@ public class BitonicSort implements SortAlgorithm {
 
     /**
      * Finds the next power of two greater than or equal to the given number.
+      * 翻译：Finds the next power of two greater than or equal to the given number.
      *
      * @param n the number
      * @return the next power of two
@@ -100,6 +104,7 @@ public class BitonicSort implements SortAlgorithm {
 
     /**
      * Finds the maximum element in the given array.
+      * Finds the maximum element in the given 数组.
      *
      * @param <T> the type of elements in the array, which must implement the Comparable interface
      * @param array the array to be searched

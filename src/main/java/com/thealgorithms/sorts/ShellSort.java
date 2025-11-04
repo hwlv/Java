@@ -4,6 +4,7 @@ public class ShellSort implements SortAlgorithm {
 
     /**
      * Implements generic shell sort.
+      * 翻译：Implements generic shell sort.
      *
      * @param array the array to be sorted.
      * @param <T> the type of elements in the array.
@@ -27,6 +28,7 @@ public class ShellSort implements SortAlgorithm {
 
     /**
      * Calculates the initial gap value using the Knuth sequence.
+      * 翻译：Calculates the initial gap value using the Knuth sequence.
      *
      * @param length the length of the array.
      * @return the initial gap value.
@@ -41,6 +43,7 @@ public class ShellSort implements SortAlgorithm {
 
     /**
      * Calculates the next gap value.
+      * 翻译：Calculates the next gap value.
      *
      * @param currentGap the current gap value.
      * @return the next gap value.
@@ -51,6 +54,7 @@ public class ShellSort implements SortAlgorithm {
 
     /**
      * Performs an insertion sort for the specified gap value.
+      * Performs an 插入ion sort for the specified gap value.
      *
      * @param array the array to be sorted.
      * @param gap the current gap value.

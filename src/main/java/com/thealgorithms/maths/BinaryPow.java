@@ -6,6 +6,7 @@ public final class BinaryPow {
 
     /**
      * Calculate a^p using binary exponentiation
+      * 翻译：Calculate a^p using binary exponentiation
      * [Binary-Exponentiation](https://cp-algorithms.com/algebra/binary-exp.html)
      *
      * @param a the base for exponentiation

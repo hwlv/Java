@@ -6,36 +6,58 @@ package com.thealgorithms.maths;
  * @brief Calculates the [Cross
  * Product](https://en.wikipedia.org/wiki/Cross_product) and the magnitude of
  * two mathematical 3D vectors.
+  * 翻译：two mathematical 3D vectors.
  *
  *
  * @details Cross Product of two vectors gives a vector. Direction Ratios of a
  * vector are the numeric parts of the given vector. They are the tree parts of
+  * vector are the numeric parts of the given vector. They are the 树 parts of
  * the vector which determine the magnitude (value) of the vector. The method of
+  * the vector which determine the magnitude (value) of the vector. The 方法 of
  * finding a cross product is the same as finding the determinant of an order 3
+  * 翻译：finding a cross product is the same as finding the determinant of an order 3
  * matrix consisting of the first row with unit vectors of magnitude 1, the
+  * 翻译：matrix consisting of the first row with unit vectors of magnitude 1, the
  * second row with the direction ratios of the first vector and the third row
+  * 翻译：second row with the direction ratios of the first vector and the third row
  * with the direction ratios of the second vector. The magnitude of a vector is
+  * 翻译：with the direction ratios of the second vector. The magnitude of a vector is
  * it's value expressed as a number. Let the direction ratios of the first
+  * 翻译：it's value expressed as a number. Let the direction ratios of the first
  * vector, P be: a, b, c Let the direction ratios of the second vector, Q be: x,
+  * 翻译：vector, P be: a, b, c Let the direction ratios of the second vector, Q be: x,
  * y, z Therefore the calculation for the cross product can be arranged as:
+  * 翻译：y, z Therefore the calculation for the cross product can be arranged as:
  *
  * ``` P x Q: 1	1	1 a	b	c x	y	z ```
+  * 翻译：``` P x Q: 1	1	1 a	b	c x	y	z ```
  *
  * The direction ratios (DR) are calculated as follows: 1st DR, J: (b * z) - (c
+  * The direction ratios (DR) are 计算d as follows: 1st DR, J: (b * z) - (c
  * * y) 2nd DR, A: -((a * z) - (c * x)) 3rd DR, N: (a * y) - (b * x)
+  * 翻译：* y) 2nd DR, A: -((a * z) - (c * x)) 3rd DR, N: (a * y) - (b * x)
  *
  * Therefore, the direction ratios of the cross product are: J, A, N The
+  * 翻译：Therefore, the direction ratios of the cross product are: J, A, N The
  * following Java Program calculates the direction ratios of the cross products
+  * following Java Program 计算s the direction ratios of the cross products
  * of two vector. The program uses a function, cross() for doing so. The
+  * of two vector. The program uses a 函数, cross() for doing so. The
  * direction ratios for the first and the second vector has to be passed one by
+  * 翻译：direction ratios for the first and the second vector has to be passed one by
  * one separated by a space character.
+  * 翻译：one separated by a space character.
  *
  * Magnitude of a vector is the square root of the sum of the squares of the
+  * 翻译：Magnitude of a vector is the square root of the sum of the squares of the
  * direction ratios.
+  * 翻译：direction ratios.
  *
  *
  * For maintaining filename consistency, Vector class has been termed as
+  * For maintaining filename consistency, Vector 类 has been termed as
  * VectorCrossProduct
+  * 翻译：VectorCrossProduct
  *
  * @author [Syed](https://github.com/roeticvampire)
  */
@@ -54,6 +76,7 @@ public class VectorCrossProduct {
 
     /**
      * constructor, initialises Vector with given Direction Ratios
+      * 翻译：constructor, initialises Vector with given Direction Ratios
      *
      * @param vectorX set to x
      * @param vectorY set to y
@@ -67,6 +90,7 @@ public class VectorCrossProduct {
 
     /**
      * Returns the magnitude of the vector
+      * 翻译：Returns the magnitude of the vector
      *
      * @return double
      */
@@ -76,6 +100,7 @@ public class VectorCrossProduct {
 
     /**
      * Returns the dot product of the current vector with a given vector
+      * 翻译：Returns the dot product of the current vector with a given vector
      *
      * @param b: the second vector
      * @return int: the dot product
@@ -86,6 +111,7 @@ public class VectorCrossProduct {
 
     /**
      * Returns the cross product of the current vector with a given vector
+      * 翻译：Returns the cross product of the current vector with a given vector
      *
      * @param b: the second vector
      * @return vectorCrossProduct: the cross product
@@ -100,6 +126,7 @@ public class VectorCrossProduct {
 
     /**
      * Display the Vector
+      * 翻译：Display the Vector
      */
     void displayVector() {
         System.out.println("x : " + x + "\ty : " + y + "\tz : " + z);

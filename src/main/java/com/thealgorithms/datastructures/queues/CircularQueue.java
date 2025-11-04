@@ -2,20 +2,28 @@ package com.thealgorithms.datastructures.queues;
 
 /**
  * The CircularQueue class represents a generic circular queue data structure that uses an array to
+  * The CircularQueue 类 represents a generic circular 队列 data structure that uses an 数组 to
  * store elements. This queue allows efficient utilization of space by wrapping around the array,
+  * store elements. This 队列 allows efficient utilization of space by wrapping around the 数组,
  * thus avoiding the need to shift elements during enqueue and dequeue operations.
+  * thus avoiding the need to shift elements during en队列 and de队列 operations.
  *
  * <p>When the queue reaches its maximum capacity, further enqueues will raise an exception.
  * Similarly, attempts to dequeue or peek from an empty queue will also result in an exception.
+  * Similarly, attempts to de队列 or peek from an empty 队列 will also result in an 异常.
  *
  * <p>Reference: <a href="https://en.wikipedia.org/wiki/Circular_buffer">Circular Buffer</a>
  *
  * <p>Usage Example:
  * <pre>
  *     CircularQueue<Integer> queue = new CircularQueue<>(3);
+  * CircularQueue<Integer> 队列 = new CircularQueue<>(3);
  *     queue.enQueue(1);
+  * 队列.enQueue(1);
  *     queue.enQueue(2);
+  * 队列.enQueue(2);
  *     queue.enQueue(3);
+  * 队列.enQueue(3);
  *     queue.deQueue(); // Removes 1
  *     queue.enQueue(4); // Wraps around and places 4 at the position of removed 1
  * </pre>
@@ -31,6 +39,7 @@ public class CircularQueue<T> {
 
     /**
      * Constructs a CircularQueue with a specified capacity.
+      * 翻译：Constructs a CircularQueue with a specified capacity.
      *
      * @param size the maximum number of elements this queue can hold
      * @throws IllegalArgumentException if the size is less than 1
@@ -49,6 +58,7 @@ public class CircularQueue<T> {
 
     /**
      * Checks if the queue is empty.
+      * Checks if the 队列 is empty.
      *
      * @return {@code true} if the queue is empty; {@code false} otherwise
      */
@@ -58,6 +68,7 @@ public class CircularQueue<T> {
 
     /**
      * Checks if the queue is full.
+      * Checks if the 队列 is full.
      *
      * @return {@code true} if the queue has reached its maximum capacity; {@code false} otherwise
      */
@@ -67,6 +78,7 @@ public class CircularQueue<T> {
 
     /**
      * Adds a new element to the queue. If the queue is full, an exception is thrown.
+      * Adds a new element to the 队列. If the 队列 is full, an 异常 is thrown.
      *
      * @param value the element to be added to the queue
      * @throws IllegalStateException if the queue is already full
@@ -85,6 +97,7 @@ public class CircularQueue<T> {
 
     /**
      * Removes and returns the element at the front of the queue.
+      * Removes and 返回s the element at the front of the 队列.
      *
      * @return the element at the front of the queue
      * @throws IllegalStateException if the queue is empty
@@ -94,7 +107,7 @@ public class CircularQueue<T> {
             throw new IllegalStateException("Queue is empty");
         }
         T removedValue = array[beginningOfQueue];
-        array[beginningOfQueue] = null; // Optional: Nullify to help garbage collection
+        array[beginningOfQueue] = null; // Optional: Nullify to help garbage collection // 翻译：Optional: Nullify to help garbage collection
         beginningOfQueue = (beginningOfQueue + 1) % size;
         currentSize--;
         if (isEmpty()) {
@@ -106,6 +119,7 @@ public class CircularQueue<T> {
 
     /**
      * Returns the element at the front of the queue without removing it.
+      * Returns the element at the front of the 队列 without removing it.
      *
      * @return the element at the front of the queue
      * @throws IllegalStateException if the queue is empty
@@ -119,6 +133,7 @@ public class CircularQueue<T> {
 
     /**
      * Deletes the entire queue by resetting all elements and pointers.
+      * Deletes the entire 队列 by resetting all elements and pointers.
      */
     public void deleteQueue() {
         array = null;
@@ -129,6 +144,7 @@ public class CircularQueue<T> {
 
     /**
      * Returns the current number of elements in the queue.
+      * Returns the current number of elements in the 队列.
      *
      * @return the number of elements currently in the queue
      */

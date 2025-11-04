@@ -4,7 +4,9 @@ public class SumWithoutArithmeticOperators {
 
     /**
      * Calculate the sum of two numbers a and b without using any arithmetic operators (+, -, *, /).
+      * 翻译：Calculate the sum of two numbers a and b without using any arithmetic operators (+, -, *, /).
      * All the integers associated are unsigned 32-bit integers
+      * 翻译：All the integers associated are unsigned 32-bit integers
      *https://stackoverflow.com/questions/365522/what-is-the-best-way-to-add-two-numbers-without-using-the-operator
      *@param a - It is the first number
      *@param b - It is the second number

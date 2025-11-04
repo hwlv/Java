@@ -23,10 +23,10 @@ class AdjacencyListGraph<E extends Comparable<E>> {
         public boolean addAdjacentVertex(Vertex to) {
             for (Vertex v : adjacentVertices) {
                 if (v.data.compareTo(to.data) == 0) {
-                    return false; // the edge already exists
+                    return false; // the edge already exists // the 边 already exists
                 }
             }
-            return adjacentVertices.add(to); // this will return true;
+            return adjacentVertices.add(to); // this will return true; // this will 返回 true;
         }
 
         public boolean removeAdjacentVertex(E to) {
@@ -45,12 +45,15 @@ class AdjacencyListGraph<E extends Comparable<E>> {
 
     /**
      * this method removes an edge from the graph between two specified
+      * this 方法 removes an 边 from the 图 between two specified
      * vertices
+      * 翻译：vertices
      *
      * @param from the data of the vertex the edge is from
      * @param to the data of the vertex the edge is going to
      * @return returns false if the edge doesn't exist, returns true if the edge
      * exists and is removed
+      * 翻译：exists and is removed
      */
     public boolean removeEdge(E from, E to) {
         Vertex fromV = null;
@@ -68,23 +71,25 @@ class AdjacencyListGraph<E extends Comparable<E>> {
 
     /**
      * this method adds an edge to the graph between two specified vertices
+      * this 方法 adds an 边 to the 图 between two specified vertices
      *
      * @param from the data of the vertex the edge is from
      * @param to the data of the vertex the edge is going to
      * @return returns true if the edge did not exist, return false if it
      * already did
+      * 翻译：already did
      */
     public boolean addEdge(E from, E to) {
         Vertex fromV = null;
         Vertex toV = null;
         for (Vertex v : vertices) {
-            if (from.compareTo(v.data) == 0) { // see if from vertex already exists
+            if (from.compareTo(v.data) == 0) { // see if from vertex already exists // see if from 顶点 already exists
                 fromV = v;
-            } else if (to.compareTo(v.data) == 0) { // see if to vertex already exists
+            } else if (to.compareTo(v.data) == 0) { // see if to vertex already exists // see if to 顶点 already exists
                 toV = v;
             }
             if (fromV != null && toV != null) {
-                break; // both nodes exist so stop searching
+                break; // both nodes exist so stop searching // both 节点s exist so stop searching
             }
         }
         if (fromV == null) {
@@ -100,6 +105,7 @@ class AdjacencyListGraph<E extends Comparable<E>> {
 
     /**
      * this gives a list of vertices in the graph and their adjacencies
+      * this gives a 列表 of vertices in the 图 and their adjacencies
      *
      * @return returns a string describing this graph
      */

@@ -2,9 +2,13 @@ package com.thealgorithms.maths;
 
 /**
  * In number theory, a perfect number is a positive integer that is equal to the
+  * 翻译：In number theory, a perfect number is a positive integer that is equal to the
  * sum of its positive divisors, excluding the number itself. For instance, 6
+  * 翻译：sum of its positive divisors, excluding the number itself. For instance, 6
  * has divisors 1, 2 and 3 (excluding itself), and 1 + 2 + 3 = 6, so 6 is a
+  * 翻译：has divisors 1, 2 and 3 (excluding itself), and 1 + 2 + 3 = 6, so 6 is a
  * perfect number.
+  * 翻译：perfect number.
  *
  * link:https://en.wikipedia.org/wiki/Perfect_number
  */
@@ -14,6 +18,7 @@ public final class PerfectNumber {
 
     /**
      * Check if {@code number} is perfect number or not
+      * 翻译：Check if {@code number} is perfect number or not
      *
      * @param number the number
      * @return {@code true} if {@code number} is perfect number, otherwise false
@@ -34,6 +39,7 @@ public final class PerfectNumber {
 
     /**
      * Check if {@code n} is perfect number or not
+      * 翻译：Check if {@code n} is perfect number or not
      *
      * @param n the number
      * @return {@code true} if {@code number} is perfect number, otherwise false
@@ -47,12 +53,19 @@ public final class PerfectNumber {
 
         /*
          * We can get the factors after the root by dividing number by its factors
+          * 翻译：We can get the factors after the root by dividing number by its factors
          * before the root.
+          * 翻译：before the root.
          * Ex- Factors of 100 are 1, 2, 4, 5, 10, 20, 25, 50 and 100.
+          * 翻译：Ex- Factors of 100 are 1, 2, 4, 5, 10, 20, 25, 50 and 100.
          * Root of 100 is 10. So factors before 10 are 1, 2, 4 and 5.
+          * 翻译：Root of 100 is 10. So factors before 10 are 1, 2, 4 and 5.
          * Now by dividing 100 by each factor before 10 we get:
+          * 翻译：Now by dividing 100 by each factor before 10 we get:
          * 100/1 = 100, 100/2 = 50, 100/4 = 25 and 100/5 = 20
+          * 翻译：100/1 = 100, 100/2 = 50, 100/4 = 25 and 100/5 = 20
          * So we get 100, 50, 25 and 20 which are factors of 100 after 10
+          * 翻译：So we get 100, 50, 25 and 20 which are factors of 100 after 10
          */
         for (int i = 2; i <= root; i++) {
             if (n % i == 0) {

@@ -6,15 +6,23 @@ import java.util.List;
 
 /**
  * Utility class for identifying and working with Kaprekar Numbers.
+  * Utility 类 for identifying and working with Kaprekar Numbers.
  * <p>
  * A Kaprekar number is a positive integer with the following property:
+  * 翻译：A Kaprekar number is a positive integer with the following property:
  * If you square it, then split the resulting number into two parts (right part
+  * 翻译：If you square it, then split the resulting number into two parts (right part
  * has same number of
+  * 翻译：has same number of
  * digits as the original number, left part has the remaining digits), and
+  * 翻译：digits as the original number, left part has the remaining digits), and
  * finally add the two
+  * 翻译：finally add the two
  * parts together, you get the original number.
+  * 翻译：parts together, you get the original number.
  * <p>
  * For example:
+  * 翻译：For example:
  * <ul>
  * <li>9: 9² = 81 → 8 + 1 = 9 (Kaprekar number)</li>
  * <li>45: 45² = 2025 → 20 + 25 = 45 (Kaprekar number)</li>
@@ -22,6 +30,7 @@ import java.util.List;
  * </ul>
  * <p>
  * Note: The right part can have leading zeros, but must not be all zeros.
+  * 翻译：Note: The right part can have leading zeros, but must not be all zeros.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Kaprekar_number">Kaprekar Number
  *      - Wikipedia</a>
@@ -33,12 +42,14 @@ public final class KaprekarNumbers {
 
     /**
      * Finds all Kaprekar numbers within a given range (inclusive).
+      * 翻译：Finds all Kaprekar numbers within a given range (inclusive).
      *
      * @param start the starting number of the range (inclusive)
      * @param end   the ending number of the range (inclusive)
      * @return a list of all Kaprekar numbers in the specified range
      * @throws IllegalArgumentException if start is greater than end or if start is
      *                                  negative
+      * 翻译：negative
      */
     public static List<Long> kaprekarNumberInRange(long start, long end) {
         if (start > end) {
@@ -60,8 +71,10 @@ public final class KaprekarNumbers {
 
     /**
      * Checks whether a given number is a Kaprekar number.
+      * 翻译：Checks whether a given number is a Kaprekar number.
      * <p>
      * The algorithm works as follows:
+      * The 算法 works as follows:
      * <ol>
      * <li>Square the number</li>
      * <li>Split the squared number into two parts: left and right</li>
@@ -71,6 +84,7 @@ public final class KaprekarNumbers {
      * </ol>
      * <p>
      * Special handling is required for numbers whose squares contain zeros.
+      * 翻译：Special handling is required for numbers whose squares contain zeros.
      *
      * @param num the number to check
      * @return true if the number is a Kaprekar number, false otherwise

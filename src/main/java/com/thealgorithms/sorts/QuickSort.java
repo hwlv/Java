@@ -9,6 +9,7 @@ class QuickSort implements SortAlgorithm {
 
     /**
      * This method implements the Generic Quick Sort
+      * 此方法实现了 the 通用快速排序
      *
      * @param array The array to be sorted Sorts the array in increasing order
      */
@@ -20,6 +21,7 @@ class QuickSort implements SortAlgorithm {
 
     /**
      * The sorting process
+      * 排序过程
      *
      * @param left The first index of an array
      * @param right The last index of an array
@@ -35,6 +37,7 @@ class QuickSort implements SortAlgorithm {
 
     /**
      * Randomize the array to avoid the basically ordered sequences
+      * 随机化数组以避免基本有序的序列
      *
      * @param array The array to be sorted
      * @param left The first index of an array
@@ -49,11 +52,13 @@ class QuickSort implements SortAlgorithm {
 
     /**
      * This method finds the partition index for an array
+      * 此方法为数组查找分区索引
      *
      * @param array The array to be sorted
      * @param left The first index of an array
      * @param right The last index of an array Finds the partition index of an
      * array
+      * 数组
      */
     private static <T extends Comparable<T>> int partition(T[] array, int left, int right) {
         final int mid = (left + right) >>> 1;

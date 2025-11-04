@@ -5,7 +5,9 @@ import java.util.Collection;
 
 /**
  * Class for linear convolution of two discrete signals using the convolution
+  * 翻译：Class for linear convolution of two discrete signals using the convolution
  * theorem.
+  * 翻译：theorem.
  *
  * @author Ioannis Karavitsis
  * @version 1.0
@@ -16,6 +18,7 @@ public final class ConvolutionFFT {
 
     /**
      * This method pads the signal with zeros until it reaches the new size.
+      * 此方法 pads the signal with zeros until it reaches the new size.
      *
      * @param x The signal to be padded.
      * @param newSize The new size of the signal.
@@ -31,11 +34,17 @@ public final class ConvolutionFFT {
 
     /**
      * Discrete linear convolution function. It uses the convolution theorem for
+      * Discrete linear convolution 函数. It uses the convolution theorem for
      * discrete signals convolved: = IDFT(DFT(a)*DFT(b)). This is true for
+      * 翻译：discrete signals convolved: = IDFT(DFT(a)*DFT(b)). This is true for
      * circular convolution. In order to get the linear convolution of the two
+      * 翻译：circular convolution. In order to get the linear convolution of the two
      * signals we first pad the two signals to have the same size equal to the
+      * 翻译：signals we first pad the two signals to have the same size equal to the
      * convolved signal (a.size() + b.size() - 1). Then we use the FFT algorithm
+      * convolved signal (a.size() + b.size() - 1). Then we use the FFT 算法
      * for faster calculations of the two DFTs and the final IDFT.
+      * 翻译：for faster calculations of the two DFTs and the final IDFT.
      *
      * <p>
      * More info: https://en.wikipedia.org/wiki/Convolution_theorem
@@ -46,8 +55,8 @@ public final class ConvolutionFFT {
      * @return The convolved signal.
      */
     public static ArrayList<FFT.Complex> convolutionFFT(ArrayList<FFT.Complex> a, ArrayList<FFT.Complex> b) {
-        int convolvedSize = a.size() + b.size() - 1; // The size of the convolved signal
-        padding(a, convolvedSize); // Zero padding both signals
+        int convolvedSize = a.size() + b.size() - 1; // The size of the convolved signal // 翻译：The size of the convolved signal
+        padding(a, convolvedSize); // Zero padding both signals // 翻译：Zero padding both signals
         padding(b, convolvedSize);
 
         /* Find the FFTs of both signals (Note that the size of the FFTs will be bigger than the
@@ -57,10 +66,10 @@ public final class ConvolutionFFT {
         ArrayList<FFT.Complex> convolved = new ArrayList<>();
 
         for (int i = 0; i < a.size(); i++) {
-            convolved.add(a.get(i).multiply(b.get(i))); // FFT(a)*FFT(b)
+            convolved.add(a.get(i).multiply(b.get(i))); // FFT(a)*FFT(b) // 翻译：FFT(a)*FFT(b)
         }
-        FFT.fft(convolved, true); // IFFT
-        convolved.subList(convolvedSize, convolved.size()).clear(); // Remove the remaining zeros after the convolvedSize. These extra zeros came
+        FFT.fft(convolved, true); // IFFT // 翻译：IFFT
+        convolved.subList(convolvedSize, convolved.size()).clear(); // Remove the remaining zeros after the convolvedSize. These extra zeros came // 翻译：Remove the remaining zeros after the convolvedSize. These extra zeros came
                                                                     // from
         // paddingPowerOfTwo() method inside the fft() method.
 

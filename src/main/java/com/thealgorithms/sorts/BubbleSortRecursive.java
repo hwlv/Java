@@ -2,6 +2,7 @@ package com.thealgorithms.sorts;
 
 /**
  * BubbleSort algorithm implemented using recursion
+  * BubbleSort 算法 implemented using 递归
  */
 public class BubbleSortRecursive implements SortAlgorithm {
     /**
@@ -16,6 +17,7 @@ public class BubbleSortRecursive implements SortAlgorithm {
 
     /**
      * BubbleSort algorithm implements using recursion
+      * BubbleSort 算法 implements using 递归
      *
      * @param array array contains elements
      * @param len length of given array

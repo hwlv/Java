@@ -5,19 +5,28 @@ import java.util.LinkedList;
 
 /**
  * A generic implementation of a hash map using an array list of linked lists for collision resolution.
+  * A generic implementation of a hash map using an 数组 列表 of linked 列表s for collision resolution.
  * This class allows storage of key-value pairs with average-case constant time complexity for insertion,
+  * This 类 allows storage of key-value pairs with average-case constant 时间复杂度 for 插入ion,
  * deletion, and retrieval operations.
+  * 翻译：deletion, and retrieval operations.
  *
  * <p>
  * The hash map uses separate chaining to handle collisions. Each bucket in the hash map is represented
+  * 翻译：The hash map uses separate chaining to handle collisions. Each bucket in the hash map is represented
  * by a linked list that holds nodes containing key-value pairs. When multiple keys hash to the same index,
+  * by a linked 列表 that holds 节点s containing key-value pairs. When multiple keys hash to the same index,
  * they are stored in the same linked list.
+  * they are stored in the same linked 列表.
  * </p>
  *
  * <p>
  * The hash map automatically resizes itself when the load factor exceeds 0.5. The load factor is defined
+  * 翻译：The hash map automatically resizes itself when the load factor exceeds 0.5. The load factor is defined
  * as the ratio of the number of entries to the number of buckets. When resizing occurs, all existing entries
+  * 翻译：as the ratio of the number of entries to the number of buckets. When resizing occurs, all existing entries
  * are rehashed and inserted into the new buckets.
+  * are rehashed and 插入ed into the new buckets.
  * </p>
  *
  * @param <K> the type of keys maintained by this hash map
@@ -25,11 +34,12 @@ import java.util.LinkedList;
  */
 public class GenericHashMapUsingArrayList<K, V> {
 
-    private ArrayList<LinkedList<Node>> buckets; // Array list of buckets (linked lists)
-    private int size; // Number of key-value pairs in the hash map
+    private ArrayList<LinkedList<Node>> buckets; // Array list of buckets (linked lists) // Array 列表 of buckets (linked 列表s)
+    private int size; // Number of key-value pairs in the hash map // 翻译：Number of key-value pairs in the hash map
 
     /**
      * Constructs a new empty hash map with an initial capacity of 10 buckets.
+      * 翻译：Constructs a new empty hash map with an initial capacity of 10 buckets.
      */
     public GenericHashMapUsingArrayList() {
         buckets = new ArrayList<>();
@@ -41,7 +51,9 @@ public class GenericHashMapUsingArrayList<K, V> {
 
     /**
      * Associates the specified value with the specified key in this map.
+      * 翻译：Associates the specified value with the specified key in this map.
      * If the map previously contained a mapping for the key, the old value is replaced.
+      * 翻译：If the map previously contained a mapping for the key, the old value is replaced.
      *
      * @param key the key with which the specified value is to be associated
      * @param value the value to be associated with the specified key
@@ -69,6 +81,7 @@ public class GenericHashMapUsingArrayList<K, V> {
 
     /**
      * Resizes the hash map by doubling the number of buckets and rehashing existing entries.
+      * 翻译：Resizes the hash map by doubling the number of buckets and rehashing existing entries.
      */
     private void reHash() {
         ArrayList<LinkedList<Node>> oldBuckets = buckets;
@@ -86,6 +99,7 @@ public class GenericHashMapUsingArrayList<K, V> {
 
     /**
      * Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
+      * 翻译：Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
      *
      * @param key the key whose associated value is to be returned
      * @return the value associated with the specified key, or null if no mapping exists
@@ -103,6 +117,7 @@ public class GenericHashMapUsingArrayList<K, V> {
 
     /**
      * Removes the mapping for the specified key from this map if present.
+      * 翻译：Removes the mapping for the specified key from this map if present.
      *
      * @param key the key whose mapping is to be removed from the map
      */
@@ -125,6 +140,7 @@ public class GenericHashMapUsingArrayList<K, V> {
 
     /**
      * Returns true if this map contains a mapping for the specified key.
+      * 翻译：Returns true if this map contains a mapping for the specified key.
      *
      * @param key the key whose presence in this map is to be tested
      * @return true if this map contains a mapping for the specified key
@@ -135,6 +151,7 @@ public class GenericHashMapUsingArrayList<K, V> {
 
     /**
      * Returns the number of key-value pairs in this map.
+      * 翻译：Returns the number of key-value pairs in this map.
      *
      * @return the number of key-value pairs
      */
@@ -144,6 +161,7 @@ public class GenericHashMapUsingArrayList<K, V> {
 
     /**
      * Returns a string representation of the map, containing all key-value pairs.
+      * Returns a 字符串 representation of the map, containing all key-value pairs.
      *
      * @return a string representation of the map
      */
@@ -169,6 +187,7 @@ public class GenericHashMapUsingArrayList<K, V> {
 
     /**
      * A private inner class representing a key-value pair (node) in the hash map.
+      * A private inner 类 representing a key-value pair (节点) in the hash map.
      */
     private class Node {
         K key;
@@ -176,6 +195,7 @@ public class GenericHashMapUsingArrayList<K, V> {
 
         /**
          * Constructs a new Node with the specified key and value.
+          * 翻译：Constructs a new Node with the specified key and value.
          *
          * @param key the key of the key-value pair
          * @param val the value of the key-value pair

@@ -4,7 +4,9 @@ import static com.thealgorithms.maths.Prime.PrimeCheck.isPrime;
 
 /**
  * This is a representation of the unsolved problem of Goldbach's Projection, according to which every
+  * 翻译：This is a representation of the unsolved problem of Goldbach's Projection, according to which every
  * even natural number greater than 2 can be written as the sum of 2 prime numbers
+  * even natural number greater than 2 can be written as the sum of 2 质数s
  * More info: https://en.wikipedia.org/wiki/Goldbach%27s_conjecture
  * @author Vasilis Sarantidis (https://github.com/BILLSARAN)
  */
@@ -25,6 +27,6 @@ public final class GoldbachConjecture {
                 return new Result(i, number - i);
             }
         }
-        throw new IllegalStateException("No valid prime sum found."); // Should not occur
+        throw new IllegalStateException("No valid prime sum found."); // Should not occur // 翻译：Should not occur
     }
 }

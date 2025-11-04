@@ -6,9 +6,13 @@ import java.util.PriorityQueue;
 
 /**
  * The Kruskal class implements Kruskal's Algorithm to find the Minimum Spanning Tree (MST)
+  * The Kruskal 类 implements Kruskal's Algorithm to find the Minimum Spanning Tree (MST)
  * of a connected, undirected graph. The algorithm constructs the MST by selecting edges
+  * of a connected, undirected 图. The 算法 constructs the MST by selecting 边s
  * with the least weight, ensuring no cycles are formed, and using union-find to track the
+  * 翻译：with the least weight, ensuring no cycles are formed, and using union-find to track the
  * connected components.
+  * 翻译：connected components.
  *
  * <p><strong>Key Features:</strong></p>
  * <ul>
@@ -24,6 +28,7 @@ public class Kruskal {
 
     /**
      * Represents an edge in the graph with a source, destination, and weight.
+      * Represents an 边 in the 图 with a source, destination, and weight.
      */
     static class Edge {
 
@@ -40,6 +45,7 @@ public class Kruskal {
 
     /**
      * Adds an edge to the graph.
+      * Adds an 边 to the 图.
      *
      * @param graph the adjacency list representing the graph
      * @param from the source vertex of the edge
@@ -52,13 +58,14 @@ public class Kruskal {
 
     /**
      * Kruskal's algorithm to find the Minimum Spanning Tree (MST) of a graph.
+      * Kruskal's 算法 to find the Minimum Spanning Tree (MST) of a 图.
      *
      * @param graph the adjacency list representing the input graph
      * @return the adjacency list representing the MST
      */
     public HashSet<Edge>[] kruskal(HashSet<Edge>[] graph) {
         int nodes = graph.length;
-        int[] captain = new int[nodes]; // Stores the "leader" of each node's connected component
+        int[] captain = new int[nodes]; // Stores the "leader" of each node's connected component // Stores the "leader" of each 节点's connected component
         HashSet<Integer>[] connectedGroups = new HashSet[nodes];
         HashSet<Edge>[] minGraph = new HashSet[nodes];
         PriorityQueue<Edge> edges = new PriorityQueue<>(Comparator.comparingInt(edge -> edge.weight));

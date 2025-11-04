@@ -5,10 +5,13 @@ import java.util.Queue;
 
 /**
  * This class implements the Ford-Fulkerson algorithm to compute the maximum flow
+  * This 类 implements the Ford-Fulkerson 算法 to compute the maximum flow
  * in a flow network.
+  * 翻译：in a flow network.
  *
  * <p>The algorithm uses breadth-first search (BFS) to find augmenting paths from
  * the source vertex to the sink vertex, updating the flow in the network until
+  * the source 顶点 to the sink 顶点, updating the flow in the network until
  * no more augmenting paths can be found.</p>
  */
 public final class FordFulkerson {
@@ -19,6 +22,7 @@ public final class FordFulkerson {
 
     /**
      * Computes the maximum flow in a flow network using the Ford-Fulkerson algorithm.
+      * Computes the maximum flow in a flow network using the Ford-Fulkerson 算法.
      *
      * @param vertexCount the number of vertices in the flow network
      * @param capacity    a 2D array representing the capacity of edges in the network
@@ -52,7 +56,7 @@ public final class FordFulkerson {
             }
 
             if (!visited[sink]) {
-                break; // No more augmenting paths
+                break; // No more augmenting paths // 翻译：No more augmenting paths
             }
 
             int pathFlow = INF;

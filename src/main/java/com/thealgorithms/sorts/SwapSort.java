@@ -2,10 +2,15 @@ package com.thealgorithms.sorts;
 
 /**
  * The idea of Swap-Sort is to count the number m of smaller values (that are in
+  * 翻译：The idea of Swap-Sort is to count the number m of smaller values (that are in
  * A) from each element of an array A(1...n) and then swap the element with the
+  * A) from each element of an 数组 A(1...n) and then 交换 the element with the
  * element in A(m+1). This ensures that the exchanged element is already in the
+  * 翻译：element in A(m+1). This ensures that the exchanged element is already in the
  * correct, i.e. final, position. The disadvantage of this algorithm is that
+  * correct, i.e. final, position. The disadvantage of this 算法 is that
  * each element may only occur once, otherwise there is no termination.
+  * 翻译：each element may only occur once, otherwise there is no termination.
  */
 public class SwapSort implements SortAlgorithm {
 

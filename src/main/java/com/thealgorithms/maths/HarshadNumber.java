@@ -2,10 +2,15 @@ package com.thealgorithms.maths;
 
 /**
  * A Harshad number (or Niven number) in a given number base is an integer that
+  * 翻译：A Harshad number (or Niven number) in a given number base is an integer that
  * is divisible by the sum of its digits.
+  * 翻译：is divisible by the sum of its digits.
  * For example, 18 is a Harshad number because 18 is divisible by (1 + 8) = 9.
+  * 翻译：For example, 18 is a Harshad number because 18 is divisible by (1 + 8) = 9.
  * The name "Harshad" comes from the Sanskrit words "harṣa" (joy) and "da"
+  * 翻译：The name "Harshad" comes from the Sanskrit words "harṣa" (joy) and "da"
  * (give), meaning "joy-giver".
+  * 翻译：(give), meaning "joy-giver".
  *
  * @author <a href="https://github.com/Hardvan">Hardvan</a>
  * @see <a href="https://en.wikipedia.org/wiki/Harshad_number">Harshad Number -
@@ -17,12 +22,16 @@ public final class HarshadNumber {
 
     /**
      * Checks if a number is a Harshad number.
+      * 翻译：Checks if a number is a Harshad number.
      * A Harshad number is a positive integer that is divisible by the sum of its
+      * 翻译：A Harshad number is a positive integer that is divisible by the sum of its
      * digits.
+      * 翻译：digits.
      *
      * @param n the number to be checked (must be positive)
      * @return {@code true} if {@code n} is a Harshad number, otherwise
      *         {@code false}
+      * 翻译：{@code false}
      * @throws IllegalArgumentException if {@code n} is less than or equal to 0
      */
     public static boolean isHarshad(long n) {
@@ -42,14 +51,19 @@ public final class HarshadNumber {
 
     /**
      * Checks if a number represented as a string is a Harshad number.
+      * Checks if a number represented as a 字符串 is a Harshad number.
      * A Harshad number is a positive integer that is divisible by the sum of its
+      * 翻译：A Harshad number is a positive integer that is divisible by the sum of its
      * digits.
+      * 翻译：digits.
      *
      * @param s the string representation of the number to be checked
      * @return {@code true} if the number is a Harshad number, otherwise
      *         {@code false}
+      * 翻译：{@code false}
      * @throws IllegalArgumentException if {@code s} is null, empty, or represents a
      *                                  non-positive integer
+      * 翻译：non-positive integer
      * @throws NumberFormatException    if {@code s} cannot be parsed as a long
      */
     public static boolean isHarshad(String s) {

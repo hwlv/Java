@@ -7,12 +7,15 @@ import java.util.PriorityQueue;
 
 /**
  * This class implements the Patience Sort algorithm. Patience Sort is a sorting algorithm that
+  * This 类 implements the Patience Sort 算法. Patience Sort is a 排序 算法 that
  * is particularly good for sorting sequences that are already partially sorted.
+  * is particularly good for 排序 sequences that are already partially sorted.
  */
 public class PatienceSort implements SortAlgorithm {
 
     /**
      * Sorts an array of comparable elements using the Patience Sort algorithm.
+      * Sorts an 数组 of comparable elements using the Patience Sort 算法.
      *
      * @param array the array to be sorted
      * @param <T> the type of elements in the array, must be comparable
@@ -33,8 +36,11 @@ public class PatienceSort implements SortAlgorithm {
 
     /**
      * Forms piles from the given array. Each pile is a list of elements where
+      * Forms piles from the given 数组. Each pile is a 列表 of elements where
      * each element is smaller than the one before it. Binary search is used
+      * 翻译：each element is smaller than the one before it. Binary search is used
      * to find the appropriate pile for each element.
+      * 翻译：to find the appropriate pile for each element.
      *
      * @param array the array of elements to be organized into piles
      * @param <T> the type of elements in the array, must be comparable
@@ -66,7 +72,9 @@ public class PatienceSort implements SortAlgorithm {
 
     /**
      * Merges the piles into a priority queue where the smallest elements are
+      * Merges the piles into a priority 队列 where the smallest elements are
      * prioritized.
+      * 翻译：prioritized.
      *
      * @param piles the list of piles to be merged
      * @param <T> the type of elements in the piles, must be comparable
@@ -82,6 +90,7 @@ public class PatienceSort implements SortAlgorithm {
 
     /**
      * Extracts elements from the priority queue to form the sorted array.
+      * Extracts elements from the priority 队列 to form the sorted 数组.
      *
      * @param array the array to be filled with sorted elements
      * @param pq the priority queue containing the elements to be extracted
@@ -100,6 +109,7 @@ public class PatienceSort implements SortAlgorithm {
 
     /**
      * A helper record representing a node in the priority queue.
+      * A helper record representing a 节点 in the priority 队列.
      *
      * @param <T> the type of elements in the node, must be comparable
      */
