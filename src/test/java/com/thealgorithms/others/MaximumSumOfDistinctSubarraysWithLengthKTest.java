@@ -10,14 +10,18 @@ import org.junit.jupiter.params.provider.MethodSource;
 
 /**
  * Test class for {@link MaximumSumOfDistinctSubarraysWithLengthK}.
+  * Test 类 for {@link MaximumSumOfDistinctSub数组sWithLengthK}.
  *
  * This class contains comprehensive test cases to verify the correctness of the
+  * This 类 contains comprehensive test cases to verify the correctness of the
  * maximum subarray sum algorithm with distinct elements constraint.
+  * maximum sub数组 sum 算法 with distinct elements constraint.
  */
 class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Parameterized test for various input scenarios.
+      * 翻译：Parameterized test for various input scenarios.
      *
      * @param expected the expected maximum sum
      * @param k        the subarray size
@@ -31,14 +35,22 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Provides test cases for the parameterized test.
+      * Provides test cases for the 参数eterized test.
      *
      * Test cases cover:
+      * 翻译：Test cases cover:
      * - Normal cases with distinct and duplicate elements
+      * 翻译：- Normal cases with distinct and duplicate elements
      * - Edge cases (empty array, k = 0, k > array length)
+      * - Edge cases (empty 数组, k = 0, k > 数组 length)
      * - Single element arrays
+      * - Single element 数组s
      * - Arrays with all duplicates
+      * 翻译：- Arrays with all duplicates
      * - Negative numbers
+      * 翻译：- Negative numbers
      * - Large sums
+      * 翻译：- Large sums
      *
      * @return stream of test arguments
      */
@@ -74,6 +86,7 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Test with a larger array and larger k value.
+      * Test with a larger 数组 and larger k value.
      */
     @Test
     void testLargerArray() {
@@ -85,6 +98,7 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Test with negative k value.
+      * 翻译：Test with negative k value.
      */
     @Test
     void testNegativeK() {
@@ -95,6 +109,7 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Test with null array.
+      * Test with null 数组.
      */
     @Test
     void testNullArray() {
@@ -105,6 +120,7 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Test with array containing duplicates at boundaries.
+      * Test with 数组 containing duplicates at boundaries.
      */
     @Test
     void testDuplicatesAtBoundaries() {
@@ -116,6 +132,7 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Test with large numbers to verify long return type.
+      * Test with large numbers to verify long 返回 type.
      */
     @Test
     void testLargeNumbers() {
@@ -128,6 +145,7 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Test where multiple windows have the same maximum sum.
+      * 翻译：Test where multiple windows have the same maximum sum.
      */
     @Test
     void testMultipleMaxWindows() {
@@ -139,6 +157,7 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Test with only two elements and k=2.
+      * 翻译：Test with only two elements and k=2.
      */
     @Test
     void testTwoElementsDistinct() {
@@ -149,6 +168,7 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
      * Test with only two elements (duplicates) and k=2.
+      * 翻译：Test with only two elements (duplicates) and k=2.
      */
     @Test
     void testTwoElementsDuplicate() {

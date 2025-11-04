@@ -8,6 +8,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test case for Two sum Problem.
+  * 翻译：Test case for Two sum Problem.
  * @author Bama Charan Chhandogi (https://github.com/BamaCharanChhandogi)
  */
 
@@ -17,7 +18,7 @@ public class TwoSumProblemTest {
     void testTwoSumExists() {
         final int[] values = new int[] {2, 7, 11, 15};
         final int target = 9;
-        final var expected = Pair.of(0, 1); // values[0] + values[1] = 2 + 7 = 9
+        final var expected = Pair.of(0, 1); // values[0] + values[1] = 2 + 7 = 9 // 翻译：values[0] + values[1] = 2 + 7 = 9
         assertEquals(expected, TwoSumProblem.twoSum(values, target).get());
     }
 
@@ -32,7 +33,7 @@ public class TwoSumProblemTest {
     void testTwoSumMultipleSolutions() {
         final int[] values = {3, 3};
         final int target = 6;
-        final var expected = Pair.of(0, 1); // values[0] + values[1] = 3 + 3 = 6
+        final var expected = Pair.of(0, 1); // values[0] + values[1] = 3 + 3 = 6 // 翻译：values[0] + values[1] = 3 + 3 = 6
         assertEquals(expected, TwoSumProblem.twoSum(values, target).get());
     }
 
@@ -40,7 +41,7 @@ public class TwoSumProblemTest {
     void testTwoSumMultipleSolution() {
         final int[] values = {3, 4, 3, 3};
         final int target = 6;
-        final var expected = Pair.of(0, 2); // values[0] + values[2] = 3 + 3 = 6
+        final var expected = Pair.of(0, 2); // values[0] + values[2] = 3 + 3 = 6 // 翻译：values[0] + values[2] = 3 + 3 = 6
         assertEquals(expected, TwoSumProblem.twoSum(values, target).get());
     }
 
@@ -48,7 +49,7 @@ public class TwoSumProblemTest {
     void testTwoSumNegativeNumbers() {
         final int[] values = {-1, -2, -3, -4, -5};
         final int target = -8;
-        final var expected = Pair.of(2, 4); // values[2] + values[4] = -3 + (-5) = -8
+        final var expected = Pair.of(2, 4); // values[2] + values[4] = -3 + (-5) = -8 // 翻译：values[2] + values[4] = -3 + (-5) = -8
         assertEquals(expected, TwoSumProblem.twoSum(values, target).get());
     }
 

@@ -8,16 +8,19 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for PageRank algorithm implementation
+  * Test 类 for PageRank 算法 implementation
  *
  * @author Hardvan
  */
 class PageRankTest {
 
-    private static final double EPSILON = 0.0001; // Tolerance for floating point comparisons
+    private static final double EPSILON = 0.0001; // Tolerance for floating point comparisons // 翻译：Tolerance for floating point comparisons
 
     /**
      * Test basic PageRank calculation with a simple 3-node graph
+      * Test basic PageRank calculation with a simple 3-节点 图
      * Graph: 1 -> 2, 2 -> 3, 3 -> 1
+      * 翻译：Graph: 1 -> 2, 2 -> 3, 3 -> 1
      */
     @Test
     void testSimpleThreeNodeGraph() {
@@ -25,9 +28,9 @@ class PageRankTest {
 
         // Create a simple circular graph: 1 -> 2 -> 3 -> 1
         int[][] adjacencyMatrix = new int[10][10];
-        adjacencyMatrix[1][2] = 1; // Node 1 links to Node 2
-        adjacencyMatrix[2][3] = 1; // Node 2 links to Node 3
-        adjacencyMatrix[3][1] = 1; // Node 3 links to Node 1
+        adjacencyMatrix[1][2] = 1; // Node 1 links to Node 2 // 翻译：Node 1 links to Node 2
+        adjacencyMatrix[2][3] = 1; // Node 2 links to Node 3 // 翻译：Node 2 links to Node 3
+        adjacencyMatrix[3][1] = 1; // Node 3 links to Node 1 // 翻译：Node 3 links to Node 1
 
         pageRank.setAdjacencyMatrix(adjacencyMatrix);
         double[] result = pageRank.calculatePageRank(3);
@@ -40,6 +43,7 @@ class PageRankTest {
 
     /**
      * Test PageRank with a two-node graph where one node points to another
+      * Test PageRank with a two-节点 图 where one 节点 points to another
      */
     @Test
     void testTwoNodeGraph() {
@@ -58,6 +62,7 @@ class PageRankTest {
 
     /**
      * Test PageRank with a single node (no links)
+      * Test PageRank with a single 节点 (no links)
      */
     @Test
     void testSingleNode() {
@@ -72,7 +77,9 @@ class PageRankTest {
 
     /**
      * Test PageRank with a hub-and-spoke configuration
+      * 翻译：Test PageRank with a hub-and-spoke configuration
      * Node 1 is the hub, pointing to nodes 2, 3, and 4
+      * Node 1 is the hub, pointing to 节点s 2, 3, and 4
      */
     @Test
     void testHubAndSpokeGraph() {
@@ -98,6 +105,7 @@ class PageRankTest {
 
     /**
      * Test PageRank with multiple iterations
+      * Test PageRank with multiple 迭代s
      */
     @Test
     void testMultipleIterations() {
@@ -116,6 +124,7 @@ class PageRankTest {
 
     /**
      * Test getPageRank method for individual node
+      * Test getPageRank 方法 for individual 节点
      */
     @Test
     void testGetPageRank() {
@@ -133,6 +142,7 @@ class PageRankTest {
 
     /**
      * Test getAllPageRanks method
+      * Test getAllPageRanks 方法
      */
     @Test
     void testGetAllPageRanks() {
@@ -150,6 +160,7 @@ class PageRankTest {
 
     /**
      * Test that self-loops are not allowed
+      * 翻译：Test that self-loops are not allowed
      */
     @Test
     void testNoSelfLoops() {
@@ -167,6 +178,7 @@ class PageRankTest {
 
     /**
      * Test exception when node count is too small
+      * Test 异常 when 节点 count is too small
      */
     @Test
     void testInvalidNodeCountTooSmall() {
@@ -175,6 +187,7 @@ class PageRankTest {
 
     /**
      * Test exception when node count is too large
+      * Test 异常 when 节点 count is too large
      */
     @Test
     void testInvalidNodeCountTooLarge() {
@@ -183,6 +196,7 @@ class PageRankTest {
 
     /**
      * Test exception for invalid damping factor (negative)
+      * Test 异常 for invalid damping factor (negative)
      */
     @Test
     void testInvalidDampingFactorNegative() {
@@ -194,6 +208,7 @@ class PageRankTest {
 
     /**
      * Test exception for invalid damping factor (greater than 1)
+      * Test 异常 for invalid damping factor (greater than 1)
      */
     @Test
     void testInvalidDampingFactorTooLarge() {
@@ -205,6 +220,7 @@ class PageRankTest {
 
     /**
      * Test exception for invalid iterations (less than 1)
+      * Test 异常 for invalid 迭代s (less than 1)
      */
     @Test
     void testInvalidIterations() {
@@ -216,6 +232,7 @@ class PageRankTest {
 
     /**
      * Test exception when getting PageRank for invalid node
+      * Test 异常 when getting PageRank for invalid 节点
      */
     @Test
     void testGetPageRankInvalidNode() {
@@ -227,6 +244,7 @@ class PageRankTest {
 
     /**
      * Test exception when getting PageRank for node less than 1
+      * Test 异常 when getting PageRank for 节点 less than 1
      */
     @Test
     void testGetPageRankNodeLessThanOne() {
@@ -238,6 +256,7 @@ class PageRankTest {
 
     /**
      * Test complex graph with multiple incoming and outgoing links
+      * Test complex 图 with multiple incoming and outgoing links
      */
     @Test
     void testComplexGraph() {
@@ -261,6 +280,7 @@ class PageRankTest {
 
     /**
      * Test that PageRank values sum after 2 iterations
+      * Test that PageRank values sum after 2 迭代s
      */
     @Test
     void testPageRankSum() {
@@ -286,6 +306,7 @@ class PageRankTest {
 
     /**
      * Test graph with isolated node (no incoming or outgoing links)
+      * Test 图 with isolated 节点 (no incoming or outgoing links)
      */
     @Test
     void testGraphWithIsolatedNode() {
@@ -304,6 +325,7 @@ class PageRankTest {
 
     /**
      * Test verbose mode (should not throw exception)
+      * Test verbose mode (should not throw 异常)
      */
     @Test
     void testVerboseMode() {

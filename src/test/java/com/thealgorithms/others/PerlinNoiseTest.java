@@ -62,7 +62,7 @@ class PerlinNoiseTest {
                 }
             }
         }
-        assertThat(equalCount).isLessThan(w * h / 10); // less than 10% equal exact values
+        assertThat(equalCount).isLessThan(w * h / 10); // less than 10% equal exact values // 翻译：less than 10% equal exact values
     }
 
     @Test
@@ -80,7 +80,7 @@ class PerlinNoiseTest {
         int h = 8;
         long seed = 7L;
         float[][] base = PerlinNoise.createBaseGrid(w, h, seed);
-        float[][] layer = PerlinNoise.generatePerlinNoiseLayer(base, w, h, 0); // period=1
+        float[][] layer = PerlinNoise.generatePerlinNoiseLayer(base, w, h, 0); // period=1 // 翻译：period=1
         // With period = 1, x0=x, x1=(x+1)%w etc. Values should be smooth and within
         // [0,1]
         for (int x = 0; x < w; x++) {

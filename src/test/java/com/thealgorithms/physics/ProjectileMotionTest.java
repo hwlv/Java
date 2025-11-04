@@ -8,11 +8,12 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for the general-purpose ProjectileMotion calculator.
+  * Test 类 for the general-purpose ProjectileMotion calculator.
  *
  */
 final class ProjectileMotionTest {
 
-    private static final double DELTA = 1e-4; // Tolerance for comparing double values
+    private static final double DELTA = 1e-4; // Tolerance for comparing double values // 翻译：Tolerance for comparing double values
 
     @Test
     @DisplayName("Test ground-to-ground launch (initial height is zero)")
@@ -29,7 +30,7 @@ final class ProjectileMotionTest {
         ProjectileMotion.Result result = ProjectileMotion.calculateTrajectory(30, 45, 100);
         assertEquals(7.1705, result.getTimeOfFlight(), DELTA);
         assertEquals(152.1091, result.getHorizontalRange(), DELTA);
-        assertEquals(122.9436, result.getMaxHeight(), DELTA); // Final corrected value
+        assertEquals(122.9436, result.getMaxHeight(), DELTA); // Final corrected value // 翻译：Final corrected value
     }
 
     @Test

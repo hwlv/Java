@@ -11,7 +11,9 @@ import org.junit.jupiter.params.provider.MethodSource;
 
 /**
  * Comprehensive test suite for {@link LowestBasePalindrome}.
+  * 翻译：Comprehensive test suite for {@link LowestBasePalindrome}.
  * Tests all public methods including edge cases and exception handling.
+  * Tests all public 方法s including 边 cases and 异常 handling.
  *
  * @author TheAlgorithms Contributors
  */

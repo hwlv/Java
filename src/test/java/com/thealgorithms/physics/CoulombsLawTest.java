@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the CoulombsLaw utility class.
+  * 单元测试，用于 the CoulombsLaw utility 类.
  */
 final class CoulombsLawTest {
 
@@ -44,10 +45,10 @@ final class CoulombsLawTest {
         // q1 at (0,0) with charge +2C
         // q2 at (3,4) with charge +1C
         // Distance is 5 meters.
-        double magnitude = K * 2.0 * 1.0 / 25.0; // 2K/25
+        double magnitude = K * 2.0 * 1.0 / 25.0; // 2K/25 // 翻译：2K/25
         // Unit vector from 1 to 2 is (3/5, 4/5)
-        double expectedFx = magnitude * (3.0 / 5.0); // 6K / 125
-        double expectedFy = magnitude * (4.0 / 5.0); // 8K / 125
+        double expectedFx = magnitude * (3.0 / 5.0); // 6K / 125 // 翻译：6K / 125
+        double expectedFy = magnitude * (4.0 / 5.0); // 8K / 125 // 翻译：8K / 125
 
         double[] forceOnB = CoulombsLaw.calculateForceVector(2.0, 0, 0, 1.0, 3, 4);
         assertArrayEquals(new double[] {expectedFx, expectedFy}, forceOnB, DELTA);

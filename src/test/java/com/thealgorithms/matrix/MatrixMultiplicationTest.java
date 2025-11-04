@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 
 public class MatrixMultiplicationTest {
 
-    private static final double EPSILON = 1e-9; // for floating point comparison
+    private static final double EPSILON = 1e-9; // for floating point comparison // 翻译：for floating point comparison
 
     @Test
     void testMultiply1by1() {
@@ -27,7 +27,7 @@ public class MatrixMultiplicationTest {
         double[][] expected = {{19.0, 22.0}, {43.0, 50.0}};
 
         double[][] result = MatrixMultiplication.multiply(matrixA, matrixB);
-        assertMatrixEquals(expected, result); // Use custom method due to floating point issues
+        assertMatrixEquals(expected, result); // Use custom method due to floating point issues // Use custom 方法 due to floating point issues
     }
 
     @Test

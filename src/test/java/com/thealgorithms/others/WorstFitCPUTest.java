@@ -8,6 +8,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * author Alexandros Lemonaris
+  * 翻译：author Alexandros Lemonaris
  */
 class WorstFitCPUTest {
 

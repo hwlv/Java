@@ -6,8 +6,11 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for Huffman coding algorithm.
+  * Test 类 for Huffman coding 算法.
  * Tests various scenarios including normal cases, edge cases, and error
+  * Tests various scenarios including normal cases, 边 cases, and error
  * conditions.
+  * 翻译：conditions.
  */
 class HuffmanTest {
 
@@ -19,7 +22,7 @@ class HuffmanTest {
         HuffmanNode root = Huffman.buildHuffmanTree(charArray, charFreq);
 
         Assertions.assertNotNull(root);
-        Assertions.assertEquals(100, root.data); // Total frequency
+        Assertions.assertEquals(100, root.data); // Total frequency // 翻译：Total frequency
     }
 
     @Test
@@ -55,7 +58,7 @@ class HuffmanTest {
 
         Assertions.assertNotNull(codes);
         Assertions.assertEquals(1, codes.size());
-        Assertions.assertEquals("0", codes.get('a')); // Single character gets code "0"
+        Assertions.assertEquals("0", codes.get('a')); // Single character gets code "0" // 翻译：Single character gets code "0"
     }
 
     @Test
@@ -158,7 +161,7 @@ class HuffmanTest {
 
         Assertions.assertNotNull(codes);
         Assertions.assertEquals(3, codes.size());
-        Assertions.assertTrue(codes.containsKey('a')); // Even with 0 frequency, character should have a code
+        Assertions.assertTrue(codes.containsKey('a')); // Even with 0 frequency, character should have a code // 翻译：Even with 0 frequency, character should have a code
     }
 
     @Test

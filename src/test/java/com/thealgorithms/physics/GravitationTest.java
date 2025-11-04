@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the Gravitation utility class.
+  * 单元测试，用于 the Gravitation utility 类.
  */
 final class GravitationTest {
 
@@ -34,10 +35,10 @@ final class GravitationTest {
         // Body 1 at (0,0) with mass 2kg
         // Body 2 at (3,4) with mass 1kg
         // Distance is sqrt(3^2 + 4^2) = 5 meters
-        double magnitude = 2.0 * G / 25.0; // G * 2 * 1 / 5^2
+        double magnitude = 2.0 * G / 25.0; // G * 2 * 1 / 5^2 // 翻译：G * 2 * 1 / 5^2
         // Unit vector from 2 to 1 is (-3/5, -4/5)
-        double expectedFx = magnitude * -3.0 / 5.0; // -6G / 125
-        double expectedFy = magnitude * -4.0 / 5.0; // -8G / 125
+        double expectedFx = magnitude * -3.0 / 5.0; // -6G / 125 // 翻译：-6G / 125
+        double expectedFy = magnitude * -4.0 / 5.0; // -8G / 125 // 翻译：-8G / 125
 
         double[] forceOnB = Gravitation.calculateGravitationalForce(2.0, 0, 0, 1.0, 3, 4);
         assertArrayEquals(new double[] {expectedFx, expectedFy}, forceOnB, DELTA);
@@ -69,7 +70,7 @@ final class GravitationTest {
         double expectedVelocity = 7672.4904;
 
         double velocity = Gravitation.calculateCircularOrbitVelocity(earthMass, leoRadius);
-        assertEquals(expectedVelocity, velocity, 0.0001); // Use a larger delta for big numbers
+        assertEquals(expectedVelocity, velocity, 0.0001); // Use a larger delta for big numbers // 翻译：Use a larger delta for big numbers
     }
 
     @Test

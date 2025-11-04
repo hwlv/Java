@@ -18,11 +18,11 @@ class MatrixRankTest {
     }
 
     private static Stream<Arguments> invalidInputStream() {
-        return Stream.of(Arguments.of((Object) new double[][] {{1, 2}, {10}, {100, 200, 300}}), // jagged array
-            Arguments.of((Object) new double[][] {}), // empty matrix
-            Arguments.of((Object) new double[][] {{}, {}}), // empty row
-            Arguments.of((Object) null), // null matrix
-            Arguments.of((Object) new double[][] {{1, 2}, null}) // null row
+        return Stream.of(Arguments.of((Object) new double[][] {{1, 2}, {10}, {100, 200, 300}}), // jagged array // jagged 数组
+            Arguments.of((Object) new double[][] {}), // empty matrix // 翻译：empty matrix
+            Arguments.of((Object) new double[][] {{}, {}}), // empty row // 翻译：empty row
+            Arguments.of((Object) null), // null matrix // 翻译：null matrix
+            Arguments.of((Object) new double[][] {{1, 2}, null}) // null row // 翻译：null row
         );
     }
 

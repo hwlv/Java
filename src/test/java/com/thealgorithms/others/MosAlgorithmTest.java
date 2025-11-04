@@ -10,6 +10,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for MosAlgorithm
+  * Test 类 for MosAlgorithm
  *
  * @author BEASTSHRIRAM
  */
@@ -19,9 +20,9 @@ class MosAlgorithmTest {
     void testRangeSumQueriesBasic() {
         int[] arr = {1, 3, 5, 2, 7};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 2, 0), // Sum of [1, 3, 5] = 9
-            new MosAlgorithm.Query(1, 3, 1), // Sum of [3, 5, 2] = 10
-            new MosAlgorithm.Query(2, 4, 2) // Sum of [5, 2, 7] = 14
+            new MosAlgorithm.Query(0, 2, 0), // Sum of [1, 3, 5] = 9 // 翻译：Sum of [1, 3, 5] = 9
+            new MosAlgorithm.Query(1, 3, 1), // Sum of [3, 5, 2] = 10 // 翻译：Sum of [3, 5, 2] = 10
+            new MosAlgorithm.Query(2, 4, 2) // Sum of [5, 2, 7] = 14 // 翻译：Sum of [5, 2, 7] = 14
         };
 
         int[] expected = {9, 10, 14};
@@ -34,10 +35,10 @@ class MosAlgorithmTest {
     void testRangeSumQueriesSingleElement() {
         int[] arr = {5, 10, 15, 20};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 0, 0), // Sum of [5] = 5
-            new MosAlgorithm.Query(1, 1, 1), // Sum of [10] = 10
-            new MosAlgorithm.Query(2, 2, 2), // Sum of [15] = 15
-            new MosAlgorithm.Query(3, 3, 3) // Sum of [20] = 20
+            new MosAlgorithm.Query(0, 0, 0), // Sum of [5] = 5 // 翻译：Sum of [5] = 5
+            new MosAlgorithm.Query(1, 1, 1), // Sum of [10] = 10 // 翻译：Sum of [10] = 10
+            new MosAlgorithm.Query(2, 2, 2), // Sum of [15] = 15 // 翻译：Sum of [15] = 15
+            new MosAlgorithm.Query(3, 3, 3) // Sum of [20] = 20 // 翻译：Sum of [20] = 20
         };
 
         int[] expected = {5, 10, 15, 20};
@@ -50,7 +51,7 @@ class MosAlgorithmTest {
     void testRangeSumQueriesFullArray() {
         int[] arr = {1, 2, 3, 4, 5};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 4, 0) // Sum of entire array = 15
+            new MosAlgorithm.Query(0, 4, 0) // Sum of entire array = 15 // Sum of entire 数组 = 15
         };
 
         int[] expected = {15};
@@ -63,9 +64,9 @@ class MosAlgorithmTest {
     void testRangeSumQueriesOverlapping() {
         int[] arr = {2, 4, 6, 8, 10};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 2, 0), // Sum of [2, 4, 6] = 12
-            new MosAlgorithm.Query(1, 3, 1), // Sum of [4, 6, 8] = 18
-            new MosAlgorithm.Query(2, 4, 2) // Sum of [6, 8, 10] = 24
+            new MosAlgorithm.Query(0, 2, 0), // Sum of [2, 4, 6] = 12 // 翻译：Sum of [2, 4, 6] = 12
+            new MosAlgorithm.Query(1, 3, 1), // Sum of [4, 6, 8] = 18 // 翻译：Sum of [4, 6, 8] = 18
+            new MosAlgorithm.Query(2, 4, 2) // Sum of [6, 8, 10] = 24 // 翻译：Sum of [6, 8, 10] = 24
         };
 
         int[] expected = {12, 18, 24};
@@ -78,9 +79,9 @@ class MosAlgorithmTest {
     void testRangeFrequencyQueriesBasic() {
         int[] arr = {1, 2, 2, 1, 3, 2, 1};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 3, 0), // Count of 2 in [1, 2, 2, 1] = 2
-            new MosAlgorithm.Query(1, 5, 1), // Count of 2 in [2, 2, 1, 3, 2] = 3
-            new MosAlgorithm.Query(4, 6, 2) // Count of 2 in [3, 2, 1] = 1
+            new MosAlgorithm.Query(0, 3, 0), // Count of 2 in [1, 2, 2, 1] = 2 // 翻译：Count of 2 in [1, 2, 2, 1] = 2
+            new MosAlgorithm.Query(1, 5, 1), // Count of 2 in [2, 2, 1, 3, 2] = 3 // 翻译：Count of 2 in [2, 2, 1, 3, 2] = 3
+            new MosAlgorithm.Query(4, 6, 2) // Count of 2 in [3, 2, 1] = 1 // 翻译：Count of 2 in [3, 2, 1] = 1
         };
 
         int[] expected = {2, 3, 1};
@@ -93,8 +94,8 @@ class MosAlgorithmTest {
     void testRangeFrequencyQueriesNoMatch() {
         int[] arr = {1, 3, 5, 7, 9};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 2, 0), // Count of 2 in [1, 3, 5] = 0
-            new MosAlgorithm.Query(1, 4, 1) // Count of 2 in [3, 5, 7, 9] = 0
+            new MosAlgorithm.Query(0, 2, 0), // Count of 2 in [1, 3, 5] = 0 // 翻译：Count of 2 in [1, 3, 5] = 0
+            new MosAlgorithm.Query(1, 4, 1) // Count of 2 in [3, 5, 7, 9] = 0 // 翻译：Count of 2 in [3, 5, 7, 9] = 0
         };
 
         int[] expected = {0, 0};
@@ -107,9 +108,9 @@ class MosAlgorithmTest {
     void testRangeFrequencyQueriesAllMatch() {
         int[] arr = {5, 5, 5, 5, 5};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 2, 0), // Count of 5 in [5, 5, 5] = 3
-            new MosAlgorithm.Query(1, 3, 1), // Count of 5 in [5, 5, 5] = 3
-            new MosAlgorithm.Query(0, 4, 2) // Count of 5 in [5, 5, 5, 5, 5] = 5
+            new MosAlgorithm.Query(0, 2, 0), // Count of 5 in [5, 5, 5] = 3 // 翻译：Count of 5 in [5, 5, 5] = 3
+            new MosAlgorithm.Query(1, 3, 1), // Count of 5 in [5, 5, 5] = 3 // 翻译：Count of 5 in [5, 5, 5] = 3
+            new MosAlgorithm.Query(0, 4, 2) // Count of 5 in [5, 5, 5, 5, 5] = 5 // 翻译：Count of 5 in [5, 5, 5, 5, 5] = 5
         };
 
         int[] expected = {3, 3, 5};
@@ -145,17 +146,17 @@ class MosAlgorithmTest {
         assertEquals(1, query.left);
         assertEquals(5, query.right);
         assertEquals(0, query.index);
-        assertEquals(0, query.result); // Default value
+        assertEquals(0, query.result); // Default value // 翻译：Default value
     }
 
     @Test
     void testLargerArray() {
         int[] arr = {1, 4, 2, 8, 5, 7, 3, 6, 9, 10};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 4, 0), // Sum of [1, 4, 2, 8, 5] = 20
-            new MosAlgorithm.Query(2, 7, 1), // Sum of [2, 8, 5, 7, 3, 6] = 31
-            new MosAlgorithm.Query(5, 9, 2), // Sum of [7, 3, 6, 9, 10] = 35
-            new MosAlgorithm.Query(1, 8, 3) // Sum of [4, 2, 8, 5, 7, 3, 6, 9] = 44
+            new MosAlgorithm.Query(0, 4, 0), // Sum of [1, 4, 2, 8, 5] = 20 // 翻译：Sum of [1, 4, 2, 8, 5] = 20
+            new MosAlgorithm.Query(2, 7, 1), // Sum of [2, 8, 5, 7, 3, 6] = 31 // 翻译：Sum of [2, 8, 5, 7, 3, 6] = 31
+            new MosAlgorithm.Query(5, 9, 2), // Sum of [7, 3, 6, 9, 10] = 35 // 翻译：Sum of [7, 3, 6, 9, 10] = 35
+            new MosAlgorithm.Query(1, 8, 3) // Sum of [4, 2, 8, 5, 7, 3, 6, 9] = 44 // 翻译：Sum of [4, 2, 8, 5, 7, 3, 6, 9] = 44
         };
 
         int[] expected = {20, 31, 35, 44};
@@ -168,9 +169,9 @@ class MosAlgorithmTest {
     void testRangeFrequencyWithDuplicates() {
         int[] arr = {3, 1, 4, 1, 5, 9, 2, 6, 5, 3};
         MosAlgorithm.Query[] queries = {
-            new MosAlgorithm.Query(0, 5, 0), // Count of 1 in [3, 1, 4, 1, 5, 9] = 2
-            new MosAlgorithm.Query(3, 9, 1), // Count of 1 in [1, 5, 9, 2, 6, 5, 3] = 1
-            new MosAlgorithm.Query(0, 9, 2) // Count of 1 in entire array = 2
+            new MosAlgorithm.Query(0, 5, 0), // Count of 1 in [3, 1, 4, 1, 5, 9] = 2 // 翻译：Count of 1 in [3, 1, 4, 1, 5, 9] = 2
+            new MosAlgorithm.Query(3, 9, 1), // Count of 1 in [1, 5, 9, 2, 6, 5, 3] = 1 // 翻译：Count of 1 in [1, 5, 9, 2, 6, 5, 3] = 1
+            new MosAlgorithm.Query(0, 9, 2) // Count of 1 in entire array = 2 // Count of 1 in entire 数组 = 2
         };
 
         int[] expected = {2, 1, 2};

@@ -8,8 +8,10 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test cases for {@link InsertDeleteInArray} class.
+  * Test cases for {@link InsertDeleteInArray} 类.
  * <p>
  * Tests cover:
+  * 翻译：Tests cover:
  * <ul>
  * <li>Insert operations at various positions</li>
  * <li>Delete operations at various positions</li>

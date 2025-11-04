@@ -11,7 +11,7 @@ public class ShuffleArrayTest {
     @Test
     void testShuffleBasic() {
         int[] arr = {1, 2, 3, 4, 5};
-        int[] originalArr = arr.clone(); // Clone original array for comparison
+        int[] originalArr = arr.clone(); // Clone original array for comparison // Clone original 数组 for comparison
         ShuffleArray.shuffle(arr);
 
         // Check that the shuffled array is not the same as the original

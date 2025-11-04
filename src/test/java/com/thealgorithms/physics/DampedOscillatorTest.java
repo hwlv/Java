@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for {@link DampedOscillator}.
+  * 单元测试，用于 {@link DampedOscillator}.
  *
  * <p>Tests focus on:
  * <ul>
@@ -55,7 +56,7 @@ public class DampedOscillatorTest {
     @DisplayName("Analytical displacement gracefully handles overdamped parameters (omegaD -> 0)")
     void analyticalOverdamped() {
         double omega0 = 1.0;
-        double gamma = 2.0; // gamma > omega0 => omega_d = 0 in our implementation (Math.max)
+        double gamma = 2.0; // gamma > omega0 => omega_d = 0 in our implementation (Math.max) // 翻译：gamma > omega0 => omega_d = 0 in our implementation (Math.max)
         DampedOscillator d = new DampedOscillator(omega0, gamma);
 
         double a = 2.0;
@@ -83,10 +84,10 @@ public class DampedOscillatorTest {
         // x(0) = a, v(0) = -a * gamma * cos(phi) + a * omegaD * sin(phi)
         double omegaD = Math.sqrt(Math.max(0.0, omega0 * omega0 - gamma * gamma));
         double x0 = a * Math.cos(phi);
-        double v0 = -a * gamma * Math.cos(phi) - a * omegaD * Math.sin(phi); // small general form
+        double v0 = -a * gamma * Math.cos(phi) - a * omegaD * Math.sin(phi); // small general form // 翻译：small general form
 
         double dt = 1e-4;
-        int steps = 1000; // simulate to t = 0.1s
+        int steps = 1000; // simulate to t = 0.1s // 翻译：simulate to t = 0.1s
         double tFinal = steps * dt;
 
         double[] state = new double[] {x0, v0};

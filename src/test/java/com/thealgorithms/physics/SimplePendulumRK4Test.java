@@ -6,7 +6,9 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for SimplePendulumRK4.
+  * Test 类 for SimplePendulumRK4.
  * Tests numerical accuracy, physical correctness, and edge cases.
+  * Tests numerical accuracy, physical correctness, and 边 cases.
  */
 class SimplePendulumRK4Test {
 

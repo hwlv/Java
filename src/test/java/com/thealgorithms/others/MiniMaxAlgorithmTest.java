@@ -9,7 +9,9 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for MiniMaxAlgorithm
+  * Test 类 for MiniMaxAlgorithm
  * Tests the minimax algorithm implementation for game tree evaluation
+  * Tests the minimax 算法 implementation for game 树 evaluation
  */
 class MiniMaxAlgorithmTest {
 
@@ -46,12 +48,12 @@ class MiniMaxAlgorithmTest {
         MiniMaxAlgorithm customMiniMax = new MiniMaxAlgorithm(validScores);
 
         Assertions.assertArrayEquals(validScores, customMiniMax.getScores());
-        Assertions.assertEquals(2, customMiniMax.getHeight()); // log2(4) = 2
+        Assertions.assertEquals(2, customMiniMax.getHeight()); // log2(4) = 2 // 翻译：log2(4) = 2
     }
 
     @Test
     void testConstructorWithInvalidScoresThrowsException() {
-        int[] invalidScores = {10, 20, 30}; // Length 3 is not a power of 2
+        int[] invalidScores = {10, 20, 30}; // Length 3 is not a power of 2 // 翻译：Length 3 is not a power of 2
         Assertions.assertThrows(IllegalArgumentException.class, () -> new MiniMaxAlgorithm(invalidScores));
     }
 
@@ -74,12 +76,12 @@ class MiniMaxAlgorithmTest {
         miniMax.setScores(validScores);
 
         Assertions.assertArrayEquals(validScores, miniMax.getScores());
-        Assertions.assertEquals(2, miniMax.getHeight()); // log2(4) = 2
+        Assertions.assertEquals(2, miniMax.getHeight()); // log2(4) = 2 // 翻译：log2(4) = 2
     }
 
     @Test
     void testSetScoresWithInvalidLength() {
-        int[] invalidScores = {10, 20, 30}; // Length 3 is not a power of 2
+        int[] invalidScores = {10, 20, 30}; // Length 3 is not a power of 2 // 翻译：Length 3 is not a power of 2
         Assertions.assertThrows(IllegalArgumentException.class, () -> miniMax.setScores(invalidScores));
 
         // Scores should remain unchanged (original length 8)
@@ -88,7 +90,7 @@ class MiniMaxAlgorithmTest {
 
     @Test
     void testSetScoresWithZeroLength() {
-        int[] emptyScores = {}; // Length 0 is not a power of 2
+        int[] emptyScores = {}; // Length 0 is not a power of 2 // 翻译：Length 0 is not a power of 2
         Assertions.assertThrows(IllegalArgumentException.class, () -> miniMax.setScores(emptyScores));
 
         // Scores should remain unchanged (original length 8)
@@ -100,12 +102,12 @@ class MiniMaxAlgorithmTest {
         // Test multiple invalid lengths to ensure isPowerOfTwo function is fully
         // covered
         int[][] invalidScoreArrays = {
-            {1, 2, 3, 4, 5}, // Length 5
-            {1, 2, 3, 4, 5, 6}, // Length 6
-            {1, 2, 3, 4, 5, 6, 7}, // Length 7
-            new int[9], // Length 9
-            new int[10], // Length 10
-            new int[15] // Length 15
+            {1, 2, 3, 4, 5}, // Length 5 // 翻译：Length 5
+            {1, 2, 3, 4, 5, 6}, // Length 6 // 翻译：Length 6
+            {1, 2, 3, 4, 5, 6, 7}, // Length 7 // 翻译：Length 7
+            new int[9], // Length 9 // 翻译：Length 9
+            new int[10], // Length 10 // 翻译：Length 10
+            new int[15] // Length 15 // 翻译：Length 15
         };
 
         for (int[] invalidScores : invalidScoreArrays) {
@@ -122,7 +124,7 @@ class MiniMaxAlgorithmTest {
         miniMax.setScores(singleScore);
 
         Assertions.assertArrayEquals(singleScore, miniMax.getScores());
-        Assertions.assertEquals(0, miniMax.getHeight()); // log2(1) = 0
+        Assertions.assertEquals(0, miniMax.getHeight()); // log2(1) = 0 // 翻译：log2(1) = 0
     }
 
     @Test
@@ -176,7 +178,7 @@ class MiniMaxAlgorithmTest {
     @Test
     void testGetRandomScoresLength() {
         int[] randomScores = MiniMaxAlgorithm.getRandomScores(4, 50);
-        Assertions.assertEquals(16, randomScores.length); // 2^4 = 16
+        Assertions.assertEquals(16, randomScores.length); // 2^4 = 16 // 翻译：2^4 = 16
 
         // All scores should be between 1 and 50
         for (int score : randomScores) {
@@ -187,7 +189,7 @@ class MiniMaxAlgorithmTest {
     @Test
     void testGetRandomScoresWithDifferentParameters() {
         int[] randomScores = MiniMaxAlgorithm.getRandomScores(2, 10);
-        Assertions.assertEquals(4, randomScores.length); // 2^2 = 4
+        Assertions.assertEquals(4, randomScores.length); // 2^2 = 4 // 翻译：2^2 = 4
 
         // All scores should be between 1 and 10
         for (int score : randomScores) {
@@ -210,11 +212,11 @@ class MiniMaxAlgorithmTest {
         // Test height calculation for different array sizes
         int[] scores2 = {1, 2};
         miniMax.setScores(scores2);
-        Assertions.assertEquals(1, miniMax.getHeight()); // log2(2) = 1
+        Assertions.assertEquals(1, miniMax.getHeight()); // log2(2) = 1 // 翻译：log2(2) = 1
 
         int[] scores16 = new int[16];
         miniMax.setScores(scores16);
-        Assertions.assertEquals(4, miniMax.getHeight()); // log2(16) = 4
+        Assertions.assertEquals(4, miniMax.getHeight()); // log2(16) = 4 // 翻译：log2(16) = 4
     }
 
     @Test
@@ -248,32 +250,32 @@ class MiniMaxAlgorithmTest {
         int[] emptyArray = new int[0];
         Assertions.assertThrows(IllegalArgumentException.class, () -> miniMax.setScores(emptyArray));
 
-        Assertions.assertEquals(8, miniMax.getScores().length); // Should remain unchanged
+        Assertions.assertEquals(8, miniMax.getScores().length); // Should remain unchanged // 翻译：Should remain unchanged
     }
 
     @Test
     void testSetScoresWithLargePowerOfTwo() {
         // Test with a large power of 2 to ensure the algorithm works correctly
-        int[] largeValidScores = new int[32]; // 32 = 2^5
+        int[] largeValidScores = new int[32]; // 32 = 2^5 // 翻译：32 = 2^5
         for (int i = 0; i < largeValidScores.length; i++) {
             largeValidScores[i] = i + 1;
         }
 
         miniMax.setScores(largeValidScores);
         Assertions.assertArrayEquals(largeValidScores, miniMax.getScores());
-        Assertions.assertEquals(5, miniMax.getHeight()); // log2(32) = 5
+        Assertions.assertEquals(5, miniMax.getHeight()); // log2(32) = 5 // 翻译：log2(32) = 5
     }
 
     @Test
     void testSetScoresValidEdgeCases() {
         // Test valid powers of 2 to ensure isPowerOfTwo returns true correctly
         int[][] validPowersOf2 = {
-            new int[1], // 1 = 2^0
-            new int[2], // 2 = 2^1
-            new int[4], // 4 = 2^2
-            new int[8], // 8 = 2^3
-            new int[16], // 16 = 2^4
-            new int[64] // 64 = 2^6
+            new int[1], // 1 = 2^0 // 翻译：1 = 2^0
+            new int[2], // 2 = 2^1 // 翻译：2 = 2^1
+            new int[4], // 4 = 2^2 // 翻译：4 = 2^2
+            new int[8], // 8 = 2^3 // 翻译：8 = 2^3
+            new int[16], // 16 = 2^4 // 翻译：16 = 2^4
+            new int[64] // 64 = 2^6 // 翻译：64 = 2^6
         };
 
         int[] expectedHeights = {0, 1, 2, 3, 4, 6};

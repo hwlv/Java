@@ -8,12 +8,14 @@ import org.junit.jupiter.api.Test;
 
 /**
  * JUnit test class for GroundToGroundProjectileMotion
+  * JUnit test 类 for GroundToGroundProjectileMotion
  *
  * Contains unit tests for projectile motion calculations using JUnit 5
+  * 翻译：Contains unit tests for projectile motion calculations using JUnit 5
  */
 public class GroundToGroundProjectileMotionTest {
 
-    private static final double EPSILON = 0.001; // Tolerance for floating point comparison
+    private static final double EPSILON = 0.001; // Tolerance for floating point comparison // 翻译：Tolerance for floating point comparison
 
     @Test
     @DisplayName("Test time of flight calculation")
@@ -69,7 +71,7 @@ public class GroundToGroundProjectileMotionTest {
         // Arrange
         double initialVelocity = 5.0;
         double angle = 40.0;
-        double expectedMaxHeight = 0.527; // Updated to match actual calculation
+        double expectedMaxHeight = 0.527; // Updated to match actual calculation // 翻译：Updated to match actual calculation
 
         // Act
         double maxHeightOutput = GroundToGroundProjectileMotion.maxHeight(initialVelocity, angle);
@@ -92,7 +94,7 @@ public class GroundToGroundProjectileMotionTest {
         // Arrange
         double initialVelocity = 10.0;
         double angle = 45.0;
-        double customGravity = 1.62; // Moon gravity (m/s^2)
+        double customGravity = 1.62; // Moon gravity (m/s^2) // 翻译：Moon gravity (m/s^2)
 
         // Act
         double flightTime = GroundToGroundProjectileMotion.timeOfFlight(initialVelocity, angle, customGravity);
