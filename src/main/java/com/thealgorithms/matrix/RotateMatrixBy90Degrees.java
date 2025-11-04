@@ -3,7 +3,9 @@ package com.thealgorithms.matrix;
 import java.util.Scanner;
 /**
  * Given a matrix of size n x n We have to rotate this matrix by 90 Degree Here
+  * 翻译：Given a matrix of size n x n We have to rotate this matrix by 90 Degree Here
  * is the algorithm for this problem .
+  * is the 算法 for this problem .
  */
 final class RotateMatrixBy90Degrees {
     private RotateMatrixBy90Degrees() {
@@ -41,6 +43,7 @@ final class RotateMatrixBy90Degrees {
 
 /**
  * Class containing the algo to roate matrix by 90 degree
+  * 翻译：Class containing the algo to roate matrix by 90 degree
  */
 final class Rotate {
     private Rotate() {

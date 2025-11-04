@@ -2,10 +2,13 @@ package com.thealgorithms.physics;
 
 /**
  * Models a damped harmonic oscillator, capturing the behavior of a mass-spring-damper system.
+  * 翻译：Models a damped harmonic oscillator, capturing the behavior of a mass-spring-damper system.
  *
  * <p>The system is defined by the second-order differential equation:
  *     x'' + 2 * gamma * x' + omega₀² * x = 0
+  * 翻译：x'' + 2 * gamma * x' + omega₀² * x = 0
  * where:
+  * 翻译：where:
  * <ul>
  *   <li><b>omega₀</b> is the natural (undamped) angular frequency in radians per second.</li>
  *   <li><b>gamma</b> is the damping coefficient in inverse seconds.</li>
@@ -20,8 +23,11 @@ package com.thealgorithms.physics;
  * <p><strong>Usage Example:</strong>
  * <pre>{@code
  * DampedOscillator oscillator = new DampedOscillator(10.0, 0.5);
+  * 翻译：DampedOscillator oscillator = new DampedOscillator(10.0, 0.5);
  * double displacement = oscillator.displacementAnalytical(1.0, 0.0, 0.1);
+  * 翻译：double displacement = oscillator.displacementAnalytical(1.0, 0.0, 0.1);
  * double[] nextState = oscillator.stepEuler(new double[]{1.0, 0.0}, 0.001);
+  * 翻译：double[] nextState = oscillator.stepEuler(new double[]{1.0, 0.0}, 0.001);
  * }</pre>
  *
  * @author [Yash Rajput](https://github.com/the-yash-rajput)
@@ -40,6 +46,7 @@ public final class DampedOscillator {
 
     /**
      * Constructs a damped oscillator model.
+      * 翻译：Constructs a damped oscillator model.
      *
      * @param omega0 the natural frequency (rad/s), must be positive
      * @param gamma  the damping coefficient (s⁻¹), must be non-negative
@@ -58,7 +65,9 @@ public final class DampedOscillator {
 
     /**
      * Computes the analytical displacement of an underdamped oscillator.
+      * 翻译：Computes the analytical displacement of an underdamped oscillator.
      * Formula: x(t) = A * exp(-γt) * cos(ω_d t + φ)
+      * 翻译：Formula: x(t) = A * exp(-γt) * cos(ω_d t + φ)
      *
      * @param amplitude the initial amplitude A
      * @param phase     the initial phase φ (radians)
@@ -72,7 +81,9 @@ public final class DampedOscillator {
 
     /**
      * Performs a single integration step using the explicit Euler method.
+      * Performs a single integration step using the explicit Euler 方法.
      * State vector format: [x, v], where v = dx/dt.
+      * 翻译：State vector format: [x, v], where v = dx/dt.
      *
      * @param state the current state [x, v]
      * @param dt    the time step (seconds)

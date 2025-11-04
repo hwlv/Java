@@ -2,7 +2,9 @@ package com.thealgorithms.physics;
 
 /**
  * Simulates a simple pendulum using the Runge-Kutta 4th order method.
+  * Simulates a simple pendulum using the Runge-Kutta 4th order 方法.
  * The pendulum is modeled with the nonlinear differential equation.
+  * 翻译：The pendulum is modeled with the nonlinear differential equation.
  *
  * @author [Yash Rajput](https://github.com/the-yash-rajput)
  */
@@ -12,11 +14,12 @@ public final class SimplePendulumRK4 {
         throw new AssertionError("No instances.");
     }
 
-    private final double length; // meters
-    private final double g; // acceleration due to gravity (m/s^2)
+    private final double length; // meters // 翻译：meters
+    private final double g; // acceleration due to gravity (m/s^2) // 翻译：acceleration due to gravity (m/s^2)
 
     /**
      * Constructs a simple pendulum simulator.
+      * 翻译：Constructs a simple pendulum simulator.
      *
      * @param length the length of the pendulum in meters
      * @param g the acceleration due to gravity in m/s^2
@@ -34,7 +37,9 @@ public final class SimplePendulumRK4 {
 
     /**
      * Computes the derivatives of the state vector.
+      * 翻译：Computes the derivatives of the state vector.
      * State: [theta, omega] where theta is angle and omega is angular velocity.
+      * 翻译：State: [theta, omega] where theta is angle and omega is angular velocity.
      *
      * @param state the current state [theta, omega]
      * @return the derivatives [dtheta/dt, domega/dt]
@@ -49,6 +54,7 @@ public final class SimplePendulumRK4 {
 
     /**
      * Performs one time step using the RK4 method.
+      * Performs one time step using the RK4 方法.
      *
      * @param state the current state [theta, omega]
      * @param dt the time step size
@@ -81,6 +87,7 @@ public final class SimplePendulumRK4 {
 
     /**
      * Simulates the pendulum for a given duration.
+      * 翻译：Simulates the pendulum for a given duration.
      *
      * @param initialState the initial state [theta, omega]
      * @param dt the time step size
@@ -102,8 +109,11 @@ public final class SimplePendulumRK4 {
 
     /**
      * Calculates the total energy of the pendulum.
+      * 翻译：Calculates the total energy of the pendulum.
      * E = (1/2) * m * L^2 * omega^2 + m * g * L * (1 - cos(theta))
+      * 翻译：E = (1/2) * m * L^2 * omega^2 + m * g * L * (1 - cos(theta))
      * We use m = 1 for simplicity.
+      * 翻译：We use m = 1 for simplicity.
      *
      * @param state the current state [theta, omega]
      * @return the total energy

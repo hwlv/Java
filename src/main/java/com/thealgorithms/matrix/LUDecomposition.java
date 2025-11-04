@@ -2,14 +2,22 @@ package com.thealgorithms.matrix;
 
 /**
  * LU Decomposition algorithm
+  * LU Decomposition 算法
  * --------------------------
+  * 翻译：--------------------------
  * Decomposes a square matrix a into a product of two matrices:
+  * 翻译：Decomposes a square matrix a into a product of two matrices:
  * a = l * u
+  * 翻译：a = l * u
  * where:
+  * 翻译：where:
  * - l is a lower triangular matrix with 1s on its diagonal
+  * 翻译：- l is a lower triangular matrix with 1s on its diagonal
  * - u is an upper triangular matrix
+  * 翻译：- u is an upper triangular matrix
  *
  * Reference:
+  * 翻译：Reference:
  * https://en.wikipedia.org/wiki/lu_decomposition
  */
 public final class LUDecomposition {
@@ -19,6 +27,7 @@ public final class LUDecomposition {
 
     /**
      * A helper class to store both l and u matrices
+      * A helper 类 to store both l and u matrices
      */
     public static class LU {
         double[][] l;
@@ -32,6 +41,7 @@ public final class LUDecomposition {
 
     /**
      * Performs LU Decomposition on a square matrix a
+      * 翻译：Performs LU Decomposition on a square matrix a
      *
      * @param a input square matrix
      * @return LU object containing l and u matrices
@@ -54,7 +64,7 @@ public final class LUDecomposition {
             // lower triangular matrix
             for (int k = i; k < n; k++) {
                 if (i == k) {
-                    l[i][i] = 1; // diagonal as 1
+                    l[i][i] = 1; // diagonal as 1 // 翻译：diagonal as 1
                 } else {
                     double sum = 0;
                     for (int j = 0; j < i; j++) {
@@ -70,6 +80,7 @@ public final class LUDecomposition {
 
     /**
      * Utility function to print a matrix
+      * Utility 函数 to print a matrix
      *
      * @param m matrix to print
      */

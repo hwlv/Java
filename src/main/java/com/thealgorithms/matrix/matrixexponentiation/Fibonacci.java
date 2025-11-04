@@ -21,9 +21,11 @@ public final class Fibonacci {
 
     /**
      * Calculates the fibonacci number using matrix exponentiaition technique
+      * Calculates the 斐波那契 number using matrix exponentiaition technique
      *
      * @param n The input n for which we have to determine the fibonacci number
      * Outputs the nth * fibonacci number
+      * Outputs the nth * 斐波那契 number
      * @return a 2 X 1 array as { {F_n+1}, {F_n} }
      */
     public static BigDecimal[][] fib(int n) {

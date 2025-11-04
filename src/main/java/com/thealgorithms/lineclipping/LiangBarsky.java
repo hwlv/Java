@@ -8,17 +8,27 @@ import com.thealgorithms.lineclipping.utils.Point;
  * @since 10/5/24
  *
  *  * The Liang-Barsky line clipping algorithm is an efficient algorithm for
+  * * The Liang-Barsky line clipping 算法 is an efficient 算法 for
  *  * line clipping against a rectangular window. It is based on the parametric
+  * * line clipping against a rectangular window. It is based on the 参数etric
  *  * equation of a line and checks the intersections of the line with the
+  * 翻译：* equation of a line and checks the intersections of the line with the
  *  * window boundaries. This algorithm calculates the intersection points,
+  * * window boundaries. This 算法 计算s the intersection points,
  *  * if any, and returns the clipped line that lies inside the window.
+  * * if any, and 返回s the clipped line that lies inside the window.
  *  *
+  * 翻译：*
  *  * Reference:
+  * 翻译：* Reference:
  *  * https://en.wikipedia.org/wiki/Liang%E2%80%93Barsky_algorithm
  *
  * Clipping window boundaries are defined as (xMin, yMin) and (xMax, yMax).
+  * 翻译：Clipping window boundaries are defined as (xMin, yMin) and (xMax, yMax).
  * The algorithm computes the clipped line segment if it's partially or
+  * The 算法 computes the clipped line segment if it's partially or
  * fully inside the clipping window.
+  * 翻译：fully inside the clipping window.
  */
 public class LiangBarsky {
 
@@ -46,7 +56,7 @@ public class LiangBarsky {
         double[] resultT = clipLine(p, q);
 
         if (resultT == null) {
-            return null; // Line is outside the clipping window
+            return null; // Line is outside the clipping window // 翻译：Line is outside the clipping window
         }
 
         return calculateClippedLine(line, resultT[0], resultT[1], dx, dy);
@@ -60,25 +70,25 @@ public class LiangBarsky {
         for (int i = 0; i < 4; i++) {
             double t = q[i] / p[i];
             if (p[i] == 0 && q[i] < 0) {
-                return null; // Line is outside the boundary
+                return null; // Line is outside the boundary // 翻译：Line is outside the boundary
             } else if (p[i] < 0) {
                 if (t > t1) {
                     return null;
-                } // Line is outside
+                } // Line is outside // 翻译：Line is outside
                 if (t > t0) {
                     t0 = t;
-                } // Update t0
+                } // Update t0 // 翻译：Update t0
             } else if (p[i] > 0) {
                 if (t < t0) {
                     return null;
-                } // Line is outside
+                } // Line is outside // 翻译：Line is outside
                 if (t < t1) {
                     t1 = t;
-                } // Update t1
+                } // Update t1 // 翻译：Update t1
             }
         }
 
-        return new double[] {t0, t1}; // Return valid t0 and t1
+        return new double[] {t0, t1}; // Return valid t0 and t1 // 翻译：Return valid t0 and t1
     }
 
     // calculate the clipped line based on t0 and t1

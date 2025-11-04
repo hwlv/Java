@@ -6,11 +6,14 @@ package com.thealgorithms.matrix;
  * <h1>Find the Transpose of Matrix!</h1>
  *
  * Simply take input from the user and print the matrix before the transpose and
+  * 翻译：Simply take input from the user and print the matrix before the transpose and
  * after the transpose.
+  * 翻译：after the transpose.
  *
  * <p>
  * <b>Note:</b> Giving proper comments in your program makes it more user
  * friendly and it is assumed as a high quality code.
+  * 翻译：friendly and it is assumed as a high quality code.
  *
  * @author Rajat-Jain29
  * @version 11.0.9
@@ -22,6 +25,7 @@ public final class MatrixTranspose {
 
     /**
      * Calculate the transpose of the given matrix.
+      * 翻译：Calculate the transpose of the given matrix.
      *
      * @param matrix The matrix to be transposed
      * @throws IllegalArgumentException if the matrix is empty

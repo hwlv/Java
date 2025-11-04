@@ -2,7 +2,9 @@ package com.thealgorithms.physics;
 
 /**
  * Implements Newton's Law of Universal Gravitation.
+  * 翻译：Implements Newton's Law of Universal Gravitation.
  * Provides simple static methods to calculate gravitational force and circular orbit velocity.
+  * Provides simple static 方法s to 计算 gravitational force and circular orbit velocity.
  *
  * @author [Priyanshu Kumar Singh](https://github.com/Priyanshu1303d)
  * @see <a href="https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation">Wikipedia</a>
@@ -14,12 +16,14 @@ public final class Gravitation {
 
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      */
     private Gravitation() {
     }
 
     /**
      * Calculates the gravitational force vector exerted by one body on another.
+      * 翻译：Calculates the gravitational force vector exerted by one body on another.
      *
      * @param m1 Mass of the first body (kg).
      * @param x1 X-position of the first body (m).
@@ -51,6 +55,7 @@ public final class Gravitation {
 
     /**
      * Calculates the speed required for a stable circular orbit.
+      * 翻译：Calculates the speed required for a stable circular orbit.
      *
      * @param centralMass The mass of the central body (kg).
      * @param radius The radius of the orbit (m).

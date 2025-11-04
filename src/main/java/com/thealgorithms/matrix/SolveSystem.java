@@ -2,6 +2,7 @@ package com.thealgorithms.matrix;
 
 /**
  * This class implements an algorithm for solving a system of equations of the form Ax=b using gaussian elimination and back substitution.
+  * This 类 implements an 算法 for solving a system of equations of the form Ax=b using gaussian elimination and back substitution.
  *
  * @link <a href="https://en.wikipedia.org/wiki/Gaussian_elimination">Gaussian Elimination Wiki</a>
  * @see InverseOfMatrix finds the full of inverse of a matrice, but is not required to solve a system.
@@ -12,6 +13,7 @@ public final class SolveSystem {
 
     /**
      * Problem: Given a matrix A and vector b, solve the linear system Ax = b for the vector x.\
+      * 翻译：Problem: Given a matrix A and vector b, solve the linear system Ax = b for the vector x.\
      * <p>
      * <b>This OVERWRITES the input matrix to save on memory</b>
      *
@@ -20,7 +22,7 @@ public final class SolveSystem {
      * @return solutions
      */
     public static double[] solveSystem(double[][] matrix, double[] constants) {
-        final double tol = 0.00000001; // tolerance for round off
+        final double tol = 0.00000001; // tolerance for round off // 翻译：tolerance for round off
         for (int k = 0; k < matrix.length - 1; k++) {
             // find the largest value in column (to avoid zero pivots)
             double maxVal = Math.abs(matrix[k][k]);

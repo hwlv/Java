@@ -3,7 +3,9 @@ package com.thealgorithms.physics;
 /**
  *
  * This implementation calculates the flight path of a projectile launched from any INITIAL HEIGHT.
+  * This implementation 计算s the flight path of a projectile launched from any INITIAL HEIGHT.
  * It is a more flexible version of the ground-to-ground model.
+  * It is a more flexible 版本 of the ground-to-ground model.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Projectile_motion">Wikipedia - Projectile Motion</a>
  * @author [Priyanshu Kumar Singh](https://github.com/Priyanshu1303d)
@@ -18,6 +20,7 @@ public final class ProjectileMotion {
 
     /**
      * A simple container for the results of a projectile motion calculation.
+      * 翻译：A simple container for the results of a projectile motion calculation.
      */
     public static final class Result {
         private final double timeOfFlight;
@@ -48,6 +51,7 @@ public final class ProjectileMotion {
 
     /**
      * Calculates projectile trajectory using standard Earth gravity.
+      * 翻译：Calculates projectile trajectory using standard Earth gravity.
      *
      * @param initialVelocity Initial speed of the projectile (m/s).
      * @param launchAngleDegrees Launch angle from the horizontal (degrees).
@@ -60,6 +64,7 @@ public final class ProjectileMotion {
 
     /**
      * Calculates projectile trajectory with a custom gravity value.
+      * 翻译：Calculates projectile trajectory with a custom gravity value.
      *
      * @param initialVelocity Initial speed (m/s). Must be non-negative.
      * @param launchAngleDegrees Launch angle (degrees).
@@ -73,8 +78,8 @@ public final class ProjectileMotion {
         }
 
         double launchAngleRadians = Math.toRadians(launchAngleDegrees);
-        double initialVerticalVelocity = initialVelocity * Math.sin(launchAngleRadians); // Initial vertical velocity
-        double initialHorizontalVelocity = initialVelocity * Math.cos(launchAngleRadians); // Initial horizontal velocity
+        double initialVerticalVelocity = initialVelocity * Math.sin(launchAngleRadians); // Initial vertical velocity // 翻译：Initial vertical velocity
+        double initialHorizontalVelocity = initialVelocity * Math.cos(launchAngleRadians); // Initial horizontal velocity // 翻译：Initial horizontal velocity
 
         // Correctly calculate total time of flight using the quadratic formula for vertical motion.
         // y(t) = y0 + initialVerticalVelocity*t - 0.5*g*t^2. We solve for t when y(t) = 0.

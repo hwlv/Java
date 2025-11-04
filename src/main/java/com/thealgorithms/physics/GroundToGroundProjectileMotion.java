@@ -2,9 +2,12 @@ package com.thealgorithms.physics;
 
 /**
  * Ground to ground projectile motion calculator
+  * 翻译：Ground to ground projectile motion calculator
  *
  * Ground to ground projectile motion is when a projectile's trajectory
+  * 翻译：Ground to ground projectile motion is when a projectile's trajectory
  * starts at the ground, reaches the apex, then falls back on the ground.
+  * 翻译：starts at the ground, reaches the apex, then falls back on the ground.
  *
  * @author [Yash Rajput](https://github.com/the-yash-rajput)
  */
@@ -19,6 +22,7 @@ public final class GroundToGroundProjectileMotion {
 
     /**
      * Convert degrees to radians
+      * 翻译：Convert degrees to radians
      *
      * @param degrees Angle in degrees
      * @return Angle in radians
@@ -29,6 +33,7 @@ public final class GroundToGroundProjectileMotion {
 
     /**
      * Calculate the time of flight
+      * 翻译：Calculate the time of flight
      *
      * @param initialVelocity The starting velocity of the projectile (m/s)
      * @param angle The angle that the projectile is launched at in degrees
@@ -40,6 +45,7 @@ public final class GroundToGroundProjectileMotion {
 
     /**
      * Calculate the time of flight with custom gravity
+      * 翻译：Calculate the time of flight with custom gravity
      *
      * @param initialVelocity The starting velocity of the projectile (m/s)
      * @param angle The angle that the projectile is launched at in degrees
@@ -53,6 +59,7 @@ public final class GroundToGroundProjectileMotion {
 
     /**
      * Calculate the horizontal distance that the projectile travels
+      * 翻译：Calculate the horizontal distance that the projectile travels
      *
      * @param initialVelocity The starting velocity of the projectile (m/s)
      * @param angle The angle that the projectile is launched at in degrees
@@ -66,6 +73,7 @@ public final class GroundToGroundProjectileMotion {
 
     /**
      * Calculate the max height of the projectile
+      * 翻译：Calculate the max height of the projectile
      *
      * @param initialVelocity The starting velocity of the projectile (m/s)
      * @param angle The angle that the projectile is launched at in degrees
@@ -77,6 +85,7 @@ public final class GroundToGroundProjectileMotion {
 
     /**
      * Calculate the max height of the projectile with custom gravity
+      * 翻译：Calculate the max height of the projectile with custom gravity
      *
      * @param initialVelocity The starting velocity of the projectile (m/s)
      * @param angle The angle that the projectile is launched at in degrees

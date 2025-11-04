@@ -2,7 +2,9 @@ package com.thealgorithms.physics;
 
 /**
  * 2D Elastic collision between two circular bodies
+  * 翻译：2D Elastic collision between two circular bodies
  * Based on principles of conservation of momentum and kinetic energy.
+  * 翻译：Based on principles of conservation of momentum and kinetic energy.
  *
  * @author [Yash Rajput](https://github.com/the-yash-rajput)
  */
@@ -32,6 +34,7 @@ public final class ElasticCollision2D {
 
     /**
      * Resolve instantaneous elastic collision between two circular bodies.
+      * 翻译：Resolve instantaneous elastic collision between two circular bodies.
      *
      * @param a first body
      * @param b second body
@@ -42,7 +45,7 @@ public final class ElasticCollision2D {
         double dist = Math.hypot(dx, dy);
 
         if (dist == 0) {
-            return; // overlapping
+            return; // overlapping // 翻译：overlapping
         }
 
         double nx = dx / dist;
@@ -52,7 +55,7 @@ public final class ElasticCollision2D {
         double rv = (b.vx - a.vx) * nx + (b.vy - a.vy) * ny;
 
         if (rv > 0) {
-            return; // moving apart
+            return; // moving apart // 翻译：moving apart
         }
 
         // impulse with masses

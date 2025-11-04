@@ -5,11 +5,16 @@ import java.util.List;
 
 /**
  * Utility class to print a matrix in spiral order.
+  * Utility 类 to print a matrix in spiral order.
  * <p>
  * Given a 2D array (matrix), this class provides a method to return the
+  * Given a 2D 数组 (matrix), this 类 provides a 方法 to 返回 the
  * elements
+  * 翻译：elements
  * of the matrix in spiral order, starting from the top-left corner and moving
+  * 翻译：of the matrix in spiral order, starting from the top-left corner and moving
  * clockwise.
+  * 翻译：clockwise.
  * </p>
  *
  * @author Sadiul Hakim (https://github.com/sadiul-hakim)
@@ -18,6 +23,7 @@ public class PrintAMatrixInSpiralOrder {
 
     /**
      * Returns the elements of the given matrix in spiral order.
+      * 翻译：Returns the elements of the given matrix in spiral order.
      *
      * @param matrix the 2D array to traverse in spiral order
      * @param row    the number of rows in the matrix
@@ -26,14 +32,21 @@ public class PrintAMatrixInSpiralOrder {
      *
      *         <p>
      *         Example:
+      * 翻译：Example:
      *
      *         <pre>
      * int[][] matrix = {
+      * 翻译：int[][] matrix = {
      *   {1, 2, 3},
+      * 翻译：{1, 2, 3},
      *   {4, 5, 6},
+      * 翻译：{4, 5, 6},
      *   {7, 8, 9}
+      * 翻译：{7, 8, 9}
      * };
+      * 翻译：};
      * print(matrix, 3, 3) returns [1, 2, 3, 6, 9, 8, 7, 4, 5]
+      * print(matrix, 3, 3) 返回s [1, 2, 3, 6, 9, 8, 7, 4, 5]
      *         </pre>
      *         </p>
      */

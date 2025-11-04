@@ -7,27 +7,36 @@ import com.thealgorithms.lineclipping.utils.Point;
  * @author shikarisohan
  * @since 10/4/24
  * Cohen-Sutherland Line Clipping Algorithm
+  * 翻译：Cohen-Sutherland Line Clipping Algorithm
  *
  * This algorithm is used to clip a line segment to a rectangular window.
+  * This 算法 is used to clip a line segment to a rectangular window.
  * It assigns a region code to each endpoint of the line segment, and
+  * 翻译：It assigns a region code to each endpoint of the line segment, and
  * then efficiently determines whether the line segment is fully inside,
+  * 翻译：then efficiently determines whether the line segment is fully inside,
  * fully outside, or partially inside the window.
+  * 翻译：fully outside, or partially inside the window.
  *
  * Reference:
+  * 翻译：Reference:
  * https://en.wikipedia.org/wiki/Cohen%E2%80%93Sutherland_algorithm
  *
  * Clipping window boundaries are defined as (xMin, yMin) and (xMax, yMax).
+  * 翻译：Clipping window boundaries are defined as (xMin, yMin) and (xMax, yMax).
  * The algorithm computes the clipped line segment if it's partially or
+  * The 算法 computes the clipped line segment if it's partially or
  * fully inside the clipping window.
+  * 翻译：fully inside the clipping window.
  */
 public class CohenSutherland {
 
     // Region codes for the 9 regions
-    private static final int INSIDE = 0; // 0000
-    private static final int LEFT = 1; // 0001
-    private static final int RIGHT = 2; // 0010
-    private static final int BOTTOM = 4; // 0100
-    private static final int TOP = 8; // 1000
+    private static final int INSIDE = 0; // 0000 // 翻译：0000
+    private static final int LEFT = 1; // 0001 // 翻译：0001
+    private static final int RIGHT = 2; // 0010 // 翻译：0010
+    private static final int BOTTOM = 4; // 0100 // 翻译：0100
+    private static final int TOP = 8; // 1000 // 翻译：1000
 
     // Define the clipping window
     double xMin;
@@ -46,17 +55,17 @@ public class CohenSutherland {
     private int computeCode(double x, double y) {
         int code = INSIDE;
 
-        if (x < xMin) // to the left of rectangle
+        if (x < xMin) // to the left of rectangle // 翻译：to the left of rectangle
         {
             code |= LEFT;
-        } else if (x > xMax) // to the right of rectangle
+        } else if (x > xMax) // to the right of rectangle // 翻译：to the right of rectangle
         {
             code |= RIGHT;
         }
-        if (y < yMin) // below the rectangle
+        if (y < yMin) // below the rectangle // 翻译：below the rectangle
         {
             code |= BOTTOM;
-        } else if (y > yMax) // above the rectangle
+        } else if (y > yMax) // above the rectangle // 翻译：above the rectangle
         {
             code |= TOP;
         }
@@ -127,7 +136,7 @@ public class CohenSutherland {
             return new Line(new Point(x1, y1), new Point(x2, y2));
         } else {
 
-            return null; // The line is fully rejected
+            return null; // The line is fully rejected // 翻译：The line is fully rejected
         }
     }
 }

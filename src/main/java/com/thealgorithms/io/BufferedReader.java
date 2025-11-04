@@ -6,10 +6,14 @@ import java.io.InputStream;
 
 /**
  * Mimics the actions of the Original buffered reader
+  * 翻译：Mimics the actions of the Original buffered reader
  * implements other actions, such as peek(n) to lookahead,
+  * 翻译：implements other actions, such as peek(n) to lookahead,
  * block() to read a chunk of size {BUFFER SIZE}
+  * 翻译：block() to read a chunk of size {BUFFER SIZE}
  * <p>
  * Author: Kumaraswamy B.G (Xoma Dev)
+  * 作者: Kumaraswamy B.G (Xoma Dev)
  */
 public class BufferedReader {
 
@@ -17,8 +21,11 @@ public class BufferedReader {
 
     /**
      * The maximum number of bytes the buffer can hold.
+      * 翻译：The maximum number of bytes the buffer can hold.
      * Value is changed when encountered Eof to not
+      * 翻译：Value is changed when encountered Eof to not
      * cause overflow read of 0 bytes
+      * 翻译：cause overflow read of 0 bytes
      */
 
     private int bufferSize;
@@ -26,6 +33,7 @@ public class BufferedReader {
 
     /**
      * posRead -> indicates the next byte to read
+      * 翻译：posRead -> indicates the next byte to read
      */
     private int posRead = 0;
     private int bufferPos = 0;
@@ -54,6 +62,7 @@ public class BufferedReader {
 
     /**
      * Reads a single byte from the stream
+      * 翻译：Reads a single byte from the stream
      */
     public int read() throws IOException {
         if (needsRefill()) {
@@ -64,11 +73,12 @@ public class BufferedReader {
             // been completely read and needs to be refilled
             refill();
         }
-        return buffer[posRead++] & 0xff; // read and un-sign it
+        return buffer[posRead++] & 0xff; // read and un-sign it // 翻译：read and un-sign it
     }
 
     /**
      * Number of bytes not yet been read
+      * 翻译：Number of bytes not yet been read
      */
 
     public int available() throws IOException {
@@ -83,6 +93,7 @@ public class BufferedReader {
 
     /**
      * Returns the next character
+      * 翻译：Returns the next character
      */
 
     public int peek() throws IOException {
@@ -91,6 +102,7 @@ public class BufferedReader {
 
     /**
      * Peeks and returns a value located at next {n}
+      * Peeks and 返回s a value located at next {n}
      */
 
     public int peek(int n) throws IOException {
@@ -108,9 +120,12 @@ public class BufferedReader {
 
     /**
      * Removes the already read bytes from the buffer
+      * 翻译：Removes the already read bytes from the buffer
      * in-order to make space for new bytes to be filled up.
+      * 翻译：in-order to make space for new bytes to be filled up.
      * <p>
      * This may also do the job to read first time data (the whole buffer is empty)
+      * 翻译：This may also do the job to read first time data (the whole buffer is empty)
      */
 
     private void pushRefreshData() throws IOException {
@@ -128,8 +143,11 @@ public class BufferedReader {
 
     /**
      * Reads one complete block of size {bufferSize}
+      * 翻译：Reads one complete block of size {bufferSize}
      * if found eof, the total length of an array will
+      * if found eof, the total length of an 数组 will
      * be that of what's available
+      * 翻译：be that of what's available
      *
      * @return a completed block
      */

@@ -4,14 +4,23 @@ import static com.thealgorithms.matrix.utils.MatrixUtil.validateInputMatrix;
 
 /**
  * This class provides a method to compute the rank of a matrix.
+  * This 类 provides a 方法 to compute the rank of a matrix.
  * In linear algebra, the rank of a matrix is the maximum number of linearly independent rows or columns in the matrix.
+  * 翻译：In linear algebra, the rank of a matrix is the maximum number of linearly independent rows or columns in the matrix.
  * For example, consider the following 3x3 matrix:
+  * 翻译：For example, consider the following 3x3 matrix:
  * 1 2 3
+  * 翻译：1 2 3
  * 2 4 6
+  * 翻译：2 4 6
  * 3 6 9
+  * 翻译：3 6 9
  * Despite having 3 rows and 3 columns, this matrix only has a rank of 1 because all rows (and columns) are multiples of each other.
+  * 翻译：Despite having 3 rows and 3 columns, this matrix only has a rank of 1 because all rows (and columns) are multiples of each other.
  * It's a fundamental concept that gives key insights into the structure of the matrix.
+  * 翻译：It's a fundamental concept that gives key insights into the structure of the matrix.
  * It's important to note that the rank is not only defined for square matrices but for any m x n matrix.
+  * 翻译：It's important to note that the rank is not only defined for square matrices but for any m x n matrix.
  *
  * @author Anup Omkar
  */
@@ -68,9 +77,13 @@ public final class MatrixRank {
     /**
      * @brief The pivot row is the row in the matrix that is used to eliminate other rows and reduce the matrix to its row echelon form.
      * The pivot row is selected as the first row (from top to bottom) where the value in the current column (the pivot column) is not zero.
+      * 翻译：The pivot row is selected as the first row (from top to bottom) where the value in the current column (the pivot column) is not zero.
      * This row is then used to "eliminate" other rows, by subtracting multiples of the pivot row from them, so that all other entries in the pivot column become zero.
+      * 翻译：This row is then used to "eliminate" other rows, by subtracting multiples of the pivot row from them, so that all other entries in the pivot column become zero.
      * This process is repeated for each column, each time selecting a new pivot row, until the matrix is in row echelon form.
+      * This 处理 is repeated for each column, each time selecting a new pivot row, until the matrix is in row echelon form.
      * The number of pivot rows (rows with a leading entry, or pivot) then gives the rank of the matrix.
+      * 翻译：The number of pivot rows (rows with a leading entry, or pivot) then gives the rank of the matrix.
      *
      * @param matrix The input matrix
      * @param rowMarked An array indicating which rows have been marked
@@ -90,6 +103,7 @@ public final class MatrixRank {
     /**
      * @brief This method divides all values in the pivot row by the value in the given column.
      * This ensures that the pivot value itself will be 1, which simplifies further calculations.
+      * 翻译：This ensures that the pivot value itself will be 1, which simplifies further calculations.
      *
      * @param matrix The input matrix
      * @param pivotRow The pivot row index
@@ -105,7 +119,9 @@ public final class MatrixRank {
     /**
      * @brief This method subtracts multiples of the pivot row from all other rows,
      * so that all values in the given column of other rows will be zero.
+      * 翻译：so that all values in the given column of other rows will be zero.
      * This is a key step in reducing the matrix to row echelon form.
+      * 翻译：This is a key step in reducing the matrix to row echelon form.
      *
      * @param matrix The input matrix
      * @param pivotRow The pivot row index

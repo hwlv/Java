@@ -2,7 +2,9 @@ package com.thealgorithms.physics;
 
 /**
  * Implements Coulomb's Law for electrostatics.
+  * 翻译：Implements Coulomb's Law for electrostatics.
  * Provides simple static methods to calculate electrostatic force and circular orbit velocity.
+  * Provides simple static 方法s to 计算 electrostatic force and circular orbit velocity.
  *
  * @author [Priyanshu Singh](https://github.com/Priyanshu1303d)
  * @see <a href="https://en.wikipedia.org/wiki/Coulomb%27s_law">Wikipedia</a>
@@ -14,13 +16,16 @@ public final class CoulombsLaw {
 
     /**
      * Private constructor to prevent instantiation of this utility class.
+      * Private constructor to prevent instantiation of this utility 类.
      */
     private CoulombsLaw() {
     }
 
     /**
      * Calculates the electrostatic force vector exerted by one charge on another.
+      * 翻译：Calculates the electrostatic force vector exerted by one charge on another.
      * The returned vector is the force *on* the second charge (q2).
+      * The 返回ed vector is the force *on* the second charge (q2).
      *
      * @param q1 Charge of the first particle (in Coulombs).
      * @param x1 X-position of the first particle (m).
@@ -57,7 +62,9 @@ public final class CoulombsLaw {
 
     /**
      * Calculates the speed required for a stable circular orbit of a charged particle
+      * 翻译：Calculates the speed required for a stable circular orbit of a charged particle
      * around a central charge (e.g., an electron orbiting a nucleus).
+      * 翻译：around a central charge (e.g., an electron orbiting a nucleus).
      *
      * @param centralCharge The charge of the central body (in Coulombs).
      * @param orbitingCharge The charge of the orbiting body (in Coulombs).

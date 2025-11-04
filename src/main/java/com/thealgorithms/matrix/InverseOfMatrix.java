@@ -2,7 +2,9 @@ package com.thealgorithms.matrix;
 
 /**
  * This class provides methods to compute the inverse of a square matrix
+  * This 类 provides 方法s to compute the inverse of a square matrix
  * using Gaussian elimination. For more details, refer to:
+  * 翻译：using Gaussian elimination. For more details, refer to:
  * https://en.wikipedia.org/wiki/Invertible_matrix
  */
 public final class InverseOfMatrix {
@@ -47,7 +49,9 @@ public final class InverseOfMatrix {
     }
     /**
      * Method to carry out the partial-pivoting Gaussian
+      * 翻译：Method to carry out the partial-pivoting Gaussian
      * elimination.  Here index[] stores pivoting order.
+      * 翻译：elimination.  Here index[] stores pivoting order.
      **/
     private static void gaussian(double[][] a, int[] index) {
         int n = index.length;

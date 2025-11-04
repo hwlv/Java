@@ -2,10 +2,13 @@ package com.thealgorithms.matrix;
 
 /**
  * This class provides a method to perform matrix multiplication.
+  * This 类 provides a 方法 to perform matrix multiplication.
  *
  * <p>Matrix multiplication takes two 2D arrays (matrices) as input and
  * produces their product, following the mathematical definition of
+  * 翻译：produces their product, following the mathematical definition of
  * matrix multiplication.
+  * 翻译：matrix multiplication.
  *
  * <p>For more details:
  * https://www.geeksforgeeks.org/java/java-program-to-multiply-two-matrices-of-any-size/
@@ -13,6 +16,7 @@ package com.thealgorithms.matrix;
  *
  * <p>Time Complexity: O(n^3) – where n is the dimension of the matrices
  * (assuming square matrices for simplicity).
+  * 翻译：(assuming square matrices for simplicity).
  *
  * <p>Space Complexity: O(n^2) – for storing the result matrix.
  *
@@ -27,6 +31,7 @@ public final class MatrixMultiplication {
 
     /**
      * Multiplies two matrices.
+      * 翻译：Multiplies two matrices.
      *
      * @param matrixA the first matrix rowsA x colsA
      * @param matrixB the second matrix rowsB x colsB
