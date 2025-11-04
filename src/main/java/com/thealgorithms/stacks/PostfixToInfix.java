@@ -4,12 +4,17 @@ import java.util.Stack;
 
 /**
  * Postfix to Infix implementation via Stack
+  * 翻译：Postfix to Infix implementation via Stack
  *
  * Function: String getPostfixToInfix(String postfix)
+  * 翻译：Function: String getPostfixToInfix(String postfix)
  * Returns the Infix Expression for the given postfix parameter.
+  * Returns the Infix Expression for the given postfix 参数eter.
  *
  * Avoid using parentheses/brackets/braces for the postfix string.
+  * Avoid using parentheses/brackets/braces for the postfix 字符串.
  * Postfix Expressions don't require these.
+  * 翻译：Postfix Expressions don't require these.
  *
  *
  * @author nikslyon19 (Nikhil Bisht)
@@ -22,6 +27,7 @@ public final class PostfixToInfix {
 
     /**
      * Determines if a given character is a valid arithmetic operator.
+      * 翻译：Determines if a given character is a valid arithmetic operator.
      *
      * @param token the character to check
      * @return true if the character is an operator, false otherwise
@@ -32,10 +38,14 @@ public final class PostfixToInfix {
 
     /**
      * Validates whether a given string is a valid postfix expression.
+      * Validates whether a given 字符串 is a valid postfix expression.
      *
      * A valid postfix expression must meet these criteria:
+      * 翻译：A valid postfix expression must meet these criteria:
      * 1. It should have at least one operator and two operands.
+      * 翻译：1. It should have at least one operator and two operands.
      * 2. The number of operands should always be greater than the number of operators at any point in the traversal.
+      * 翻译：2. The number of operands should always be greater than the number of operators at any point in the traversal.
      *
      * @param postfix the postfix expression string to validate
      * @return true if the expression is valid, false otherwise
@@ -46,7 +56,7 @@ public final class PostfixToInfix {
         }
 
         if (postfix.length() < 3) {
-            return false; // Postfix expression should have at least one operator and two operands
+            return false; // Postfix expression should have at least one operator and two operands // 翻译：Postfix expression should have at least one operator and two operands
         }
 
         int operandCount = 0;
@@ -56,7 +66,7 @@ public final class PostfixToInfix {
             if (isOperator(token)) {
                 operatorCount++;
                 if (operatorCount >= operandCount) {
-                    return false; // Invalid: more operators than operands at any point
+                    return false; // Invalid: more operators than operands at any point // 翻译：Invalid: more operators than operands at any point
                 }
             } else {
                 operandCount++;
@@ -68,6 +78,7 @@ public final class PostfixToInfix {
 
     /**
      * Converts a valid postfix expression to an infix expression.
+      * 翻译：Converts a valid postfix expression to an infix expression.
      *
      * @param postfix the postfix expression to convert
      * @return the equivalent infix expression

@@ -6,6 +6,7 @@ public final class Lower {
 
     /**
      * Driver Code
+      * 翻译：Driver Code
      */
     public static void main(String[] args) {
         String[] strings = {"ABC", "ABC123", "abcABC", "abc123ABC"};
@@ -16,6 +17,7 @@ public final class Lower {
 
     /**
      * Converts all of the characters in this {@code String} to lower case
+      * 翻译：Converts all of the characters in this {@code String} to lower case
      *
      * @param s the string to convert
      * @return the {@code String}, converted to lowercase.

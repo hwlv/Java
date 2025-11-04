@@ -16,7 +16,9 @@ public final class LetterCombinationsOfPhoneNumber {
 
     /**
      * Generates a list of all possible letter combinations that the provided
+      * Generates a 列表 of all possible letter combinations that the provided
      * array of numbers could represent on a phone keypad.
+      * 数组 of numbers could represent on a phone keypad.
      *
      * @param numbers an array of integers representing the phone numbers
      * @return a list of possible letter combinations
@@ -30,6 +32,7 @@ public final class LetterCombinationsOfPhoneNumber {
 
     /**
      * Recursive method to generate combinations of letters from the phone keypad.
+      * Recursive 方法 to 生成 combinations of letters from the phone keypad.
      *
      * @param numbers the input array of phone numbers
      * @param index   the current index in the numbers array being processed
@@ -56,7 +59,7 @@ public final class LetterCombinationsOfPhoneNumber {
             }
             combinations.addAll(generateCombinations(numbers, index + 1, current));
             if (letter != EMPTY) {
-                current.deleteCharAt(current.length() - 1); // Backtrack by removing the last appended letter
+                current.deleteCharAt(current.length() - 1); // Backtrack by removing the last appended letter // 翻译：Backtrack by removing the last appended letter
             }
         }
 

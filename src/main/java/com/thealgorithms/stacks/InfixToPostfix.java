@@ -6,10 +6,14 @@ import java.util.regex.Pattern;
 
 /**
  * Utility class for converting an infix arithmetic expression
+  * Utility 类 for converting an infix arithmetic expression
  * into its equivalent postfix (Reverse Polish Notation) form.
+  * 翻译：into its equivalent postfix (Reverse Polish Notation) form.
  * <p>
  * This class provides a static method to perform the conversion,
+  * This 类 provides a static 方法 to perform the con版本,
  * validating balanced brackets before processing.
+  * validating balanced brackets before 处理ing.
  * </p>
  */
 public final class InfixToPostfix {
@@ -19,14 +23,20 @@ public final class InfixToPostfix {
 
     /**
      * Converts a given infix expression string to a postfix expression string.
+      * Converts a given infix expression 字符串 to a postfix expression 字符串.
      * <p>
      * The method first checks if the brackets in the input expression are balanced
+      * The 方法 first checks if the brackets in the input expression are balanced
      * by calling {@code BalancedBrackets.isBalanced} on the filtered brackets.
+      * 翻译：by calling {@code BalancedBrackets.isBalanced} on the filtered brackets.
      * If the brackets are not balanced, it throws an IllegalArgumentException.
+      * If the brackets are not balanced, it 抛出 an IllegalArgumentException.
      * </p>
      * <p>
      * Supported operators are: {@code +, -, *, /, ^}
+      * 翻译：Supported operators are: {@code +, -, *, /, ^}
      * and operands can be letters or digits.
+      * 翻译：and operands can be letters or digits.
      * </p>
      *
      * @param infixExpression the arithmetic expression in infix notation
@@ -53,7 +63,7 @@ public final class InfixToPostfix {
                 while (!operatorStack.isEmpty() && operatorStack.peek() != '(') {
                     output.append(operatorStack.pop());
                 }
-                operatorStack.pop(); // Remove '(' from stack
+                operatorStack.pop(); // Remove '(' from stack // Remove '(' from 栈
             } else {
                 // Pop operators with higher or equal precedence and append them
                 while (!operatorStack.isEmpty() && precedence(token) <= precedence(operatorStack.peek())) {
@@ -73,10 +83,12 @@ public final class InfixToPostfix {
 
     /**
      * Returns the precedence level of the given operator.
+      * 翻译：Returns the precedence level of the given operator.
      *
      * @param operator the operator character (e.g., '+', '-', '*', '/', '^')
      * @return the precedence value: higher means higher precedence,
      *         or -1 if the character is not a recognized operator
+      * 翻译：or -1 if the character is not a recognized operator
      */
     private static int precedence(char operator) {
         return switch (operator) {
@@ -89,7 +101,9 @@ public final class InfixToPostfix {
 
     /**
      * Extracts only the bracket characters from the input string.
+      * Extracts only the bracket characters from the input 字符串.
      * Supports parentheses (), curly braces {}, square brackets [], and angle brackets &lt;&gt;.
+      * 翻译：Supports parentheses (), curly braces {}, square brackets [], and angle brackets &lt;&gt;.
      *
      * @param input the original expression string
      * @return a string containing only bracket characters from the input

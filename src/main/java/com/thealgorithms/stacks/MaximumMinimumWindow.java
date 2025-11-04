@@ -5,25 +5,41 @@ import java.util.Stack;
 
 /**
  * Given an integer array. The task is to find the maximum of the minimum of
+  * Given an integer 数组. The task is to find the maximum of the minimum of
  * every window size in the array. Note: Window size varies from 1 to the size
+  * every window size in the 数组. Note: Window size varies from 1 to the size
  * of the Array.
+  * 翻译：of the Array.
  * <p>
  * For example,
+  * 翻译：For example,
  * <p>
  * N = 7
+  * 翻译：N = 7
  * arr[] = {10,20,30,50,10,70,30}
+  * 翻译：arr[] = {10,20,30,50,10,70,30}
  * <p>
  * So the answer for the above would be : 70 30 20 10 10 10 10
+  * 翻译：So the answer for the above would be : 70 30 20 10 10 10 10
  * <p>
  * We need to consider window sizes from 1 to length of array in each iteration.
+  * We need to consider window sizes from 1 to length of 数组 in each 迭代.
  * So in the iteration 1 the windows would be [10], [20], [30], [50], [10],
+  * So in the 迭代 1 the windows would be [10], [20], [30], [50], [10],
  * [70], [30]. Now we need to check the minimum value in each window. Since the
+  * 翻译：[70], [30]. Now we need to check the minimum value in each window. Since the
  * window size is 1 here the minimum element would be the number itself. Now the
+  * 翻译：window size is 1 here the minimum element would be the number itself. Now the
  * maximum out of these is the result in iteration 1. In the second iteration we
+  * maximum out of these is the result in 迭代 1. In the second 迭代 we
  * need to consider window size 2, so there would be [10,20], [20,30], [30,50],
+  * 翻译：need to consider window size 2, so there would be [10,20], [20,30], [30,50],
  * [50,10], [10,70], [70,30]. Now the minimum of each window size would be
+  * 翻译：[50,10], [10,70], [70,30]. Now the minimum of each window size would be
  * [10,20,30,10,10] and the maximum out of these is 30. Similarly we solve for
+  * 翻译：[10,20,30,10,10] and the maximum out of these is 30. Similarly we solve for
  * other window sizes.
+  * 翻译：other window sizes.
  *
  * @author sahil
  */
@@ -33,7 +49,9 @@ public final class MaximumMinimumWindow {
 
     /**
      * This function contains the logic of finding maximum of minimum for every
+      * This 函数 contains the logic of finding maximum of minimum for every
      * window size using Stack Data Structure.
+      * 翻译：window size using Stack Data Structure.
      *
      * @param arr Array containing the numbers
      * @param n Length of the array

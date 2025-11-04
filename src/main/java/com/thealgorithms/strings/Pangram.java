@@ -11,16 +11,18 @@ public final class Pangram {
 
     /**
      * Test code
+      * 翻译：Test code
      */
     public static void main(String[] args) {
         assert isPangram("The quick brown fox jumps over the lazy dog");
-        assert !isPangram("The quick brown fox jumps over the azy dog"); // L is missing
+        assert !isPangram("The quick brown fox jumps over the azy dog"); // L is missing // 翻译：L is missing
         assert !isPangram("+-1234 This string is not alphabetical");
         assert !isPangram("\u0000/\\");
     }
 
     /**
      * Checks if a String is considered a Pangram
+      * 翻译：Checks if a String is considered a Pangram
      *
      * @param s The String to check
      * @return {@code true} if s is a Pangram, otherwise {@code false}
@@ -39,6 +41,7 @@ public final class Pangram {
 
     /**
      * Checks if a String is considered a Pangram
+      * 翻译：Checks if a String is considered a Pangram
      *
      * @param s The String to check
      * @return {@code true} if s is a Pangram, otherwise {@code false}
@@ -61,6 +64,7 @@ public final class Pangram {
 
     /**
      * Checks if a String is Pangram or not by checking if each alhpabet is present or not
+      * 翻译：Checks if a String is Pangram or not by checking if each alhpabet is present or not
      *
      * @param s The String to check
      * @return {@code true} if s is a Pangram, otherwise {@code false}
@@ -69,10 +73,10 @@ public final class Pangram {
         if (s.length() < 26) {
             return false;
         }
-        s = s.toLowerCase(); // Converting s to Lower-Case
+        s = s.toLowerCase(); // Converting s to Lower-Case // 翻译：Converting s to Lower-Case
         for (char i = 'a'; i <= 'z'; i++) {
             if (s.indexOf(i) == -1) {
-                return false; // if any alphabet is not present, return false
+                return false; // if any alphabet is not present, return false // if any alphabet is not present, 返回 false
             }
         }
         return true;

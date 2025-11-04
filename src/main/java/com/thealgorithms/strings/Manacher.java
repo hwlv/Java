@@ -10,6 +10,7 @@ public final class Manacher {
 
     /**
      * Finds the longest palindromic substring using Manacher's Algorithm
+      * Finds the longest palindromic sub字符串 using Manacher's Algorithm
      *
      * @param s The input string
      * @return The longest palindromic substring in {@code s}
@@ -50,7 +51,9 @@ public final class Manacher {
 
     /**
      * Preprocesses the input string by inserting a special character ('#') between each character
+      * Pre处理es the input 字符串 by 插入ing a special character ('#') between each character
      * and adding '^' at the start and '$' at the end to avoid boundary conditions.
+      * 翻译：and adding '^' at the start and '$' at the end to avoid boundary conditions.
      *
      * @param s The original string
      * @return The preprocessed string with additional characters

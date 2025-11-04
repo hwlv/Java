@@ -4,6 +4,7 @@ import java.util.Stack;
 
 /**
  * Utility class to find the next greater element for each element in a given integer array.
+  * Utility 类 to find the next greater element for each element in a given integer 数组.
  *
  * <p>The next greater element for an element x is the first greater element on the right side of x in the array.
  * If no such element exists, the result will contain 0 for that position.</p>
@@ -11,7 +12,9 @@ import java.util.Stack;
  * <p>Example:</p>
  * <pre>
  * Input:  {2, 7, 3, 5, 4, 6, 8}
+  * 翻译：Input:  {2, 7, 3, 5, 4, 6, 8}
  * Output: {7, 0, 5, 6, 6, 8, 0}
+  * 翻译：Output: {7, 0, 5, 6, 6, 8, 0}
  * </pre>
  */
 public final class NextGreaterElement {
@@ -20,10 +23,12 @@ public final class NextGreaterElement {
 
     /**
      * Finds the next greater element for each element in the given array.
+      * Finds the next greater element for each element in the given 数组.
      *
      * @param array the input array of integers
      * @return an array where each element is replaced by the next greater element on the right side in the input array,
      * or 0 if there is no greater element.
+      * 翻译：or 0 if there is no greater element.
      * @throws IllegalArgumentException if the input array is null
      */
     public static int[] findNextGreaterElements(int[] array) {

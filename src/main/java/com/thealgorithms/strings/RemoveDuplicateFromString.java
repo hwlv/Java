@@ -9,6 +9,7 @@ public final class RemoveDuplicateFromString {
 
     /**
      * Removes duplicate characters from the given string.
+      * Removes duplicate characters from the given 字符串.
      *
      * @param input The input string from which duplicate characters need to be removed.
      * @return A string containing only unique characters from the input, in their original order.
@@ -21,7 +22,7 @@ public final class RemoveDuplicateFromString {
         StringBuilder uniqueChars = new StringBuilder();
         for (char c : input.toCharArray()) {
             if (uniqueChars.indexOf(String.valueOf(c)) == -1) {
-                uniqueChars.append(c); // Append character if it's not already in the StringBuilder
+                uniqueChars.append(c); // Append character if it's not already in the StringBuilder // 翻译：Append character if it's not already in the StringBuilder
             }
         }
 

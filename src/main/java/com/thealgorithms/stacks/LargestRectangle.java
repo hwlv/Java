@@ -4,7 +4,9 @@ import java.util.Stack;
 
 /**
  * Utility class to calculate the largest rectangle area in a histogram.
+  * Utility 类 to 计算 the largest rectangle area in a histogram.
  * Each bar's width is assumed to be 1 unit.
+  * 翻译：Each bar's width is assumed to be 1 unit.
  *
  * <p>This implementation uses a monotonic stack to efficiently calculate
  * the area of the largest rectangle that can be formed from the histogram bars.</p>
@@ -12,7 +14,9 @@ import java.util.Stack;
  * <p>Example usage:
  * <pre>{@code
  *     int[] heights = {2, 1, 5, 6, 2, 3};
+  * 翻译：int[] heights = {2, 1, 5, 6, 2, 3};
  *     String area = LargestRectangle.largestRectangleHistogram(heights);
+  * 翻译：String area = LargestRectangle.largestRectangleHistogram(heights);
  *     // area is "10"
  * }</pre>
  */
@@ -23,6 +27,7 @@ public final class LargestRectangle {
 
     /**
      * Calculates the largest rectangle area in the given histogram.
+      * 翻译：Calculates the largest rectangle area in the given histogram.
      *
      * @param heights an array of non-negative integers representing bar heights
      * @return the largest rectangle area as a {@link String}

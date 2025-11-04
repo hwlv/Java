@@ -4,7 +4,9 @@ import java.util.Stack;
 
 /**
  * Class for detecting unnecessary or redundant brackets in a mathematical expression.
+  * 翻译：Class for detecting unnecessary or redundant brackets in a mathematical expression.
  * Assumes the expression is balanced (i.e., all opening brackets have matching closing brackets).
+  * 翻译：Assumes the expression is balanced (i.e., all opening brackets have matching closing brackets).
  */
 public final class DuplicateBrackets {
     private DuplicateBrackets() {
@@ -12,6 +14,7 @@ public final class DuplicateBrackets {
 
     /**
      * Checks for extra or redundant brackets in a given expression.
+      * 翻译：Checks for extra or redundant brackets in a given expression.
      *
      * @param expression the string representing the expression to be checked
      * @return true if there are extra or redundant brackets, false otherwise

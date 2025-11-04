@@ -4,10 +4,13 @@ import java.util.Stack;
 
 /**
  * Utility class for converting a non-negative decimal (base-10) integer
+  * Utility 类 for converting a non-negative decimal (base-10) integer
  * to its representation in another radix (base) between 2 and 16, inclusive.
+  * 翻译：to its representation in another radix (base) between 2 and 16, inclusive.
  *
  * <p>This class uses a stack-based approach to reverse the digits obtained from
  * successive divisions by the target radix.
+  * 翻译：successive divisions by the target radix.
  *
  * <p>This class cannot be instantiated.</p>
  */
@@ -20,6 +23,7 @@ public final class DecimalToAnyUsingStack {
 
     /**
      * Convert a decimal number to another radix.
+      * 翻译：Convert a decimal number to another radix.
      *
      * @param number the number to be converted
      * @param radix the radix

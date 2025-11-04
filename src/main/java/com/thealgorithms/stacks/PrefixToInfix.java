@@ -4,10 +4,14 @@ import java.util.Stack;
 
 /**
  * Converts a prefix expression to an infix expression using a stack.
+  * Converts a prefix expression to an infix expression using a 栈.
  *
  * The input prefix expression should consist of
+  * 翻译：The input prefix expression should consist of
  * valid operands (letters or digits) and operators (+, -, *, /, ^).
+  * 翻译：valid operands (letters or digits) and operators (+, -, *, /, ^).
  * Parentheses are not required in the prefix string.
+  * Parentheses are not required in the prefix 字符串.
  */
 public final class PrefixToInfix {
     private PrefixToInfix() {
@@ -15,6 +19,7 @@ public final class PrefixToInfix {
 
     /**
      * Determines if a given character is a valid arithmetic operator.
+      * 翻译：Determines if a given character is a valid arithmetic operator.
      *
      * @param token the character to check
      * @return true if the character is an operator, false otherwise
@@ -25,6 +30,7 @@ public final class PrefixToInfix {
 
     /**
      * Converts a valid prefix expression to an infix expression.
+      * 翻译：Converts a valid prefix expression to an infix expression.
      *
      * @param prefix the prefix expression to convert
      * @return the equivalent infix expression
@@ -64,6 +70,6 @@ public final class PrefixToInfix {
             throw new ArithmeticException("Malformed prefix expression");
         }
 
-        return stack.pop(); // final element on the stack is the full infix expression
+        return stack.pop(); // final element on the stack is the full infix expression // final element on the 栈 is the full infix expression
     }
 }

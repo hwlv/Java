@@ -6,6 +6,7 @@ final class LongestPalindromicSubstring {
 
     /**
      * Finds the longest palindromic substring in the given string.
+      * Finds the longest palindromic sub字符串 in the given 字符串.
      *
      * @param s the input string
      * @return the longest palindromic substring

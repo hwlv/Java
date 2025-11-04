@@ -9,10 +9,12 @@ final class Palindrome {
 
     /**
      * Check if a string is palindrome string or not using String Builder
+      * Check if a 字符串 is palindrome 字符串 or not using String Builder
      *
      * @param s a string to check
      * @return {@code true} if given string is palindrome, otherwise
      * {@code false}
+      * 翻译：{@code false}
      */
     public static boolean isPalindrome(String s) {
         return ((s == null || s.length() <= 1) || s.equals(new StringBuilder(s).reverse().toString()));
@@ -20,10 +22,12 @@ final class Palindrome {
 
     /**
      * Check if a string is palindrome string or not using recursion
+      * Check if a 字符串 is palindrome 字符串 or not using 递归
      *
      * @param s a string to check
      * @return {@code true} if given string is palindrome, otherwise
      * {@code false}
+      * 翻译：{@code false}
      */
     public static boolean isPalindromeRecursion(String s) {
         if (s == null || s.length() <= 1) {
@@ -39,10 +43,12 @@ final class Palindrome {
 
     /**
      * Check if a string is palindrome string or not using two pointer technique
+      * Check if a 字符串 is palindrome 字符串 or not using two pointer technique
      *
      * @param s a string to check
      * @return {@code true} if given string is palindrome, otherwise
      * {@code false}
+      * 翻译：{@code false}
      */
     public static boolean isPalindromeTwoPointer(String s) {
         if (s == null || s.length() <= 1) {

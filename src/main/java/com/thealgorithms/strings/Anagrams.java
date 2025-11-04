@@ -5,9 +5,13 @@ import java.util.HashMap;
 
 /**
  * An anagram is a word or phrase formed by rearranging the letters of a different word or phrase,
+  * 翻译：An anagram is a word or phrase formed by rearranging the letters of a different word or phrase,
  * typically using all the original letters exactly once.[1]
+  * 翻译：typically using all the original letters exactly once.[1]
  * For example, the word anagram itself can be rearranged into nag a ram,
+  * 翻译：For example, the word anagram itself can be rearranged into nag a ram,
  * also the word binary into brainy and the word adobe into abode.
+  * 翻译：also the word binary into brainy and the word adobe into abode.
  * Reference from https://en.wikipedia.org/wiki/Anagram
  */
 public final class Anagrams {
@@ -16,8 +20,11 @@ public final class Anagrams {
 
     /**
      * Checks if two strings are anagrams by sorting the characters and comparing them.
+      * Checks if two 字符串s are anagrams by 排序 the characters and comparing them.
      * Time Complexity: O(n log n)
+      * 翻译：Time Complexity: O(n log n)
      * Space Complexity: O(n)
+      * 翻译：Space Complexity: O(n)
      *
      * @param s the first string
      * @param t the second string
@@ -38,8 +45,11 @@ public final class Anagrams {
 
     /**
      * Checks if two strings are anagrams by counting the frequency of each character.
+      * Checks if two 字符串s are anagrams by counting the frequency of each character.
      * Time Complexity: O(n)
+      * 翻译：Time Complexity: O(n)
      * Space Complexity: O(1)
+      * 翻译：Space Complexity: O(1)
      *
      * @param s the first string
      * @param t the second string
@@ -65,9 +75,13 @@ public final class Anagrams {
 
     /**
      * Checks if two strings are anagrams by counting the frequency of each character
+      * Checks if two 字符串s are anagrams by counting the frequency of each character
      * using a single array.
+      * using a single 数组.
      * Time Complexity: O(n)
+      * 翻译：Time Complexity: O(n)
      * Space Complexity: O(1)
+      * 翻译：Space Complexity: O(1)
      *
      * @param s the first string
      * @param t the second string
@@ -94,8 +108,11 @@ public final class Anagrams {
 
     /**
      * Checks if two strings are anagrams using a HashMap to store character frequencies.
+      * Checks if two 字符串s are anagrams using a HashMap to store character frequencies.
      * Time Complexity: O(n)
+      * 翻译：Time Complexity: O(n)
      * Space Complexity: O(n)
+      * 翻译：Space Complexity: O(n)
      *
      * @param s the first string
      * @param t the second string
@@ -122,9 +139,13 @@ public final class Anagrams {
 
     /**
      * Checks if two strings are anagrams using an array to track character frequencies.
+      * Checks if two 字符串s are anagrams using an 数组 to track character frequencies.
      * This approach optimizes space complexity by using only one array.
+      * This approach optimizes 空间复杂度 by using only one 数组.
      * Time Complexity: O(n)
+      * 翻译：Time Complexity: O(n)
      * Space Complexity: O(1)
+      * 翻译：Space Complexity: O(1)
      *
      * @param s the first string
      * @param t the second string

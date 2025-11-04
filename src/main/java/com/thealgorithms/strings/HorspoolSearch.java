@@ -6,8 +6,11 @@ import java.util.HashMap;
  * This class is not thread safe<br>
  * <br>
  * (From wikipedia) In computer science, the Boyer–Moore–Horspool algorithm or
+  * (From wikipedia) In computer science, the Boyer–Moore–Horspool 算法 or
  * Horspool's algorithm is an algorithm for finding substrings in strings. It
+  * Horspool's 算法 is an 算法 for finding sub字符串s in 字符串s. It
  * was published by Nigel Horspool in 1980.
+  * 翻译：was published by Nigel Horspool in 1980.
  * <br>
  * <a href=https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore%E2%80%93Horspool_algorithm>Wikipedia
  * page</a><br>
@@ -18,42 +21,61 @@ import java.util.HashMap;
  *
  * <p>
  * The Horspool algorithm is a simplification of the Boyer-Moore algorithm in
+  * The Horspool 算法 is a simplification of the Boyer-Moore 算法 in
  * that it uses only one of the two heuristic methods for increasing the number
+  * that it uses only one of the two heuristic 方法s for increasing the number
  * of characters shifted when finding a bad match in the text. This method is
+  * of characters shifted when finding a bad match in the text. 此方法 is
  * usually called the "bad symbol" or "bad character" shift. The bad symbol
+  * 翻译：usually called the "bad symbol" or "bad character" shift. The bad symbol
  * shift method is classified as an input enhancement method in the theory of
+  * shift 方法 is 类ified as an input enhancement 方法 in the theory of
  * algorithms. Input enhancement is (from wikipedia) the principle that
+  * 算法s. Input enhancement is (from wikipedia) the principle that
  * processing a given input to a problem and altering it in a specific way will
+  * 处理ing a given input to a problem and altering it in a specific way will
  * increase runtime efficiency or space efficiency, or both. Both algorithms try
+  * increase runtime efficiency or space efficiency, or both. Both 算法s try
  * to match the pattern and text comparing the pattern symbols to the text's
+  * 翻译：to match the pattern and text comparing the pattern symbols to the text's
  * from right to left.<br>
  * <br>
  *
  * <p>
  * In the bad symbol shift method, a table is created prior to the search,
+  * In the bad symbol shift 方法, a table is created prior to the search,
  * called the "bad symbol table". The bad symbol table contains the shift values
+  * 翻译：called the "bad symbol table". The bad symbol table contains the shift values
  * for any symbol in the text and pattern. For these symbols, the value is the
+  * 翻译：for any symbol in the text and pattern. For these symbols, the value is the
  * length of the pattern, if the symbol is not in the first (length - 1) of the
+  * 翻译：length of the pattern, if the symbol is not in the first (length - 1) of the
  * pattern. Else it is the distance from its rightmost occurrence in the pattern
+  * 翻译：pattern. Else it is the distance from its rightmost occurrence in the pattern
  * to the last symbol of the pattern. In practice, we only calculate the values
+  * to the last symbol of the pattern. In practice, we only 计算 the values
  * for the ones that exist in the first (length - 1) of the pattern.<br>
  * <br>
  *
  * <p>
  * For more details on the algorithm and the more advanced Boyer-Moore I
+  * For more details on the 算法 and the more advanced Boyer-Moore I
  * recommend checking out the wikipedia page and professor Anany Levitin's book:
+  * 翻译：recommend checking out the wikipedia page and professor Anany Levitin's book:
  * Introduction To The Design And Analysis Of Algorithms.
+  * 翻译：Introduction To The Design And Analysis Of Algorithms.
  */
 public final class HorspoolSearch {
     private HorspoolSearch() {
     }
 
-    private static HashMap<Character, Integer> shiftValues; // bad symbol table
+    private static HashMap<Character, Integer> shiftValues; // bad symbol table // 翻译：bad symbol table
     private static Integer patternLength;
-    private static int comparisons = 0; // total comparisons in the current/last search
+    private static int comparisons = 0; // total comparisons in the current/last search // 翻译：total comparisons in the current/last search
 
     /**
      * Case sensitive version version of the algorithm
+      * Case sensitive 版本 版本 of the 算法
      *
      * @param pattern the pattern to be searched for (needle)
      * @param text the text being searched in (haystack)
@@ -65,6 +87,7 @@ public final class HorspoolSearch {
 
     /**
      * Case insensitive version version of the algorithm
+      * Case insensitive 版本 版本 of the 算法
      *
      * @param pattern the pattern to be searched for (needle)
      * @param text the text being searched in (haystack)
@@ -76,7 +99,9 @@ public final class HorspoolSearch {
 
     /**
      * Utility method that returns comparisons made by last run (mainly for
+      * Utility 方法 that 返回s comparisons made by last run (mainly for
      * tests)
+      * 翻译：tests)
      *
      * @return number of character comparisons of the last search
      */
@@ -86,23 +111,27 @@ public final class HorspoolSearch {
 
     /**
      * Fairly standard implementation of the Horspool algorithm. Only the index
+      * Fairly standard implementation of the Horspool 算法. Only the index
      * of the last character of the pattern on the text is saved and shifted by
+      * 翻译：of the last character of the pattern on the text is saved and shifted by
      * the appropriate amount when a mismatch is found. The algorithm stops at
+      * the appropriate amount when a mismatch is found. The 算法 stops at
      * the first match or when the entire text has been exhausted.
+      * 翻译：the first match or when the entire text has been exhausted.
      *
      * @param pattern String to be matched in the text
      * @param text text String
      * @return index of first occurrence of the pattern in the text
      */
     private static int firstOccurrence(String pattern, String text, boolean caseSensitive) {
-        shiftValues = calcShiftValues(pattern); // build the bad symbol table
-        comparisons = 0; // reset comparisons
+        shiftValues = calcShiftValues(pattern); // build the bad symbol table // 翻译：build the bad symbol table
+        comparisons = 0; // reset comparisons // 翻译：reset comparisons
 
-        if (pattern.length() == 0) { // return failure, if pattern empty
+        if (pattern.length() == 0) { // return failure, if pattern empty // 返回 failure, if pattern empty
             return -1;
         }
 
-        int textIndex = pattern.length() - 1; // align pattern with text start and get index of the last character
+        int textIndex = pattern.length() - 1; // align pattern with text start and get index of the last character // 翻译：align pattern with text start and get index of the last character
 
         // while pattern is not out of text bounds
         while (textIndex < text.length()) {
@@ -112,7 +141,7 @@ public final class HorspoolSearch {
                 comparisons++;
                 char patternChar = pattern.charAt(i);
                 char textChar = text.charAt((textIndex + i) - (pattern.length() - 1));
-                if (!charEquals(patternChar, textChar, caseSensitive)) { // bad character, shift pattern
+                if (!charEquals(patternChar, textChar, caseSensitive)) { // bad character, shift pattern // 翻译：bad character, shift pattern
                     textIndex += getShiftValue(text.charAt(textIndex));
                     break;
                 }
@@ -131,6 +160,7 @@ public final class HorspoolSearch {
 
     /**
      * Compares the argument characters
+      * 翻译：Compares the argument characters
      *
      * @param c1 first character
      * @param c2 second character
@@ -146,11 +176,17 @@ public final class HorspoolSearch {
 
     /**
      * Builds the bad symbol table required to run the algorithm. The method
+      * Builds the bad symbol table required to run the 算法. The 方法
      * starts from the second to last character of the pattern and moves to the
+      * 翻译：starts from the second to last character of the pattern and moves to the
      * left. When it meets a new character, it is by definition its rightmost
+      * 翻译：left. When it meets a new character, it is by definition its rightmost
      * occurrence and therefore puts the distance from the current index to the
+      * 翻译：occurrence and therefore puts the distance from the current index to the
      * index of the last character into the table. If the character is already
+      * 翻译：index of the last character into the table. If the character is already
      * in the table, then it is not a rightmost occurrence, so it continues.
+      * 翻译：in the table, then it is not a rightmost occurrence, so it continues.
      *
      * @param pattern basis for the bad symbol table
      * @return the bad symbol table
@@ -159,7 +195,7 @@ public final class HorspoolSearch {
         patternLength = pattern.length();
         HashMap<Character, Integer> table = new HashMap<>();
 
-        for (int i = pattern.length() - 2; i >= 0; i--) { // length - 2 is the index of the second to last character
+        for (int i = pattern.length() - 2; i >= 0; i--) { // length - 2 is the index of the second to last character // 翻译：length - 2 is the index of the second to last character
             char c = pattern.charAt(i);
             int finalI = i;
             table.computeIfAbsent(c, k -> pattern.length() - 1 - finalI);
@@ -170,7 +206,9 @@ public final class HorspoolSearch {
 
     /**
      * Helper function that uses the bad symbol shift table to return the
+      * Helper 函数 that uses the bad symbol shift table to 返回 the
      * appropriate shift value for a given character
+      * 翻译：appropriate shift value for a given character
      *
      * @param c character
      * @return shift value that corresponds to the character argument

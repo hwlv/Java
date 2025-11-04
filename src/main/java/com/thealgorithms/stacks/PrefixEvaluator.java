@@ -5,6 +5,7 @@ import java.util.Stack;
 
 /**
  * Evaluate a prefix (Polish) expression using a stack.
+  * Evaluate a prefix (Polish) expression using a 栈.
  *
  * <p>Example: Expression "+ * 2 3 4" results in 10.
  * <p>Applications: Useful for implementing compilers and interpreters.
@@ -19,6 +20,7 @@ public final class PrefixEvaluator {
 
     /**
      * Evaluates the given prefix expression and returns the result.
+      * Evaluates the given prefix expression and 返回s the result.
      *
      * @param expression The prefix expression as a string with operands and operators separated by spaces.
      * @return The result of evaluating the prefix expression.
@@ -48,6 +50,7 @@ public final class PrefixEvaluator {
 
     /**
      * Checks if the given token is an operator.
+      * 翻译：Checks if the given token is an operator.
      *
      * @param token The token to check.
      * @return true if the token is an operator, false otherwise.
@@ -58,6 +61,7 @@ public final class PrefixEvaluator {
 
     /**
      * Applies the given operator to the two operands.
+      * 翻译：Applies the given operator to the two operands.
      *
      * @param operator The operator to apply.
      * @param a The first operand.

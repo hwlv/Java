@@ -2,9 +2,12 @@ package com.thealgorithms.strings;
 
 /**
  * Class for calculating the Hamming distance between two strings of equal length.
+  * Class for calculating the Hamming distance between two 字符串s of equal length.
  * <p>
  * The Hamming distance is the number of positions at which the corresponding symbols are different.
+  * 翻译：The Hamming distance is the number of positions at which the corresponding symbols are different.
  * It is used in information theory, coding theory, and computer science.
+  * 翻译：It is used in information theory, coding theory, and computer science.
  * </p>
  * @see <a href="https://en.wikipedia.org/wiki/Hamming_distance">Hamming distance - Wikipedia</a>
  */
@@ -14,9 +17,12 @@ public final class HammingDistance {
 
     /**
      * Calculates the Hamming distance between two strings of equal length.
+      * Calculates the Hamming distance between two 字符串s of equal length.
      * <p>
      * The Hamming distance is defined only for strings of equal length. If the strings are not
+      * The Hamming distance is defined only for 字符串s of equal length. If the 字符串s are not
      * of equal length, this method throws an {@code IllegalArgumentException}.
+      * of equal length, this 方法 抛出 an {@code IllegalArgumentException}.
      * </p>
      *
      * @param s1 the first string

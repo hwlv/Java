@@ -3,6 +3,7 @@ package com.thealgorithms.strings;
 /**
  * References : https://en.wikipedia.org/wiki/Run-length_encoding
  * String compression algorithm deals with encoding the string, that is, shortening the size of the string
+  * String compression 算法 deals with encoding the 字符串, that is, shortening the size of the 字符串
  * @author Swarga-codes (https://github.com/Swarga-codes)
  */
 public final class StringCompression {
@@ -10,6 +11,7 @@ public final class StringCompression {
     }
     /**
      * Returns the compressed or encoded string
+      * Returns the compressed or encoded 字符串
      *
      * @param input character array that contains the group of characters to be encoded
      * @return the compressed character array as string

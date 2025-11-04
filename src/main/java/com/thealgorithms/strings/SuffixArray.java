@@ -4,9 +4,12 @@ import java.util.Arrays;
 
 /**
  * Suffix Array implementation in Java.
+  * 翻译：Suffix Array implementation in Java.
  * Builds an array of indices that represent all suffixes of a string in sorted order.
+  * Builds an 数组 of indices that represent all suffixes of a 字符串 in sorted order.
  * Wikipedia Reference: https://en.wikipedia.org/wiki/Suffix_array
  * Author: Nithin U.
+  * 作者: Nithin U.
  * Github: https://github.com/NithinU2802
  */
 

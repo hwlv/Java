@@ -2,7 +2,9 @@ package com.thealgorithms.strings;
 
 /**
  * Implementation of Knuth–Morris–Pratt algorithm Usage: see the main function
+  * Implementation of Knuth–Morris–Pratt 算法 Usage: see the main 函数
  * for an example
+  * 翻译：for an example
  */
 public final class KMP {
     private KMP() {
@@ -11,8 +13,8 @@ public final class KMP {
     // a working example
 
     public static void main(String[] args) {
-        final String haystack = "AAAAABAAABA"; // This is the full string
-        final String needle = "AAAA"; // This is the substring that we want to find
+        final String haystack = "AAAAABAAABA"; // This is the full string // This is the full 字符串
+        final String needle = "AAAA"; // This is the substring that we want to find // This is the sub字符串 that we want to find
         kmpMatcher(haystack, needle);
     }
 

@@ -6,8 +6,10 @@ import java.util.Map;
 
 /**
  * Validates if a given string has valid matching parentheses.
+  * Validates if a given 字符串 has valid matching parentheses.
  * <p>
  * A string is considered valid if:
+  * A 字符串 is considered valid if:
  * <ul>
  *     <li>Open brackets are closed by the same type of brackets.</li>
  *     <li>Brackets are closed in the correct order.</li>
@@ -15,6 +17,7 @@ import java.util.Map;
  * </ul>
  *
  * Allowed characters: '(', ')', '{', '}', '[', ']'
+  * 翻译：Allowed characters: '(', ')', '{', '}', '[', ']'
  */
 public final class ValidParentheses {
     private ValidParentheses() {
@@ -24,6 +27,7 @@ public final class ValidParentheses {
 
     /**
      * Checks if the input string has valid parentheses.
+      * Checks if the input 字符串 has valid parentheses.
      *
      * @param s the string containing only bracket characters
      * @return true if valid, false otherwise
@@ -38,7 +42,7 @@ public final class ValidParentheses {
 
         for (char c : s.toCharArray()) {
             if (BRACKET_PAIRS.containsValue(c)) {
-                stack.push(c); // opening bracket
+                stack.push(c); // opening bracket // 翻译：opening bracket
             } else if (BRACKET_PAIRS.containsKey(c)) {
                 if (stack.isEmpty() || stack.pop() != BRACKET_PAIRS.get(c)) {
                     return false;

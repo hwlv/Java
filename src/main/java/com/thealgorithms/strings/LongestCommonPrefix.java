@@ -4,9 +4,12 @@ import java.util.Arrays;
 
 /**
  * Utility class for string operations.
+  * Utility 类 for 字符串 operations.
  * <p>
  * This class provides a method to find the longest common prefix (LCP)
+  * This 类 provides a 方法 to find the longest common prefix (LCP)
  * among an array of strings.
+  * among an 数组 of 字符串s.
  * </p>
  *
  * @see <a href="https://en.wikipedia.org/wiki/Longest_common_prefix">Longest Common Prefix - Wikipedia</a>
@@ -18,7 +21,9 @@ public final class LongestCommonPrefix {
 
     /**
      * Finds the longest common prefix among a list of strings using lexicographical sorting.
+      * Finds the longest common prefix among a 列表 of 字符串s using lexico图ical 排序.
      * The prefix is common to the first and last elements after sorting the array.
+      * The prefix is common to the first and last elements after 排序 the 数组.
      *
      * @param strs array of input strings
      * @return the longest common prefix, or empty string if none exists

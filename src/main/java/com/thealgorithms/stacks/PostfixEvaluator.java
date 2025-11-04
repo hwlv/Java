@@ -5,6 +5,7 @@ import java.util.Stack;
 
 /**
  * Evaluate a postfix (Reverse Polish) expression using a stack.
+  * Evaluate a postfix (Reverse Polish) expression using a 栈.
  *
  * <p>Example: Expression "5 6 + 2 *" results in 22.
  * <p>Applications: Used in calculators and expression evaluation in compilers.
@@ -19,6 +20,7 @@ public final class PostfixEvaluator {
 
     /**
      * Evaluates the given postfix expression and returns the result.
+      * Evaluates the given postfix expression and 返回s the result.
      *
      * @param expression The postfix expression as a string with operands and operators separated by spaces.
      * @return The result of evaluating the postfix expression.
@@ -46,6 +48,7 @@ public final class PostfixEvaluator {
 
     /**
      * Checks if the given token is an operator.
+      * 翻译：Checks if the given token is an operator.
      *
      * @param token The token to check.
      * @return true if the token is an operator, false otherwise.
@@ -56,6 +59,7 @@ public final class PostfixEvaluator {
 
     /**
      * Applies the given operator to the two operands.
+      * 翻译：Applies the given operator to the two operands.
      *
      * @param operator The operator to apply.
      * @param a The first operand.

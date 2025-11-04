@@ -4,8 +4,11 @@ import java.util.LinkedList;
 
 /**
  * A class that implements a palindrome checker using a stack.
+  * A 类 that implements a palindrome checker using a 栈.
  * The stack is used to store the characters of the string,
+  * The 栈 is used to store the characters of the 字符串,
  * which we will pop one-by-one to create the string in reverse.
+  * which we will pop one-by-one to create the 字符串 in reverse.
  *
  * Reference: https://www.geeksforgeeks.org/check-whether-the-given-string-is-palindrome-using-stack/
  */
@@ -14,6 +17,7 @@ public class PalindromeWithStack {
 
     /**
      * Constructs an empty stack that stores characters.
+      * Constructs an empty 栈 that stores characters.
      */
     public PalindromeWithStack() {
         stack = new LinkedList<Character>();
@@ -21,10 +25,15 @@ public class PalindromeWithStack {
 
     /**
      * Check if the string is a palindrome or not.
+      * Check if the 字符串 is a palindrome or not.
      * Convert all characters to lowercase and push them into a stack.
+      * Convert all characters to lowercase and push them into a 栈.
      * At the same time, build a string
+      * At the same time, build a 字符串
      * Next, pop from the stack and build the reverse string
+      * Next, pop from the 栈 and build the reverse 字符串
      * Finally, compare these two strings
+      * Finally, 比较 these two 字符串s
      *
      * @param string The string to check if it is palindrome or not.
      */

@@ -6,12 +6,16 @@ import java.util.function.BiFunction;
 
 /**
  * Utility class for evaluating postfix expressions using integer arithmetic.
+  * Utility 类 for evaluating postfix expressions using integer arithmetic.
  * <p>
  * Postfix notation, also known as Reverse Polish Notation (RPN), is a mathematical notation in which operators follow their operands.
+  * 翻译：Postfix notation, also known as Reverse Polish Notation (RPN), is a mathematical notation in which operators follow their operands.
  * This class provides a method to evaluate expressions written in postfix notation.
+  * This 类 provides a 方法 to evaluate expressions written in postfix notation.
  * </p>
  * <p>
  * For more information on postfix notation, refer to
+  * 翻译：For more information on postfix notation, refer to
  * <a href="https://en.wikipedia.org/wiki/Reverse_Polish_notation">Reverse Polish Notation (RPN) on Wikipedia</a>.
  * </p>
  */

@@ -4,6 +4,7 @@ import java.util.Stack;
 
 /**
  * Reverse String using different version
+  * Reverse String using different 版本
  */
 public final class ReverseString {
     private ReverseString() {
@@ -11,6 +12,7 @@ public final class ReverseString {
 
     /**
      * easiest way to reverses the string str and returns it
+      * easiest way to reverses the 字符串 str and 返回s it
      *
      * @param str string to be reversed
      * @return reversed string
@@ -21,6 +23,7 @@ public final class ReverseString {
 
     /**
      * second way to reverses the string str and returns it
+      * second way to reverses the 字符串 str and 返回s it
      *
      * @param str string to be reversed
      * @return reversed string
@@ -41,9 +44,13 @@ public final class ReverseString {
 
     /**
      * Reverse version 3 the given string using a StringBuilder.
+      * Reverse 版本 3 the given 字符串 using a StringBuilder.
      * This method converts the string to a character array,
+      * 此方法 converts the 字符串 to a character 数组,
      * iterates through it in reverse order, and appends each character
+      * 翻译：iterates through it in reverse order, and appends each character
      * to a StringBuilder.
+      * 翻译：to a StringBuilder.
      *
      * @param string The input string to be reversed.
      * @return The reversed string.
@@ -61,8 +68,11 @@ public final class ReverseString {
     }
     /**
      * Reverses the given string using a stack.
+      * Reverses the given 字符串 using a 栈.
      * This method uses a stack to reverse the characters of the string.
+      * 此方法 uses a 栈 to reverse the characters of the 字符串.
      * * @param str The input string to be reversed.
+      * * @参数 str The input 字符串 to be reversed.
      * @return The reversed string.
      */
     public static String reverseStringUsingStack(String str) {
@@ -89,6 +99,7 @@ public final class ReverseString {
 
     /**
      * Reverse the String using Recursion
+      * 翻译：Reverse the String using Recursion
      * @param str string to be reversed
      * @return reversed string
      */

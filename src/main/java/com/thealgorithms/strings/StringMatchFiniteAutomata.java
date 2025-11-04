@@ -11,7 +11,7 @@ import java.util.TreeSet;
 public final class StringMatchFiniteAutomata {
 
     // Constants
-    private static final int CHARS = Character.MAX_VALUE + 1; // Total number of characters in the input alphabet
+    private static final int CHARS = Character.MAX_VALUE + 1; // Total number of characters in the input alphabet // 翻译：Total number of characters in the input alphabet
 
     // Private constructor to prevent instantiation
     private StringMatchFiniteAutomata() {
@@ -19,6 +19,7 @@ public final class StringMatchFiniteAutomata {
 
     /**
      * Searches for the pattern in the given text using finite automata.
+      * 翻译：Searches for the pattern in the given text using finite automata.
      *
      * @param text    The text to search within.
      * @param pattern The pattern to search for.
@@ -40,6 +41,7 @@ public final class StringMatchFiniteAutomata {
 
     /**
      * Computes the finite automata table for the given pattern.
+      * 翻译：Computes the finite automata table for the given pattern.
      *
      * @param pattern The pattern to preprocess.
      * @return The state transition table.
@@ -59,6 +61,7 @@ public final class StringMatchFiniteAutomata {
 
     /**
      * Gets the next state for the finite automata.
+      * 翻译：Gets the next state for the finite automata.
      *
      * @param pattern       The pattern being matched.
      * @param patternLength The length of the pattern.
@@ -95,6 +98,7 @@ public final class StringMatchFiniteAutomata {
 
     /**
      * A class representing the finite automata for pattern matching.
+      * A 类 representing the finite automata for pattern matching.
      */
     private static final class FiniteAutomata {
         private int state = 0;
@@ -106,6 +110,7 @@ public final class StringMatchFiniteAutomata {
 
         /**
          * Consumes an input character and transitions to the next state.
+          * 翻译：Consumes an input character and transitions to the next state.
          *
          * @param input The input character.
          */
@@ -115,6 +120,7 @@ public final class StringMatchFiniteAutomata {
 
         /**
          * Gets the current state of the finite automata.
+          * 翻译：Gets the current state of the finite automata.
          *
          * @return The current state.
          */

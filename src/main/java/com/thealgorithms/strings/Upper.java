@@ -6,6 +6,7 @@ public final class Upper {
 
     /**
      * Driver Code
+      * 翻译：Driver Code
      */
     public static void main(String[] args) {
         String[] strings = {"ABC", "ABC123", "abcABC", "abc123ABC"};
@@ -16,6 +17,7 @@ public final class Upper {
 
     /**
      * Converts all the characters in this {@code String} to upper case
+      * 翻译：Converts all the characters in this {@code String} to upper case
      *
      * @param s the string to convert
      * @return the {@code String}, converted to uppercase.

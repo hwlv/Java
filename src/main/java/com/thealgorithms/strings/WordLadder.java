@@ -8,7 +8,9 @@ import java.util.Set;
 
 /**
  * Class to find the shortest transformation sequence from a beginWord to an endWord using a dictionary of words.
+  * Class to find the shortest 转换ation sequence from a beginWord to an endWord using a dictionary of words.
  * A transformation sequence is a sequence of words where each adjacent pair differs by exactly one letter.
+  * A 转换ation sequence is a sequence of words where each adjacent pair differs by exactly one letter.
  */
 public final class WordLadder {
     private WordLadder() {
@@ -16,6 +18,7 @@ public final class WordLadder {
 
     /**
      * Finds the shortest transformation sequence from beginWord to endWord.
+      * Finds the shortest 转换ation sequence from beginWord to endWord.
      *
      * @param beginWord the starting word of the transformation sequence
      * @param endWord the target word of the transformation sequence

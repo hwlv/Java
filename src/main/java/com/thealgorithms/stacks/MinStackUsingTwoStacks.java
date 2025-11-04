@@ -4,6 +4,7 @@ import java.util.Stack;
 
 /**
  * Min-Stack implementation that supports push, pop, and retrieving the minimum element in constant time.
+  * 翻译：Min-Stack implementation that supports push, pop, and retrieving the minimum element in constant time.
  *
  * @author Hardvan
  */
@@ -16,7 +17,9 @@ public final class MinStackUsingTwoStacks {
 
     /**
      * Pushes a new element onto the {@code stack}.
+      * Pushes a new element onto the {@code 栈}.
      * If the value is less than or equal to the current minimum, it is also pushed onto the {@code minStack}.
+      * 翻译：If the value is less than or equal to the current minimum, it is also pushed onto the {@code minStack}.
      *
      * @param value The value to be pushed.
      */
@@ -29,7 +32,9 @@ public final class MinStackUsingTwoStacks {
 
     /**
      * Removes the top element from the stack.
+      * Removes the top element from the 栈.
      * If the element is the minimum element, it is also removed from the {@code minStack}.
+      * 翻译：If the element is the minimum element, it is also removed from the {@code minStack}.
      */
     public void pop() {
         if (stack.pop().equals(minStack.peek())) {
@@ -39,6 +44,7 @@ public final class MinStackUsingTwoStacks {
 
     /**
      * Retrieves the top element of the stack.
+      * Retrieves the top element of the 栈.
      *
      * @return The top element.
      */
@@ -48,6 +54,7 @@ public final class MinStackUsingTwoStacks {
 
     /**
      * Retrieves the minimum element in the stack.
+      * Retrieves the minimum element in the 栈.
      *
      * @return The minimum element.
      */

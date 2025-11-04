@@ -5,11 +5,16 @@ import java.util.List;
 
 /**
  * Heavy-Light Decomposition (HLD) implementation in Java.
+  * 翻译：Heavy-Light Decomposition (HLD) implementation in Java.
  * HLD is used to efficiently handle path queries on trees, such as maximum,
+  * HLD is used to efficiently handle path queries on 树s, such as maximum,
  * sum, or updates. It decomposes the tree into heavy and light chains,
+  * sum, or 更新s. It decomposes the 树 into heavy and light chains,
  * enabling queries in O(log N) time.
+  * 翻译：enabling queries in O(log N) time.
  * Wikipedia Reference: https://en.wikipedia.org/wiki/Heavy-light_decomposition
  * Author: Nithin U.
+  * 作者: Nithin U.
  * Github: https://github.com/NithinU2802
  */
 

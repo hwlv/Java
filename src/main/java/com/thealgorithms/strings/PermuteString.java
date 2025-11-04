@@ -5,17 +5,21 @@ import java.util.Set;
 
 /**
  * This class provides methods for generating all permutations of a given string using a backtracking algorithm.
+  * This 类 provides 方法s for generating all permutations of a given 字符串 using a 回溯 算法.
  * <p>
  * The algorithm works as follows:
+  * The 算法 works as follows:
  * <ol>
  *     <li>Fix a character in the current position and swap it with each of the remaining characters.
  *         For example, for the string "ABC":
+  * For example, for the 字符串 "ABC":
  *         <ul>
  *             <li>Fix 'A' at the first position: permutations are "ABC", "BAC", "CBA" (obtained by swapping 'A' with 'B' and 'C' respectively).</li>
  *         </ul>
  *     </li>
  *     <li>Repeat the process for the next character.
  *         For instance, after fixing 'B' in the second position:
+  * 翻译：For instance, after fixing 'B' in the second position:
  *         <ul>
  *             <li>For "BAC", the permutations include "BAC" and "BCA" (after swapping 'A' and 'C').</li>
  *         </ul>
@@ -32,15 +36,20 @@ public final class PermuteString {
 
     /**
      * Generates all possible permutations of the given string.
+      * Generates all possible permutations of the given 字符串.
      *
      * <p>This method returns a set containing all unique permutations of the input string. It leverages
      * a recursive helper method to generate these permutations.
+      * a recursive helper 方法 to 生成 these permutations.
      *
      * @param str The input string for which permutations are to be generated.
      *            If the string is null or empty, the result will be an empty set.
+      * If the 字符串 is null or empty, the result will be an empty set.
      * @return A {@link Set} of strings containing all unique permutations of the input string.
      *         If the input string has duplicate characters, the set will ensure that only unique permutations
+      * If the input 字符串 has duplicate characters, the set will ensure that only unique permutations
      *         are returned.
+      * are 返回ed.
      */
     public static Set<String> getPermutations(String str) {
         Set<String> permutations = new HashSet<>();
@@ -50,6 +59,7 @@ public final class PermuteString {
 
     /**
      * Generates all permutations of the given string and collects them into a set.
+      * Generates all permutations of the given 字符串 and collects them into a set.
      *
      * @param str the string to permute
      * @param start the starting index for the current permutation
@@ -73,6 +83,7 @@ public final class PermuteString {
 
     /**
      * Swaps the characters at the specified positions in the given string.
+      * Swaps the characters at the specified positions in the given 字符串.
      *
      * @param str the string in which characters will be swapped
      * @param i the position of the first character to swap

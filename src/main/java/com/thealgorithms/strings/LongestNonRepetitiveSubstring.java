@@ -5,6 +5,7 @@ import java.util.Map;
 
 /**
  * Class for finding the length of the longest substring without repeating characters.
+  * Class for finding the length of the longest sub字符串 without repeating characters.
  */
 final class LongestNonRepetitiveSubstring {
     private LongestNonRepetitiveSubstring() {
@@ -12,6 +13,7 @@ final class LongestNonRepetitiveSubstring {
 
     /**
      * Finds the length of the longest substring without repeating characters.
+      * Finds the length of the longest sub字符串 without repeating characters.
      *
      * @param s the input string
      * @return the length of the longest non-repetitive substring

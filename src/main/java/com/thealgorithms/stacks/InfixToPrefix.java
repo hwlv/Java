@@ -6,10 +6,14 @@ import java.util.regex.Pattern;
 
 /**
  * Utility class for converting an infix arithmetic expression
+  * Utility 类 for converting an infix arithmetic expression
  * into its equivalent prefix notation expression.
+  * 翻译：into its equivalent prefix notation expression.
  * <p>
  * This class provides a static method to perform the conversion,
+  * This 类 provides a static 方法 to perform the con版本,
  * validating balanced brackets before processing.
+  * validating balanced brackets before 处理ing.
  * </p>
  */
 public final class InfixToPrefix {
@@ -19,14 +23,20 @@ public final class InfixToPrefix {
 
     /**
      * Converts a given infix expression string to a prefix expression string.
+      * Converts a given infix expression 字符串 to a prefix expression 字符串.
      * <p>
      * The method validates that the input expression has balanced brackets using
+      * The 方法 验证s that the input expression has balanced brackets using
      * {@code BalancedBrackets.isBalanced} on the filtered bracket characters.
+      * 翻译：{@code BalancedBrackets.isBalanced} on the filtered bracket characters.
      * It throws an {@code IllegalArgumentException} if the brackets are unbalanced,
+      * It 抛出 an {@code IllegalArgumentException} if the brackets are unbalanced,
      * and a {@code NullPointerException} if the input is null.
+      * 翻译：and a {@code NullPointerException} if the input is null.
      * </p>
      * <p>
      * Supported operators: {@code +, -, *, /, ^} and operands can be letters or digits.
+      * 翻译：Supported operators: {@code +, -, *, /, ^} and operands can be letters or digits.
      * </p>
      *
      * @param infixExpression the arithmetic expression in infix notation
@@ -66,7 +76,7 @@ public final class InfixToPrefix {
                 while (!operatorStack.isEmpty() && operatorStack.peek() != ')') {
                     output.append(operatorStack.pop());
                 }
-                operatorStack.pop(); // Remove the ')'
+                operatorStack.pop(); // Remove the ')' // 翻译：Remove the ')'
             } else {
                 // Pop operators with higher precedence before pushing current operator
                 while (!operatorStack.isEmpty() && precedence(token) < precedence(operatorStack.peek())) {
@@ -87,10 +97,12 @@ public final class InfixToPrefix {
 
     /**
      * Returns the precedence level of the given operator.
+      * 翻译：Returns the precedence level of the given operator.
      *
      * @param operator the operator character (e.g., '+', '-', '*', '/', '^')
      * @return the precedence value: higher means higher precedence,
      *         or -1 if the character is not a recognized operator
+      * 翻译：or -1 if the character is not a recognized operator
      */
     private static int precedence(char operator) {
         return switch (operator) {
@@ -103,7 +115,9 @@ public final class InfixToPrefix {
 
     /**
      * Extracts only the bracket characters from the input string.
+      * Extracts only the bracket characters from the input 字符串.
      * Supports parentheses (), curly braces {}, square brackets [], and angle brackets &lt;&gt;.
+      * 翻译：Supports parentheses (), curly braces {}, square brackets [], and angle brackets &lt;&gt;.
      *
      * @param input the original expression string
      * @return a string containing only bracket characters from the input

@@ -7,6 +7,7 @@ final class ZigZagPattern {
 
     /**
      * Encodes a given string into a zig-zag pattern.
+      * Encodes a given 字符串 into a zig-zag pattern.
      *
      * @param s       the input string to be encoded
      * @param numRows the number of rows in the zigzag pattern

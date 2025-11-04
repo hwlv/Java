@@ -7,11 +7,15 @@ import java.util.Set;
 
 /**
  * Utility class to check if two strings are isomorphic.
+  * Utility 类 to check if two 字符串s are isomorphic.
  *
  * <p>
  * Two strings {@code s} and {@code t} are isomorphic if the characters in {@code s}
+  * Two 字符串s {@code s} and {@code t} are isomorphic if the characters in {@code s}
  * can be replaced to get {@code t}, while preserving the order of characters.
+  * 翻译：can be replaced to get {@code t}, while preserving the order of characters.
  * Each character must map to exactly one character, and no two characters can map to the same character.
+  * 翻译：Each character must map to exactly one character, and no two characters can map to the same character.
  * </p>
  *
  * @see <a href="https://en.wikipedia.org/wiki/Isomorphism_(computer_science)">Isomorphic Strings</a>
@@ -23,6 +27,7 @@ public final class Isomorphic {
 
     /**
      * Checks if two strings are isomorphic.
+      * Checks if two 字符串s are isomorphic.
      *
      * @param s the first input string
      * @param t the second input string

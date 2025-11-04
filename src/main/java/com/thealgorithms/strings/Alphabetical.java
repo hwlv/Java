@@ -2,10 +2,14 @@ package com.thealgorithms.strings;
 
 /**
  * Utility class for checking if a string's characters are in alphabetical order.
+  * Utility 类 for checking if a 字符串's characters are in alphabetical order.
  * <p>
  * Alphabetical order is a system whereby character strings are placed in order
+  * Alphabetical order is a system whereby character 字符串s are placed in order
  * based on the position of the characters in the conventional ordering of an
+  * 翻译：based on the position of the characters in the conventional ordering of an
  * alphabet.
+  * 翻译：alphabet.
  * <p>
  * Reference: <a href="https://en.wikipedia.org/wiki/Alphabetical_order">Wikipedia: Alphabetical Order</a>
  */
@@ -15,7 +19,9 @@ public final class Alphabetical {
 
     /**
      * Checks whether the characters in the given string are in alphabetical order.
+      * Checks whether the characters in the given 字符串 are in alphabetical order.
      * Non-letter characters will cause the check to fail.
+      * 翻译：Non-letter characters will cause the check to fail.
      *
      * @param s the input string
      * @return {@code true} if all characters are in alphabetical order (case-insensitive), otherwise {@code false}

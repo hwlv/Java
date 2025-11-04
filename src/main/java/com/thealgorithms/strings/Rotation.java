@@ -2,9 +2,13 @@ package com.thealgorithms.strings;
 
 /**
  * Given a string, moving several characters in front of the string to the end
+  * Given a 字符串, moving several characters in front of the 字符串 to the end
  * of the string. For example, move the two characters'a' and 'b' in front of
+  * of the 字符串. For example, move the two characters'a' and 'b' in front of
  * the string "abcdef" to the end of the string, so that the original string
+  * the 字符串 "abcdef" to the end of the 字符串, so that the original 字符串
  * becomes the string "cdefab"
+  * becomes the 字符串 "cdefab"
  */
 public final class Rotation {
     private Rotation() {
@@ -20,7 +24,9 @@ public final class Rotation {
 
     /**
      * Move {@code n} characters in front of given string to the end of string
+      * Move {@code n} characters in front of given 字符串 to the end of 字符串
      * time complexity: O(n) space complexity: O(n)
+      * 时间复杂度: O(n) 空间复杂度: O(n)
      *
      * @param s given string
      * @param n the total characters to be moved
@@ -32,7 +38,9 @@ public final class Rotation {
 
     /**
      * Move {@code n} characters in front of given character array to the end of
+      * Move {@code n} characters in front of given character 数组 to the end of
      * array time complexity: O(n) space complexity: O(1)
+      * 数组 时间复杂度: O(n) 空间复杂度: O(1)
      *
      * @param values given character array
      * @param n the total characters to be moved
@@ -45,6 +53,7 @@ public final class Rotation {
 
     /**
      * Reverse character array
+      * Reverse character 数组
      *
      * @param values character array
      * @param from begin index of given array

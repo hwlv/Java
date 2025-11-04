@@ -5,6 +5,7 @@ import java.util.Stack;
 
 /**
  * Utility class to find the next smaller element for each element in a given integer array.
+  * Utility 类 to find the next smaller element for each element in a given integer 数组.
  *
  * <p>The next smaller element for an element x is the first smaller element on the left side of x in the array.
  * If no such element exists, the result will contain -1 for that position.</p>
@@ -12,7 +13,9 @@ import java.util.Stack;
  * <p>Example:</p>
  * <pre>
  * Input:  {2, 7, 3, 5, 4, 6, 8}
+  * 翻译：Input:  {2, 7, 3, 5, 4, 6, 8}
  * Output: [-1, 2, 2, 3, 3, 4, 6]
+  * 翻译：Output: [-1, 2, 2, 3, 3, 4, 6]
  * </pre>
  */
 public final class NextSmallerElement {
@@ -21,10 +24,12 @@ public final class NextSmallerElement {
 
     /**
      * Finds the next smaller element for each element in the given array.
+      * Finds the next smaller element for each element in the given 数组.
      *
      * @param array the input array of integers
      * @return an array where each element is replaced by the next smaller element on the left side in the input array,
      * or -1 if there is no smaller element.
+      * 翻译：or -1 if there is no smaller element.
      * @throws IllegalArgumentException if the input array is null
      */
     public static int[] findNextSmallerElements(int[] array) {
