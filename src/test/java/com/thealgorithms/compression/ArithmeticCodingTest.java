@@ -143,7 +143,7 @@ class ArithmeticCodingTest {
         probTable.put('B', new ArithmeticCoding.Symbol(new BigDecimal("0.5"), new BigDecimal("1.0")));
 
         // Use a compressed value that should decode properly
-        BigDecimal compressed = new BigDecimal("0.25"); // Falls in 'A' range
+        BigDecimal compressed = new BigDecimal("0.25"); // Falls in 'A' range // 翻译：Falls in 'A' range
 
         String decompressed = ArithmeticCoding.decompress(compressed, 3, probTable);
 

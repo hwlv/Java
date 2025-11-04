@@ -91,7 +91,7 @@ public class BurrowsWheelerTransformTest {
     @Test
     public void testInverseTransformIndexOutOfBounds() {
         String bwt = "annb$aa";
-        int n = bwt.length(); // n = 7
+        int n = bwt.length(); // n = 7 // 翻译：n = 7
 
         // originalIndex >= n
         assertThrows(IllegalArgumentException.class, () -> BurrowsWheelerTransform.inverseTransform(bwt, n));
@@ -110,10 +110,10 @@ public class BurrowsWheelerTransformTest {
 
         assertEquals(res1, res1);
         assertEquals(res1, res2);
-        assertNotEquals(res1, null); // obj == null
-        assertNotEquals(res1, new Object()); // different class
-        assertNotEquals(res1, res3); // different transformed
-        assertNotEquals(res1, res4); // different originalIndex
+        assertNotEquals(res1, null); // obj == null // 翻译：obj == null
+        assertNotEquals(res1, new Object()); // different class // different 类
+        assertNotEquals(res1, res3); // different transformed // different 转换ed
+        assertNotEquals(res1, res4); // different originalIndex // 翻译：different originalIndex
 
         assertEquals(res1.hashCode(), res2.hashCode());
         assertNotEquals(res1.hashCode(), res3.hashCode());

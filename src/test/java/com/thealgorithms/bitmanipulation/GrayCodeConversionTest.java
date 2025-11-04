@@ -8,22 +8,22 @@ public class GrayCodeConversionTest {
 
     @Test
     public void testBinaryToGray() {
-        assertEquals(7, GrayCodeConversion.binaryToGray(5)); // 101 -> 111
-        assertEquals(4, GrayCodeConversion.binaryToGray(7)); // 111 -> 100
-        assertEquals(1, GrayCodeConversion.binaryToGray(1)); // 001 -> 001
+        assertEquals(7, GrayCodeConversion.binaryToGray(5)); // 101 -> 111 // 翻译：101 -> 111
+        assertEquals(4, GrayCodeConversion.binaryToGray(7)); // 111 -> 100 // 翻译：111 -> 100
+        assertEquals(1, GrayCodeConversion.binaryToGray(1)); // 001 -> 001 // 翻译：001 -> 001
     }
 
     @Test
     public void testGrayToBinary() {
-        assertEquals(5, GrayCodeConversion.grayToBinary(7)); // 111 -> 101
-        assertEquals(4, GrayCodeConversion.grayToBinary(6)); // 110 -> 100
-        assertEquals(1, GrayCodeConversion.grayToBinary(1)); // 001 -> 001
+        assertEquals(5, GrayCodeConversion.grayToBinary(7)); // 111 -> 101 // 翻译：111 -> 101
+        assertEquals(4, GrayCodeConversion.grayToBinary(6)); // 110 -> 100 // 翻译：110 -> 100
+        assertEquals(1, GrayCodeConversion.grayToBinary(1)); // 001 -> 001 // 翻译：001 -> 001
     }
 
     @Test
     public void testBinaryGrayCycle() {
-        int binary = 9; // 1001 in binary
+        int binary = 9; // 1001 in binary // 翻译：1001 in binary
         int gray = GrayCodeConversion.binaryToGray(binary);
-        assertEquals(binary, GrayCodeConversion.grayToBinary(gray)); // Should return to original binary
+        assertEquals(binary, GrayCodeConversion.grayToBinary(gray)); // Should return to original binary // Should 返回 to original binary
     }
 }

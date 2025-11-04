@@ -9,7 +9,9 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for BitRotate class covering typical, boundary, and edge cases.
+  * 单元测试，用于 BitRotate 类 covering typical, boundary, and 边 cases.
  * Tests verify correct behavior for 32-bit circular bit rotations.
+  * 翻译：Tests verify correct behavior for 32-bit circular bit rotations.
  *
  * @author Yajunesh
  */
@@ -116,7 +118,7 @@ public class BitRotateTest {
     @Test
     public void testRotateLeftMaxValue() {
         // Test with maximum integer value
-        int value = Integer.MAX_VALUE; // 0x7FFFFFFF
+        int value = Integer.MAX_VALUE; // 0x7FFFFFFF // 翻译：0x7FFFFFFF
         int rotated = BitRotate.rotateLeft(value, 1);
         // MAX_VALUE << 1 should become 0xFFFFFFFE, but with rotation it becomes different
         assertEquals(0xFFFFFFFE, rotated);
@@ -125,7 +127,7 @@ public class BitRotateTest {
     @Test
     public void testRotateRightMinValue() {
         // Test with minimum integer value (treated as unsigned)
-        int value = Integer.MIN_VALUE; // 0x80000000
+        int value = Integer.MIN_VALUE; // 0x80000000 // 翻译：0x80000000
         int rotated = BitRotate.rotateRight(value, 1);
         // MIN_VALUE >>> 1 should become 0x40000000, but with rotation from left
         assertEquals(0x40000000, rotated);
@@ -134,7 +136,7 @@ public class BitRotateTest {
     @Test
     public void testRotateAllOnes() {
         // Test with all bits set
-        int value = 0xFFFFFFFF; // All ones
+        int value = 0xFFFFFFFF; // All ones // 翻译：All ones
         assertEquals(value, BitRotate.rotateLeft(value, 13));
         assertEquals(value, BitRotate.rotateRight(value, 27));
     }

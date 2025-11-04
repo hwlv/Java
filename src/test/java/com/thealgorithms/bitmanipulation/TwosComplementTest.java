@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test case for Highest Set Bit
+  * 翻译：Test case for Highest Set Bit
  * @author Abhinay Verma(https://github.com/Monk-AbhinayVerma)
  */
 public class TwosComplementTest {
@@ -29,23 +30,23 @@ public class TwosComplementTest {
 
     @Test
     public void testTwosComplementMixedBits() {
-        assertEquals("1111", TwosComplement.twosComplement("0001")); // 1 -> 1111
-        assertEquals("1001", TwosComplement.twosComplement("0111")); // 0111 -> 1001
-        assertEquals("11001", TwosComplement.twosComplement("00111")); // 00111 -> 11001
-        assertEquals("011", TwosComplement.twosComplement("101")); // 101 -> 011
+        assertEquals("1111", TwosComplement.twosComplement("0001")); // 1 -> 1111 // 翻译：1 -> 1111
+        assertEquals("1001", TwosComplement.twosComplement("0111")); // 0111 -> 1001 // 翻译：0111 -> 1001
+        assertEquals("11001", TwosComplement.twosComplement("00111")); // 00111 -> 11001 // 翻译：00111 -> 11001
+        assertEquals("011", TwosComplement.twosComplement("101")); // 101 -> 011 // 翻译：101 -> 011
     }
 
     @Test
     public void testTwosComplementSingleBit() {
-        assertEquals("10", TwosComplement.twosComplement("0")); // 0 -> 10
-        assertEquals("1", TwosComplement.twosComplement("1")); // 1 -> 1
+        assertEquals("10", TwosComplement.twosComplement("0")); // 0 -> 10 // 翻译：0 -> 10
+        assertEquals("1", TwosComplement.twosComplement("1")); // 1 -> 1 // 翻译：1 -> 1
     }
 
     @Test
     public void testTwosComplementWithLeadingZeroes() {
-        assertEquals("1111", TwosComplement.twosComplement("0001")); // 0001 -> 1111
-        assertEquals("101", TwosComplement.twosComplement("011")); // 011 -> 101
-        assertEquals("110", TwosComplement.twosComplement("010")); // 010 -> 110
+        assertEquals("1111", TwosComplement.twosComplement("0001")); // 0001 -> 1111 // 翻译：0001 -> 1111
+        assertEquals("101", TwosComplement.twosComplement("011")); // 011 -> 101 // 翻译：011 -> 101
+        assertEquals("110", TwosComplement.twosComplement("010")); // 010 -> 110 // 翻译：010 -> 110
     }
 
     @Test

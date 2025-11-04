@@ -11,7 +11,9 @@ class NumberAppearingOddTimesTest {
 
     /**
      * Parameterized test for findOddOccurrence method. Tests multiple
+      * Parameterized test for findOddOccurrence 方法. Tests multiple
      * input arrays and their expected results.
+      * input 数组s and their expected results.
      */
     @ParameterizedTest
     @MethodSource("provideTestCases")
@@ -21,7 +23,9 @@ class NumberAppearingOddTimesTest {
 
     /**
      * Provides test cases for the parameterized test.
+      * Provides test cases for the 参数eterized test.
      * Each test case consists of an input array and the expected result.
+      * Each test case consists of an input 数组 and the expected result.
      */
     private static Stream<Arguments> provideTestCases() {
         return Stream.of(

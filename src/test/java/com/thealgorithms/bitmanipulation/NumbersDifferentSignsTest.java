@@ -10,7 +10,9 @@ import org.junit.jupiter.params.provider.MethodSource;
 
 /**
  * Parameterized tests for NumbersDifferentSigns class, which checks
+  * Parameterized tests for NumbersDifferentSigns 类, which checks
  * if two integers have different signs using bitwise XOR.
+  * 翻译：if two integers have different signs using bitwise XOR.
  *
  * @author Bama Charan Chhandogi
  */
@@ -32,7 +34,7 @@ class NumbersDifferentSignsTest {
             Arguments.of(2, -1, Boolean.TRUE), Arguments.of(-3, 7, Boolean.TRUE),
 
             // Same signs (both positive)
-            Arguments.of(10, 20, Boolean.FALSE), Arguments.of(0, 5, Boolean.FALSE), // 0 is considered non-negative
+            Arguments.of(10, 20, Boolean.FALSE), Arguments.of(0, 5, Boolean.FALSE), // 0 is considered non-negative // 翻译：0 is considered non-negative
 
             // Same signs (both negative)
             Arguments.of(-5, -8, Boolean.FALSE),

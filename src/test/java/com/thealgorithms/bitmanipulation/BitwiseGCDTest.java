@@ -77,7 +77,7 @@ public class BitwiseGCDTest {
     @Test
     public void testGcdLongMinValueBigInteger() {
         // gcd(Long.MIN_VALUE, 0) = |Long.MIN_VALUE| = 2^63; must use BigInteger to represent it
-        BigInteger expected = BigInteger.ONE.shiftLeft(63); // 2^63
+        BigInteger expected = BigInteger.ONE.shiftLeft(63); // 2^63 // 翻译：2^63
         assertEquals(expected, BitwiseGCD.gcdBig(Long.MIN_VALUE, 0L));
     }
 

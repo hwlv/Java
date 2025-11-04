@@ -8,12 +8,19 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for CountBitsFlip.
+  * 单元测试，用于 CountBitsFlip.
  * Covers:
+  * 翻译：Covers:
  *  - simple examples
+  * 翻译：- simple examples
  *  - zeros and identical values
+  * 翻译：- zeros and identical values
  *  - negative numbers and two's complement edge cases
+  * - negative numbers and two's complement 边 cases
  *  - Long.MIN_VALUE / Long.MAX_VALUE
+  * 翻译：- Long.MIN_VALUE / Long.MAX_VALUE
  *  - randomized consistency checks between two implementations
+  * 翻译：- randomized consistency checks between two implementations
  */
 @DisplayName("CountBitsFlip Tests")
 class CountBitsFlipTest {
@@ -48,9 +55,9 @@ class CountBitsFlipTest {
     @Test
     @DisplayName("Small example: A=15 (1111), B=8 (1000) => 3 bits")
     void smallExample() {
-        long a = 15L; // 1111
-        long b = 8L; // 1000
-        long expected = 3L; // differs in three low bits
+        long a = 15L; // 1111 // 翻译：1111
+        long b = 8L; // 1000 // 翻译：1000
+        long expected = 3L; // differs in three low bits // 翻译：differs in three low bits
         assertEquals(expected, CountBitsFlip.countBitsFlip(a, b));
         assertEquals(expected, CountBitsFlip.countBitsFlipAlternative(a, b));
     }
@@ -60,7 +67,7 @@ class CountBitsFlipTest {
     void negativeVsZero() {
         long a = -1L;
         long b = 0L;
-        long expected = 64L; // all 64 bits differ
+        long expected = 64L; // all 64 bits differ // 翻译：all 64 bits differ
         assertEquals(expected, CountBitsFlip.countBitsFlip(a, b));
         assertEquals(expected, CountBitsFlip.countBitsFlipAlternative(a, b));
     }
@@ -70,7 +77,7 @@ class CountBitsFlipTest {
     void minMaxLongs() {
         long a = Long.MIN_VALUE;
         long b = Long.MAX_VALUE;
-        long expected = 64L; // MAX ^ MIN yields all ones on 64-bit long
+        long expected = 64L; // MAX ^ MIN yields all ones on 64-bit long // 翻译：MAX ^ MIN yields all ones on 64-bit long
         assertEquals(expected, CountBitsFlip.countBitsFlip(a, b));
         assertEquals(expected, CountBitsFlip.countBitsFlipAlternative(a, b));
     }
@@ -79,7 +86,7 @@ class CountBitsFlipTest {
     @DisplayName("Randomized consistency: both implementations agree across many pairs")
     void randomizedConsistency() {
         final int iterations = 1000;
-        final Random rnd = new Random(12345L); // deterministic seed for reproducibility
+        final Random rnd = new Random(12345L); // deterministic seed for reproducibility // 翻译：deterministic seed for reproducibility
 
         for (int i = 0; i < iterations; i++) {
             long a = rnd.nextLong();

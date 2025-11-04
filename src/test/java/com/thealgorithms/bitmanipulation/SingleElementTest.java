@@ -11,7 +11,9 @@ public final class SingleElementTest {
 
     /**
      * Parameterized test to find the single non-duplicate element
+      * 翻译：Parameterized test to find the single non-duplicate element
      * in the given arrays.
+      * in the given 数组s.
      *
      * @param arr  the input array where every element appears twice except one
      * @param expected the expected single element result
@@ -24,6 +26,7 @@ public final class SingleElementTest {
 
     /**
      * Provides test cases for the parameterized test.
+      * Provides test cases for the 参数eterized test.
      *
      * @return Stream of arguments consisting of arrays and expected results
      */

@@ -81,7 +81,7 @@ class LZ78Test {
         assertEquals(original, decompressed);
 
         // Should achieve good compression: (0,A)(1,A)(2,A)...
-        assertTrue(compressed.size() <= 4); // Builds: A, AA, AAA, etc.
+        assertTrue(compressed.size() <= 4); // Builds: A, AA, AAA, etc. // 翻译：Builds: A, AA, AAA, etc.
     }
 
     @Test
@@ -155,7 +155,7 @@ class LZ78Test {
         // Verify first few tokens
         // Expected pattern: (0,a)(1,b)(2,a)(3,b) building dictionary 1:a, 2:ab, 3:aa, 4:aab
         assertTrue(compressed.size() > 0);
-        assertEquals(0, compressed.getFirst().index()); // First char always has index 0
+        assertEquals(0, compressed.getFirst().index()); // First char always has index 0 // 翻译：First char always has index 0
     }
 
     @Test

@@ -48,7 +48,7 @@ public class CountingInversionsTest {
         int n = 1000;
         int[] arr = new int[n];
         for (int i = 0; i < n; i++) {
-            arr[i] = n - i; // descending order -> max inversions = n*(n-1)/2
+            arr[i] = n - i; // descending order -> max inversions = n*(n-1)/2 // descending order -> max in版本s = n*(n-1)/2
         }
         int expected = n * (n - 1) / 2;
         assertEquals(expected, CountingInversions.countInversions(arr));

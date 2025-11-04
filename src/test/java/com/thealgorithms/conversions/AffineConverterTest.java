@@ -64,7 +64,7 @@ public class AffineConverterTest {
     void testMultipleCompositions() {
         AffineConverter c1 = new AffineConverter(2.0, 1.0);
         AffineConverter c2 = new AffineConverter(3.0, -2.0);
-        AffineConverter c3 = c1.compose(c2); // (2x + 1) ∘ (3x - 2) => 6x - 1
+        AffineConverter c3 = c1.compose(c2); // (2x + 1) ∘ (3x - 2) => 6x - 1 // 翻译：(2x + 1) ∘ (3x - 2) => 6x - 1
 
         assertEquals(-3.0, c3.convert(0.0), "Composed transformation should return -3.0 at 0.0");
         assertEquals(3.0, c3.convert(1.0), "Composed transformation should return 3.0 at 1.0");

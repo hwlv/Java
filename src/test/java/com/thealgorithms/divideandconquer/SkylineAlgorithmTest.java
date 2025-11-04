@@ -95,8 +95,8 @@ public class SkylineAlgorithmTest {
         SkylineAlgorithm.Point p2 = new SkylineAlgorithm.Point(2, 5);
 
         // Check if the XComparator sorts points by their x-value
-        assertEquals(-1, comparator.compare(p1, p2)); // p1.x < p2.x
-        assertEquals(1, comparator.compare(p2, p1)); // p2.x > p1.x
-        assertEquals(0, comparator.compare(p1, new SkylineAlgorithm.Point(1, 15))); // p1.x == p2.x
+        assertEquals(-1, comparator.compare(p1, p2)); // p1.x < p2.x // 翻译：p1.x < p2.x
+        assertEquals(1, comparator.compare(p2, p1)); // p2.x > p1.x // 翻译：p2.x > p1.x
+        assertEquals(0, comparator.compare(p1, new SkylineAlgorithm.Point(1, 15))); // p1.x == p2.x // 翻译：p1.x == p2.x
     }
 }

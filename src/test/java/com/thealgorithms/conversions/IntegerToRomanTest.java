@@ -33,7 +33,7 @@ public class IntegerToRomanTest {
 
     @Test
     public void testEdgeCases() {
-        assertEquals("", IntegerToRoman.integerToRoman(0)); // Non-positive number case
-        assertEquals("", IntegerToRoman.integerToRoman(-5)); // Negative number case
+        assertEquals("", IntegerToRoman.integerToRoman(0)); // Non-positive number case // 翻译：Non-positive number case
+        assertEquals("", IntegerToRoman.integerToRoman(-5)); // Negative number case // 翻译：Negative number case
     }
 }

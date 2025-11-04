@@ -32,7 +32,7 @@ public class RomanToIntegerTest {
 
     @Test
     public void testEmptyAndNullInput() {
-        assertEquals(0, RomanToInteger.romanToInt("")); // Empty string case
-        assertThrows(NullPointerException.class, () -> RomanToInteger.romanToInt(null)); // Null input case
+        assertEquals(0, RomanToInteger.romanToInt("")); // Empty string case // Empty 字符串 case
+        assertThrows(NullPointerException.class, () -> RomanToInteger.romanToInt(null)); // Null input case // 翻译：Null input case
     }
 }

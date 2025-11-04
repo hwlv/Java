@@ -10,8 +10,10 @@ import org.junit.jupiter.params.provider.CsvSource;
 
 /**
  * Test cases for Base64 encoding and decoding.
+  * 翻译：Test cases for Base64 encoding and decoding.
  *
  * Author: Nithin U.
+  * 作者: Nithin U.
  * Github: https://github.com/NithinU2802
  */
 
@@ -59,7 +61,7 @@ class Base64Test {
     @Test
     void testRoundTripEncoding() {
         String[] testStrings = {"", "A", "AB", "ABC", "Hello, World!", "The quick brown fox jumps over the lazy dog", "1234567890", "Special chars: !@#$%^&*()_+-=[]{}|;:,.<>?",
-            "Unicode: வணக்கம்", // Tamil for "Hello"
+            "Unicode: வணக்கம்", // Tamil for "Hello" // 翻译：Tamil for "Hello"
             "Multi-line\nstring\rwith\tdifferent\nwhitespace"};
 
         for (String original : testStrings) {

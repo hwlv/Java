@@ -50,7 +50,7 @@ class ShannonFanoTest {
         // Test with a single character
         Map<Character, String> singleCharCodes = ShannonFano.generateCodes("AAAAA");
         assertEquals(1, singleCharCodes.size());
-        assertEquals("0", singleCharCodes.get('A')); // A single symbol gets code "0"
+        assertEquals("0", singleCharCodes.get('A')); // A single symbol gets code "0" // 翻译：A single symbol gets code "0"
 
         // Test with all unique characters
         String uniqueCharsText = "ABCDEF";
