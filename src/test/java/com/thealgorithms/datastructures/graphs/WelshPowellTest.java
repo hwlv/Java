@@ -20,7 +20,7 @@ class WelshPowellTest {
 
     @Test
     void testDisconnectedGraph() {
-        final var graph = WelshPowell.makeGraph(3, new int[][] {}); // No edges
+        final var graph = WelshPowell.makeGraph(3, new int[][] {}); // No edges // No 边s
         int[] colors = WelshPowell.findColoring(graph);
         assertTrue(isColoringValid(graph, colors));
         assertEquals(1, countDistinctColors(colors));
@@ -55,7 +55,7 @@ class WelshPowellTest {
             {9, 10},
         };
 
-        final var graph = WelshPowell.makeGraph(11, edges); // 11 vertices from A (0) to K (10)
+        final var graph = WelshPowell.makeGraph(11, edges); // 11 vertices from A (0) to K (10) // 翻译：11 vertices from A (0) to K (10)
         int[] colors = WelshPowell.findColoring(graph);
 
         assertTrue(isColoringValid(graph, colors), "The coloring should be valid with no adjacent vertices sharing the same color.");
@@ -98,20 +98,20 @@ class WelshPowellTest {
     void testLargeGraph() {
         int[][] edges = {{0, 1}, {1, 2}, {2, 3}, {3, 4}, {4, 5}, {5, 0}, {6, 7}, {7, 8}, {8, 6}, {9, 10}, {10, 11}, {11, 9}, {12, 13}, {13, 14}, {14, 15}};
 
-        final var graph = WelshPowell.makeGraph(16, edges); // 16 vertices
+        final var graph = WelshPowell.makeGraph(16, edges); // 16 vertices // 翻译：16 vertices
         int[] colors = WelshPowell.findColoring(graph);
         assertTrue(isColoringValid(graph, colors));
-        assertEquals(3, countDistinctColors(colors)); // Expecting a maximum of 3 colors
+        assertEquals(3, countDistinctColors(colors)); // Expecting a maximum of 3 colors // 翻译：Expecting a maximum of 3 colors
     }
 
     @Test
     void testStarGraph() {
         int[][] edges = {{0, 1}, {0, 2}, {0, 3}, {0, 4}};
 
-        final var graph = WelshPowell.makeGraph(5, edges); // 5 vertices in a star formation
+        final var graph = WelshPowell.makeGraph(5, edges); // 5 vertices in a star formation // 翻译：5 vertices in a star formation
         int[] colors = WelshPowell.findColoring(graph);
         assertTrue(isColoringValid(graph, colors));
-        assertEquals(2, countDistinctColors(colors)); // Star graph can be colored with 2 colors
+        assertEquals(2, countDistinctColors(colors)); // Star graph can be colored with 2 colors // Star 图 can be colored with 2 colors
     }
 
     private boolean isColoringValid(Graph graph, int[] colors) {
@@ -121,11 +121,11 @@ class WelshPowellTest {
         for (int i = 0; i < graph.getNumVertices(); i++) {
             for (int neighbor : graph.getAdjacencyList(i)) {
                 if (i != neighbor && colors[i] == colors[neighbor]) {
-                    return false; // Adjacent vertices have the same color
+                    return false; // Adjacent vertices have the same color // 翻译：Adjacent vertices have the same color
                 }
             }
         }
-        return true; // No adjacent vertices share the same color
+        return true; // No adjacent vertices share the same color // 翻译：No adjacent vertices share the same color
     }
 
     private int countDistinctColors(int[] colors) {

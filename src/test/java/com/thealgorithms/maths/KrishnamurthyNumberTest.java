@@ -7,12 +7,15 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the {@link KrishnamurthyNumber} class.
+  * 单元测试，用于 the {@link KrishnamurthyNumber} 类.
  */
 class KrishnamurthyNumberTest {
 
     /**
      * Test with known Krishnamurthy number 145.
+      * 翻译：Test with known Krishnamurthy number 145.
      * 1! + 4! + 5! = 1 + 24 + 120 = 145
+      * 翻译：1! + 4! + 5! = 1 + 24 + 120 = 145
      */
     @Test
     void testIsKrishnamurthyWith145() {
@@ -21,6 +24,7 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with a number that is not a Krishnamurthy number.
+      * 翻译：Test with a number that is not a Krishnamurthy number.
      */
     @Test
     void testIsKrishnamurthyWithNonKrishnamurthyNumber() {
@@ -29,6 +33,7 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with zero, which is not a Krishnamurthy number.
+      * 翻译：Test with zero, which is not a Krishnamurthy number.
      */
     @Test
     void testIsKrishnamurthyWithZero() {
@@ -37,6 +42,7 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with negative numbers, which cannot be Krishnamurthy numbers.
+      * 翻译：Test with negative numbers, which cannot be Krishnamurthy numbers.
      */
     @Test
     void testIsKrishnamurthyWithNegativeNumbers() {
@@ -47,7 +53,9 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with single-digit Krishnamurthy numbers.
+      * 翻译：Test with single-digit Krishnamurthy numbers.
      * 1! = 1 and 2! = 2, so both 1 and 2 are Krishnamurthy numbers.
+      * 翻译：1! = 1 and 2! = 2, so both 1 and 2 are Krishnamurthy numbers.
      */
     @Test
     void testIsKrishnamurthyWithSingleDigitKrishnamurthyNumbers() {
@@ -57,6 +65,7 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with single-digit numbers that are not Krishnamurthy numbers.
+      * 翻译：Test with single-digit numbers that are not Krishnamurthy numbers.
      */
     @Test
     void testIsKrishnamurthyWithSingleDigitNonKrishnamurthyNumbers() {
@@ -71,7 +80,9 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with the largest Krishnamurthy number: 40585.
+      * 翻译：Test with the largest Krishnamurthy number: 40585.
      * 4! + 0! + 5! + 8! + 5! = 24 + 1 + 120 + 40320 + 120 = 40585
+      * 翻译：4! + 0! + 5! + 8! + 5! = 24 + 1 + 120 + 40320 + 120 = 40585
      */
     @Test
     void testIsKrishnamurthyWithLargestKrishnamurthyNumber() {
@@ -80,6 +91,7 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with various non-Krishnamurthy numbers.
+      * 翻译：Test with various non-Krishnamurthy numbers.
      */
     @Test
     void testIsKrishnamurthyWithVariousNonKrishnamurthyNumbers() {
@@ -98,6 +110,7 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with numbers close to known Krishnamurthy numbers.
+      * 翻译：Test with numbers close to known Krishnamurthy numbers.
      */
     @Test
     void testIsKrishnamurthyWithNumbersCloseToKrishnamurthy() {
@@ -109,6 +122,7 @@ class KrishnamurthyNumberTest {
 
     /**
      * Test with all known Krishnamurthy numbers in base 10.
+      * 翻译：Test with all known Krishnamurthy numbers in base 10.
      */
     @Test
     void testAllKnownKrishnamurthyNumbers() {

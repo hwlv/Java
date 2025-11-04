@@ -68,7 +68,7 @@ class KahnsAlgorithmTest {
     @Test
     void testSingleNodeGraph() {
         AdjacencyList<String> graph = new AdjacencyList<>();
-        graph.addEdge("a", "a"); // self-loop
+        graph.addEdge("a", "a"); // self-loop // 翻译：self-loop
 
         TopologicalSort<String> topSort = new TopologicalSort<>(graph);
 

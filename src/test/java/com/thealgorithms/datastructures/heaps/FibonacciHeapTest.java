@@ -100,7 +100,7 @@ public class FibonacciHeapTest {
         fibonacciHeap.insert(10);
         fibonacciHeap.insert(20);
 
-        Assertions.assertEquals(2, fibonacciHeap.potential()); // 2 trees, no marked nodes
+        Assertions.assertEquals(2, fibonacciHeap.potential()); // 2 trees, no marked nodes // 2 树s, no marked 节点s
         var node = fibonacciHeap.findMin();
         fibonacciHeap.delete(node);
         Assertions.assertEquals(1, fibonacciHeap.potential());

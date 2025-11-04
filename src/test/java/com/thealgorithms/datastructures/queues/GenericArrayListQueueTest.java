@@ -14,7 +14,7 @@ class GenericArrayListQueueTest {
         GenericArrayListQueue<Integer> queue = new GenericArrayListQueue<>();
         assertTrue(queue.add(10));
         assertTrue(queue.add(20));
-        assertEquals(10, queue.peek()); // Ensure the first added element is at the front
+        assertEquals(10, queue.peek()); // Ensure the first added element is at the front // 翻译：Ensure the first added element is at the front
     }
 
     @Test
@@ -60,7 +60,7 @@ class GenericArrayListQueueTest {
         queue.add(5);
         queue.add(10);
         queue.poll();
-        queue.poll(); // Remove all elements
+        queue.poll(); // Remove all elements // 翻译：Remove all elements
 
         assertTrue(queue.isEmpty(), "Queue should be empty after all elements are removed");
         assertNull(queue.peek(), "Peek should return null on an empty queue after clear");

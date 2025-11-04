@@ -7,6 +7,7 @@ import org.junit.jupiter.params.provider.CsvSource;
 
 /**
  * Test class for AutoCorrelation class
+  * Test 类 for AutoCorrelation 类
  *
  * @author Athina-Frederiki Swinkels
  * @version 2.0

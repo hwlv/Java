@@ -37,13 +37,13 @@ public class DijkstraAlgorithmTest {
     @Test
     void testGraphWithDisconnectedNodes() {
         int[][] disconnectedGraph = {
-            {0, 3, 0, 0}, {3, 0, 1, 0}, {0, 1, 0, 0}, {0, 0, 0, 0} // Node 3 is disconnected
+            {0, 3, 0, 0}, {3, 0, 1, 0}, {0, 1, 0, 0}, {0, 0, 0, 0} // Node 3 is disconnected // 翻译：Node 3 is disconnected
         };
 
         DijkstraAlgorithm dijkstraDisconnected = new DijkstraAlgorithm(disconnectedGraph.length);
 
         // Testing from vertex 0
-        int[] expectedDistances = {0, 3, 4, Integer.MAX_VALUE}; // Node 3 is unreachable
+        int[] expectedDistances = {0, 3, 4, Integer.MAX_VALUE}; // Node 3 is unreachable // 翻译：Node 3 is unreachable
         assertArrayEquals(expectedDistances, dijkstraDisconnected.run(disconnectedGraph, 0));
     }
 
@@ -52,7 +52,7 @@ public class DijkstraAlgorithmTest {
         int[][] singleVertexGraph = {{0}};
         DijkstraAlgorithm dijkstraSingleVertex = new DijkstraAlgorithm(1);
 
-        int[] expectedDistances = {0}; // The only vertex's distance to itself is 0
+        int[] expectedDistances = {0}; // The only vertex's distance to itself is 0 // The only 顶点's distance to itself is 0
         assertArrayEquals(expectedDistances, dijkstraSingleVertex.run(singleVertexGraph, 0));
     }
 

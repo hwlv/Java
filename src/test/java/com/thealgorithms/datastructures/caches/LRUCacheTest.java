@@ -55,9 +55,9 @@ public class LRUCacheTest {
         // Add new element, should evict second element (1)
         cache.put(SIZE, SIZE);
 
-        assertEquals(0, cache.get(0)); // Should still exist
-        assertNull(cache.get(1)); // Should be evicted
-        assertEquals(SIZE, cache.get(SIZE)); // Should exist
+        assertEquals(0, cache.get(0)); // Should still exist // 翻译：Should still exist
+        assertNull(cache.get(1)); // Should be evicted // 翻译：Should be evicted
+        assertEquals(SIZE, cache.get(SIZE)); // Should exist // 翻译：Should exist
     }
 
     @Test

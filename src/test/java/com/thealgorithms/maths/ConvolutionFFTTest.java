@@ -13,6 +13,7 @@ public class ConvolutionFFTTest {
 
     /**
      * Helper method to create a complex signal from an array of doubles.
+      * Helper 方法 to create a complex signal from an 数组 of doubles.
      */
     private ArrayList<FFT.Complex> createComplexSignal(double[] values) {
         ArrayList<FFT.Complex> signal = new ArrayList<>();
@@ -24,6 +25,7 @@ public class ConvolutionFFTTest {
 
     /**
      * Helper method to compare two complex signals for equality within a small margin of error.
+      * Helper 方法 to 比较 two complex signals for equality within a small margin of error.
      */
     private void assertComplexArrayEquals(List<FFT.Complex> expected, List<FFT.Complex> result, double delta) {
         assertEquals(expected.size(), result.size(), "Signal lengths are not equal.");
@@ -44,7 +46,7 @@ public class ConvolutionFFTTest {
         ArrayList<FFT.Complex> expected = createComplexSignal(expectedOutput);
         ArrayList<FFT.Complex> result = ConvolutionFFT.convolutionFFT(signalA, signalB);
 
-        assertComplexArrayEquals(expected, result, 1e-9); // Allow small margin of error
+        assertComplexArrayEquals(expected, result, 1e-9); // Allow small margin of error // 翻译：Allow small margin of error
     }
 
     private static Stream<Arguments> provideTestCases() {

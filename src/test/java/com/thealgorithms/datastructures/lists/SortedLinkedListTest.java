@@ -192,7 +192,7 @@ public class SortedLinkedListTest {
         assertTrue(list.delete(4));
         assertTrue(list.delete(4));
         assertTrue(list.delete(4));
-        assertFalse(list.delete(4)); // nothing left to delete
+        assertFalse(list.delete(4)); // nothing left to delete // nothing left to 删除
         assertEquals("[]", list.toString());
     }
 

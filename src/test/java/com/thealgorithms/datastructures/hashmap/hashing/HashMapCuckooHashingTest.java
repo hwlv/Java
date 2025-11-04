@@ -72,7 +72,7 @@ class HashMapCuckooHashingTest {
         hashTable.insertKey2HashTable(7);
         hashTable.insertKey2HashTable(8);
         hashTable.insertKey2HashTable(9);
-        hashTable.insertKey2HashTable(10); // This should trigger rehashing
+        hashTable.insertKey2HashTable(10); // This should trigger rehashing // 翻译：This should trigger rehashing
 
         assertEquals(10, hashTable.getNumberOfKeysInTable());
     }
@@ -100,7 +100,7 @@ class HashMapCuckooHashingTest {
     @Test
     void testLoadFactor() {
         HashMapCuckooHashing hashTable = new HashMapCuckooHashing(10);
-        for (int i = 1; i <= 8; i++) { // Insert 8 keys to test load factor
+        for (int i = 1; i <= 8; i++) { // Insert 8 keys to test load factor // 翻译：Insert 8 keys to test load factor
             hashTable.insertKey2HashTable(i);
         }
         assertEquals(8, hashTable.getNumberOfKeysInTable());
@@ -117,9 +117,9 @@ class HashMapCuckooHashingTest {
 
         Exception exception = null;
         try {
-            hashTable.deleteKeyFromHashTable(3); // Try deleting a non-existent key
+            hashTable.deleteKeyFromHashTable(3); // Try deleting a non-existent key // 翻译：Try deleting a non-existent key
         } catch (IllegalArgumentException e) {
-            exception = e; // Capture the exception
+            exception = e; // Capture the exception // Capture the 异常
         }
         assertNotNull(exception, "Expected an IllegalArgumentException when deleting a non-existent key.");
     }
@@ -131,9 +131,9 @@ class HashMapCuckooHashingTest {
         Exception exception = null;
 
         try {
-            hashTable.insertKey2HashTable(1); // Attempt to insert duplicate key
+            hashTable.insertKey2HashTable(1); // Attempt to insert duplicate key // Attempt to 插入 duplicate key
         } catch (IllegalArgumentException e) {
-            exception = e; // Capture the exception
+            exception = e; // Capture the exception // Capture the 异常
         }
         assertNotNull(exception, "Expected an IllegalArgumentException for duplicate key insertion.");
     }

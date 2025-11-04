@@ -37,10 +37,10 @@ class HeapElementTest {
         HeapElement element2 = new HeapElement(2.5, "Data");
         HeapElement element3 = new HeapElement(3.0, "DifferentData");
 
-        assertEquals(element1, element2); // Same key and info
-        assertNotEquals(element1, element3); // Different key
-        assertNotEquals(null, element1); // Check for null
-        assertNotEquals("String", element1); // Check for different type
+        assertEquals(element1, element2); // Same key and info // 翻译：Same key and info
+        assertNotEquals(element1, element3); // Different key // 翻译：Different key
+        assertNotEquals(null, element1); // Check for null // 翻译：Check for null
+        assertNotEquals("String", element1); // Check for different type // 翻译：Check for different type
     }
 
     @Test
@@ -49,7 +49,7 @@ class HeapElementTest {
         HeapElement element2 = new HeapElement(4, "HashMe");
         HeapElement element3 = new HeapElement(4, "DifferentHash");
 
-        assertEquals(element1.hashCode(), element2.hashCode()); // Same key and info
-        assertNotEquals(element1.hashCode(), element3.hashCode()); // Different info
+        assertEquals(element1.hashCode(), element2.hashCode()); // Same key and info // 翻译：Same key and info
+        assertNotEquals(element1.hashCode(), element3.hashCode()); // Different info // 翻译：Different info
     }
 }

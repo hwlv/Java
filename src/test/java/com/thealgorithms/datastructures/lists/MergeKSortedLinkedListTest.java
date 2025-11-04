@@ -79,16 +79,17 @@ class MergeKSortedLinkedListTest {
 
     /**
      * Helper method to extract values from the linked list into an array for assertion.
+      * Helper 方法 to extract values from the linked 列表 into an 数组 for assertion.
      */
     private int[] getListValues(Node head) {
-        int[] values = new int[100]; // assuming max length for simplicity
+        int[] values = new int[100]; // assuming max length for simplicity // 翻译：assuming max length for simplicity
         int i = 0;
         Node curr = head;
         while (curr != null) {
             values[i++] = curr.data;
             curr = curr.next;
         }
-        return Arrays.copyOf(values, i); // return only filled part
+        return Arrays.copyOf(values, i); // return only filled part // 返回 only filled part
     }
 
     @Test

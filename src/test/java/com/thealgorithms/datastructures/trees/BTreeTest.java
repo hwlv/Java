@@ -12,7 +12,7 @@ public class BTreeTest {
 
     @Test
     public void testInsertSearchDelete() {
-        BTree bTree = new BTree(3); // Minimum degree t = 3
+        BTree bTree = new BTree(3); // Minimum degree t = 3 // 翻译：Minimum degree t = 3
 
         int[] values = {10, 20, 5, 6, 12, 30, 7, 17};
         for (int val : values) {
@@ -44,8 +44,8 @@ public class BTreeTest {
     public void testDuplicateInsertions() {
         BTree bTree = new BTree(3);
         bTree.insert(15);
-        bTree.insert(15); // Attempt duplicate
-        bTree.insert(15); // Another duplicate
+        bTree.insert(15); // Attempt duplicate // 翻译：Attempt duplicate
+        bTree.insert(15); // Another duplicate // 翻译：Another duplicate
 
         ArrayList<Integer> traversal = new ArrayList<>();
         bTree.traverse(traversal);
@@ -60,14 +60,14 @@ public class BTreeTest {
         BTree bTree = new BTree(3);
         bTree.insert(10);
         bTree.insert(20);
-        bTree.delete(99); // Doesn't exist
+        bTree.delete(99); // Doesn't exist // 翻译：Doesn't exist
         assertTrue(bTree.search(10));
         assertTrue(bTree.search(20));
     }
 
     @Test
     public void testComplexInsertDelete() {
-        BTree bTree = new BTree(2); // Smaller degree to trigger splits more easily
+        BTree bTree = new BTree(2); // Smaller degree to trigger splits more easily // 翻译：Smaller degree to trigger splits more easily
         int[] values = {1, 3, 7, 10, 11, 13, 14, 15, 18, 16, 19, 24, 25, 26, 21, 4, 5, 20, 22, 2, 17, 12, 6};
 
         for (int val : values) {

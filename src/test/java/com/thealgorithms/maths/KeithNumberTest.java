@@ -8,12 +8,15 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test cases for {@link KeithNumber}.
+  * 翻译：Test cases for {@link KeithNumber}.
  */
 class KeithNumberTest {
 
     /**
      * Tests single-digit Keith numbers.
+      * 翻译：Tests single-digit Keith numbers.
      * All single-digit numbers (1-9) are Keith numbers by definition.
+      * 翻译：All single-digit numbers (1-9) are Keith numbers by definition.
      */
     @Test
     void testSingleDigitKeithNumbers() {
@@ -30,7 +33,9 @@ class KeithNumberTest {
 
     /**
      * Tests two-digit Keith numbers.
+      * 翻译：Tests two-digit Keith numbers.
      * Known two-digit Keith numbers: 14, 19, 28, 47, 61, 75.
+      * 翻译：Known two-digit Keith numbers: 14, 19, 28, 47, 61, 75.
      */
     @Test
     void testTwoDigitKeithNumbers() {
@@ -44,7 +49,9 @@ class KeithNumberTest {
 
     /**
      * Tests three-digit Keith numbers.
+      * 翻译：Tests three-digit Keith numbers.
      * Known three-digit Keith numbers: 197, 742.
+      * 翻译：Known three-digit Keith numbers: 197, 742.
      */
     @Test
     void testThreeDigitKeithNumbers() {
@@ -54,8 +61,11 @@ class KeithNumberTest {
 
     /**
      * Tests four-digit Keith numbers.
+      * 翻译：Tests four-digit Keith numbers.
      * Known four-digit Keith numbers: 1104, 1537, 2208, 2580, 3684, 4788, 7385,
+      * 翻译：Known four-digit Keith numbers: 1104, 1537, 2208, 2580, 3684, 4788, 7385,
      * 7647, 7909.
+      * 翻译：7647, 7909.
      */
     @Test
     void testFourDigitKeithNumbers() {
@@ -66,6 +76,7 @@ class KeithNumberTest {
 
     /**
      * Tests two-digit non-Keith numbers.
+      * 翻译：Tests two-digit non-Keith numbers.
      */
     @Test
     void testTwoDigitNonKeithNumbers() {
@@ -81,6 +92,7 @@ class KeithNumberTest {
 
     /**
      * Tests three-digit non-Keith numbers.
+      * 翻译：Tests three-digit non-Keith numbers.
      */
     @Test
     void testThreeDigitNonKeithNumbers() {
@@ -96,7 +108,9 @@ class KeithNumberTest {
 
     /**
      * Tests validation for edge case 14 in detail.
+      * Tests validation for 边 case 14 in detail.
      * 14 is a Keith number: 1, 4, 5 (1+4), 9 (4+5), 14 (5+9).
+      * 翻译：14 is a Keith number: 1, 4, 5 (1+4), 9 (4+5), 14 (5+9).
      */
     @Test
     void testKeithNumber14() {
@@ -105,7 +119,9 @@ class KeithNumberTest {
 
     /**
      * Tests validation for edge case 197 in detail.
+      * Tests validation for 边 case 197 in detail.
      * 197 is a Keith number: 1, 9, 7, 17, 33, 57, 107, 197.
+      * 翻译：197 is a Keith number: 1, 9, 7, 17, 33, 57, 107, 197.
      */
     @Test
     void testKeithNumber197() {
@@ -114,6 +130,7 @@ class KeithNumberTest {
 
     /**
      * Tests that zero throws an IllegalArgumentException.
+      * Tests that zero 抛出 an IllegalArgumentException.
      */
     @Test
     void testZeroThrowsException() {
@@ -122,6 +139,7 @@ class KeithNumberTest {
 
     /**
      * Tests that negative numbers throw an IllegalArgumentException.
+      * 翻译：Tests that negative numbers throw an IllegalArgumentException.
      */
     @Test
     void testNegativeNumbersThrowException() {
@@ -132,6 +150,7 @@ class KeithNumberTest {
 
     /**
      * Tests various edge cases with larger numbers.
+      * Tests various 边 cases with larger numbers.
      */
     @Test
     void testLargerNumbers() {
@@ -142,6 +161,7 @@ class KeithNumberTest {
 
     /**
      * Tests the expected behavior with all two-digit Keith numbers.
+      * 翻译：Tests the expected behavior with all two-digit Keith numbers.
      */
     @Test
     void testAllKnownTwoDigitKeithNumbers() {

@@ -5,6 +5,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the BinaryTree class.
+  * 单元测试，用于 the BinaryTree 类.
  */
 public class BinaryTreeTest {
 

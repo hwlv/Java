@@ -8,9 +8,13 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for {@link JohnsonsAlgorithm} class. This class
+  * 单元测试，用于 {@link JohnsonsAlgorithm} 类. This 类
  * contains test cases to verify the correct implementation of
+  * 翻译：contains test cases to verify the correct implementation of
  * various methods used in Johnson's Algorithm such as shortest path
+  * various 方法s used in Johnson's Algorithm such as shortest path
  * calculations, graph reweighting, and more.
+  * calculations, 图 reweighting, and more.
  */
 class JohnsonsAlgorithmTest {
 
@@ -19,7 +23,9 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests the Johnson's Algorithm with a simple graph without negative edges.
+      * Tests the Johnson's Algorithm with a simple 图 without negative 边s.
      * Verifies that the algorithm returns the correct shortest path distances.
+      * Verifies that the 算法 返回s the correct shortest path distances.
      */
     @Test
     void testSimpleGraph() {
@@ -31,6 +37,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests Johnson's Algorithm on a graph with negative edges but no negative weight cycles.
+      * Tests Johnson's Algorithm on a 图 with negative 边s but no negative weight cycles.
      */
     @Test
     void testGraphWithNegativeEdges() {
@@ -42,6 +49,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests Johnson's Algorithm on a graph with a negative weight cycle.
+      * Tests Johnson's Algorithm on a 图 with a negative weight cycle.
      */
     @Test
     void testNegativeWeightCycle() {
@@ -51,6 +59,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests Dijkstra's algorithm on a small graph as part of Johnson's Algorithm.
+      * Tests Dijkstra's 算法 on a small 图 as part of Johnson's Algorithm.
      */
     @Test
     void testDijkstra() {
@@ -63,6 +72,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests the conversion of an adjacency matrix to an edge list.
+      * Tests the con版本 of an adjacency matrix to an 边 列表.
      */
     @Test
     void testEdgeListConversion() {
@@ -74,6 +84,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests the reweighting of a graph.
+      * Tests the reweighting of a 图.
      */
     @Test
     void testReweightGraph() {
@@ -86,6 +97,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests the minDistance method used in Dijkstra's algorithm.
+      * Tests the minDistance 方法 used in Dijkstra's 算法.
      */
     @Test
     void testMinDistance() {
@@ -97,6 +109,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests Johnson's Algorithm on a graph where all vertices are disconnected.
+      * Tests Johnson's Algorithm on a 图 where all vertices are disconnected.
      */
     @Test
     void testDisconnectedGraph() {
@@ -108,6 +121,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests Johnson's Algorithm on a fully connected graph.
+      * Tests Johnson's Algorithm on a fully connected 图.
      */
     @Test
     void testFullyConnectedGraph() {
@@ -119,6 +133,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests Dijkstra's algorithm on a graph with multiple shortest paths.
+      * Tests Dijkstra's 算法 on a 图 with multiple shortest paths.
      */
     @Test
     void testDijkstraMultipleShortestPaths() {
@@ -131,6 +146,7 @@ class JohnsonsAlgorithmTest {
 
     /**
      * Tests Johnson's Algorithm with a graph where all edge weights are zero.
+      * Tests Johnson's Algorithm with a 图 where all 边 weights are zero.
      */
     @Test
     void testGraphWithZeroWeights() {

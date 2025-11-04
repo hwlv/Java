@@ -65,7 +65,7 @@ public class FindKthNumberTest {
         int[] array = new int[size];
 
         for (int i = 0; i < size; i++) {
-            array[i] = new Random().nextInt(100); // Ensure positive values for testing
+            array[i] = new Random().nextInt(100); // Ensure positive values for testing // 翻译：Ensure positive values for testing
         }
         return array;
     }

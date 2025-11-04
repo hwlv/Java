@@ -7,14 +7,17 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the {@link FastExponentiation} class.
+  * 单元测试，用于 the {@link FastExponentiation} 类.
  *
  * <p>This class contains various test cases to verify the correctness of the fastExponentiation method.
  * It covers basic functionality, edge cases, and exceptional cases.
+  * It covers basic 函数ality, 边 cases, and 异常al cases.
  */
 class FastExponentiationTest {
 
     /**
      * Tests fast exponentiation with small numbers.
+      * 翻译：Tests fast exponentiation with small numbers.
      */
     @Test
     void testSmallNumbers() {
@@ -24,6 +27,7 @@ class FastExponentiationTest {
 
     /**
      * Tests the behavior of the fast exponentiation method when using a modulus.
+      * Tests the behavior of the fast exponentiation 方法 when using a modulus.
      */
     @Test
     void testWithModulo() {
@@ -33,6 +37,7 @@ class FastExponentiationTest {
 
     /**
      * Tests the edge cases where base or exponent is 0.
+      * Tests the 边 cases where base or exponent is 0.
      */
     @Test
     void testBaseCases() {
@@ -43,6 +48,7 @@ class FastExponentiationTest {
 
     /**
      * Tests fast exponentiation with a negative base to ensure correctness under modular arithmetic.
+      * 翻译：Tests fast exponentiation with a negative base to ensure correctness under modular arithmetic.
      */
     @Test
     void testNegativeBase() {
@@ -51,6 +57,7 @@ class FastExponentiationTest {
 
     /**
      * Tests that a negative exponent throws an ArithmeticException.
+      * Tests that a negative exponent 抛出 an ArithmeticException.
      */
     @Test
     void testNegativeExponent() {
@@ -59,6 +66,7 @@ class FastExponentiationTest {
 
     /**
      * Tests that the method throws an IllegalArgumentException for invalid modulus values.
+      * Tests that the 方法 抛出 an IllegalArgumentException for invalid modulus values.
      */
     @Test
     void testInvalidModulus() {

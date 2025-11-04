@@ -12,16 +12,22 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the EdmondsBlossomAlgorithm class.
+  * 单元测试，用于 the EdmondsBlossomAlgorithm 类.
  *
  * These tests ensure that the Edmonds' Blossom Algorithm implementation
+  * 翻译：These tests ensure that the Edmonds' Blossom Algorithm implementation
  * works as expected for various graph structures, returning the correct
+  * works as expected for various 图 structures, 返回ing the correct
  * maximum matching.
+  * 翻译：maximum matching.
  */
 public class EdmondsBlossomAlgorithmTest {
 
     /**
      * Helper method to convert a list of matching pairs into a sorted 2D array.
+      * Helper 方法 to convert a 列表 of matching pairs into a sorted 2D 数组.
      * Sorting ensures consistent ordering of pairs and vertices for easier comparison in tests.
+      * 翻译：Sorting ensures consistent ordering of pairs and vertices for easier comparison in tests.
      *
      * @param matching List of matched pairs returned by the algorithm.
      * @return A sorted 2D array of matching pairs.
@@ -42,7 +48,9 @@ public class EdmondsBlossomAlgorithmTest {
 
     /**
      * Test Case 1: A triangle graph where vertices 0, 1, and 2 form a cycle.
+      * Test Case 1: A triangle 图 where vertices 0, 1, and 2 form a cycle.
      * The expected maximum matching is a single pair (0, 1) or any equivalent pair from the cycle.
+      * 翻译：The expected maximum matching is a single pair (0, 1) or any equivalent pair from the cycle.
      */
     @Test
     public void testCase1() {
@@ -55,8 +63,11 @@ public class EdmondsBlossomAlgorithmTest {
 
     /**
      * Test Case 2: A disconnected graph where vertices 0, 1, 2 form one component,
+      * Test Case 2: A disconnected 图 where vertices 0, 1, 2 form one component,
      * and vertices 3, 4 form another. The expected maximum matching is two pairs:
+      * 翻译：and vertices 3, 4 form another. The expected maximum matching is two pairs:
      * (0, 1) and (3, 4).
+      * 翻译：(0, 1) and (3, 4).
      */
     @Test
     public void testCase2() {
@@ -69,8 +80,11 @@ public class EdmondsBlossomAlgorithmTest {
 
     /**
      * Test Case 3: A cycle graph involving vertices 0, 1, 2, 3 forming a cycle,
+      * Test Case 3: A cycle 图 involving vertices 0, 1, 2, 3 forming a cycle,
      * with an additional edge (4, 5) outside the cycle.
+      * with an additional 边 (4, 5) outside the cycle.
      * The expected maximum matching is (0, 1) and (4, 5).
+      * 翻译：The expected maximum matching is (0, 1) and (4, 5).
      */
     @Test
     public void testCase3() {
@@ -84,21 +98,26 @@ public class EdmondsBlossomAlgorithmTest {
 
     /**
      * Test Case 4: A graph with no edges.
+      * Test Case 4: A 图 with no 边s.
      * Since there are no edges, the expected matching is an empty set.
+      * Since there are no 边s, the expected matching is an empty set.
      */
     @Test
     public void testCaseNoMatching() {
-        List<int[]> edges = Collections.emptyList(); // No edges
+        List<int[]> edges = Collections.emptyList(); // No edges // No 边s
         List<int[]> matching = EdmondsBlossomAlgorithm.maximumMatching(edges, 3);
 
-        int[][] expected = new int[][] {}; // No pairs expected
+        int[][] expected = new int[][] {}; // No pairs expected // 翻译：No pairs expected
         assertArrayEquals(expected, convertMatchingToArray(matching));
     }
 
     /**
      * Test Case 5: A more complex graph with multiple cycles and extra edges.
+      * Test Case 5: A more complex 图 with multiple cycles and extra 边s.
      * This tests the algorithm's ability to handle larger, more intricate graphs.
+      * This tests the 算法's ability to handle larger, more intricate 图s.
      * The expected matching is {{0, 1}, {2, 5}, {3, 4}}.
+      * 翻译：The expected matching is {{0, 1}, {2, 5}, {3, 4}}.
      */
     @Test
     public void testCaseLargeGraph() {

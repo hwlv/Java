@@ -5,6 +5,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Fibonacci Sequence: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144...
+  * 翻译：Fibonacci Sequence: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144...
  *
  * @author Albina Gimaletdinova on 01/07/2023
  */
@@ -14,10 +15,10 @@ public class FibonacciNumberCheckTest {
         Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(1));
         Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(2));
         Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(21));
-        Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(6765)); // 20th number
-        Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(832040)); // 30th number
-        Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(102334155)); // 40th number
-        Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(701408733)); // 45th number
+        Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(6765)); // 20th number // 翻译：20th number
+        Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(832040)); // 30th number // 翻译：30th number
+        Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(102334155)); // 40th number // 翻译：40th number
+        Assertions.assertTrue(FibonacciNumberCheck.isFibonacciNumber(701408733)); // 45th number // 翻译：45th number
     }
 
     @Test

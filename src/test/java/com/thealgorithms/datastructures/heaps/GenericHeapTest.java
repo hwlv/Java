@@ -61,7 +61,7 @@ public class GenericHeapTest {
         assertEquals(20, heap.get());
 
         heap.add(30);
-        heap.updatePriority(20); // 20 will be moved up
+        heap.updatePriority(20); // 20 will be moved up // 翻译：20 will be moved up
         assertEquals(30, heap.get());
     }
 

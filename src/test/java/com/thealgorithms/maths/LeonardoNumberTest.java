@@ -5,9 +5,12 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test cases for {@link LeonardoNumber} class.
+  * Test cases for {@link LeonardoNumber} 类.
  * <p>
  * Tests both recursive and iterative implementations with various input values
+  * 翻译：Tests both recursive and iterative implementations with various input values
  * including edge cases and boundary conditions.
+  * including 边 cases and boundary conditions.
  */
 class LeonardoNumberTest {
 

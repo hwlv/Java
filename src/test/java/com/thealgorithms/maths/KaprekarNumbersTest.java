@@ -11,7 +11,9 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for {@link KaprekarNumbers}.
+  * Test 类 for {@link KaprekarNumbers}.
  * Tests various Kaprekar numbers and edge cases to ensure full coverage.
+  * Tests various Kaprekar numbers and 边 cases to ensure full coverage.
  */
 class KaprekarNumbersTest {
 

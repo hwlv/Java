@@ -21,7 +21,7 @@ public class AVLTreeTest {
         assertTrue(avlTree.insert(10));
         assertTrue(avlTree.insert(20));
         assertTrue(avlTree.insert(5));
-        assertFalse(avlTree.insert(10)); // Duplicate
+        assertFalse(avlTree.insert(10)); // Duplicate // 翻译：Duplicate
     }
 
     @Test
@@ -29,7 +29,7 @@ public class AVLTreeTest {
         avlTree.insert(15);
         avlTree.insert(25);
         assertTrue(avlTree.search(15));
-        assertFalse(avlTree.search(30)); // Not in the tree
+        assertFalse(avlTree.search(30)); // Not in the tree // Not in the 树
     }
 
     @Test
@@ -68,17 +68,17 @@ public class AVLTreeTest {
         avlTree.insert(20);
         avlTree.insert(5);
         List<Integer> balances = avlTree.returnBalance();
-        assertEquals(3, balances.size()); // There should be 3 nodes
-        assertEquals(0, balances.get(0)); // Balance for node 5
-        assertEquals(0, balances.get(1)); // Balance for node 10
-        assertEquals(0, balances.get(2)); // Balance for node 20
+        assertEquals(3, balances.size()); // There should be 3 nodes // There should be 3 节点s
+        assertEquals(0, balances.get(0)); // Balance for node 5 // Balance for 节点 5
+        assertEquals(0, balances.get(1)); // Balance for node 10 // Balance for 节点 10
+        assertEquals(0, balances.get(2)); // Balance for node 20 // Balance for 节点 20
     }
 
     @Test
     public void testInsertAndRebalance() {
         avlTree.insert(30);
         avlTree.insert(20);
-        avlTree.insert(10); // This should cause a right rotation
+        avlTree.insert(10); // This should cause a right rotation // 翻译：This should cause a right rotation
         assertTrue(avlTree.search(20));
         assertTrue(avlTree.search(10));
         assertTrue(avlTree.search(30));
@@ -93,7 +93,7 @@ public class AVLTreeTest {
         avlTree.insert(5);
         avlTree.insert(15);
 
-        avlTree.delete(20); // Test deletion
+        avlTree.delete(20); // Test deletion // 翻译：Test deletion
         assertFalse(avlTree.search(20));
         assertTrue(avlTree.search(30));
         assertTrue(avlTree.search(25));

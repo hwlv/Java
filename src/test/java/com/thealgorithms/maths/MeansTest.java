@@ -16,10 +16,14 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for {@link Means}.
+  * Test 类 for {@link Means}.
  * <p>
  * This class provides comprehensive test coverage for all mean calculation
+  * This 类 provides comprehensive test coverage for all mean calculation
  * methods,
+  * 方法s,
  * including edge cases, various collection types, and error conditions.
+  * including 边 cases, various collection types, and error conditions.
  * </p>
  */
 class MeansTest {

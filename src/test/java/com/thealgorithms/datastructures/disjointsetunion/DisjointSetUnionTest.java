@@ -84,9 +84,9 @@ public class DisjointSetUnionTest {
         Node<Integer> node3 = dsu.makeSet(3);
         Node<Integer> node4 = dsu.makeSet(4);
 
-        dsu.unionSets(node1, node2); // rank of node1 should increase
-        dsu.unionSets(node3, node4); // rank of node3 should increase
-        dsu.unionSets(node1, node3); // union two trees of same rank -> rank increases
+        dsu.unionSets(node1, node2); // rank of node1 should increase // rank of 节点1 should increase
+        dsu.unionSets(node3, node4); // rank of node3 should increase // rank of 节点3 should increase
+        dsu.unionSets(node1, node3); // union two trees of same rank -> rank increases // union two 树s of same rank -> rank increases
 
         assertEquals(2, dsu.findSet(node1).rank);
     }
@@ -139,7 +139,7 @@ public class DisjointSetUnionTest {
         // Smaller rank tree should attach to larger rank tree
         dsu.unionSets(node3, node1);
         assertEquals(node1, dsu.findSet(node3));
-        assertEquals(1, node1.rank); // Rank should not increase
+        assertEquals(1, node1.rank); // Rank should not increase // 翻译：Rank should not increase
     }
 
     @Test
@@ -159,7 +159,7 @@ public class DisjointSetUnionTest {
         // Union two trees of equal rank
         dsu.unionSets(node1, node3);
         Node<Integer> root = dsu.findSet(node1);
-        assertEquals(2, root.rank); // Rank should increase by 1
+        assertEquals(2, root.rank); // Rank should increase by 1 // 翻译：Rank should increase by 1
     }
 
     @Test

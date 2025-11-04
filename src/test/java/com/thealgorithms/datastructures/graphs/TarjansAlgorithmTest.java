@@ -81,8 +81,8 @@ public class TarjansAlgorithmTest {
 
         var actualResult = tarjansAlgo.stronglyConnectedComponents(v, graph);
         List<List<Integer>> expectedResult = new ArrayList<>();
-        expectedResult.add(Arrays.asList(2, 1, 0)); // SCC containing 0, 1, 2
-        expectedResult.add(Arrays.asList(5, 4, 3)); // SCC containing 3, 4, 5
+        expectedResult.add(Arrays.asList(2, 1, 0)); // SCC containing 0, 1, 2 // 翻译：SCC containing 0, 1, 2
+        expectedResult.add(Arrays.asList(5, 4, 3)); // SCC containing 3, 4, 5 // 翻译：SCC containing 3, 4, 5
         assertEquals(expectedResult, actualResult);
     }
 
@@ -101,10 +101,10 @@ public class TarjansAlgorithmTest {
 
         var actualResult = tarjansAlgo.stronglyConnectedComponents(v, graph);
         List<List<Integer>> expectedResult = new ArrayList<>();
-        expectedResult.add(Arrays.asList(1, 0)); // SCC containing 0, 1
-        expectedResult.add(Arrays.asList(4, 3, 2)); // SCC containing 2, 3, 4
-        expectedResult.add(List.of(5)); // SCC containing 5
-        expectedResult.add(List.of(6)); // SCC containing 6
+        expectedResult.add(Arrays.asList(1, 0)); // SCC containing 0, 1 // 翻译：SCC containing 0, 1
+        expectedResult.add(Arrays.asList(4, 3, 2)); // SCC containing 2, 3, 4 // 翻译：SCC containing 2, 3, 4
+        expectedResult.add(List.of(5)); // SCC containing 5 // 翻译：SCC containing 5
+        expectedResult.add(List.of(6)); // SCC containing 6 // 翻译：SCC containing 6
         assertEquals(expectedResult, actualResult);
     }
 
@@ -116,7 +116,7 @@ public class TarjansAlgorithmTest {
 
         var actualResult = tarjansAlgo.stronglyConnectedComponents(v, graph);
         List<List<Integer>> expectedResult = new ArrayList<>();
-        expectedResult.add(List.of(0)); // SCC with a single node
+        expectedResult.add(List.of(0)); // SCC with a single node // SCC with a single 节点
         assertEquals(expectedResult, actualResult);
     }
 
@@ -126,7 +126,7 @@ public class TarjansAlgorithmTest {
         var graph = new ArrayList<List<Integer>>();
 
         var actualResult = tarjansAlgo.stronglyConnectedComponents(v, graph);
-        List<List<Integer>> expectedResult = new ArrayList<>(); // No SCCs in an empty graph
+        List<List<Integer>> expectedResult = new ArrayList<>(); // No SCCs in an empty graph // No SCCs in an empty 图
         assertEquals(expectedResult, actualResult);
     }
 }

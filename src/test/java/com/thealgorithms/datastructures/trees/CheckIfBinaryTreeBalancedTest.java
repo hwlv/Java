@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test check both implemented ways, iterative and recursive algorithms.
+  * Test check both implemented ways, iterative and recursive 算法s.
  *
  * @author Albina Gimaletdinova on 26/06/2023
  */

@@ -7,8 +7,11 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for {@link Median}.
+  * Test 类 for {@link Median}.
  * Tests various scenarios including edge cases, odd/even length arrays,
+  * Tests various scenarios including 边 cases, odd/even length 数组s,
  * negative values, and unsorted inputs.
+  * 翻译：negative values, and unsorted inputs.
  */
 class MedianTest {
 

@@ -81,11 +81,11 @@ public class DynamicArrayTest {
     @Test
     public void testPutAndDynamicCapacity() {
         array.put(0, "Alice");
-        array.put(2, "Bob"); // Tests capacity expansion
+        array.put(2, "Bob"); // Tests capacity expansion // 翻译：Tests capacity expansion
 
         assertEquals("Alice", array.get(0));
         assertEquals("Bob", array.get(2));
-        assertEquals(3, array.getSize()); // Size should be 3 due to index 2
+        assertEquals(3, array.getSize()); // Size should be 3 due to index 2 // 翻译：Size should be 3 due to index 2
     }
 
     @Test
@@ -193,7 +193,7 @@ public class DynamicArrayTest {
         DynamicArray<String> array = new DynamicArray<>(2);
         array.add("Alice");
         array.add("Bob");
-        array.add("Charlie"); // Triggers capacity expansion
+        array.add("Charlie"); // Triggers capacity expansion // 翻译：Triggers capacity expansion
 
         assertEquals(3, array.getSize());
         assertEquals("Charlie", array.get(2));
@@ -215,7 +215,7 @@ public class DynamicArrayTest {
         array.add("Bob");
 
         Iterator<String> iterator = array.iterator();
-        array.add("Charlie"); // Modify during iteration
+        array.add("Charlie"); // Modify during iteration // Modify during 迭代
 
         assertThrows(ConcurrentModificationException.class, iterator::next);
     }
@@ -250,7 +250,7 @@ public class DynamicArrayTest {
         DynamicArray<String> array = new DynamicArray<>(1);
         array.add("Alice");
         array.add("Bob");
-        array.add("Charlie"); // Ensure capacity expansion is working
+        array.add("Charlie"); // Ensure capacity expansion is working // 翻译：Ensure capacity expansion is working
 
         assertEquals(3, array.getSize());
         assertEquals("Charlie", array.get(2));

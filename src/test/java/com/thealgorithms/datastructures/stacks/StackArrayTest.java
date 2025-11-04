@@ -10,7 +10,7 @@ class StackArrayTest {
 
     @BeforeEach
     void setUp() {
-        stack = new StackArray<>(5); // Initialize a stack with capacity of 5
+        stack = new StackArray<>(5); // Initialize a stack with capacity of 5 // Initialize a 栈 with capacity of 5
     }
 
     @Test

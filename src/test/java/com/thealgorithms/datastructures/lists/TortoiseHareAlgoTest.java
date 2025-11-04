@@ -34,7 +34,7 @@ class TortoiseHareAlgoTest {
         list.append(2);
         list.append(3);
         list.append(4);
-        assertEquals(3, list.getMiddle()); // returns second middle
+        assertEquals(3, list.getMiddle()); // returns second middle // 返回s second middle
     }
 
     @Test

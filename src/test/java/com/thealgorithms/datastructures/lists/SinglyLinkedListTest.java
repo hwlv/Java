@@ -14,6 +14,7 @@ public class SinglyLinkedListTest {
 
     /**
      * Initialize a list with natural order values with pre-defined length
+      * Initialize a 列表 with natural order values with pre-defined length
      * @param length
      * @return linked list with pre-defined number of nodes
      */
@@ -99,7 +100,7 @@ public class SinglyLinkedListTest {
     void deleteNth() {
         SinglyLinkedList list = createSampleList(10);
         assertTrue(list.search(7));
-        list.deleteNth(6); // Index 6 has value 7
+        list.deleteNth(6); // Index 6 has value 7 // 翻译：Index 6 has value 7
         assertFalse(list.search(7));
     }
     // Test to check whether the method reverseList() works fine
@@ -115,10 +116,10 @@ public class SinglyLinkedListTest {
         SinglyLinkedListNode head = list.reverseListIter(list.getHead());
 
         // Recording the Nodes after reversing the LinkedList
-        SinglyLinkedListNode firstNode = head; // 4
-        SinglyLinkedListNode secondNode = firstNode.next; // 3
-        SinglyLinkedListNode thirdNode = secondNode.next; // 2
-        SinglyLinkedListNode fourthNode = thirdNode.next; // 1
+        SinglyLinkedListNode firstNode = head; // 4 // 翻译：4
+        SinglyLinkedListNode secondNode = firstNode.next; // 3 // 翻译：3
+        SinglyLinkedListNode thirdNode = secondNode.next; // 2 // 翻译：2
+        SinglyLinkedListNode fourthNode = thirdNode.next; // 1 // 翻译：1
 
         // Checking whether the LinkedList is reversed or not by comparing the original list and
         // reversed list nodes
@@ -156,7 +157,7 @@ public class SinglyLinkedListTest {
         // Storing the head in a temp variable, so that we cannot loose the track of head
         SinglyLinkedListNode temp = head;
 
-        int i = 20; // This is for the comparison of values of nodes of the reversed linkedlist
+        int i = 20; // This is for the comparison of values of nodes of the reversed linkedlist // This is for the comparison of values of 节点s of the reversed linked列表
         // Checking whether the reverseList() method performed its task
         while (temp != null && i > 0) {
             assertEquals(i, temp.value);

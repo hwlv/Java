@@ -58,7 +58,7 @@ class CircularQueueTest {
         cq.enQueue(2);
 
         assertEquals(1, cq.peek());
-        assertEquals(1, cq.peek()); // Ensure peek doesn't remove the element
+        assertEquals(1, cq.peek()); // Ensure peek doesn't remove the element // 翻译：Ensure peek doesn't remove the element
     }
 
     @Test

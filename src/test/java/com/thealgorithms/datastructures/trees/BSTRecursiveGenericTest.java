@@ -10,9 +10,12 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for BSTRecursiveGeneric class.
+  * 单元测试，用于 BSTRecursiveGeneric 类.
  * Covers insertion, deletion, search, traversal, sorting, and display.
+  * Covers 插入ion, deletion, search, traversal, 排序, and display.
  *
  * Author: Udaya Krishnan M
+  * 作者: Udaya Krishnan M
  * GitHub: https://github.com/UdayaKrishnanM/
  */
 class BSTRecursiveGenericTest {
@@ -22,6 +25,7 @@ class BSTRecursiveGenericTest {
 
     /**
      * Initializes test trees before each test.
+      * Initializes test 树s before each test.
      */
     @BeforeEach
     void setUp() {
@@ -31,6 +35,7 @@ class BSTRecursiveGenericTest {
 
     /**
      * Tests insertion and search of integer values.
+      * Tests 插入ion and search of integer values.
      */
     @Test
     void testAddAndFindInteger() {
@@ -45,6 +50,7 @@ class BSTRecursiveGenericTest {
 
     /**
      * Tests insertion and search of string values.
+      * Tests 插入ion and search of 字符串 values.
      */
     @Test
     void testAddAndFindString() {
@@ -57,6 +63,7 @@ class BSTRecursiveGenericTest {
 
     /**
      * Tests deletion of existing and non-existing elements.
+      * 翻译：Tests deletion of existing and non-existing elements.
      */
     @Test
     void testRemoveElements() {
@@ -66,48 +73,52 @@ class BSTRecursiveGenericTest {
         assertTrue(intTree.find(5));
         intTree.remove(5);
         assertFalse(intTree.find(5));
-        intTree.remove(100); // non-existent
+        intTree.remove(100); // non-existent // 翻译：non-existent
         assertFalse(intTree.find(100));
     }
 
     /**
      * Tests inorder traversal output.
+      * 翻译：Tests inorder traversal output.
      */
     @Test
     void testInorderTraversal() {
         intTree.add(20);
         intTree.add(10);
         intTree.add(30);
-        intTree.inorder(); // visually verify output
+        intTree.inorder(); // visually verify output // 翻译：visually verify output
         assertTrue(true);
     }
 
     /**
      * Tests preorder traversal output.
+      * 翻译：Tests preorder traversal output.
      */
     @Test
     void testPreorderTraversal() {
         intTree.add(20);
         intTree.add(10);
         intTree.add(30);
-        intTree.preorder(); // visually verify output
+        intTree.preorder(); // visually verify output // 翻译：visually verify output
         assertTrue(true);
     }
 
     /**
      * Tests postorder traversal output.
+      * 翻译：Tests postorder traversal output.
      */
     @Test
     void testPostorderTraversal() {
         intTree.add(20);
         intTree.add(10);
         intTree.add(30);
-        intTree.postorder(); // visually verify output
+        intTree.postorder(); // visually verify output // 翻译：visually verify output
         assertTrue(true);
     }
 
     /**
      * Tests inorderSort returns sorted list.
+      * Tests inorderSort 返回s sorted 列表.
      */
     @Test
     void testInorderSort() {
@@ -120,6 +131,7 @@ class BSTRecursiveGenericTest {
 
     /**
      * Tests prettyDisplay method for visual tree structure.
+      * Tests prettyDisplay 方法 for visual 树 structure.
      */
     @Test
     void testPrettyDisplay() {
@@ -130,12 +142,13 @@ class BSTRecursiveGenericTest {
         intTree.add(40);
         intTree.add(60);
         intTree.add(80);
-        intTree.prettyDisplay(); // visually verify output
+        intTree.prettyDisplay(); // visually verify output // 翻译：visually verify output
         assertTrue(true);
     }
 
     /**
      * Tests edge case: empty tree.
+      * Tests 边 case: empty 树.
      */
     @Test
     void testEmptyTree() {
@@ -146,6 +159,7 @@ class BSTRecursiveGenericTest {
 
     /**
      * Tests edge case: single node tree.
+      * Tests 边 case: single 节点 树.
      */
     @Test
     void testSingleNodeTree() {
@@ -157,6 +171,7 @@ class BSTRecursiveGenericTest {
 
     /**
      * Tests duplicate insertions.
+      * Tests duplicate 插入ions.
      */
     @Test
     void testDuplicateInsertions() {
@@ -164,6 +179,6 @@ class BSTRecursiveGenericTest {
         intTree.add(10);
         intTree.add(10);
         List<Integer> sorted = intTree.inorderSort();
-        assertEquals(List.of(10), sorted); // assuming duplicates are ignored
+        assertEquals(List.of(10), sorted); // assuming duplicates are ignored // 翻译：assuming duplicates are ignored
     }
 }

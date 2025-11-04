@@ -7,7 +7,9 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test cases for QuickSortLinkedList.
+  * 翻译：Test cases for QuickSortLinkedList.
  * Author: Prabhat-Kumar-42
+  * 作者: Prabhat-Kumar-42
  * GitHub: https://github.com/Prabhat-Kumar-42
  */
 public class QuickSortLinkedListTest {

@@ -19,7 +19,7 @@ public class QueueTest {
         Assertions.assertTrue(queue.insert(1));
         Assertions.assertTrue(queue.insert(2));
         Assertions.assertTrue(queue.insert(3));
-        Assertions.assertFalse(queue.insert(4)); // Queue is full
+        Assertions.assertFalse(queue.insert(4)); // Queue is full // 翻译：Queue is full
 
         Assertions.assertEquals(1, queue.peekFront());
         Assertions.assertEquals(3, queue.peekRear());
@@ -43,7 +43,7 @@ public class QueueTest {
         Assertions.assertEquals(3, queue.remove());
         Assertions.assertTrue(queue.isEmpty());
 
-        Assertions.assertThrows(IllegalStateException.class, queue::remove); // Queue is empty
+        Assertions.assertThrows(IllegalStateException.class, queue::remove); // Queue is empty // 翻译：Queue is empty
     }
 
     @Test
@@ -133,9 +133,9 @@ public class QueueTest {
         queue.insert(3);
 
         // Remove all elements
-        queue.remove(); // removes 1
-        queue.remove(); // removes 2
-        queue.remove(); // removes 3
+        queue.remove(); // removes 1 // 翻译：removes 1
+        queue.remove(); // removes 2 // 翻译：removes 2
+        queue.remove(); // removes 3 // 翻译：removes 3
 
         // Add elements again to test circular behavior
         queue.insert(4);
@@ -261,10 +261,10 @@ public class QueueTest {
         // Test that internal array indexing wraps around correctly
         queue.insert(1);
         queue.insert(2);
-        queue.insert(3); // Queue full
+        queue.insert(3); // Queue full // 翻译：Queue full
 
         // Remove one element
-        queue.remove(); // removes 1
+        queue.remove(); // removes 1 // 翻译：removes 1
 
         // Add another element (should wrap around)
         queue.insert(4);
@@ -274,7 +274,7 @@ public class QueueTest {
         Assertions.assertEquals(4, queue.peekRear());
 
         // Continue the pattern
-        queue.remove(); // removes 2
+        queue.remove(); // removes 2 // 翻译：removes 2
         queue.insert(5);
 
         Assertions.assertEquals(3, queue.peekFront());

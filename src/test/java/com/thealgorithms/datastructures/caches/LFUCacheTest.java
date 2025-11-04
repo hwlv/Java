@@ -71,15 +71,15 @@ class LFUCacheTest {
         lfuCache.put(2, "B");
         lfuCache.put(3, "C");
 
-        assertEquals("A", lfuCache.get(1)); // Accessing key 1
-        lfuCache.put(4, "D"); // This should evict key 2
+        assertEquals("A", lfuCache.get(1)); // Accessing key 1 // 翻译：Accessing key 1
+        lfuCache.put(4, "D"); // This should evict key 2 // 翻译：This should evict key 2
 
-        assertNull(lfuCache.get(2)); // Key 2 should be evicted
-        assertEquals("C", lfuCache.get(3)); // Key 3 should still exist
-        assertEquals("A", lfuCache.get(1)); // Key 1 should still exist
+        assertNull(lfuCache.get(2)); // Key 2 should be evicted // 翻译：Key 2 should be evicted
+        assertEquals("C", lfuCache.get(3)); // Key 3 should still exist // 翻译：Key 3 should still exist
+        assertEquals("A", lfuCache.get(1)); // Key 1 should still exist // 翻译：Key 1 should still exist
 
-        lfuCache.put(1, "Updated A"); // Update the value of key 1
-        assertEquals("Updated A", lfuCache.get(1)); // Check if the update was successful
+        lfuCache.put(1, "Updated A"); // Update the value of key 1 // 翻译：Update the value of key 1
+        assertEquals("Updated A", lfuCache.get(1)); // Check if the update was successful // Check if the 更新 was successful
     }
 
     @Test
@@ -88,26 +88,26 @@ class LFUCacheTest {
         lfuCache.put(1, "One");
         lfuCache.put(2, "Two");
 
-        assertEquals("One", lfuCache.get(1)); // Access key 1
-        lfuCache.put(3, "Three"); // This should evict key 2 (least frequently used)
+        assertEquals("One", lfuCache.get(1)); // Access key 1 // 翻译：Access key 1
+        lfuCache.put(3, "Three"); // This should evict key 2 (least frequently used) // 翻译：This should evict key 2 (least frequently used)
 
-        assertNull(lfuCache.get(2)); // Key 2 should be evicted
-        assertEquals("One", lfuCache.get(1)); // Key 1 should still exist
-        assertEquals("Three", lfuCache.get(3)); // Check if key 3 exists
+        assertNull(lfuCache.get(2)); // Key 2 should be evicted // 翻译：Key 2 should be evicted
+        assertEquals("One", lfuCache.get(1)); // Key 1 should still exist // 翻译：Key 1 should still exist
+        assertEquals("Three", lfuCache.get(3)); // Check if key 3 exists // 翻译：Check if key 3 exists
     }
 
     @Test
     void testGetFromEmptyCacheShouldReturnNull() {
         LFUCache<Integer, String> lfuCache = new LFUCache<>(3);
-        assertNull(lfuCache.get(1)); // Should return null as the cache is empty
+        assertNull(lfuCache.get(1)); // Should return null as the cache is empty // Should 返回 null as the cache is empty
     }
 
     @Test
     void testPutNullValueShouldStoreNull() {
         LFUCache<Integer, String> lfuCache = new LFUCache<>(3);
-        lfuCache.put(1, null); // Store a null value
+        lfuCache.put(1, null); // Store a null value // 翻译：Store a null value
 
-        assertNull(lfuCache.get(1)); // Should return null
+        assertNull(lfuCache.get(1)); // Should return null // Should 返回 null
     }
 
     @Test
@@ -124,15 +124,15 @@ class LFUCacheTest {
         lfuCache.put(3, "C");
         lfuCache.put(4, "D");
 
-        assertEquals("A", lfuCache.get(1)); // Access 1
-        lfuCache.put(5, "E"); // Should not evict anything yet
-        lfuCache.put(6, "F"); // Evict B
+        assertEquals("A", lfuCache.get(1)); // Access 1 // 翻译：Access 1
+        lfuCache.put(5, "E"); // Should not evict anything yet // 翻译：Should not evict anything yet
+        lfuCache.put(6, "F"); // Evict B // 翻译：Evict B
 
-        assertNull(lfuCache.get(2)); // B should be evicted
-        assertEquals("C", lfuCache.get(3)); // C should still exist
-        assertEquals("D", lfuCache.get(4)); // D should still exist
-        assertEquals("A", lfuCache.get(1)); // A should still exist
-        assertEquals("E", lfuCache.get(5)); // E should exist
-        assertEquals("F", lfuCache.get(6)); // F should exist
+        assertNull(lfuCache.get(2)); // B should be evicted // 翻译：B should be evicted
+        assertEquals("C", lfuCache.get(3)); // C should still exist // 翻译：C should still exist
+        assertEquals("D", lfuCache.get(4)); // D should still exist // 翻译：D should still exist
+        assertEquals("A", lfuCache.get(1)); // A should still exist // 翻译：A should still exist
+        assertEquals("E", lfuCache.get(5)); // E should exist // 翻译：E should exist
+        assertEquals("F", lfuCache.get(6)); // F should exist // 翻译：F should exist
     }
 }

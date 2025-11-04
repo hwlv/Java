@@ -8,22 +8,26 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Testcases for 2-SAT.
+  * 翻译：Testcases for 2-SAT.
  * Please note thea whlie checking for boolean assignments always keep n + 1 elements and the first element should be always false.
+  * 翻译：Please note thea whlie checking for boolean assignments always keep n + 1 elements and the first element should be always false.
  */
 public class TwoSatTest {
     private TwoSat twoSat;
 
     /**
      * Case 1: Basic satisfiable case.
+      * 翻译：Case 1: Basic satisfiable case.
      * Simple 3 clauses with consistent assignments.
+      * 翻译：Simple 3 clauses with consistent assignments.
      */
     @Test
     public void testSatisfiableBasicCase() {
         twoSat = new TwoSat(5);
 
-        twoSat.addClause(1, false, 2, false); // (x1 ∨ x2)
-        twoSat.addClause(3, true, 2, false); // (¬x3 ∨ x2)
-        twoSat.addClause(4, false, 5, true); // (x4 ∨ ¬x5)
+        twoSat.addClause(1, false, 2, false); // (x1 ∨ x2) // 翻译：(x1 ∨ x2)
+        twoSat.addClause(3, true, 2, false); // (¬x3 ∨ x2) // 翻译：(¬x3 ∨ x2)
+        twoSat.addClause(4, false, 5, true); // (x4 ∨ ¬x5) // 翻译：(x4 ∨ ¬x5)
 
         twoSat.solve();
 
@@ -34,14 +38,16 @@ public class TwoSatTest {
 
     /**
      * Case 2: Unsatisfiable due to direct contradiction.
+      * 翻译：Case 2: Unsatisfiable due to direct contradiction.
      * (x1 ∨ x1) ∧ (¬x1 ∨ ¬x1) makes x1 and ¬x1 both required.
+      * 翻译：(x1 ∨ x1) ∧ (¬x1 ∨ ¬x1) makes x1 and ¬x1 both required.
      */
     @Test
     public void testUnsatisfiableContradiction() {
         twoSat = new TwoSat(1);
 
-        twoSat.addClause(1, false, 1, false); // (x1 ∨ x1)
-        twoSat.addClause(1, true, 1, true); // (¬x1 ∨ ¬x1)
+        twoSat.addClause(1, false, 1, false); // (x1 ∨ x1) // 翻译：(x1 ∨ x1)
+        twoSat.addClause(1, true, 1, true); // (¬x1 ∨ ¬x1) // 翻译：(¬x1 ∨ ¬x1)
 
         twoSat.solve();
 
@@ -50,13 +56,15 @@ public class TwoSatTest {
 
     /**
      * Case 3: Single variable, trivially satisfiable.
+      * 翻译：Case 3: Single variable, trivially satisfiable.
      * Only (x1 ∨ x1) exists.
+      * 翻译：Only (x1 ∨ x1) exists.
      */
     @Test
     public void testSingleVariableTrivialSatisfiable() {
         twoSat = new TwoSat(1);
 
-        twoSat.addClause(1, false, 1, false); // (x1 ∨ x1)
+        twoSat.addClause(1, false, 1, false); // (x1 ∨ x1) // 翻译：(x1 ∨ x1)
 
         twoSat.solve();
 
@@ -67,7 +75,9 @@ public class TwoSatTest {
 
     /**
      * Case 4: Larger satisfiable system with dependencies.
+      * 翻译：Case 4: Larger satisfiable system with dependencies.
      * (x1 ∨ x2), (¬x2 ∨ x3), (¬x3 ∨ x4), (¬x4 ∨ x5)
+      * 翻译：(x1 ∨ x2), (¬x2 ∨ x3), (¬x3 ∨ x4), (¬x4 ∨ x5)
      */
     @Test
     public void testChainedDependenciesSatisfiable() {
@@ -89,8 +99,11 @@ public class TwoSatTest {
 
     /**
      * Case 5: Contradiction due to dependency cycle.
+      * 翻译：Case 5: Contradiction due to dependency cycle.
      * (x1 ∨ x2), (¬x1 ∨ ¬x2), (x1 ∨ ¬x2), (¬x1 ∨ x2)
+      * 翻译：(x1 ∨ x2), (¬x1 ∨ ¬x2), (x1 ∨ ¬x2), (¬x1 ∨ x2)
      * These clauses form a circular dependency making it impossible.
+      * 翻译：These clauses form a circular dependency making it impossible.
      */
     @Test
     public void testUnsatisfiableCycle() {
@@ -108,6 +121,7 @@ public class TwoSatTest {
 
     /**
      * Testcase from CSES
+      * 翻译：Testcase from CSES
      */
     @Test
     public void test6() {

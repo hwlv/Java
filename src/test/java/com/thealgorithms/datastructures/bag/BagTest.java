@@ -22,7 +22,7 @@ class BagTest {
 
         bag.add("item1");
         bag.add("item2");
-        bag.add("item1"); // adding duplicate item
+        bag.add("item1"); // adding duplicate item // 翻译：adding duplicate item
 
         assertFalse(bag.isEmpty(), "Bag should not be empty after adding elements");
         assertEquals(3, bag.size(), "Bag size should be 3 after adding 3 elements");
@@ -53,7 +53,7 @@ class BagTest {
         Bag<String> bag = new Bag<>();
         bag.add("item1");
         bag.add("item2");
-        bag.add("item1"); // Adding duplicate item
+        bag.add("item1"); // Adding duplicate item // 翻译：Adding duplicate item
 
         assertFalse(bag.isEmpty(), "Bag should not be empty after adding elements");
         assertEquals(3, bag.size(), "Bag size should be 3 after adding 3 elements");
@@ -118,7 +118,7 @@ class BagTest {
         Bag<String> bag = new Bag<>();
         bag.add("item1");
         bag.add("item1");
-        bag.add("item1"); // Add three duplicates
+        bag.add("item1"); // Add three duplicates // 翻译：Add three duplicates
 
         assertEquals(3, bag.size(), "Bag size should be 3 after adding three duplicates");
         assertTrue(bag.contains("item1"), "Bag should contain 'item1'");
@@ -175,7 +175,7 @@ class BagTest {
         bag.add(list1);
         bag.add(list2);
         bag.add(emptyList);
-        bag.add(list1); // Duplicate
+        bag.add(list1); // Duplicate // 翻译：Duplicate
 
         assertEquals(4, bag.size(), "Bag should contain 4 list elements");
         assertTrue(bag.contains(list1), "Bag should contain list1");

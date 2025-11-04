@@ -40,7 +40,7 @@ class CircularBufferTest {
         buffer.put(1);
         buffer.put(2);
         buffer.put(3);
-        assertEquals(Boolean.FALSE, buffer.put(4)); // This should overwrite 1
+        assertEquals(Boolean.FALSE, buffer.put(4)); // This should overwrite 1 // 翻译：This should overwrite 1
 
         assertEquals(2, buffer.get());
         assertEquals(3, buffer.get());
@@ -60,7 +60,7 @@ class CircularBufferTest {
         buffer.put('A');
         buffer.put('B');
         assertTrue(buffer.isFull());
-        assertEquals(Boolean.FALSE, buffer.put('C')); // This should overwrite 'A'
+        assertEquals(Boolean.FALSE, buffer.put('C')); // This should overwrite 'A' // 翻译：This should overwrite 'A'
         assertEquals('B', buffer.get());
         assertEquals('C', buffer.get());
     }
@@ -81,7 +81,7 @@ class CircularBufferTest {
             buffer.put(i);
         }
         assertTrue(buffer.isFull());
-        buffer.put(1000); // This should overwrite 0
+        buffer.put(1000); // This should overwrite 0 // 翻译：This should overwrite 0
         assertEquals(1, buffer.get());
     }
 
@@ -102,7 +102,7 @@ class CircularBufferTest {
         CircularBuffer<Integer> buffer = new CircularBuffer<>(3);
         for (int i = 1; i <= 6; i++) {
             buffer.put(i);
-            buffer.get(); // add and immediately remove
+            buffer.get(); // add and immediately remove // 翻译：add and immediately remove
         }
         assertTrue(buffer.isEmpty());
         assertNull(buffer.get());
@@ -113,8 +113,8 @@ class CircularBufferTest {
         CircularBuffer<String> buffer = new CircularBuffer<>(2);
         buffer.put("X");
         buffer.put("Y");
-        buffer.put("Z"); // overwrites "X"
-        buffer.put("W"); // overwrites "Y"
+        buffer.put("Z"); // overwrites "X" // 翻译：overwrites "X"
+        buffer.put("W"); // overwrites "Y" // 翻译：overwrites "Y"
         assertEquals("Z", buffer.get());
         assertEquals("W", buffer.get());
         assertNull(buffer.get());
@@ -186,9 +186,9 @@ class CircularBufferTest {
     void testPutReturnsTrueOnlyIfPreviouslyEmpty() {
         CircularBuffer<String> buffer = new CircularBuffer<>(2);
 
-        assertTrue(buffer.put("one")); // was empty
-        org.junit.jupiter.api.Assertions.assertFalse(buffer.put("two")); // not empty
-        org.junit.jupiter.api.Assertions.assertFalse(buffer.put("three")); // overwrite
+        assertTrue(buffer.put("one")); // was empty // 翻译：was empty
+        org.junit.jupiter.api.Assertions.assertFalse(buffer.put("two")); // not empty // 翻译：not empty
+        org.junit.jupiter.api.Assertions.assertFalse(buffer.put("three")); // overwrite // 翻译：overwrite
     }
 
     @Test
@@ -198,8 +198,8 @@ class CircularBufferTest {
         buffer.put(1);
         buffer.put(2);
         buffer.put(3);
-        buffer.put(4); // Overwrites 1
-        buffer.put(5); // Overwrites 2
+        buffer.put(4); // Overwrites 1 // 翻译：Overwrites 1
+        buffer.put(5); // Overwrites 2 // 翻译：Overwrites 2
 
         assertEquals(3, buffer.get());
         assertEquals(4, buffer.get());
@@ -224,7 +224,7 @@ class CircularBufferTest {
         CircularBuffer<Integer> buffer = new CircularBuffer<>(3);
         for (int i = 0; i < 6; i++) {
             buffer.put(i);
-            buffer.get(); // keep buffer size at 0
+            buffer.get(); // keep buffer size at 0 // 翻译：keep buffer size at 0
         }
         assertTrue(buffer.isEmpty());
         assertNull(buffer.get());

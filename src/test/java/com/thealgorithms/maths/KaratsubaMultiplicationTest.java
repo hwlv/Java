@@ -10,18 +10,24 @@ import org.junit.jupiter.params.provider.MethodSource;
 
 /**
  * Unit test class for {@link KaratsubaMultiplication} class.
+  * Unit test 类 for {@link KaratsubaMultiplication} 类.
  *
  * <p>
  * This class tests various edge cases and normal cases for the
+  * This 类 tests various 边 cases and normal cases for the
  * Karatsuba multiplication algorithm implemented in the KaratsubaMultiplication class.
+  * Karatsuba multiplication 算法 implemented in the KaratsubaMultiplication 类.
  * It uses parameterized tests to handle multiple test cases.
+  * It uses 参数eterized tests to handle multiple test cases.
  * </p>
  */
 class KaratsubaMultiplicationTest {
 
     /**
      * Provides test data for the parameterized test.
+      * Provides test data for the 参数eterized test.
      * Each entry in the stream contains three elements: x, y, and the expected result.
+      * 翻译：Each entry in the stream contains three elements: x, y, and the expected result.
      *
      * @return a stream of arguments for the parameterized test
      */
@@ -41,9 +47,11 @@ class KaratsubaMultiplicationTest {
 
     /**
      * Parameterized test for Karatsuba multiplication.
+      * 翻译：Parameterized test for Karatsuba multiplication.
      *
      * <p>
      * This method runs the Karatsuba multiplication algorithm for multiple test cases.
+      * 此方法 runs the Karatsuba multiplication 算法 for multiple test cases.
      * </p>
      *
      * @param x the first number to multiply

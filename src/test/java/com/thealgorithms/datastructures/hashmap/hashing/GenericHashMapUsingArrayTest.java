@@ -55,8 +55,8 @@ class GenericHashMapUsingArrayTest {
     void testRemoveNonExistentKey() {
         GenericHashMapUsingArray<String, String> map = new GenericHashMapUsingArray<>();
         map.put("USA", "Washington DC");
-        map.remove("Nepal"); // Attempting to remove a non-existent key
-        assertEquals(1, map.size()); // Size should remain the same
+        map.remove("Nepal"); // Attempting to remove a non-existent key // 翻译：Attempting to remove a non-existent key
+        assertEquals(1, map.size()); // Size should remain the same // 翻译：Size should remain the same
     }
 
     @Test
@@ -65,15 +65,15 @@ class GenericHashMapUsingArrayTest {
         for (int i = 0; i < 20; i++) {
             map.put("Key" + i, "Value" + i);
         }
-        assertEquals(20, map.size()); // Ensure all items were added
-        assertEquals("Value5", map.get("Key5")); // Check retrieval after rehash
+        assertEquals(20, map.size()); // Ensure all items were added // 翻译：Ensure all items were added
+        assertEquals("Value5", map.get("Key5")); // Check retrieval after rehash // 翻译：Check retrieval after rehash
     }
 
     @Test
     void testUpdateValueForExistingKey() {
         GenericHashMapUsingArray<String, String> map = new GenericHashMapUsingArray<>();
         map.put("USA", "Washington DC");
-        map.put("USA", "New Washington DC"); // Updating value for existing key
+        map.put("USA", "New Washington DC"); // Updating value for existing key // 翻译：Updating value for existing key
         assertEquals("New Washington DC", map.get("USA"));
     }
 

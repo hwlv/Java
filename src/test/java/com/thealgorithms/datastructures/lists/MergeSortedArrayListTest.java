@@ -26,7 +26,7 @@ class MergeSortedArrayListTest {
     @Test
     void testMergeWithEmptyList() {
         List<Integer> listA = Arrays.asList(1, 2, 3);
-        List<Integer> listB = new ArrayList<>(); // Empty list
+        List<Integer> listB = new ArrayList<>(); // Empty list // Empty 列表
         List<Integer> result = new ArrayList<>();
 
         MergeSortedArrayList.merge(listA, listB, result);
@@ -37,8 +37,8 @@ class MergeSortedArrayListTest {
 
     @Test
     void testMergeWithBothEmptyLists() {
-        List<Integer> listA = new ArrayList<>(); // Empty list
-        List<Integer> listB = new ArrayList<>(); // Empty list
+        List<Integer> listA = new ArrayList<>(); // Empty list // Empty 列表
+        List<Integer> listB = new ArrayList<>(); // Empty list // Empty 列表
         List<Integer> result = new ArrayList<>();
 
         MergeSortedArrayList.merge(listA, listB, result);

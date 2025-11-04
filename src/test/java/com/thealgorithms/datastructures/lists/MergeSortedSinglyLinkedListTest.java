@@ -23,7 +23,7 @@ class MergeSortedSinglyLinkedListTest {
 
     @Test
     void testMergeWithEmptyListA() {
-        SinglyLinkedList listA = new SinglyLinkedList(); // Empty listA
+        SinglyLinkedList listA = new SinglyLinkedList(); // Empty listA // Empty 列表A
         SinglyLinkedList listB = new SinglyLinkedList();
         listB.insert(1);
         listB.insert(3);
@@ -36,7 +36,7 @@ class MergeSortedSinglyLinkedListTest {
     @Test
     void testMergeWithEmptyListB() {
         SinglyLinkedList listA = new SinglyLinkedList();
-        SinglyLinkedList listB = new SinglyLinkedList(); // Empty listB
+        SinglyLinkedList listB = new SinglyLinkedList(); // Empty listB // Empty 列表B
         listA.insert(2);
         listA.insert(4);
         listA.insert(6);
@@ -47,8 +47,8 @@ class MergeSortedSinglyLinkedListTest {
 
     @Test
     void testMergeWithBothEmptyLists() {
-        SinglyLinkedList listA = new SinglyLinkedList(); // Empty listA
-        SinglyLinkedList listB = new SinglyLinkedList(); // Empty listB
+        SinglyLinkedList listA = new SinglyLinkedList(); // Empty listA // Empty 列表A
+        SinglyLinkedList listB = new SinglyLinkedList(); // Empty listB // Empty 列表B
 
         SinglyLinkedList mergedList = MergeSortedSinglyLinkedList.merge(listA, listB);
         assertEquals("", mergedList.toString(), "Merged list should be empty when both input lists are empty.");

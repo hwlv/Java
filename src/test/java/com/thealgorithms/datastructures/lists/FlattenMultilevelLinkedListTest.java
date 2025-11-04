@@ -9,8 +9,11 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 /**
  * Unit tests for the FlattenMultilevelLinkedList class.
+  * 单元测试，用于 the FlattenMultilevelLinkedList 类.
  * This class tests the flattening logic with various list structures,
+  * This 类 tests the flattening logic with various 列表 structures,
  * including null lists, simple lists, and complex multilevel lists.
+  * including null 列表s, simple 列表s, and complex multilevel 列表s.
  */
 final class FlattenMultilevelLinkedListTest {
 
@@ -96,7 +99,7 @@ final class FlattenMultilevelLinkedListTest {
         head.child = new FlattenMultilevelLinkedList.Node(7);
         head.child.child = new FlattenMultilevelLinkedList.Node(9);
 
-        head.next = new FlattenMultilevelLinkedList.Node(10); // No child list
+        head.next = new FlattenMultilevelLinkedList.Node(10); // No child list // No child 列表
         head.next.child = null;
 
         head.next.next = new FlattenMultilevelLinkedList.Node(12);

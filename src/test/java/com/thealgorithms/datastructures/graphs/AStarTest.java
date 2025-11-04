@@ -21,7 +21,7 @@ public class AStarTest {
         ArrayList<Integer> graphData = new ArrayList<>(Arrays.asList(0, 1, 1, null, 0, 2, 2, null, 1, 3, 1, null, 2, 3, 1, null, 3, 4, 1, null));
         AStar.initializeGraph(graph, graphData);
 
-        heuristic = new int[] {5, 4, 3, 2, 0}; // Heuristic values for each node
+        heuristic = new int[] {5, 4, 3, 2, 0}; // Heuristic values for each node // Heuristic values for each 节点
     }
 
     @Test
@@ -33,7 +33,7 @@ public class AStarTest {
 
     @Test
     public void testAStarPathNotFound() {
-        AStar.PathAndDistance result = AStar.aStar(0, 5, graph, heuristic); // Node 5 does not exist
+        AStar.PathAndDistance result = AStar.aStar(0, 5, graph, heuristic); // Node 5 does not exist // 翻译：Node 5 does not exist
         assertEquals(-1, result.getDistance(), "Expected distance when path not found is -1");
         assertNull(result.getPath(), "Expected path should be null when no path exists");
     }

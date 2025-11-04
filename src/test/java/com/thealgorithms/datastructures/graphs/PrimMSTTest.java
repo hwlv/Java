@@ -24,7 +24,7 @@ public class PrimMSTTest {
         // Test case with a disconnected graph (no valid MST)
         int[][] graph = {{0, 1, 0, 0, 0}, {1, 0, 2, 0, 0}, {0, 2, 0, 3, 0}, {0, 0, 3, 0, 4}, {0, 0, 0, 4, 0}};
 
-        int[] expectedParent = {-1, 0, 1, 2, 3}; // Expected MST parent array
+        int[] expectedParent = {-1, 0, 1, 2, 3}; // Expected MST parent array // Expected MST parent 数组
         int[] actualParent = primMST.primMST(graph);
 
         assertArrayEquals(expectedParent, actualParent);
@@ -35,7 +35,7 @@ public class PrimMSTTest {
         // Test case where all edges have equal weight
         int[][] graph = {{0, 1, 1, 1, 1}, {1, 0, 1, 1, 1}, {1, 1, 0, 1, 1}, {1, 1, 1, 0, 1}, {1, 1, 1, 1, 0}};
 
-        int[] expectedParent = {-1, 0, 0, 0, 0}; // Expected MST parent array (any valid spanning tree)
+        int[] expectedParent = {-1, 0, 0, 0, 0}; // Expected MST parent array (any valid spanning tree) // Expected MST parent 数组 (any valid spanning 树)
         int[] actualParent = primMST.primMST(graph);
 
         assertArrayEquals(expectedParent, actualParent);
@@ -46,7 +46,7 @@ public class PrimMSTTest {
         // Test case with a sparse graph (few edges)
         int[][] graph = {{0, 1, 0, 0, 0}, {1, 0, 1, 0, 0}, {0, 1, 0, 1, 0}, {0, 0, 1, 0, 1}, {0, 0, 0, 1, 0}};
 
-        int[] expectedParent = {-1, 0, 1, 2, 3}; // Expected MST parent array
+        int[] expectedParent = {-1, 0, 1, 2, 3}; // Expected MST parent array // Expected MST parent 数组
         int[] actualParent = primMST.primMST(graph);
 
         assertArrayEquals(expectedParent, actualParent);

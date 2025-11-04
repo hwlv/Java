@@ -7,13 +7,17 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test cases for {@link LucasSeries} class.
+  * Test cases for {@link LucasSeries} 类.
  * Tests both recursive and iterative implementations for correctness,
+  * 翻译：Tests both recursive and iterative implementations for correctness,
  * edge cases, and error handling.
+  * 边 cases, and error handling.
  */
 class LucasSeriesTest {
 
     /**
      * Test the first Lucas number L(1) = 2
+      * 翻译：Test the first Lucas number L(1) = 2
      */
     @Test
     void testFirstLucasNumber() {
@@ -23,6 +27,7 @@ class LucasSeriesTest {
 
     /**
      * Test the second Lucas number L(2) = 1
+      * 翻译：Test the second Lucas number L(2) = 1
      */
     @Test
     void testSecondLucasNumber() {
@@ -32,6 +37,7 @@ class LucasSeriesTest {
 
     /**
      * Test the third Lucas number L(3) = 3
+      * 翻译：Test the third Lucas number L(3) = 3
      */
     @Test
     void testThirdLucasNumber() {
@@ -41,6 +47,7 @@ class LucasSeriesTest {
 
     /**
      * Test the fourth Lucas number L(4) = 4
+      * 翻译：Test the fourth Lucas number L(4) = 4
      */
     @Test
     void testFourthLucasNumber() {
@@ -50,6 +57,7 @@ class LucasSeriesTest {
 
     /**
      * Test the fifth Lucas number L(5) = 7
+      * 翻译：Test the fifth Lucas number L(5) = 7
      */
     @Test
     void testFifthLucasNumber() {
@@ -59,6 +67,7 @@ class LucasSeriesTest {
 
     /**
      * Test the sixth Lucas number L(6) = 11
+      * 翻译：Test the sixth Lucas number L(6) = 11
      */
     @Test
     void testSixthLucasNumber() {
@@ -68,6 +77,7 @@ class LucasSeriesTest {
 
     /**
      * Test the seventh Lucas number L(7) = 18
+      * 翻译：Test the seventh Lucas number L(7) = 18
      */
     @Test
     void testSeventhLucasNumber() {
@@ -77,6 +87,7 @@ class LucasSeriesTest {
 
     /**
      * Test the eighth Lucas number L(8) = 29
+      * 翻译：Test the eighth Lucas number L(8) = 29
      */
     @Test
     void testEighthLucasNumber() {
@@ -86,6 +97,7 @@ class LucasSeriesTest {
 
     /**
      * Test the ninth Lucas number L(9) = 47
+      * 翻译：Test the ninth Lucas number L(9) = 47
      */
     @Test
     void testNinthLucasNumber() {
@@ -95,6 +107,7 @@ class LucasSeriesTest {
 
     /**
      * Test the tenth Lucas number L(10) = 76
+      * 翻译：Test the tenth Lucas number L(10) = 76
      */
     @Test
     void testTenthLucasNumber() {
@@ -104,6 +117,7 @@ class LucasSeriesTest {
 
     /**
      * Test the eleventh Lucas number L(11) = 123
+      * 翻译：Test the eleventh Lucas number L(11) = 123
      */
     @Test
     void testEleventhLucasNumber() {
@@ -113,6 +127,7 @@ class LucasSeriesTest {
 
     /**
      * Test larger Lucas numbers to ensure correctness
+      * 翻译：Test larger Lucas numbers to ensure correctness
      */
     @Test
     void testLargerLucasNumbers() {
@@ -128,6 +143,7 @@ class LucasSeriesTest {
 
     /**
      * Test that both methods produce the same results
+      * Test that both 方法s produce the same results
      */
     @Test
     void testRecursiveAndIterativeConsistency() {
@@ -138,6 +154,7 @@ class LucasSeriesTest {
 
     /**
      * Test invalid input: zero
+      * 翻译：Test invalid input: zero
      */
     @Test
     void testZeroInputThrowsException() {
@@ -147,6 +164,7 @@ class LucasSeriesTest {
 
     /**
      * Test invalid input: negative number
+      * 翻译：Test invalid input: negative number
      */
     @Test
     void testNegativeInputThrowsException() {

@@ -72,7 +72,7 @@ final class DialsAlgorithmTest {
     void testMultiplePaths() {
         addEdge(0, 1, 10);
         addEdge(0, 2, 3);
-        addEdge(2, 1, 2); // Shorter path to 1 is via 2 (3+2=5)
+        addEdge(2, 1, 2); // Shorter path to 1 is via 2 (3+2=5) // 翻译：Shorter path to 1 is via 2 (3+2=5)
 
         int[] expectedDistances = {0, 5, 3, Integer.MAX_VALUE, Integer.MAX_VALUE, Integer.MAX_VALUE};
         int[] actualDistances = DialsAlgorithm.run(graph, 0, MAX_EDGE_WEIGHT);

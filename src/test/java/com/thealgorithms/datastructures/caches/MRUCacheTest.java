@@ -54,18 +54,18 @@ public class MRUCacheTest {
         }
 
         // After inserting 10 items, the cache should have evicted the least recently used ones.
-        assertEquals(9, mruCache.get(9)); // Most recently used
-        assertEquals(0, mruCache.get(0)); // Least recently used, should be evicted
+        assertEquals(9, mruCache.get(9)); // Most recently used // 翻译：Most recently used
+        assertEquals(0, mruCache.get(0)); // Least recently used, should be evicted // 翻译：Least recently used, should be evicted
     }
 
     @Test
     public void overwriteExistingKey() {
         MRUCache<Integer, String> mruCache = new MRUCache<>(SIZE);
         mruCache.put(1, "one");
-        mruCache.put(1, "uno"); // Overwriting the value for key 1
+        mruCache.put(1, "uno"); // Overwriting the value for key 1 // 翻译：Overwriting the value for key 1
 
         assertEquals("uno", mruCache.get(1));
-        assertNull(mruCache.get(2)); // Ensure other keys are unaffected
+        assertNull(mruCache.get(2)); // Ensure other keys are unaffected // 翻译：Ensure other keys are unaffected
     }
 
     @Test
@@ -85,8 +85,8 @@ public class MRUCacheTest {
 
         // Key 3 should be evicted since 2 is the most recently used
         assertEquals(3, mruCache.get(3));
-        assertEquals(4, mruCache.get(4)); // Key 4 should still be available
-        assertEquals(6, mruCache.get(6)); // Key 6 should be available
+        assertEquals(4, mruCache.get(4)); // Key 4 should still be available // 翻译：Key 4 should still be available
+        assertEquals(6, mruCache.get(6)); // Key 6 should be available // 翻译：Key 6 should be available
     }
 
     @Test

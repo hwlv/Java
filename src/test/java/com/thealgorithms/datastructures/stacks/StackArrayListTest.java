@@ -30,18 +30,18 @@ class StackArrayListTest {
         stack.push(10);
         stack.push(20);
 
-        Assertions.assertEquals(20, stack.peek()); // Peek should return the top element
-        stack.pop(); // Remove top element
-        Assertions.assertEquals(10, stack.peek()); // Peek should now return the new top element
+        Assertions.assertEquals(20, stack.peek()); // Peek should return the top element // Peek should 返回 the top element
+        stack.pop(); // Remove top element // 翻译：Remove top element
+        Assertions.assertEquals(10, stack.peek()); // Peek should now return the new top element // Peek should now 返回 the new top element
     }
 
     @Test
     void testIsEmpty() {
-        Assertions.assertTrue(stack.isEmpty()); // Stack should initially be empty
+        Assertions.assertTrue(stack.isEmpty()); // Stack should initially be empty // 翻译：Stack should initially be empty
         stack.push(1);
-        Assertions.assertFalse(stack.isEmpty()); // After pushing, stack should not be empty
+        Assertions.assertFalse(stack.isEmpty()); // After pushing, stack should not be empty // After pushing, 栈 should not be empty
         stack.pop();
-        Assertions.assertTrue(stack.isEmpty()); // After popping, stack should be empty again
+        Assertions.assertTrue(stack.isEmpty()); // After popping, stack should be empty again // After popping, 栈 should be empty again
     }
 
     @Test
@@ -50,28 +50,28 @@ class StackArrayListTest {
         stack.push(2);
         stack.push(3);
         stack.makeEmpty();
-        Assertions.assertTrue(stack.isEmpty()); // Stack should be empty after makeEmpty is called
-        Assertions.assertEquals(0, stack.size()); // Size should be 0 after makeEmpty
+        Assertions.assertTrue(stack.isEmpty()); // Stack should be empty after makeEmpty is called // 翻译：Stack should be empty after makeEmpty is called
+        Assertions.assertEquals(0, stack.size()); // Size should be 0 after makeEmpty // 翻译：Size should be 0 after makeEmpty
     }
 
     @Test
     void testSize() {
-        Assertions.assertEquals(0, stack.size()); // Initial size should be 0
+        Assertions.assertEquals(0, stack.size()); // Initial size should be 0 // 翻译：Initial size should be 0
         stack.push(1);
         stack.push(2);
-        Assertions.assertEquals(2, stack.size()); // Size should reflect number of elements added
+        Assertions.assertEquals(2, stack.size()); // Size should reflect number of elements added // 翻译：Size should reflect number of elements added
         stack.pop();
-        Assertions.assertEquals(1, stack.size()); // Size should decrease with elements removed
+        Assertions.assertEquals(1, stack.size()); // Size should decrease with elements removed // 翻译：Size should decrease with elements removed
     }
 
     @Test
     void testPopEmptyStackThrowsException() {
-        Assertions.assertThrows(EmptyStackException.class, stack::pop); // Popping from an empty stack should throw an exception
+        Assertions.assertThrows(EmptyStackException.class, stack::pop); // Popping from an empty stack should throw an exception // Popping from an empty 栈 should throw an 异常
     }
 
     @Test
     void testPeekEmptyStackThrowsException() {
-        Assertions.assertThrows(EmptyStackException.class, stack::peek); // Peeking into an empty stack should throw an exception
+        Assertions.assertThrows(EmptyStackException.class, stack::peek); // Peeking into an empty stack should throw an exception // Peeking into an empty 栈 should throw an 异常
     }
 
     @Test
@@ -81,15 +81,15 @@ class StackArrayListTest {
         stack.push(10);
         stack.push(15);
 
-        Assertions.assertEquals(3, stack.size()); // Size should reflect number of elements
-        Assertions.assertEquals(15, stack.peek()); // Peek should show last element added
+        Assertions.assertEquals(3, stack.size()); // Size should reflect number of elements // 翻译：Size should reflect number of elements
+        Assertions.assertEquals(15, stack.peek()); // Peek should show last element added // 翻译：Peek should show last element added
 
-        stack.pop(); // Remove top element
-        Assertions.assertEquals(10, stack.peek()); // New top should be 10
-        Assertions.assertEquals(2, stack.size()); // Size should reflect removal
+        stack.pop(); // Remove top element // 翻译：Remove top element
+        Assertions.assertEquals(10, stack.peek()); // New top should be 10 // 翻译：New top should be 10
+        Assertions.assertEquals(2, stack.size()); // Size should reflect removal // 翻译：Size should reflect removal
 
-        stack.push(20); // Add a new element
-        Assertions.assertEquals(20, stack.peek()); // Top should be the last added element
+        stack.push(20); // Add a new element // 翻译：Add a new element
+        Assertions.assertEquals(20, stack.peek()); // Top should be the last added element // 翻译：Top should be the last added element
     }
 
     @Test

@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test cases for RotateSinglyLinkedLists.
+  * 翻译：Test cases for RotateSinglyLinkedLists.
  * Author: Bama Charan Chhandogi (https://github.com/BamaCharanChhandogi)
  */
 public class RotateSinglyLinkedListsTest {
@@ -91,7 +92,7 @@ public class RotateSinglyLinkedListsTest {
     @Test
     public void testRotateRightByMultipleOfListLength() {
         SinglyLinkedListNode head = createLinkedList(new int[] {1, 2, 3, 4, 5});
-        SinglyLinkedListNode rotated = rotator.rotateRight(head, 10); // k = 2 * list length
+        SinglyLinkedListNode rotated = rotator.rotateRight(head, 10); // k = 2 * list length // k = 2 * 列表 length
         assertEquals("1 -> 2 -> 3 -> 4 -> 5", linkedListToString(rotated));
     }
 

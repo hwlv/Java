@@ -8,6 +8,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the {@code SieveOfAtkin} class.
+  * 单元测试，用于 the {@code SieveOfAtkin} 类.
  */
 class SieveOfAtkinTest {
 

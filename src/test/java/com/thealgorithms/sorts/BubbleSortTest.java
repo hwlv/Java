@@ -127,6 +127,7 @@ public class BubbleSortTest {
 
     /**
      * Custom Comparable class for testing.
+      * Custom Comparable 类 for testing.
      **/
     static class Person implements Comparable<Person> {
         String name;

@@ -9,18 +9,19 @@ import org.junit.jupiter.api.Test;
 
 class PiApproximationTest {
 
-    private static final double DELTA = 0.5; // Tolerance for Pi approximation
-    private static final double TIGHT_DELTA = 0.1; // Tighter tolerance for large samples
+    private static final double DELTA = 0.5; // Tolerance for Pi approximation // 翻译：Tolerance for Pi approximation
+    private static final double TIGHT_DELTA = 0.1; // Tighter tolerance for large samples // 翻译：Tighter tolerance for large samples
 
     /**
      * Test with known points that are all inside the quarter circle.
+      * 翻译：Test with known points that are all inside the quarter circle.
      */
     @Test
     public void testAllPointsInside() {
         List<PiApproximation.Point> points = new ArrayList<>();
-        points.add(new PiApproximation.Point(0.0, 0.0)); // Origin
-        points.add(new PiApproximation.Point(0.5, 0.5)); // Inside
-        points.add(new PiApproximation.Point(0.3, 0.3)); // Inside
+        points.add(new PiApproximation.Point(0.0, 0.0)); // Origin // 翻译：Origin
+        points.add(new PiApproximation.Point(0.5, 0.5)); // Inside // 翻译：Inside
+        points.add(new PiApproximation.Point(0.3, 0.3)); // Inside // 翻译：Inside
 
         double result = PiApproximation.approximatePi(points);
         // All points inside, so result should be 4.0
@@ -29,12 +30,13 @@ class PiApproximationTest {
 
     /**
      * Test with known points that are all outside the quarter circle.
+      * 翻译：Test with known points that are all outside the quarter circle.
      */
     @Test
     public void testAllPointsOutside() {
         List<PiApproximation.Point> points = new ArrayList<>();
-        points.add(new PiApproximation.Point(1.0, 1.0)); // Corner - outside
-        points.add(new PiApproximation.Point(0.9, 0.9)); // Outside
+        points.add(new PiApproximation.Point(1.0, 1.0)); // Corner - outside // 翻译：Corner - outside
+        points.add(new PiApproximation.Point(0.9, 0.9)); // Outside // 翻译：Outside
 
         double result = PiApproximation.approximatePi(points);
         // No points inside, so result should be 0.0
@@ -43,6 +45,7 @@ class PiApproximationTest {
 
     /**
      * Test with mixed points (some inside, some outside).
+      * 翻译：Test with mixed points (some inside, some outside).
      */
     @Test
     public void testMixedPoints() {
@@ -61,12 +64,13 @@ class PiApproximationTest {
 
     /**
      * Test with boundary point (on the circle).
+      * 翻译：Test with boundary point (on the circle).
      */
     @Test
     public void testBoundaryPoint() {
         List<PiApproximation.Point> points = new ArrayList<>();
-        points.add(new PiApproximation.Point(1.0, 0.0)); // On circle: x² + y² = 1
-        points.add(new PiApproximation.Point(0.0, 1.0)); // On circle
+        points.add(new PiApproximation.Point(1.0, 0.0)); // On circle: x² + y² = 1 // 翻译：On circle: x² + y² = 1
+        points.add(new PiApproximation.Point(0.0, 1.0)); // On circle // 翻译：On circle
 
         double result = PiApproximation.approximatePi(points);
         // Boundary points should be counted as inside (≤ 1)
@@ -75,6 +79,7 @@ class PiApproximationTest {
 
     /**
      * Test with small random sample (moderate accuracy expected).
+      * 翻译：Test with small random sample (moderate accuracy expected).
      */
     @Test
     public void testSmallRandomSample() {
@@ -87,6 +92,7 @@ class PiApproximationTest {
 
     /**
      * Test with large random sample (better accuracy expected).
+      * 翻译：Test with large random sample (better accuracy expected).
      */
     @Test
     public void testLargeRandomSample() {
@@ -99,6 +105,7 @@ class PiApproximationTest {
 
     /**
      * Test that result is always positive.
+      * 翻译：Test that result is always positive.
      */
     @Test
     public void testResultIsPositive() {
@@ -110,6 +117,7 @@ class PiApproximationTest {
 
     /**
      * Test that result is bounded (0 ≤ result ≤ 4).
+      * 翻译：Test that result is bounded (0 ≤ result ≤ 4).
      */
     @Test
     public void testResultIsBounded() {
@@ -121,6 +129,7 @@ class PiApproximationTest {
 
     /**
      * Test with single point inside.
+      * 翻译：Test with single point inside.
      */
     @Test
     public void testSinglePointInside() {
@@ -133,6 +142,7 @@ class PiApproximationTest {
 
     /**
      * Test with single point outside.
+      * 翻译：Test with single point outside.
      */
     @Test
     public void testSinglePointOutside() {
@@ -145,6 +155,7 @@ class PiApproximationTest {
 
     /**
      * Test that generated points are within valid range [0, 1].
+      * Test that 生成d points are within valid range [0, 1].
      */
     @Test
     public void testGeneratedPointsInRange() {
@@ -158,6 +169,7 @@ class PiApproximationTest {
 
     /**
      * Test that the correct number of points are generated.
+      * Test that the correct number of points are 生成d.
      */
     @Test
     public void testCorrectNumberOfPointsGenerated() {

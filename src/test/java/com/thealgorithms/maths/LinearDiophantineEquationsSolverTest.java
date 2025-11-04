@@ -9,17 +9,25 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for LinearDiophantineEquationsSolver.
+  * Test 类 for LinearDiophantineEquationsSolver.
  * Tests various cases including:
+  * 翻译：Tests various cases including:
  * - Equations with solutions
+  * 翻译：- Equations with solutions
  * - Equations with no solutions
+  * 翻译：- Equations with no solutions
  * - Special cases (zero coefficients, infinite solutions)
+  * 翻译：- Special cases (zero coefficients, infinite solutions)
  * - Edge cases (negative coefficients, large numbers)
+  * 翻译：- Edge cases (negative coefficients, large numbers)
  */
 class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests the example equation 3x + 4y = 7.
+      * 翻译：Tests the example equation 3x + 4y = 7.
      * Expected solution: x = -9, y = 8 (or other valid solutions).
+      * 翻译：Expected solution: x = -9, y = 8 (or other valid solutions).
      */
     @Test
     void testBasicEquation() {
@@ -34,7 +42,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation with no solution: 2x + 4y = 5.
+      * 翻译：Tests an equation with no solution: 2x + 4y = 5.
      * Since gcd(2, 4) = 2 and 2 does not divide 5, no solution exists.
+      * 翻译：Since gcd(2, 4) = 2 and 2 does not divide 5, no solution exists.
      */
     @Test
     void testNoSolution() {
@@ -46,7 +56,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests the trivial equation 0x + 0y = 0.
+      * 翻译：Tests the trivial equation 0x + 0y = 0.
      * This has infinite solutions.
+      * 翻译：This has infinite solutions.
      */
     @Test
     void testInfiniteSolutions() {
@@ -58,7 +70,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation where a = 0: 0x + 5y = 10.
+      * 翻译：Tests an equation where a = 0: 0x + 5y = 10.
      * Expected solution: x = 0, y = 2.
+      * 翻译：Expected solution: x = 0, y = 2.
      */
     @Test
     void testZeroCoefficient() {
@@ -72,7 +86,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation where b = 0: 3x + 0y = 9.
+      * 翻译：Tests an equation where b = 0: 3x + 0y = 9.
      * Expected solution: x = 3, y can be anything (solver will return y = 0).
+      * Expected solution: x = 3, y can be anything (solver will 返回 y = 0).
      */
     @Test
     void testZeroCoefficientB() {
@@ -86,6 +102,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation with negative coefficients: -3x + 4y = 7.
+      * 翻译：Tests an equation with negative coefficients: -3x + 4y = 7.
      */
     @Test
     void testNegativeCoefficients() {
@@ -99,6 +116,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation with negative result: 3x + 4y = -7.
+      * 翻译：Tests an equation with negative result: 3x + 4y = -7.
      */
     @Test
     void testNegativeResult() {
@@ -112,7 +130,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation with coprime coefficients: 7x + 11y = 1.
+      * 翻译：Tests an equation with coprime coefficients: 7x + 11y = 1.
      * Since gcd(7, 11) = 1, a solution exists.
+      * 翻译：Since gcd(7, 11) = 1, a solution exists.
      */
     @Test
     void testCoprimeCoefficients() {
@@ -126,7 +146,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation with larger coefficients: 12x + 18y = 30.
+      * 翻译：Tests an equation with larger coefficients: 12x + 18y = 30.
      * Since gcd(12, 18) = 6 and 6 divides 30, a solution exists.
+      * 翻译：Since gcd(12, 18) = 6 and 6 divides 30, a solution exists.
      */
     @Test
     void testLargerCoefficients() {
@@ -140,7 +162,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation that has no solution due to GCD: 6x + 9y = 5.
+      * 翻译：Tests an equation that has no solution due to GCD: 6x + 9y = 5.
      * Since gcd(6, 9) = 3 and 3 does not divide 5, no solution exists.
+      * 翻译：Since gcd(6, 9) = 3 and 3 does not divide 5, no solution exists.
      */
     @Test
     void testNoSolutionGcdCheck() {
@@ -152,7 +176,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests the equation x + y = 1.
+      * 翻译：Tests the equation x + y = 1.
      * Simple case where gcd(1, 1) = 1.
+      * 翻译：Simple case where gcd(1, 1) = 1.
      */
     @Test
     void testSimpleCase() {
@@ -166,6 +192,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests Solution equality.
+      * 翻译：Tests Solution equality.
      */
     @Test
     void testSolutionEquality() {
@@ -182,6 +209,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests Solution hashCode.
+      * 翻译：Tests Solution hashCode.
      */
     @Test
     void testSolutionHashCode() {
@@ -193,6 +221,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests Solution toString.
+      * 翻译：Tests Solution toString.
      */
     @Test
     void testSolutionToString() {
@@ -206,6 +235,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests GcdSolutionWrapper equality.
+      * 翻译：Tests GcdSolutionWrapper equality.
      */
     @Test
     void testGcdSolutionWrapperEquality() {
@@ -223,6 +253,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests GcdSolutionWrapper hashCode.
+      * 翻译：Tests GcdSolutionWrapper hashCode.
      */
     @Test
     void testGcdSolutionWrapperHashCode() {
@@ -235,6 +266,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests GcdSolutionWrapper toString.
+      * 翻译：Tests GcdSolutionWrapper toString.
      */
     @Test
     void testGcdSolutionWrapperToString() {
@@ -248,6 +280,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests Equation record functionality.
+      * Tests Equation record 函数ality.
      */
     @Test
     void testEquationRecord() {
@@ -260,7 +293,9 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation with c = 0: 3x + 4y = 0.
+      * 翻译：Tests an equation with c = 0: 3x + 4y = 0.
      * Expected solution: x = 0, y = 0.
+      * 翻译：Expected solution: x = 0, y = 0.
      */
     @Test
     void testZeroResult() {
@@ -274,6 +309,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests Solution setters.
+      * 翻译：Tests Solution setters.
      */
     @Test
     void testSolutionSetters() {
@@ -288,6 +324,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests GcdSolutionWrapper setters.
+      * 翻译：Tests GcdSolutionWrapper setters.
      */
     @Test
     void testGcdSolutionWrapperSetters() {
@@ -304,6 +341,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation with both coefficients negative: -3x - 4y = -7.
+      * 翻译：Tests an equation with both coefficients negative: -3x - 4y = -7.
      */
     @Test
     void testBothCoefficientsNegative() {
@@ -317,6 +355,7 @@ class LinearDiophantineEquationsSolverTest {
 
     /**
      * Tests an equation with large prime coefficients: 97x + 101y = 198.
+      * 翻译：Tests an equation with large prime coefficients: 97x + 101y = 198.
      */
     @Test
     void testLargePrimeCoefficients() {

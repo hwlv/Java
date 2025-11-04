@@ -55,7 +55,7 @@ public class CountSinglyLinkedListRecursionTest {
         for (int i = 1; i <= 4; i++) {
             list.insert(i);
         }
-        list.clear(); // assumed to exist
+        list.clear(); // assumed to exist // 翻译：assumed to exist
         assertEquals(0, list.count());
     }
 

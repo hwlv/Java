@@ -104,7 +104,7 @@ class CursorLinkedListTest {
     void testMemoryLimitExceeded() {
         // Test adding more elements than CURSOR_SPACE_SIZE
         assertThrows(OutOfMemoryError.class, () -> {
-            for (int i = 0; i < 101; i++) { // CURSOR_SPACE_SIZE is 100
+            for (int i = 0; i < 101; i++) { // CURSOR_SPACE_SIZE is 100 // 翻译：CURSOR_SPACE_SIZE is 100
                 list.append("Element" + i);
             }
         });
@@ -129,11 +129,11 @@ class CursorLinkedListTest {
         list.append("Other");
         list.append("Duplicate");
 
-        assertEquals(0, list.indexOf("Duplicate")); // Should return first occurrence
+        assertEquals(0, list.indexOf("Duplicate")); // Should return first occurrence // Should 返回 first occurrence
         assertEquals("Duplicate", list.get(0));
         assertEquals("Duplicate", list.get(2));
 
-        list.remove("Duplicate"); // Should remove first occurrence
+        list.remove("Duplicate"); // Should remove first occurrence // 翻译：Should remove first occurrence
         assertEquals("Other", list.get(0));
         assertEquals("Duplicate", list.get(1));
     }
@@ -145,8 +145,8 @@ class CursorLinkedListTest {
         list.append("Third");
 
         // Test removing invalid indices
-        list.removeByIndex(-1); // Should not crash
-        list.removeByIndex(10); // Should not crash
+        list.removeByIndex(-1); // Should not crash // 翻译：Should not crash
+        list.removeByIndex(10); // Should not crash // 翻译：Should not crash
 
         // Verify list unchanged
         assertEquals("First", list.get(0));
@@ -219,7 +219,7 @@ class CursorLinkedListTest {
         list.append("Hello World!");
         list.append("Test@123");
         list.append("Special#$%");
-        list.append(""); // Empty string
+        list.append(""); // Empty string // Empty 字符串
 
         assertEquals("Hello World!", list.get(0));
         assertEquals("Test@123", list.get(1));
@@ -246,12 +246,12 @@ class CursorLinkedListTest {
         list.append("D");
 
         // Remove elements sequentially by index
-        list.removeByIndex(1); // Remove "B"
+        list.removeByIndex(1); // Remove "B" // 翻译：Remove "B"
         assertEquals("A", list.get(0));
         assertEquals("C", list.get(1));
         assertEquals("D", list.get(2));
 
-        list.removeByIndex(1); // Remove "C"
+        list.removeByIndex(1); // Remove "C" // 翻译：Remove "C"
         assertEquals("A", list.get(0));
         assertEquals("D", list.get(1));
         assertNull(list.get(2));

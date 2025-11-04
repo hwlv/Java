@@ -46,7 +46,7 @@ class RRCacheTest {
 
     @Test
     void testExpiration() throws InterruptedException {
-        cache.put("temp", "value", 100); // short TTL
+        cache.put("temp", "value", 100); // short TTL // 翻译：short TTL
         Thread.sleep(200);
         Assertions.assertNull(cache.get("temp"));
         Assertions.assertTrue(evictedKeys.contains("temp"));
@@ -57,7 +57,7 @@ class RRCacheTest {
         cache.put("a", "alpha");
         cache.put("b", "bravo");
         cache.put("c", "charlie");
-        cache.put("d", "delta"); // triggers eviction
+        cache.put("d", "delta"); // triggers eviction // 翻译：triggers eviction
 
         int size = cache.size();
         Assertions.assertEquals(3, size);
@@ -70,7 +70,7 @@ class RRCacheTest {
         cache.put("x", "one");
         cache.put("y", "two");
         cache.put("z", "three");
-        cache.put("w", "four"); // one of x, y, z will be evicted
+        cache.put("w", "four"); // one of x, y, z will be evicted // 翻译：one of x, y, z will be evicted
 
         Assertions.assertFalse(evictedKeys.isEmpty());
         Assertions.assertFalse(evictedValues.isEmpty());
@@ -146,7 +146,7 @@ class RRCacheTest {
         RRCache<String, String> listenerCache = new RRCache.Builder<String, String>(1).evictionListener((k, v) -> { throw new RuntimeException("Exception"); }).build();
 
         listenerCache.put("a", "a");
-        listenerCache.put("b", "b"); // causes eviction but should not crash
+        listenerCache.put("b", "b"); // causes eviction but should not crash // 翻译：causes eviction but should not crash
         Assertions.assertDoesNotThrow(() -> listenerCache.get("a"));
     }
 

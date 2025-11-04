@@ -22,7 +22,7 @@ class MathBuilderTest {
     @Test
     void freeFallDistance() {
         long distance = new MathBuilder.Builder(9.81).multiply(0.5).multiply(5 * 5).round().build().toLong();
-        assertEquals(123, distance); // Expected result: 0.5 * 9.81 * 25 = 122.625 ≈ 123
+        assertEquals(123, distance); // Expected result: 0.5 * 9.81 * 25 = 122.625 ≈ 123 // 翻译：Expected result: 0.5 * 9.81 * 25 = 122.625 ≈ 123
     }
 
     @Test
