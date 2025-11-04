@@ -3,6 +3,7 @@ package com.thealgorithms.strings;
 import java.util.Arrays;
 
 /**
+ *
  * Utility class for string operations.
  * <p>
  * This class provides a method to find the longest common prefix (LCP)
@@ -17,12 +18,13 @@ public final class LongestCommonPrefix {
     }
 
     /**
-     * Finds the longest common prefix among a list of strings using lexicographical sorting.
-     * The prefix is common to the first and last elements after sorting the array.
-     *
-     * @param strs array of input strings
-     * @return the longest common prefix, or empty string if none exists
-     */
+ *
+ * Finds the longest common prefix among a list of strings using lexicographical sorting.
+ * The prefix is common to the first and last elements after sorting the array.
+ *
+ * @param strs array of input strings
+ * @return the longest common prefix, or empty string if none exists
+ */
     public static String longestCommonPrefix(String[] strs) {
         if (strs == null || strs.length == 0) {
             return "";

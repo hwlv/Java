@@ -6,15 +6,20 @@ import java.util.List;
 import java.util.Queue;
 
 /**
+ *
  * Hopcroft–Karp algorithm for maximum bipartite matching.
+ * hopcroft–karp 算法 for 最大值 bipartite matching.
  *
  * Left part: vertices [0,nLeft-1], Right part: [0,nRight-1].
  * Adjacency list: for each left vertex u, list right vertices v it connects to.
+ * adjacency 列表: for each left 顶点 u, 列表 right vertices v it connects to.
  *
  * Time complexity: O(E * sqrt(V)).
+ * 时间复杂度: o(e * sqrt(v)).
  *
  * @see <a href="https://en.wikipedia.org/wiki/Hopcroft%E2%80%93Karp_algorithm">
- *      Wikipedia: Hopcroft–Karp algorithm</a>
+ * Wikipedia: Hopcroft–Karp algorithm</a>
+ * wikipedia: hopcroft–karp 算法</a>
  * @author ptzecher
  */
 public class HopcroftKarp {
@@ -38,7 +43,10 @@ public class HopcroftKarp {
         Arrays.fill(pairV, -1);
     }
 
-    /** Returns the size of the maximum matching. */
+    /**
+ * Returns the size of the maximum matching.
+ * returns the size of the 最大值 matching.
+ */
     public int maxMatching() {
         int matching = 0;
         while (bfs()) {
@@ -79,7 +87,7 @@ public class HopcroftKarp {
         return foundAugPath;
     }
 
-    // DFS to find augmenting paths within the BFS layering
+    // DFS to find augmenting paths within the BFS layering / dfs to 查找 augmenting paths within the bfs layering
     private boolean dfs(int u) {
         for (int v : adj.get(u)) {
             int matchedLeft = pairV[v];

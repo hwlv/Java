@@ -1,6 +1,7 @@
 package com.thealgorithms.strings;
 
 /**
+ *
  * @author Varun Upadhyay (https://github.com/varunu28)
  */
 public final class RemoveDuplicateFromString {
@@ -8,11 +9,12 @@ public final class RemoveDuplicateFromString {
     }
 
     /**
-     * Removes duplicate characters from the given string.
-     *
-     * @param input The input string from which duplicate characters need to be removed.
-     * @return A string containing only unique characters from the input, in their original order.
-     */
+ *
+ * Removes duplicate characters from the given string.
+ *
+ * @param input The input string from which duplicate characters need to be removed.
+ * @return A string containing only unique characters from the input, in their original order.
+ */
     public static String removeDuplicate(String input) {
         if (input == null || input.isEmpty()) {
             return input;

@@ -7,6 +7,7 @@ import java.util.Queue;
 import java.util.Set;
 
 /**
+ *
  * Class to find the shortest transformation sequence from a beginWord to an endWord using a dictionary of words.
  * A transformation sequence is a sequence of words where each adjacent pair differs by exactly one letter.
  */
@@ -15,13 +16,14 @@ public final class WordLadder {
     }
 
     /**
-     * Finds the shortest transformation sequence from beginWord to endWord.
-     *
-     * @param beginWord the starting word of the transformation sequence
-     * @param endWord the target word of the transformation sequence
-     * @param wordList a list of words that can be used in the transformation sequence
-     * @return the number of words in the shortest transformation sequence, or 0 if no such sequence exists
-     */
+ *
+ * Finds the shortest transformation sequence from beginWord to endWord.
+ *
+ * @param beginWord the starting word of the transformation sequence
+ * @param endWord the target word of the transformation sequence
+ * @param wordList a list of words that can be used in the transformation sequence
+ * @return the number of words in the shortest transformation sequence, or 0 if no such sequence exists
+ */
     public static int ladderLength(String beginWord, String endWord, Collection<String> wordList) {
         Set<String> wordSet = new HashSet<>(wordList);
 

@@ -5,11 +5,12 @@ public final class CharactersSame {
     }
 
     /**
-     * Checks if all characters in the string are the same.
-     *
-     * @param s the string to check
-     * @return {@code true} if all characters in the string are the same or if the string is empty, otherwise {@code false}
-     */
+ *
+ * Checks if all characters in the string are the same.
+ *
+ * @param s the string to check
+ * @return {@code true} if all characters in the string are the same or if the string is empty, otherwise {@code false}
+ */
     public static boolean isAllCharactersSame(String s) {
         if (s.isEmpty()) {
             return true; // Empty strings can be considered as having "all the same characters"

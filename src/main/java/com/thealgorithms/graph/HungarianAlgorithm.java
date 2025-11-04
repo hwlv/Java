@@ -3,26 +3,37 @@ package com.thealgorithms.graph;
 import java.util.Arrays;
 
 /**
+ *
  * Hungarian algorithm (a.k.a. Kuhn–Munkres) for the Assignment Problem.
+ * hungarian 算法 (a.k.a. kuhn–munkres) for the assignment problem.
  *
  * <p>Given an n x m cost matrix (n tasks, m workers), finds a minimum-cost
+ * <p>given an n x m cost matrix (n tasks, m workers), finds a 最小值-cost
  * one-to-one assignment. If the matrix is rectangular, the algorithm pads to a
+ * one-to-one assignment. if the matrix is rectangular, the 算法 pads to a
  * square internally. Costs must be finite non-negative integers.
+ * square internally. costs must be finite non-负的 integers.
  *
  * <p>Time complexity: O(n^3) with n = max(rows, cols).
+ * <p>时间复杂度: o(n^3) with n = max(rows, cols).
  *
  * <p>API returns the assignment as an array where {@code assignment[i]} is the
+ * <p>api returns the assignment as an 数组 where {@code assignment[i]} is the
  * column chosen for row i (or -1 if unassigned when rows != cols), and a total
  * minimal cost.
  *
- * @see <a href="https://en.wikipedia.org/wiki/Hungarian_algorithm">Wikipedia: Hungarian algorithm</a>
+ * @see <a href="https:// en.wikipedia.org/wiki/Hungarian_algorithm">Wikipedia: Hungarian algorithm</a> / en.wikipedia.org/wiki/hungarian_algorithm">wikipedia: hungarian 算法</a>
+ * @see <a href="https://en.wikipedia.org/wiki/hungarian_algorithm">wikipedia: hungarian 算法</a>
  */
 public final class HungarianAlgorithm {
 
     private HungarianAlgorithm() {
     }
 
-    /** Result holder for the Hungarian algorithm. */
+    /**
+ * Result holder for the Hungarian algorithm.
+ * result holder for the hungarian 算法.
+ */
     public static final class Result {
         public final int[] assignment; // assignment[row] = col or -1
         public final int minCost;
@@ -34,12 +45,17 @@ public final class HungarianAlgorithm {
     }
 
     /**
-     * Solves the assignment problem for a non-negative cost matrix.
-     *
-     * @param cost an r x c matrix of non-negative costs
-     * @return Result with row-to-column assignment and minimal total cost
-     * @throws IllegalArgumentException for null/empty or negative costs
-     */
+ *
+ * Solves the assignment problem for a non-negative cost matrix.
+ * solves the assignment problem for a non-负的 cost matrix.
+ *
+ * @param cost an r x c matrix of non-negative costs
+ * @param cost an r x c matrix of non-负的 costs
+ * @return Result with row-to-column assignment and minimal total cost
+ * @返回 result with row-to-column assignment and minimal total cost
+ * @throws IllegalArgumentException for null/empty or negative costs
+ * @throws illegalargumentexception for 空值的/空的 or 负的 costs
+ */
     public static Result solve(int[][] cost) {
         validate(cost);
         int rows = cost.length;

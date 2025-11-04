@@ -1,6 +1,7 @@
 package com.thealgorithms.strings;
 
 /**
+ *
  * A utility class that provides a method to convert a string to a 32-bit signed integer (similar to C/C++'s atoi function).
  */
 public final class MyAtoi {
@@ -8,20 +9,21 @@ public final class MyAtoi {
     }
 
     /**
-     * Converts the given string to a 32-bit signed integer.
-     * The conversion discards any leading whitespace characters until the first non-whitespace character is found.
-     * Then, it takes an optional initial plus or minus sign followed by as many numerical digits as possible and interprets them as a numerical value.
-     * The string can contain additional characters after those that form the integral number, which are ignored and have no effect on the behavior of this function.
-     *
-     * If the number is out of the range of a 32-bit signed integer:
-     * - Returns {@code Integer.MAX_VALUE} if the value exceeds {@code Integer.MAX_VALUE}.
-     * - Returns {@code Integer.MIN_VALUE} if the value is less than {@code Integer.MIN_VALUE}.
-     *
-     * If no valid conversion could be performed, a zero is returned.
-     *
-     * @param s the string to convert
-     * @return the converted integer, or 0 if the string cannot be converted to a valid integer
-     */
+ *
+ * Converts the given string to a 32-bit signed integer.
+ * The conversion discards any leading whitespace characters until the first non-whitespace character is found.
+ * Then, it takes an optional initial plus or minus sign followed by as many numerical digits as possible and interprets them as a numerical value.
+ * The string can contain additional characters after those that form the integral number, which are ignored and have no effect on the behavior of this function.
+ *
+ * If the number is out of the range of a 32-bit signed integer:
+ * - Returns {@code Integer.MAX_VALUE} if the value exceeds {@code Integer.MAX_VALUE}.
+ * - Returns {@code Integer.MIN_VALUE} if the value is less than {@code Integer.MIN_VALUE}.
+ *
+ * If no valid conversion could be performed, a zero is returned.
+ *
+ * @param s the string to convert
+ * @return the converted integer, or 0 if the string cannot be converted to a valid integer
+ */
     public static int myAtoi(String s) {
         if (s == null || s.isEmpty()) {
             return 0;

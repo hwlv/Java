@@ -1,6 +1,7 @@
 package com.thealgorithms.strings;
 
 /**
+ *
  * References : https://en.wikipedia.org/wiki/Run-length_encoding
  * String compression algorithm deals with encoding the string, that is, shortening the size of the string
  * @author Swarga-codes (https://github.com/Swarga-codes)
@@ -9,11 +10,12 @@ public final class StringCompression {
     private StringCompression() {
     }
     /**
-     * Returns the compressed or encoded string
-     *
-     * @param input character array that contains the group of characters to be encoded
-     * @return the compressed character array as string
-     */
+ *
+ * Returns the compressed or encoded string
+ *
+ * @param input character array that contains the group of characters to be encoded
+ * @return the compressed character array as string
+ */
     public static String compress(String input) {
         // Keeping the count as 1 since every element present will have at least a count of 1
         int count = 1;
@@ -44,11 +46,12 @@ public final class StringCompression {
         return compressedString;
     }
     /**
-     * @param res   the resulting string
-     * @param count current count
-     * @param ch    the character at a particular index
-     * @return the res string appended with the count
-     */
+ *
+ * @param res   the resulting string
+ * @param count current count
+ * @param ch    the character at a particular index
+ * @return the res string appended with the count
+ */
     public static String appendCount(String res, int count, char ch) {
         if (count > 1) {
             res += ch + "" + count;

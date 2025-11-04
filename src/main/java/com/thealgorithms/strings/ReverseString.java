@@ -3,6 +3,7 @@ package com.thealgorithms.strings;
 import java.util.Stack;
 
 /**
+ *
  * Reverse String using different version
  */
 public final class ReverseString {
@@ -10,21 +11,23 @@ public final class ReverseString {
     }
 
     /**
-     * easiest way to reverses the string str and returns it
-     *
-     * @param str string to be reversed
-     * @return reversed string
-     */
+ *
+ * easiest way to reverses the string str and returns it
+ *
+ * @param str string to be reversed
+ * @return reversed string
+ */
     public static String reverse(String str) {
         return new StringBuilder(str).reverse().toString();
     }
 
     /**
-     * second way to reverses the string str and returns it
-     *
-     * @param str string to be reversed
-     * @return reversed string
-     */
+ *
+ * second way to reverses the string str and returns it
+ *
+ * @param str string to be reversed
+ * @return reversed string
+ */
     public static String reverse2(String str) {
         if (str == null || str.isEmpty()) {
             return str;
@@ -40,14 +43,15 @@ public final class ReverseString {
     }
 
     /**
-     * Reverse version 3 the given string using a StringBuilder.
-     * This method converts the string to a character array,
-     * iterates through it in reverse order, and appends each character
-     * to a StringBuilder.
-     *
-     * @param string The input string to be reversed.
-     * @return The reversed string.
-     */
+ *
+ * Reverse version 3 the given string using a StringBuilder.
+ * This method converts the string to a character array,
+ * iterates through it in reverse order, and appends each character
+ * to a StringBuilder.
+ *
+ * @param string The input string to be reversed.
+ * @return The reversed string.
+ */
     public static String reverse3(String string) {
         if (string.isEmpty()) {
             return string;
@@ -60,11 +64,12 @@ public final class ReverseString {
         return sb.toString();
     }
     /**
-     * Reverses the given string using a stack.
-     * This method uses a stack to reverse the characters of the string.
-     * * @param str The input string to be reversed.
-     * @return The reversed string.
-     */
+ *
+ * Reverses the given string using a stack.
+ * This method uses a stack to reverse the characters of the string.
+ * * @param str The input string to be reversed.
+ * @return The reversed string.
+ */
     public static String reverseStringUsingStack(String str) {
         // Check if the input string is null
         if (str == null) {
@@ -88,10 +93,11 @@ public final class ReverseString {
     }
 
     /**
-     * Reverse the String using Recursion
-     * @param str string to be reversed
-     * @return reversed string
-     */
+ *
+ * Reverse the String using Recursion
+ * @param str string to be reversed
+ * @return reversed string
+ */
     public static String reverseStringUsingRecursion(String str) {
         if (str.isEmpty()) {
             return str;

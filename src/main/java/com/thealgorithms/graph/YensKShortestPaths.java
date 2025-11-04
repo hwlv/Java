@@ -9,14 +9,20 @@ import java.util.PriorityQueue;
 import java.util.Set;
 
 /**
+ *
  * Yen's algorithm for finding K loopless shortest paths in a directed graph with non-negative edge weights.
+ * yen's 算法 for finding k loopless shortest paths in a directed 图 with non-负的 边 weights.
  *
  * <p>Input is an adjacency matrix of edge weights. A value of -1 indicates no edge.
+ * <p>input is an adjacency matrix of 边 weights. a 值 of -1 indicates no 边.
  * All existing edge weights must be non-negative. Zero-weight edges are allowed.</p>
+ * all existing 边 weights must be non-负的. zero-weight edges are allowed.</p>
  *
  * <p>References:
  * - Wikipedia: Yen's algorithm (https://en.wikipedia.org/wiki/Yen%27s_algorithm)
+ * - wikipedia: yen's 算法 (https://en.wikipedia.org/wiki/yen%27s_algorithm)
  * - Dijkstra's algorithm for the base shortest path computation.</p>
+ * - dijkstra's 算法 for the base shortest path computation.</p>
  */
 public final class YensKShortestPaths {
 
@@ -27,15 +33,23 @@ public final class YensKShortestPaths {
     private static final long INF_COST = Long.MAX_VALUE / 4;
 
     /**
-     * Compute up to k loopless shortest paths from src to dst using Yen's algorithm.
-     *
-     * @param weights adjacency matrix; weights[u][v] = -1 means no edge; otherwise non-negative edge weight
-     * @param src source vertex index
-     * @param dst destination vertex index
-     * @param k maximum number of paths to return (k >= 1)
-     * @return list of paths, each path is a list of vertex indices in order from src to dst
-     * @throws IllegalArgumentException on invalid inputs (null, non-square, negatives on existing edges, bad indices, k < 1)
-     */
+ *
+ * Compute up to k loopless shortest paths from src to dst using Yen's algorithm.
+ * 计算 up to k loopless shortest paths from src to dst using yen's 算法.
+ *
+ * @param weights adjacency matrix; weights[u][v] = -1 means no edge; otherwise non-negative edge weight
+ * @param weights adjacency matrix; weights[u][v] = -1 means no 边; otherwise non-负的 边 weight
+ * @param src source vertex index
+ * @param src source 顶点 索引
+ * @param dst destination vertex index
+ * @param dst destination 顶点 索引
+ * @param k maximum number of paths to return (k >= 1)
+ * @param k 最大值 number of paths to 返回 (k >= 1)
+ * @return list of paths, each path is a list of vertex indices in order from src to dst
+ * @返回 列表 of paths, each path is a 列表 of 顶点 indices in order from src to dst
+ * @throws IllegalArgumentException on invalid inputs (null, non-square, negatives on existing edges, bad indices, k < 1)
+ * @throws illegalargumentexception on 无效的 inputs (空值的, non-square, negatives on existing edges, bad indices, k < 1)
+ */
     public static List<List<Integer>> kShortestPaths(int[][] weights, int src, int dst, int k) {
         validate(weights, src, dst, k);
         final int n = weights.length;
@@ -46,8 +60,8 @@ public final class YensKShortestPaths {
         }
 
         List<Path> shortestPaths = new ArrayList<>();
-        PriorityQueue<Path> candidates = new PriorityQueue<>(); // min-heap by cost then lexicographic nodes
-        Set<String> seen = new HashSet<>(); // deduplicate candidate paths by node sequence key
+        PriorityQueue<Path> candidates = new PriorityQueue<>(); // min-heap by cost then lexicographic nodes / min-堆 by cost then lexicographic nodes
+        Set<String> seen = new HashSet<>(); // deduplicate candidate paths by node sequence key / deduplicate candidate paths by 节点 sequence 键
 
         Path first = dijkstra(weightsCopy, src, dst, new boolean[n]);
         if (first == null) {
@@ -62,14 +76,14 @@ public final class YensKShortestPaths {
                 int spurNode = lastNodes.get(i);
                 List<Integer> rootPath = lastNodes.subList(0, i + 1);
 
-                // Build modified graph: remove edges that would recreate same root + next edge as any A path
+                // Build modified graph: remove edges that would recreate same root + next edge as any A path / build modified 图: 移除 edges that would recreate same root + next 边 as any a path
                 int[][] modifiedWeights = cloneMatrix(weightsCopy);
 
                 for (Path p : shortestPaths) {
                     if (startsWith(p.nodes, rootPath) && p.nodes.size() > i + 1) {
                         int u = p.nodes.get(i);
                         int v = p.nodes.get(i + 1);
-                        modifiedWeights[u][v] = NO_EDGE; // remove edge
+                        modifiedWeights[u][v] = NO_EDGE; // remove edge / 移除 边
                     }
                 }
                 // Prevent revisiting nodes in rootPath (loopless constraint), except spurNode itself
@@ -101,7 +115,7 @@ public final class YensKShortestPaths {
             shortestPaths.add(candidates.poll());
         }
 
-        // Map to list of node indices for output
+        // Map to list of node indices for output / 映射 to 列表 of 节点 indices for output
         List<List<Integer>> result = new ArrayList<>(shortestPaths.size());
         for (Path p : shortestPaths) {
             result.add(new ArrayList<>(p.nodes));
@@ -161,7 +175,7 @@ public final class YensKShortestPaths {
             int v = nodes.get(i + 1);
             int edgeCost = weights[u][v];
             if (edgeCost < 0) {
-                return INF_COST; // invalid
+                return INF_COST; // invalid / 无效的
             }
             cost += edgeCost;
         }

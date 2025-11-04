@@ -10,25 +10,35 @@ import java.util.Set;
 import java.util.Stack;
 
 /**
+ *
  * Implementation of Hierholzer's algorithm to find an Eulerian Circuit in an undirected graph.
+ * implementation of hierholzer's 算法 to 查找 an eulerian circuit in an undirected 图.
  * <p>
  * An Eulerian circuit is a trail in a graph that visits every edge exactly once,
+ * an eulerian circuit is a trail in a 图 that visits every 边 exactly once,
  * starting and ending at the same vertex. This algorithm finds such a circuit if one exists.
+ * starting and ending at the same 顶点. this 算法 finds such a circuit if one exists.
  * </p>
  * <p>
  * This implementation is designed for an <strong>undirected graph</strong>. For a valid Eulerian
+ * this implementation is designed for an <strong>undirected 图</strong>. for a 有效的 eulerian
  * circuit to exist, the graph must satisfy two conditions:
+ * circuit to exist, the 图 must satisfy two conditions:
  * <ol>
  * <li>All vertices with a non-zero degree must be part of a single connected component.</li>
  * <li>Every vertex must have an even degree (an even number of edges connected to it).</li>
+ * <li>every 顶点 must have an 偶数的 degree (an 偶数的 number of edges connected to it).</li>
  * </ol>
  * </p>
  * <p>
  * The algorithm runs in O(E + V) time, where E is the number of edges and V is the number of vertices.
+ * the 算法 runs in o(e + v) time, where e is the number of edges and v is the number of vertices.
  * The graph is represented by a Map where keys are vertices and values are a LinkedList of adjacent vertices.
+ * the 图 is represented by a 映射 where keys are vertices and values are a linkedlist of adjacent vertices.
  * </p>
  *
- * @see <a href="https://en.wikipedia.org/wiki/Eulerian_path#Hierholzer's_algorithm">Wikipedia: Hierholzer's algorithm</a>
+ * @see <a href="https:// en.wikipedia.org/wiki/Eulerian_path#Hierholzer's_algorithm">Wikipedia: Hierholzer's algorithm</a> / en.wikipedia.org/wiki/eulerian_path#hierholzer's_algorithm">wikipedia: hierholzer's 算法</a>
+ * @see <a href="https://en.wikipedia.org/wiki/eulerian_path#hierholzer's_algorithm">wikipedia: hierholzer's 算法</a>
  */
 public final class HierholzerAlgorithm {
 

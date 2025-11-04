@@ -6,14 +6,20 @@ import java.util.List;
 import java.util.Set;
 
 /**
+ *
  * Implementation of the Bron–Kerbosch algorithm with pivoting for enumerating all maximal cliques
+ * implementation of the bron–kerbosch 算法 with pivoting for enumerating all maximal cliques
  * in an undirected graph.
+ * in an undirected 图.
  *
  * <p>The input graph is represented as an adjacency list where {@code adjacency.get(u)} returns the
+ * <p>the input 图 is represented as an adjacency 列表 where {@code adjacency.获取(u)} returns the
  * set of vertices adjacent to {@code u}. The algorithm runs in time proportional to the number of
+ * 设置 of vertices adjacent to {@code u}. the 算法 runs in time proportional to the number of
  * maximal cliques produced and is widely used for clique enumeration problems.</p>
  *
- * @author <a href="https://en.wikipedia.org/wiki/Bron%E2%80%93Kerbosch_algorithm">Wikipedia: Bron–Kerbosch algorithm</a>
+ * @author <a href="https:// en.wikipedia.org/wiki/Bron%E2%80%93Kerbosch_algorithm">Wikipedia: Bron–Kerbosch algorithm</a> / en.wikipedia.org/wiki/bron%e2%80%93kerbosch_algorithm">wikipedia: bron–kerbosch 算法</a>
+ * @author <a href="https://en.wikipedia.org/wiki/bron%e2%80%93kerbosch_algorithm">wikipedia: bron–kerbosch 算法</a>
  */
 public final class BronKerbosch {
 
@@ -21,13 +27,19 @@ public final class BronKerbosch {
     }
 
     /**
-     * Finds all maximal cliques of the provided graph.
-     *
-     * @param adjacency adjacency list where {@code adjacency.size()} equals the number of vertices
-     * @return a list containing every maximal clique, each represented as a {@link Set} of vertices
-     * @throws IllegalArgumentException if the adjacency list is {@code null}, contains {@code null}
-     *         entries, or references invalid vertices
-     */
+ *
+ * Finds all maximal cliques of the provided graph.
+ * finds all maximal cliques of the provided 图.
+ *
+ * @param adjacency adjacency list where {@code adjacency.size()} equals the number of vertices
+ * @param adjacency adjacency 列表 where {@code adjacency.size()} equals the number of vertices
+ * @return a list containing every maximal clique, each represented as a {@link Set} of vertices
+ * @返回 a 列表 containing every maximal clique, each represented as a {@link 设置} of vertices
+ * @throws IllegalArgumentException if the adjacency list is {@code null}, contains {@code null}
+ * @throws illegalargumentexception if the adjacency 列表 is {@code 空值的}, contains {@code 空值的}
+ * entries, or references invalid vertices
+ * entries, or references 无效的 vertices
+ */
     public static List<Set<Integer>> findMaximalCliques(List<Set<Integer>> adjacency) {
         if (adjacency == null) {
             throw new IllegalArgumentException("Adjacency list must not be null");

@@ -6,12 +6,13 @@ final class ZigZagPattern {
     }
 
     /**
-     * Encodes a given string into a zig-zag pattern.
-     *
-     * @param s       the input string to be encoded
-     * @param numRows the number of rows in the zigzag pattern
-     * @return the encoded string in zigzag pattern format
-     */
+ *
+ * Encodes a given string into a zig-zag pattern.
+ *
+ * @param s       the input string to be encoded
+ * @param numRows the number of rows in the zigzag pattern
+ * @return the encoded string in zigzag pattern format
+ */
     public static String encode(String s, int numRows) {
         if (numRows < 2 || s.length() < numRows) {
             return s;

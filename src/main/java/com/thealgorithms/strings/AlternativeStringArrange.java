@@ -1,6 +1,7 @@
 package com.thealgorithms.strings;
 
 /**
+ *
  * This class provides a method to arrange two strings by alternating their characters.
  * If one string is longer, the remaining characters of the longer string are appended at the end.
  * <p>
@@ -20,12 +21,13 @@ public final class AlternativeStringArrange {
     }
 
     /**
-     * Arranges two strings by alternating their characters.
-     *
-     * @param firstString  the first input string
-     * @param secondString the second input string
-     * @return a new string with characters from both strings arranged alternately
-     */
+ *
+ * Arranges two strings by alternating their characters.
+ *
+ * @param firstString  the first input string
+ * @param secondString the second input string
+ * @return a new string with characters from both strings arranged alternately
+ */
     public static String arrange(String firstString, String secondString) {
         StringBuilder result = new StringBuilder();
         int length1 = firstString.length();

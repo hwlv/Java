@@ -5,8 +5,9 @@ public final class Upper {
     }
 
     /**
-     * Driver Code
-     */
+ *
+ * Driver Code
+ */
     public static void main(String[] args) {
         String[] strings = {"ABC", "ABC123", "abcABC", "abc123ABC"};
         for (String s : strings) {
@@ -15,11 +16,12 @@ public final class Upper {
     }
 
     /**
-     * Converts all the characters in this {@code String} to upper case
-     *
-     * @param s the string to convert
-     * @return the {@code String}, converted to uppercase.
-     */
+ *
+ * Converts all the characters in this {@code String} to upper case
+ *
+ * @param s the string to convert
+ * @return the {@code String}, converted to uppercase.
+ */
     public static String toUpperCase(String s) {
         if (s == null) {
             throw new IllegalArgumentException("Input string connot be null");

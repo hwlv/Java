@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * Class for finding the length of the longest substring without repeating characters.
  */
 final class LongestNonRepetitiveSubstring {
@@ -11,11 +12,12 @@ final class LongestNonRepetitiveSubstring {
     }
 
     /**
-     * Finds the length of the longest substring without repeating characters.
-     *
-     * @param s the input string
-     * @return the length of the longest non-repetitive substring
-     */
+ *
+ * Finds the length of the longest substring without repeating characters.
+ *
+ * @param s the input string
+ * @return the length of the longest non-repetitive substring
+ */
     public static int lengthOfLongestSubstring(String s) {
         int maxLength = 0;
         int start = 0;

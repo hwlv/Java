@@ -1,6 +1,7 @@
 package com.thealgorithms.strings;
 
 /**
+ *
  * Class for generating all subsequences of a given string.
  */
 public final class ReturnSubsequence {
@@ -8,11 +9,12 @@ public final class ReturnSubsequence {
     }
 
     /**
-     * Generates all subsequences of the given string.
-     *
-     * @param input The input string.
-     * @return An array of subsequences.
-     */
+ *
+ * Generates all subsequences of the given string.
+ *
+ * @param input The input string.
+ * @return An array of subsequences.
+ */
     public static String[] getSubsequences(String input) {
         if (input.isEmpty()) {
             return new String[] {""}; // Return array with an empty string if input is empty

@@ -1,6 +1,7 @@
 package com.thealgorithms.strings;
 
 /**
+ *
  * Implementation of Knuth–Morris–Pratt algorithm Usage: see the main function
  * for an example
  */

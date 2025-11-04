@@ -1,6 +1,7 @@
 package com.thealgorithms.strings;
 
 /**
+ *
  * Wikipedia: https://en.wikipedia.org/wiki/Longest_palindromic_substring#Manacher's_algorithm
  */
 public final class Manacher {
@@ -9,11 +10,12 @@ public final class Manacher {
     }
 
     /**
-     * Finds the longest palindromic substring using Manacher's Algorithm
-     *
-     * @param s The input string
-     * @return The longest palindromic substring in {@code s}
-     */
+ *
+ * Finds the longest palindromic substring using Manacher's Algorithm
+ *
+ * @param s The input string
+ * @return The longest palindromic substring in {@code s}
+ */
     public static String longestPalindrome(String s) {
         final String processedString = preprocess(s);
         int[] palindromeLengths = new int[processedString.length()];
@@ -49,12 +51,13 @@ public final class Manacher {
     }
 
     /**
-     * Preprocesses the input string by inserting a special character ('#') between each character
-     * and adding '^' at the start and '$' at the end to avoid boundary conditions.
-     *
-     * @param s The original string
-     * @return The preprocessed string with additional characters
-     */
+ *
+ * Preprocesses the input string by inserting a special character ('#') between each character
+ * and adding '^' at the start and '$' at the end to avoid boundary conditions.
+ *
+ * @param s The original string
+ * @return The preprocessed string with additional characters
+ */
     private static String preprocess(String s) {
         if (s.isEmpty()) {
             return "^$";

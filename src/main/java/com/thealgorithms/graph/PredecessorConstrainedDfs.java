@@ -10,16 +10,19 @@ import java.util.Objects;
 import java.util.Set;
 
 /**
+ *
  * DFS that visits a successor only when all its predecessors are already visited,
  * emitting VISIT and SKIP events.
  * <p>
- *     This class includes a DFS variant that visits a successor only when all of its
- *     predecessors have already been visited
+ * This class includes a DFS variant that visits a successor only when all of its
+ * this 类 includes a dfs variant that visits a successor only when all of its
+ * predecessors have already been visited
  * </p>
  * <p>Related reading:
  * <ul>
- *   <li><a href="https://en.wikipedia.org/wiki/Topological_sorting">Topological sorting</a></li>
- *   <li><a href="https://en.wikipedia.org/wiki/Depth-first_search">Depth-first search</a></li>
+ * <li><a href="https://en.wikipedia.org/wiki/Topological_sorting">Topological sorting</a></li>
+ * <li><a href="https:// en.wikipedia.org/wiki/Depth-first_search">Depth-first search</a></li> / en.wikipedia.org/wiki/depth-first_search">深度优先搜索</a></li>
+ * <li><a href="https://en.wikipedia.org/wiki/depth-first_search">深度优先搜索</a></li>
  * </ul>
  * </p>
  */
@@ -27,25 +30,37 @@ import java.util.Set;
 public final class PredecessorConstrainedDfs {
 
     private PredecessorConstrainedDfs() {
-        // utility class
+        // utility class / 工具 类
     }
 
-    /** An event emitted by the traversal: either a VISIT with an order, or a SKIP with a note. */
+    /**
+ *
+ *
+ * An event emitted by the traversal: either a VISIT with an order, or a SKIP with a note.
+ */
     public record TraversalEvent<T>(T node,
-        Integer order, // non-null for visit, null for skip
-        String note // non-null for skip, null for visit
+        Integer order, // non-null for visit, null for skip / 非空的 for visit, 空值的 for skip
+        String note // non-null for skip, null for visit / 非空的 for skip, 空值的 for visit
     ) {
         public TraversalEvent {
             Objects.requireNonNull(node);
-            // order and note can be null based on event type
+            // order and note can be null based on event type / order and note can be 空值的 based on event 类型
         }
 
-        /** A visit event with an increasing order (0,1,2,...) */
+        /**
+ *
+ *
+ * A visit event with an increasing order (0,1,2,...)
+ */
         public static <T> TraversalEvent<T> visit(T node, int order) {
             return new TraversalEvent<>(node, order, null);
         }
 
-        /** A skip event with an explanatory note (e.g., not all parents visited yet). */
+        /**
+ *
+ *
+ * A skip event with an explanatory note (e.g., not all parents visited yet).
+ */
         public static <T> TraversalEvent<T> skip(T node, String note) {
             return new TraversalEvent<>(node, null, Objects.requireNonNull(note));
         }
@@ -65,18 +80,23 @@ public final class PredecessorConstrainedDfs {
     }
 
     /**
-     * DFS (recursive) that records the order of first visit starting at {@code start},
-     * but only recurses to a child when <b>all</b> its predecessors have been visited.
-     * If a child is encountered early (some parent unvisited), a SKIP event is recorded.
-     *
-     * <p>Equivalent idea to the Python pseudo in the user's description (with successors and predecessors),
-     * but implemented in Java and returning a sequence of {@link TraversalEvent}s.</p>
-     *
-     * @param successors adjacency list: for each node, its outgoing neighbors
-     * @param start start node
-     * @return immutable list of traversal events (VISITs with monotonically increasing order and SKIPs with messages)
-     * @throws IllegalArgumentException if {@code successors} is null
-     */
+ *
+ * DFS (recursive) that records the order of first visit starting at {@code start},
+ * but only recurses to a child when <b>all</b> its predecessors have been visited.
+ * If a child is encountered early (some parent unvisited), a SKIP event is recorded.
+ *
+ * <p>Equivalent idea to the Python pseudo in the user's description (with successors and predecessors),
+ * but implemented in Java and returning a sequence of {@link TraversalEvent}s.</p>
+ *
+ * @param successors adjacency list: for each node, its outgoing neighbors
+ * @param successors adjacency 列表: for each 节点, its outgoing neighbors
+ * @param start start node
+ * @param start start 节点
+ * @return immutable list of traversal events (VISITs with monotonically increasing order and SKIPs with messages)
+ * @返回 immutable 列表 of traversal events (visits with monotonically increasing order and skips with messages)
+ * @throws IllegalArgumentException if {@code successors} is null
+ * @throws illegalargumentexception if {@code successors} is 空值的
+ */
     public static <T> List<TraversalEvent<T>> dfsRecursiveOrder(Map<T, List<T>> successors, T start) {
         if (successors == null) {
             throw new IllegalArgumentException("successors must not be null");
@@ -87,8 +107,10 @@ public final class PredecessorConstrainedDfs {
     }
 
     /**
-     * Same as {@link #dfsRecursiveOrder(Map, Object)} but with an explicit predecessors map.
-     */
+ *
+ * Same as {@link #dfsRecursiveOrder(Map, Object)} but with an explicit predecessors map.
+ * same as {@link #dfsrecursiveorder(映射, 对象)} but with an explicit predecessors 映射.
+ */
     public static <T> List<TraversalEvent<T>> dfsRecursiveOrder(Map<T, List<T>> successors, Map<T, List<T>> predecessors, T start) {
 
         if (successors == null || predecessors == null) {
@@ -98,7 +120,7 @@ public final class PredecessorConstrainedDfs {
             return List.of();
         }
         if (!successors.containsKey(start) && !appearsAnywhere(successors, start)) {
-            return List.of(); // start not present in graph
+            return List.of(); // start not present in graph / start not present in 图
         }
 
         List<TraversalEvent<T>> events = new ArrayList<>();

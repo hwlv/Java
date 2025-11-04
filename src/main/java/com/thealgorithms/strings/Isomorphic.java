@@ -6,6 +6,7 @@ import java.util.Map;
 import java.util.Set;
 
 /**
+ *
  * Utility class to check if two strings are isomorphic.
  *
  * <p>
@@ -22,12 +23,13 @@ public final class Isomorphic {
     }
 
     /**
-     * Checks if two strings are isomorphic.
-     *
-     * @param s the first input string
-     * @param t the second input string
-     * @return {@code true} if {@code s} and {@code t} are isomorphic; {@code false} otherwise
-     */
+ *
+ * Checks if two strings are isomorphic.
+ *
+ * @param s the first input string
+ * @param t the second input string
+ * @return {@code true} if {@code s} and {@code t} are isomorphic; {@code false} otherwise
+ */
     public static boolean areIsomorphic(String s, String t) {
         if (s.length() != t.length()) {
             return false;

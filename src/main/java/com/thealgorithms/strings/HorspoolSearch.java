@@ -3,6 +3,7 @@ package com.thealgorithms.strings;
 import java.util.HashMap;
 
 /**
+ *
  * This class is not thread safe<br>
  * <br>
  * (From wikipedia) In computer science, the Boyer–Moore–Horspool algorithm or
@@ -53,47 +54,51 @@ public final class HorspoolSearch {
     private static int comparisons = 0; // total comparisons in the current/last search
 
     /**
-     * Case sensitive version version of the algorithm
-     *
-     * @param pattern the pattern to be searched for (needle)
-     * @param text the text being searched in (haystack)
-     * @return -1 if not found or first index of the pattern in the text
-     */
+ *
+ * Case sensitive version version of the algorithm
+ *
+ * @param pattern the pattern to be searched for (needle)
+ * @param text the text being searched in (haystack)
+ * @return -1 if not found or first index of the pattern in the text
+ */
     public static int findFirst(String pattern, String text) {
         return firstOccurrence(pattern, text, true);
     }
 
     /**
-     * Case insensitive version version of the algorithm
-     *
-     * @param pattern the pattern to be searched for (needle)
-     * @param text the text being searched in (haystack)
-     * @return -1 if not found or first index of the pattern in the text
-     */
+ *
+ * Case insensitive version version of the algorithm
+ *
+ * @param pattern the pattern to be searched for (needle)
+ * @param text the text being searched in (haystack)
+ * @return -1 if not found or first index of the pattern in the text
+ */
     public static int findFirstInsensitive(String pattern, String text) {
         return firstOccurrence(pattern, text, false);
     }
 
     /**
-     * Utility method that returns comparisons made by last run (mainly for
-     * tests)
-     *
-     * @return number of character comparisons of the last search
-     */
+ *
+ * Utility method that returns comparisons made by last run (mainly for
+ * tests)
+ *
+ * @return number of character comparisons of the last search
+ */
     public static Integer getLastComparisons() {
         return HorspoolSearch.comparisons;
     }
 
     /**
-     * Fairly standard implementation of the Horspool algorithm. Only the index
-     * of the last character of the pattern on the text is saved and shifted by
-     * the appropriate amount when a mismatch is found. The algorithm stops at
-     * the first match or when the entire text has been exhausted.
-     *
-     * @param pattern String to be matched in the text
-     * @param text text String
-     * @return index of first occurrence of the pattern in the text
-     */
+ *
+ * Fairly standard implementation of the Horspool algorithm. Only the index
+ * of the last character of the pattern on the text is saved and shifted by
+ * the appropriate amount when a mismatch is found. The algorithm stops at
+ * the first match or when the entire text has been exhausted.
+ *
+ * @param pattern String to be matched in the text
+ * @param text text String
+ * @return index of first occurrence of the pattern in the text
+ */
     private static int firstOccurrence(String pattern, String text, boolean caseSensitive) {
         shiftValues = calcShiftValues(pattern); // build the bad symbol table
         comparisons = 0; // reset comparisons
@@ -130,13 +135,14 @@ public final class HorspoolSearch {
     }
 
     /**
-     * Compares the argument characters
-     *
-     * @param c1 first character
-     * @param c2 second character
-     * @param caseSensitive boolean determining case sensitivity of comparison
-     * @return truth value of the equality comparison
-     */
+ *
+ * Compares the argument characters
+ *
+ * @param c1 first character
+ * @param c2 second character
+ * @param caseSensitive boolean determining case sensitivity of comparison
+ * @return truth value of the equality comparison
+ */
     private static boolean charEquals(char c1, char c2, boolean caseSensitive) {
         if (caseSensitive) {
             return c1 == c2;
@@ -145,16 +151,17 @@ public final class HorspoolSearch {
     }
 
     /**
-     * Builds the bad symbol table required to run the algorithm. The method
-     * starts from the second to last character of the pattern and moves to the
-     * left. When it meets a new character, it is by definition its rightmost
-     * occurrence and therefore puts the distance from the current index to the
-     * index of the last character into the table. If the character is already
-     * in the table, then it is not a rightmost occurrence, so it continues.
-     *
-     * @param pattern basis for the bad symbol table
-     * @return the bad symbol table
-     */
+ *
+ * Builds the bad symbol table required to run the algorithm. The method
+ * starts from the second to last character of the pattern and moves to the
+ * left. When it meets a new character, it is by definition its rightmost
+ * occurrence and therefore puts the distance from the current index to the
+ * index of the last character into the table. If the character is already
+ * in the table, then it is not a rightmost occurrence, so it continues.
+ *
+ * @param pattern basis for the bad symbol table
+ * @return the bad symbol table
+ */
     private static HashMap<Character, Integer> calcShiftValues(String pattern) {
         patternLength = pattern.length();
         HashMap<Character, Integer> table = new HashMap<>();
@@ -169,12 +176,13 @@ public final class HorspoolSearch {
     }
 
     /**
-     * Helper function that uses the bad symbol shift table to return the
-     * appropriate shift value for a given character
-     *
-     * @param c character
-     * @return shift value that corresponds to the character argument
-     */
+ *
+ * Helper function that uses the bad symbol shift table to return the
+ * appropriate shift value for a given character
+ *
+ * @param c character
+ * @return shift value that corresponds to the character argument
+ */
     private static Integer getShiftValue(char c) {
         if (shiftValues.get(c) != null) {
             return shiftValues.get(c);

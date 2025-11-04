@@ -1,6 +1,7 @@
 package com.thealgorithms.strings;
 
 /**
+ *
  * Wikipedia: https://en.wikipedia.org/wiki/Palindrome
  */
 final class Palindrome {
@@ -8,23 +9,25 @@ final class Palindrome {
     }
 
     /**
-     * Check if a string is palindrome string or not using String Builder
-     *
-     * @param s a string to check
-     * @return {@code true} if given string is palindrome, otherwise
-     * {@code false}
-     */
+ *
+ * Check if a string is palindrome string or not using String Builder
+ *
+ * @param s a string to check
+ * @return {@code true} if given string is palindrome, otherwise
+ * {@code false}
+ */
     public static boolean isPalindrome(String s) {
         return ((s == null || s.length() <= 1) || s.equals(new StringBuilder(s).reverse().toString()));
     }
 
     /**
-     * Check if a string is palindrome string or not using recursion
-     *
-     * @param s a string to check
-     * @return {@code true} if given string is palindrome, otherwise
-     * {@code false}
-     */
+ *
+ * Check if a string is palindrome string or not using recursion
+ *
+ * @param s a string to check
+ * @return {@code true} if given string is palindrome, otherwise
+ * {@code false}
+ */
     public static boolean isPalindromeRecursion(String s) {
         if (s == null || s.length() <= 1) {
             return true;
@@ -38,12 +41,13 @@ final class Palindrome {
     }
 
     /**
-     * Check if a string is palindrome string or not using two pointer technique
-     *
-     * @param s a string to check
-     * @return {@code true} if given string is palindrome, otherwise
-     * {@code false}
-     */
+ *
+ * Check if a string is palindrome string or not using two pointer technique
+ *
+ * @param s a string to check
+ * @return {@code true} if given string is palindrome, otherwise
+ * {@code false}
+ */
     public static boolean isPalindromeTwoPointer(String s) {
         if (s == null || s.length() <= 1) {
             return true;

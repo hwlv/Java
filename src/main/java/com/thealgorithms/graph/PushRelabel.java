@@ -5,17 +5,23 @@ import java.util.Arrays;
 import java.util.Queue;
 
 /**
+ *
  * Push–Relabel (Relabel-to-Front variant simplified to array scanning) for maximum flow.
+ * push–relabel (relabel-to-front variant simplified to 数组 scanning) for 最大值 flow.
  *
  * <p>Input graph is a capacity matrix where {@code capacity[u][v]} is the capacity of the edge
+ * <p>input 图 is a capacity matrix where {@code capacity[u][v]} is the capacity of the 边
  * {@code u -> v}. Capacities must be non-negative. Vertices are indexed in {@code [0, n)}.
+ * {@code u -> v}. capacities must be non-负的. vertices are indexed in {@code [0, n)}.
  *
  * <p>Time complexity: O(V^3) in the worst case for the array-based variant; typically fast in
+ * <p>时间复杂度: o(v^3) in the 最坏情况 for the 数组-based variant; typically 快速的 in
  * practice. This implementation uses a residual network over an adjacency-matrix representation.
  *
  * <p>The API mirrors {@link EdmondsKarp#maxFlow(int[][], int, int)} and {@link Dinic#maxFlow(int[][], int, int)}.
  *
- * @see <a href="https://en.wikipedia.org/wiki/Push%E2%80%93relabel_maximum_flow_algorithm">Wikipedia: Push–Relabel maximum flow algorithm</a>
+ * @see <a href="https:// en.wikipedia.org/wiki/Push%E2%80%93relabel_maximum_flow_algorithm">Wikipedia: Push–Relabel maximum flow algorithm</a> / en.wikipedia.org/wiki/push%e2%80%93relabel_maximum_flow_algorithm">wikipedia: push–relabel 最大值 flow 算法</a>
+ * @see <a href="https://en.wikipedia.org/wiki/push%e2%80%93relabel_maximum_flow_algorithm">wikipedia: push–relabel 最大值 flow 算法</a>
  */
 public final class PushRelabel {
 
@@ -23,14 +29,20 @@ public final class PushRelabel {
     }
 
     /**
-     * Computes the maximum flow from {@code source} to {@code sink} using Push–Relabel.
-     *
-     * @param capacity square capacity matrix (n x n); entries must be >= 0
-     * @param source source vertex index in [0, n)
-     * @param sink sink vertex index in [0, n)
-     * @return the maximum flow value
-     * @throws IllegalArgumentException if inputs are invalid
-     */
+ *
+ * Computes the maximum flow from {@code source} to {@code sink} using Push–Relabel.
+ * computes the 最大值 flow from {@code source} to {@code sink} using push–relabel.
+ *
+ * @param capacity square capacity matrix (n x n); entries must be >= 0
+ * @param source source vertex index in [0, n)
+ * @param source source 顶点 索引 in [0, n)
+ * @param sink sink vertex index in [0, n)
+ * @param sink sink 顶点 索引 in [0, n)
+ * @return the maximum flow value
+ * @返回 the 最大值 flow 值
+ * @throws IllegalArgumentException if inputs are invalid
+ * @throws illegalargumentexception if inputs are 无效的
+ */
     public static int maxFlow(int[][] capacity, int source, int sink) {
         validate(capacity, source, sink);
         final int n = capacity.length;
@@ -59,7 +71,7 @@ public final class PushRelabel {
             }
         }
 
-        // Active queue contains vertices (except source/sink) with positive excess
+        // Active queue contains vertices (except source/sink) with positive excess / active 队列 contains vertices (except source/sink) with 正的 excess
         Queue<Integer> active = new ArrayDeque<>();
         for (int v = 0; v < n; v++) {
             if (v != source && v != sink && excess[v] > 0) {

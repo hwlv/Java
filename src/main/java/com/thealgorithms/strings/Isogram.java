@@ -4,6 +4,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 /**
+ *
  * An isogram (also called heterogram or nonpattern word) is a word in which no
  * letter of the word occurs more than once. Each character appears exactly
  * once.
@@ -27,22 +28,24 @@ import java.util.Set;
  */
 public final class Isogram {
     /**
-     * Private constructor to prevent instantiation of utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of utility class.
+ */
     private Isogram() {
     }
 
     /**
-     * Checks if a string is an isogram using boolean array approach.
-     *
-     * Time Complexity: O(n)
-     * Space Complexity: O(1)
-     *
-     * @param str the input string
-     * @return true if the string is an isogram, false otherwise
-     * @throws IllegalArgumentException if the string contains non-alphabetic
-     *                                  characters
-     */
+ *
+ * Checks if a string is an isogram using boolean array approach.
+ *
+ * Time Complexity: O(n)
+ * Space Complexity: O(1)
+ *
+ * @param str the input string
+ * @return true if the string is an isogram, false otherwise
+ * @throws IllegalArgumentException if the string contains non-alphabetic
+ * characters
+ */
     public static boolean isAlphabeticIsogram(String str) {
         if (str == null || str.isEmpty()) {
             return true;
@@ -70,13 +73,14 @@ public final class Isogram {
     }
 
     /**
-     * Checks if a string is an isogram using length comparison approach.
-     * Time Complexity: O(n)
-     * Space Complexity: O(k) where k is the number of unique characters
-     *
-     * @param str the input string
-     * @return true if the string is an isogram, false otherwise
-     */
+ *
+ * Checks if a string is an isogram using length comparison approach.
+ * Time Complexity: O(n)
+ * Space Complexity: O(k) where k is the number of unique characters
+ *
+ * @param str the input string
+ * @return true if the string is an isogram, false otherwise
+ */
     public static boolean isFullIsogram(String str) {
         if (str == null || str.isEmpty()) {
             return true;

@@ -5,11 +5,12 @@ final class LongestPalindromicSubstring {
     }
 
     /**
-     * Finds the longest palindromic substring in the given string.
-     *
-     * @param s the input string
-     * @return the longest palindromic substring
-     */
+ *
+ * Finds the longest palindromic substring in the given string.
+ *
+ * @param s the input string
+ * @return the longest palindromic substring
+ */
     public static String longestPalindrome(String s) {
         if (s == null || s.isEmpty()) {
             return "";

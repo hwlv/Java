@@ -4,6 +4,7 @@ import java.util.Set;
 import java.util.TreeSet;
 
 /**
+ *
  * A class to perform string matching using <a href="https://en.wikipedia.org/wiki/Finite-state_machine">finite automata</a>.
  *
  * @author <a href="https://github.com/prateekKrOraon">Prateek Kumar Oraon</a>
@@ -18,11 +19,12 @@ public final class StringMatchFiniteAutomata {
     }
 
     /**
-     * Searches for the pattern in the given text using finite automata.
-     *
-     * @param text    The text to search within.
-     * @param pattern The pattern to search for.
-     */
+ *
+ * Searches for the pattern in the given text using finite automata.
+ *
+ * @param text    The text to search within.
+ * @param pattern The pattern to search for.
+ */
     public static Set<Integer> searchPattern(final String text, final String pattern) {
         final var stateTransitionTable = computeStateTransitionTable(pattern);
         FiniteAutomata finiteAutomata = new FiniteAutomata(stateTransitionTable);
@@ -39,11 +41,12 @@ public final class StringMatchFiniteAutomata {
     }
 
     /**
-     * Computes the finite automata table for the given pattern.
-     *
-     * @param pattern The pattern to preprocess.
-     * @return The state transition table.
-     */
+ *
+ * Computes the finite automata table for the given pattern.
+ *
+ * @param pattern The pattern to preprocess.
+ * @return The state transition table.
+ */
     private static int[][] computeStateTransitionTable(final String pattern) {
         final int patternLength = pattern.length();
         int[][] stateTransitionTable = new int[patternLength + 1][CHARS];
@@ -58,14 +61,15 @@ public final class StringMatchFiniteAutomata {
     }
 
     /**
-     * Gets the next state for the finite automata.
-     *
-     * @param pattern       The pattern being matched.
-     * @param patternLength The length of the pattern.
-     * @param state         The current state.
-     * @param x             The current character from the input alphabet.
-     * @return The next state.
-     */
+ *
+ * Gets the next state for the finite automata.
+ *
+ * @param pattern       The pattern being matched.
+ * @param patternLength The length of the pattern.
+ * @param state         The current state.
+ * @param x             The current character from the input alphabet.
+ * @return The next state.
+ */
     private static int getNextState(final String pattern, final int patternLength, final int state, final int x) {
         // If the current state is less than the length of the pattern
         // and the character matches the pattern character, go to the next state
@@ -94,8 +98,9 @@ public final class StringMatchFiniteAutomata {
     }
 
     /**
-     * A class representing the finite automata for pattern matching.
-     */
+ *
+ * A class representing the finite automata for pattern matching.
+ */
     private static final class FiniteAutomata {
         private int state = 0;
         private final int[][] stateTransitionTable;
@@ -105,19 +110,21 @@ public final class StringMatchFiniteAutomata {
         }
 
         /**
-         * Consumes an input character and transitions to the next state.
-         *
-         * @param input The input character.
-         */
+ *
+ * Consumes an input character and transitions to the next state.
+ *
+ * @param input The input character.
+ */
         private void consume(final char input) {
             state = stateTransitionTable[state][input];
         }
 
         /**
-         * Gets the current state of the finite automata.
-         *
-         * @return The current state.
-         */
+ *
+ * Gets the current state of the finite automata.
+ *
+ * @return The current state.
+ */
         private int getState() {
             return state;
         }

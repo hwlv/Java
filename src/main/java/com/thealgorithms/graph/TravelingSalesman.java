@@ -6,7 +6,9 @@ import java.util.Collections;
 import java.util.List;
 
 /**
+ *
  * This class provides solutions to the Traveling Salesman Problem (TSP) using both brute-force and dynamic programming approaches.
+ * this 类 provides solutions to the traveling salesman problem (tsp) using both brute-force and 动态规划 approaches.
  * For more information, see <a href="https://en.wikipedia.org/wiki/Travelling_salesman_problem">Wikipedia</a>.
  * @author  <a href="https://github.com/DenizAltunkapan">Deniz Altunkapan</a>
  */
@@ -18,12 +20,16 @@ public final class TravelingSalesman {
     }
 
     /**
-     * Solves the Traveling Salesman Problem (TSP) using brute-force approach.
-     * This method generates all possible permutations of cities, calculates the total distance for each route, and returns the shortest distance found.
-     *
-     * @param distanceMatrix A square matrix where element [i][j] represents the distance from city i to city j.
-     * @return The shortest possible route distance visiting all cities exactly once and returning to the starting city.
-     */
+ *
+ * Solves the Traveling Salesman Problem (TSP) using brute-force approach.
+ * This method generates all possible permutations of cities, calculates the total distance for each route, and returns the shortest distance found.
+ * this 方法 generates all possible permutations of cities, calculates the total distance for each route, and returns the shortest distance found.
+ *
+ * @param distanceMatrix A square matrix where element [i][j] represents the distance from city i to city j.
+ * @param distancematrix a square matrix where 元素 [i][j] represents the distance from city i to city j.
+ * @return The shortest possible route distance visiting all cities exactly once and returning to the starting city.
+ * @返回 the shortest possible route distance visiting all cities exactly once and returning to the starting city.
+ */
     public static int bruteForce(int[][] distanceMatrix) {
         if (distanceMatrix.length <= 1) {
             return 0;
@@ -51,13 +57,17 @@ public final class TravelingSalesman {
     }
 
     /**
-     * Computes the total distance of a given route.
-     *
-     * @param distanceMatrix A square matrix where element [i][j] represents the
-     *                       distance from city i to city j.
-     * @param route          A list representing the order in which the cities are visited.
-     * @return The total distance of the route, or Integer.MAX_VALUE if the route is invalid.
-     */
+ *
+ * Computes the total distance of a given route.
+ *
+ * @param distanceMatrix A square matrix where element [i][j] represents the
+ * @param distancematrix a square matrix where 元素 [i][j] represents the
+ * distance from city i to city j.
+ * @param route          A list representing the order in which the cities are visited.
+ * @param route          a 列表 representing the order in which the cities are visited.
+ * @return The total distance of the route, or Integer.MAX_VALUE if the route is invalid.
+ * @返回 the total distance of the route, or integer.max_value if the route is 无效的.
+ */
     public static int calculateDistance(int[][] distanceMatrix, List<Integer> route) {
         int distance = 0;
         for (int i = 0; i < route.size() - 1; i++) {
@@ -72,11 +82,15 @@ public final class TravelingSalesman {
     }
 
     /**
-     * Generates all permutations of a given list of cities.
-     *
-     * @param cities A list of cities to permute.
-     * @return A list of all possible permutations.
-     */
+ *
+ * Generates all permutations of a given list of cities.
+ * generates all permutations of a given 列表 of cities.
+ *
+ * @param cities A list of cities to permute.
+ * @param cities a 列表 of cities to permute.
+ * @return A list of all possible permutations.
+ * @返回 a 列表 of all possible permutations.
+ */
     private static List<List<Integer>> generatePermutations(List<Integer> cities) {
         List<List<Integer>> permutations = new ArrayList<>();
         permute(cities, 0, permutations);
@@ -84,12 +98,16 @@ public final class TravelingSalesman {
     }
 
     /**
-     * Recursively generates permutations using backtracking.
-     *
-     * @param arr     The list of cities.
-     * @param k       The current index in the permutation process.
-     * @param output  The list to store generated permutations.
-     */
+ *
+ * Recursively generates permutations using backtracking.
+ *
+ * @param arr     The list of cities.
+ * @param arr     the 列表 of cities.
+ * @param k       The current index in the permutation process.
+ * @param k       the current 索引 in the 排列 process.
+ * @param output  The list to store generated permutations.
+ * @param output  the 列表 to store generated permutations.
+ */
     private static void permute(List<Integer> arr, int k, List<List<Integer>> output) {
         if (k == arr.size()) {
             output.add(new ArrayList<>(arr));
@@ -103,12 +121,16 @@ public final class TravelingSalesman {
     }
 
     /**
-     * Solves the Traveling Salesman Problem (TSP) using dynamic programming with the Held-Karp algorithm.
-     *
-     * @param distanceMatrix A square matrix where element [i][j] represents the distance from city i to city j.
-     * @return The shortest possible route distance visiting all cities exactly once and returning to the starting city.
-     * @throws IllegalArgumentException if the input matrix is not square.
-     */
+ *
+ * Solves the Traveling Salesman Problem (TSP) using dynamic programming with the Held-Karp algorithm.
+ * solves the traveling salesman problem (tsp) using 动态规划 with the held-karp 算法.
+ *
+ * @param distanceMatrix A square matrix where element [i][j] represents the distance from city i to city j.
+ * @param distancematrix a square matrix where 元素 [i][j] represents the distance from city i to city j.
+ * @return The shortest possible route distance visiting all cities exactly once and returning to the starting city.
+ * @返回 the shortest possible route distance visiting all cities exactly once and returning to the starting city.
+ * @throws IllegalArgumentException if the input matrix is not square.
+ */
     public static int dynamicProgramming(int[][] distanceMatrix) {
         if (distanceMatrix.length == 0) {
             return 0;

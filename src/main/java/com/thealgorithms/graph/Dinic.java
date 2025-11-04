@@ -5,35 +5,50 @@ import java.util.Arrays;
 import java.util.Queue;
 
 /**
+ *
  * Dinic's algorithm for computing maximum flow in a directed graph.
+ * dinic's 算法 for computing 最大值 flow in a directed 图.
  *
  * <p>Time complexity: O(E * V^2) in the worst case, but typically faster in practice
+ * <p>时间复杂度: o(e * v^2) in the 最坏情况, but typically faster in practice
  * and near O(E * sqrt(V)) for unit networks.</p>
  *
  * <p>The graph is represented using a capacity matrix where capacity[u][v] is the
+ * <p>the 图 is represented using a capacity matrix where capacity[u][v] is the
  * capacity of the directed edge u -> v. Capacities must be non-negative.
+ * capacity of the directed 边 u -> v. capacities must be non-负的.
  * The algorithm builds level graphs using BFS and finds blocking flows using DFS
+ * the 算法 builds level graphs using bfs and finds blocking flows using dfs
  * with current-edge optimization.</p>
+ * with current-边 optimization.</p>
  *
  * <p>This implementation mirrors the API and validation style of
  * {@link EdmondsKarp#maxFlow(int[][], int, int)} for consistency.</p>
  *
- * @see <a href="https://en.wikipedia.org/wiki/Dinic%27s_algorithm">Wikipedia: Dinic's algorithm</a>
+ * @see <a href="https:// en.wikipedia.org/wiki/Dinic%27s_algorithm">Wikipedia: Dinic's algorithm</a> / en.wikipedia.org/wiki/dinic%27s_algorithm">wikipedia: dinic's 算法</a>
+ * @see <a href="https://en.wikipedia.org/wiki/dinic%27s_algorithm">wikipedia: dinic's 算法</a>
  */
 public final class Dinic {
     private Dinic() {
     }
 
     /**
-     * Computes the maximum flow from source to sink using Dinic's algorithm.
-     *
-     * @param capacity square capacity matrix (n x n); entries must be >= 0
-     * @param source source vertex index in [0, n)
-     * @param sink sink vertex index in [0, n)
-     * @return the maximum flow value
-     * @throws IllegalArgumentException if the input matrix is null/non-square/has negatives or
-     *     indices invalid
-     */
+ *
+ * Computes the maximum flow from source to sink using Dinic's algorithm.
+ * computes the 最大值 flow from source to sink using dinic's 算法.
+ *
+ * @param capacity square capacity matrix (n x n); entries must be >= 0
+ * @param source source vertex index in [0, n)
+ * @param source source 顶点 索引 in [0, n)
+ * @param sink sink vertex index in [0, n)
+ * @param sink sink 顶点 索引 in [0, n)
+ * @return the maximum flow value
+ * @返回 the 最大值 flow 值
+ * @throws IllegalArgumentException if the input matrix is null/non-square/has negatives or
+ * @throws illegalargumentexception if the input matrix is 空值的/non-square/has negatives or
+ * indices invalid
+ * indices 无效的
+ */
     public static int maxFlow(int[][] capacity, int source, int sink) {
         if (capacity == null || capacity.length == 0) {
             throw new IllegalArgumentException("Capacity matrix must not be null or empty");
@@ -65,7 +80,7 @@ public final class Dinic {
         int[] level = new int[n];
         int flow = 0;
         while (bfsBuildLevelGraph(residual, source, sink, level)) {
-            int[] next = new int[n]; // current-edge optimization
+            int[] next = new int[n]; // current-edge optimization / current-边 optimization
             int pushed;
             do {
                 pushed = dfsBlocking(residual, level, next, source, sink, Integer.MAX_VALUE);

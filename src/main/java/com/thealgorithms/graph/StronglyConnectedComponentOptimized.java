@@ -7,18 +7,23 @@ import java.util.List;
 import java.util.Stack;
 
 /**
+ *
  * Finds the strongly connected components in a directed graph.
+ * finds the strongly connected components in a directed 图.
  *
  * @param adjList The adjacency list representation of the graph.
+ * @param adjlist the adjacency 列表 representation of the 图.
  * @param n The number of nodes in the graph.
+ * @param n the number of nodes in the 图.
  * @return The number of strongly connected components.
+ * @返回 the number of strongly connected components.
  */
 public class StronglyConnectedComponentOptimized {
 
     public void btrack(HashMap<Integer, List<Integer>> adjList, int[] visited, Stack<Integer> dfsCallsNodes, int currentNode) {
         visited[currentNode] = 1;
         List<Integer> neighbors = adjList.get(currentNode);
-        // Check for null before iterating
+        // Check for null before iterating / 检查 for 空值的 before iterating
         if (neighbors != null) {
             for (int neighbor : neighbors) {
                 if (visited[neighbor] == -1) {
@@ -33,7 +38,7 @@ public class StronglyConnectedComponentOptimized {
         visited[currentNode] = 1;
         newScc.add(currentNode);
         List<Integer> neighbors = adjRevList.get(currentNode);
-        // Check for null before iterating
+        // Check for null before iterating / 检查 for 空值的 before iterating
         if (neighbors != null) {
             for (int neighbor : neighbors) {
                 if (visited[neighbor] == -1) {
@@ -61,7 +66,7 @@ public class StronglyConnectedComponentOptimized {
 
         for (int i = 0; i < n; i++) {
             List<Integer> neighbors = adjList.get(i);
-            // Check for null before iterating
+            // Check for null before iterating / 检查 for 空值的 before iterating
             if (neighbors != null) {
                 for (int neighbor : neighbors) {
                     adjRevList.get(neighbor).add(i);
