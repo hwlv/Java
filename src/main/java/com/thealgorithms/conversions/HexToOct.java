@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * Converts any Hexadecimal Number to Octal
  *
  * @author Tanmay Joshi
@@ -10,11 +11,12 @@ public final class HexToOct {
     }
 
     /**
-     * Converts a Hexadecimal number to a Decimal number.
-     *
-     * @param hex The Hexadecimal number as a String.
-     * @return The Decimal equivalent as an integer.
-     */
+ *
+ * Converts a Hexadecimal number to a Decimal number.
+ *
+ * @param hex The Hexadecimal number as a String.
+ * @return The Decimal equivalent as an integer.
+ */
     public static int hexToDecimal(String hex) {
         String hexDigits = "0123456789ABCDEF";
         hex = hex.toUpperCase();
@@ -30,11 +32,12 @@ public final class HexToOct {
     }
 
     /**
-     * Converts a Decimal number to an Octal number.
-     *
-     * @param decimal The Decimal number as an integer.
-     * @return The Octal equivalent as an integer.
-     */
+ *
+ * Converts a Decimal number to an Octal number.
+ *
+ * @param decimal The Decimal number as an integer.
+ * @return The Octal equivalent as an integer.
+ */
     public static int decimalToOctal(int decimal) {
         int octalValue = 0;
         int placeValue = 1;
@@ -50,11 +53,12 @@ public final class HexToOct {
     }
 
     /**
-     * Converts a Hexadecimal number to an Octal number.
-     *
-     * @param hex The Hexadecimal number as a String.
-     * @return The Octal equivalent as an integer.
-     */
+ *
+ * Converts a Hexadecimal number to an Octal number.
+ *
+ * @param hex The Hexadecimal number as a String.
+ * @return The Octal equivalent as an integer.
+ */
     public static int hexToOctal(String hex) {
         int decimalValue = hexToDecimal(hex);
         return decimalToOctal(decimalValue);

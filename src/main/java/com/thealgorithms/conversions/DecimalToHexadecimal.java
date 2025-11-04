@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * This class provides a method to convert a decimal number to a hexadecimal string.
  */
 final class DecimalToHexadecimal {
@@ -13,10 +14,11 @@ final class DecimalToHexadecimal {
     }
 
     /**
-     * Converts a decimal number to a hexadecimal string.
-     * @param decimal the decimal number to convert
-     * @return the hexadecimal representation of the decimal number
-     */
+ *
+ * Converts a decimal number to a hexadecimal string.
+ * @param decimal the decimal number to convert
+ * @return the hexadecimal representation of the decimal number
+ */
     public static String decToHex(int decimal) {
         StringBuilder hexBuilder = new StringBuilder(SIZE_OF_INT_IN_HALF_BYTES);
         for (int i = SIZE_OF_INT_IN_HALF_BYTES - 1; i >= 0; --i) {

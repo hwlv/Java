@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * Base64 is a group of binary-to-text encoding schemes that represent binary data
  * in an ASCII string format by translating it into a radix-64 representation.
  * Each base64 digit represents exactly 6 bits of data.
@@ -28,12 +29,13 @@ public final class Base64 {
     }
 
     /**
-     * Encodes the given byte array to a Base64 encoded string.
-     *
-     * @param input the byte array to encode
-     * @return the Base64 encoded string
-     * @throws IllegalArgumentException if input is null
-     */
+ *
+ * Encodes the given byte array to a Base64 encoded string.
+ *
+ * @param input the byte array to encode
+ * @return the Base64 encoded string
+ * @throws IllegalArgumentException if input is null
+ */
     public static String encode(byte[] input) {
         if (input == null) {
             throw new IllegalArgumentException("Input cannot be null");
@@ -82,12 +84,13 @@ public final class Base64 {
     }
 
     /**
-     * Encodes the given string to a Base64 encoded string using UTF-8 encoding.
-     *
-     * @param input the string to encode
-     * @return the Base64 encoded string
-     * @throws IllegalArgumentException if input is null
-     */
+ *
+ * Encodes the given string to a Base64 encoded string using UTF-8 encoding.
+ *
+ * @param input the string to encode
+ * @return the Base64 encoded string
+ * @throws IllegalArgumentException if input is null
+ */
     public static String encode(String input) {
         if (input == null) {
             throw new IllegalArgumentException("Input cannot be null");
@@ -97,12 +100,13 @@ public final class Base64 {
     }
 
     /**
-     * Decodes the given Base64 encoded string to a byte array.
-     *
-     * @param input the Base64 encoded string to decode
-     * @return the decoded byte array
-     * @throws IllegalArgumentException if input is null or contains invalid Base64 characters
-     */
+ *
+ * Decodes the given Base64 encoded string to a byte array.
+ *
+ * @param input the Base64 encoded string to decode
+ * @return the decoded byte array
+ * @throws IllegalArgumentException if input is null or contains invalid Base64 characters
+ */
     public static byte[] decode(String input) {
         if (input == null) {
             throw new IllegalArgumentException("Input cannot be null");
@@ -156,12 +160,13 @@ public final class Base64 {
     }
 
     /**
-     * Decodes the given Base64 encoded string to a string using UTF-8 encoding.
-     *
-     * @param input the Base64 encoded string to decode
-     * @return the decoded string
-     * @throws IllegalArgumentException if input is null or contains invalid Base64 characters
-     */
+ *
+ * Decodes the given Base64 encoded string to a string using UTF-8 encoding.
+ *
+ * @param input the Base64 encoded string to decode
+ * @return the decoded string
+ * @throws IllegalArgumentException if input is null or contains invalid Base64 characters
+ */
     public static String decodeToString(String input) {
         if (input == null) {
             throw new IllegalArgumentException("Input cannot be null");
@@ -172,12 +177,13 @@ public final class Base64 {
     }
 
     /**
-     * Gets the numeric value of a Base64 character.
-     *
-     * @param c the Base64 character
-     * @return the numeric value (0-63)
-     * @throws IllegalArgumentException if character is not a valid Base64 character
-     */
+ *
+ * Gets the numeric value of a Base64 character.
+ *
+ * @param c the Base64 character
+ * @return the numeric value (0-63)
+ * @throws IllegalArgumentException if character is not a valid Base64 character
+ */
     private static int getBase64Value(char c) {
         if (c >= 'A' && c <= 'Z') {
             return c - 'A';

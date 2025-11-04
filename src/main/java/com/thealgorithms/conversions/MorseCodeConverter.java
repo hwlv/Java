@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * Converts text to Morse code and vice-versa.
  * Text to Morse code: Each letter is separated by a space and each word is separated by a pipe (|).
  * Example: "HELLO WORLD" -> ".... . .-.. .-.. --- | .-- --- .-. .-.. -.."
@@ -55,12 +56,13 @@ public final class MorseCodeConverter {
     }
 
     /**
-     * Converts text to Morse code.
-     * Each letter is separated by a space and each word is separated by a pipe (|).
-     *
-     * @param text The text to convert to Morse code.
-     * @return The Morse code representation of the text.
-     */
+ *
+ * Converts text to Morse code.
+ * Each letter is separated by a space and each word is separated by a pipe (|).
+ *
+ * @param text The text to convert to Morse code.
+ * @return The Morse code representation of the text.
+ */
     public static String textToMorse(String text) {
         StringBuilder morse = new StringBuilder();
         String[] words = text.toUpperCase().split(" ");
@@ -76,12 +78,13 @@ public final class MorseCodeConverter {
     }
 
     /**
-     * Converts Morse code to text.
-     * Each letter is separated by a space and each word is separated by a pipe (|).
-     *
-     * @param morse The Morse code to convert to text.
-     * @return The text representation of the Morse code.
-     */
+ *
+ * Converts Morse code to text.
+ * Each letter is separated by a space and each word is separated by a pipe (|).
+ *
+ * @param morse The Morse code to convert to text.
+ * @return The text representation of the Morse code.
+ */
     public static String morseToText(String morse) {
         StringBuilder text = new StringBuilder();
         String[] words = morse.split(" \\| ");

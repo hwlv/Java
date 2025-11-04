@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * The ParityCheck class provides a method to check the parity of a given number.
  * <p>
  * Parity is a mathematical term that describes the property of an integer's binary representation.
@@ -18,11 +19,12 @@ public final class ParityCheck {
     }
 
     /**
-     * This method checks the parity of the given number.
-     *
-     * @param n the number to check the parity of
-     * @return true if the number has even parity, false otherwise
-     */
+ *
+ * This method checks the parity of the given number.
+ *
+ * @param n the number to check the parity of
+ * @return true if the number has even parity, false otherwise
+ */
     public static boolean checkParity(int n) {
         int count = 0;
         while (n > 0) {

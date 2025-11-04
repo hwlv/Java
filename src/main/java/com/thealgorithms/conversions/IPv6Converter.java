@@ -5,6 +5,7 @@ import java.net.UnknownHostException;
 import java.util.Arrays;
 
 /**
+ *
  * A utility class for converting between IPv6 and IPv4 addresses.
  *
  * - Converts IPv4 to IPv6-mapped IPv6 address.
@@ -18,14 +19,15 @@ public final class IPv6Converter {
     }
 
     /**
-     * Converts an IPv4 address (e.g., "192.0.2.128") to an IPv6-mapped IPv6 address.
-     * Example: IPv4 "192.0.2.128" -> IPv6 "::ffff:192.0.2.128"
-     *
-     * @param ipv4Address The IPv4 address in string format.
-     * @return The corresponding IPv6-mapped IPv6 address.
-     * @throws UnknownHostException If the IPv4 address is invalid.
-     * @throws IllegalArgumentException If the IPv6 address is not a mapped IPv4 address.
-     */
+ *
+ * Converts an IPv4 address (e.g., "192.0.2.128") to an IPv6-mapped IPv6 address.
+ * Example: IPv4 "192.0.2.128" -> IPv6 "::ffff:192.0.2.128"
+ *
+ * @param ipv4Address The IPv4 address in string format.
+ * @return The corresponding IPv6-mapped IPv6 address.
+ * @throws UnknownHostException If the IPv4 address is invalid.
+ * @throws IllegalArgumentException If the IPv6 address is not a mapped IPv4 address.
+ */
     public static String ipv4ToIpv6(String ipv4Address) throws UnknownHostException {
         if (ipv4Address == null || ipv4Address.isEmpty()) {
             throw new UnknownHostException("IPv4 address is empty.");
@@ -52,13 +54,14 @@ public final class IPv6Converter {
     }
 
     /**
-     * Extracts the IPv4 address from an IPv6-mapped IPv6 address.
-     * Example: IPv6 "::ffff:192.0.2.128" -> IPv4 "192.0.2.128"
-     *
-     * @param ipv6Address The IPv6 address in string format.
-     * @return The extracted IPv4 address.
-     * @throws UnknownHostException If the IPv6 address is invalid or not a mapped IPv4 address.
-     */
+ *
+ * Extracts the IPv4 address from an IPv6-mapped IPv6 address.
+ * Example: IPv6 "::ffff:192.0.2.128" -> IPv4 "192.0.2.128"
+ *
+ * @param ipv6Address The IPv6 address in string format.
+ * @return The extracted IPv4 address.
+ * @throws UnknownHostException If the IPv6 address is invalid or not a mapped IPv4 address.
+ */
     public static String ipv6ToIpv4(String ipv6Address) throws UnknownHostException {
         InetAddress ipv6 = InetAddress.getByName(ipv6Address);
         byte[] ipv6Bytes = ipv6.getAddress();
@@ -74,12 +77,13 @@ public final class IPv6Converter {
     }
 
     /**
-     * Helper function to check if the given byte array represents
-     * an IPv6-mapped IPv4 address (prefix 0:0:0:0:0:ffff).
-     *
-     * @param ipv6Bytes Byte array representation of the IPv6 address.
-     * @return True if the address is IPv6-mapped IPv4, otherwise false.
-     */
+ *
+ * Helper function to check if the given byte array represents
+ * an IPv6-mapped IPv4 address (prefix 0:0:0:0:0:ffff).
+ *
+ * @param ipv6Bytes Byte array representation of the IPv6 address.
+ * @return True if the address is IPv6-mapped IPv4, otherwise false.
+ */
     private static boolean isValidIpv6MappedIpv4(byte[] ipv6Bytes) {
         // IPv6-mapped IPv4 addresses are 16 bytes long, with the first 10 bytes set to 0,
         // followed by 0xff, 0xff, and the last 4 bytes representing the IPv4 address.

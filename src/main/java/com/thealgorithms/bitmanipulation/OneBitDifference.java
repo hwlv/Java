@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * This class provides a method to detect if two integers
  * differ by exactly one bit flip.
  *
@@ -15,12 +16,13 @@ public final class OneBitDifference {
     }
 
     /**
-     * Checks if two integers differ by exactly one bit.
-     *
-     * @param x the first integer
-     * @param y the second integer
-     * @return true if x and y differ by exactly one bit, false otherwise
-     */
+ *
+ * Checks if two integers differ by exactly one bit.
+ *
+ * @param x the first integer
+ * @param y the second integer
+ * @return true if x and y differ by exactly one bit, false otherwise
+ */
     public static boolean differByOneBit(int x, int y) {
         if (x == y) {
             return false;

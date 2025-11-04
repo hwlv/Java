@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * Class for converting an octal number to a decimal number. Octal numbers are based on 8, using digits from 0 to 7.
  *
  */
@@ -11,14 +12,15 @@ public final class OctalToDecimal {
     }
 
     /**
-     * Converts a given octal number (as a string) to its decimal representation.
-     * If the input is not a valid octal number (i.e., contains characters other than 0-7),
-     * the method throws an IllegalArgumentException.
-     *
-     * @param inputOctal The octal number as a string
-     * @return The decimal equivalent of the octal number
-     * @throws IllegalArgumentException if the input is not a valid octal number
-     */
+ *
+ * Converts a given octal number (as a string) to its decimal representation.
+ * If the input is not a valid octal number (i.e., contains characters other than 0-7),
+ * the method throws an IllegalArgumentException.
+ *
+ * @param inputOctal The octal number as a string
+ * @return The decimal equivalent of the octal number
+ * @throws IllegalArgumentException if the input is not a valid octal number
+ */
     public static int convertOctalToDecimal(String inputOctal) {
         if (inputOctal == null || inputOctal.isEmpty()) {
             throw new IllegalArgumentException("Input cannot be null or empty");

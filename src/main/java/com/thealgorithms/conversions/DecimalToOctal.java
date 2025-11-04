@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * This class converts Decimal numbers to Octal Numbers
  */
 public final class DecimalToOctal {
@@ -12,12 +13,13 @@ public final class DecimalToOctal {
     }
 
     /**
-     * Converts a decimal number to its octal equivalent.
-     *
-     * @param decimal The decimal number to convert.
-     * @return The octal equivalent as an integer.
-     * @throws IllegalArgumentException if the decimal number is negative.
-     */
+ *
+ * Converts a decimal number to its octal equivalent.
+ *
+ * @param decimal The decimal number to convert.
+ * @return The octal equivalent as an integer.
+ * @throws IllegalArgumentException if the decimal number is negative.
+ */
     public static int convertToOctal(int decimal) {
         if (decimal < 0) {
             throw new IllegalArgumentException("Decimal number cannot be negative.");

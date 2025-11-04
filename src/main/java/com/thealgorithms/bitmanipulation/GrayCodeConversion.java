@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * Gray code is a binary numeral system where two successive values differ in only one bit.
  * This is a simple conversion between binary and Gray code.
  * Example:
@@ -18,21 +19,23 @@ public final class GrayCodeConversion {
     }
 
     /**
-     * Converts a binary number to Gray code.
-     *
-     * @param num The binary number.
-     * @return The corresponding Gray code.
-     */
+ *
+ * Converts a binary number to Gray code.
+ *
+ * @param num The binary number.
+ * @return The corresponding Gray code.
+ */
     public static int binaryToGray(int num) {
         return num ^ (num >> 1);
     }
 
     /**
-     * Converts a Gray code number back to binary.
-     *
-     * @param gray The Gray code number.
-     * @return The corresponding binary number.
-     */
+ *
+ * Converts a Gray code number back to binary.
+ *
+ * @param gray The Gray code number.
+ * @return The corresponding binary number.
+ */
     public static int grayToBinary(int gray) {
         int binary = gray;
         while (gray > 0) {

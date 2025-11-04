@@ -3,6 +3,7 @@ package com.thealgorithms.bitmanipulation;
 import java.math.BigInteger;
 
 /**
+ *
  * Bitwise GCD implementation with full-range support utilities.
  *
  * <p>This class provides a fast binary (Stein's) GCD implementation for {@code long}
@@ -13,13 +14,13 @@ import java.math.BigInteger;
  *
  * <p>Behaviour:
  * <ul>
- *   <li>{@code gcd(long,long)} : returns non-negative {@code long} gcd for inputs whose
- *       absolute values fit in signed {@code long} (i.e., not causing an unsigned 2^63 result).
- *       If the true gcd does not fit in a signed {@code long} (for example gcd(Long.MIN_VALUE,0) = 2^63)
- *       this method will delegate to BigInteger and throw {@link ArithmeticException} if the
- *       BigInteger result does not fit into a signed {@code long}.</li>
- *   <li>{@code gcdBig(BigInteger, BigInteger)} : returns the exact gcd as a {@link BigInteger}
- *       and works for the full signed-64-bit range and beyond.</li>
+ * <li>{@code gcd(long,long)} : returns non-negative {@code long} gcd for inputs whose
+ * absolute values fit in signed {@code long} (i.e., not causing an unsigned 2^63 result).
+ * If the true gcd does not fit in a signed {@code long} (for example gcd(Long.MIN_VALUE,0) = 2^63)
+ * this method will delegate to BigInteger and throw {@link ArithmeticException} if the
+ * BigInteger result does not fit into a signed {@code long}.</li>
+ * <li>{@code gcdBig(BigInteger, BigInteger)} : returns the exact gcd as a {@link BigInteger}
+ * and works for the full signed-64-bit range and beyond.</li>
  * </ul>
  */
 public final class BitwiseGCD {
@@ -28,16 +29,17 @@ public final class BitwiseGCD {
     }
 
     /**
-     * Computes GCD of two long values using Stein's algorithm (binary GCD).
-     * <p>Handles negative inputs. If either input is {@code Long.MIN_VALUE} the
-     * method delegates to the BigInteger implementation and will throw {@link ArithmeticException}
-     * if the result cannot be represented as a signed {@code long}.
-     *
-     * @param a first value (may be negative)
-     * @param b second value (may be negative)
-     * @return non-negative gcd as a {@code long}
-     * @throws ArithmeticException when the exact gcd does not fit into a signed {@code long}
-     */
+ *
+ * Computes GCD of two long values using Stein's algorithm (binary GCD).
+ * <p>Handles negative inputs. If either input is {@code Long.MIN_VALUE} the
+ * method delegates to the BigInteger implementation and will throw {@link ArithmeticException}
+ * if the result cannot be represented as a signed {@code long}.
+ *
+ * @param a first value (may be negative)
+ * @param b second value (may be negative)
+ * @return non-negative gcd as a {@code long}
+ * @throws ArithmeticException when the exact gcd does not fit into a signed {@code long}
+ */
     public static long gcd(long a, long b) {
         // Trivial cases
         if (a == 0L) {
@@ -84,9 +86,10 @@ public final class BitwiseGCD {
     }
 
     /**
-     * Helper to return absolute value of x unless x == Long.MIN_VALUE, in which
-     * case we delegate to BigInteger and throw to indicate overflow.
-     */
+ *
+ * Helper to return absolute value of x unless x == Long.MIN_VALUE, in which
+ * case we delegate to BigInteger and throw to indicate overflow.
+ */
     private static long absOrThrowIfOverflow(long x) {
         if (x == Long.MIN_VALUE) {
             // |Long.MIN_VALUE| = 2^63 which does not fit into signed long
@@ -96,10 +99,11 @@ public final class BitwiseGCD {
     }
 
     /**
-     * Computes GCD for an array of {@code long} values. Returns 0 for empty/null arrays.
-     * If any intermediate gcd cannot be represented in signed long (rare), an ArithmeticException
-     * will be thrown.
-     */
+ *
+ * Computes GCD for an array of {@code long} values. Returns 0 for empty/null arrays.
+ * If any intermediate gcd cannot be represented in signed long (rare), an ArithmeticException
+ * will be thrown.
+ */
     public static long gcd(long... values) {
 
         if (values == null || values.length == 0) {
@@ -116,13 +120,14 @@ public final class BitwiseGCD {
     }
 
     /**
-     * BigInteger-backed gcd that works for the full integer range (and beyond).
-     * This is the recommended method when inputs may be Long.MIN_VALUE or when you
-     * need an exact result even if it is greater than Long.MAX_VALUE.
-     * @param a first value (may be negative)
-     * @param b second value (may be negative)
-     * @return non-negative gcd as a {@link BigInteger}
-     */
+ *
+ * BigInteger-backed gcd that works for the full integer range (and beyond).
+ * This is the recommended method when inputs may be Long.MIN_VALUE or when you
+ * need an exact result even if it is greater than Long.MAX_VALUE.
+ * @param a first value (may be negative)
+ * @param b second value (may be negative)
+ * @return non-negative gcd as a {@link BigInteger}
+ */
     public static BigInteger gcdBig(BigInteger a, BigInteger b) {
 
         if (a == null || b == null) {
@@ -132,15 +137,17 @@ public final class BitwiseGCD {
     }
 
     /**
-     * Convenience overload that accepts signed-64 inputs and returns BigInteger gcd.
-     */
+ *
+ * Convenience overload that accepts signed-64 inputs and returns BigInteger gcd.
+ */
     public static BigInteger gcdBig(long a, long b) {
         return gcdBig(BigInteger.valueOf(a), BigInteger.valueOf(b));
     }
 
     /**
-     * int overload for convenience.
-     */
+ *
+ * int overload for convenience.
+ */
     public static int gcd(int a, int b) {
         return (int) gcd((long) a, (long) b);
     }

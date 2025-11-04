@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * @author Varun Upadhyay (<a href="https://github.com/varunu28">...</a>)
  */
 public final class AnyBaseToDecimal {
@@ -11,13 +12,14 @@ public final class AnyBaseToDecimal {
     }
 
     /**
-     * Convert any radix to a decimal number.
-     *
-     * @param input the string to be converted
-     * @param radix the radix (base) of the input string
-     * @return the decimal equivalent of the input string
-     * @throws NumberFormatException if the input string or radix is invalid
-     */
+ *
+ * Convert any radix to a decimal number.
+ *
+ * @param input the string to be converted
+ * @param radix the radix (base) of the input string
+ * @return the decimal equivalent of the input string
+ * @throws NumberFormatException if the input string or radix is invalid
+ */
     public static int convertToDecimal(String input, int radix) {
         int result = 0;
         int power = 1;
@@ -34,12 +36,13 @@ public final class AnyBaseToDecimal {
     }
 
     /**
-     * Convert a character to its integer value.
-     *
-     * @param character the character to be converted
-     * @return the integer value represented by the character
-     * @throws NumberFormatException if the character is not an uppercase letter or a digit
-     */
+ *
+ * Convert a character to its integer value.
+ *
+ * @param character the character to be converted
+ * @return the integer value represented by the character
+ * @throws NumberFormatException if the character is not an uppercase letter or a digit
+ */
     private static int valOfChar(char character) {
         if (Character.isDigit(character)) {
             return character - CHAR_OFFSET_FOR_DIGIT;

@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * This class converts a Binary number to a Decimal number
  */
 final class BinaryToDecimal {
@@ -10,12 +11,13 @@ final class BinaryToDecimal {
     }
 
     /**
-     * Converts a binary number to its decimal equivalent.
-     *
-     * @param binaryNumber The binary number to convert.
-     * @return The decimal equivalent of the binary number.
-     * @throws IllegalArgumentException If the binary number contains digits other than 0 and 1.
-     */
+ *
+ * Converts a binary number to its decimal equivalent.
+ *
+ * @param binaryNumber The binary number to convert.
+ * @return The decimal equivalent of the binary number.
+ * @throws IllegalArgumentException If the binary number contains digits other than 0 and 1.
+ */
     public static long binaryToDecimal(long binaryNumber) {
         long decimalValue = 0;
         long power = 0;
@@ -32,12 +34,13 @@ final class BinaryToDecimal {
     }
 
     /**
-     * Converts a binary String to its decimal equivalent using bitwise operators.
-     *
-     * @param binary The binary number to convert.
-     * @return The decimal equivalent of the binary number.
-     * @throws IllegalArgumentException If the binary number contains digits other than 0 and 1.
-     */
+ *
+ * Converts a binary String to its decimal equivalent using bitwise operators.
+ *
+ * @param binary The binary number to convert.
+ * @return The decimal equivalent of the binary number.
+ * @throws IllegalArgumentException If the binary number contains digits other than 0 and 1.
+ */
     public static long binaryStringToDecimal(String binary) {
         boolean isNegative = binary.charAt(0) == '-';
         if (isNegative) {

@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * This class provides a method to compute the Two's Complement of a given binary number.
  *
  * <p>In two's complement representation, a binary number's negative value is obtained
@@ -20,17 +21,18 @@ public final class TwosComplement {
     }
 
     /**
-     * Computes the Two's Complement of the given binary string.
-     * Steps:
-     * 1. Compute the One's Complement (invert all bits).
-     * 2. Add 1 to the One's Complement to get the Two's Complement.
-     * 3. Iterate from the rightmost bit to the left, adding 1 and carrying over as needed.
-     * 4. If a carry is still present after the leftmost bit, prepend '1' to handle overflow.
-     *
-     * @param binary The binary number as a string (only '0' and '1' characters allowed).
-     * @return The two's complement of the input binary string as a new binary string.
-     * @throws IllegalArgumentException If the input contains non-binary characters.
-     */
+ *
+ * Computes the Two's Complement of the given binary string.
+ * Steps:
+ * 1. Compute the One's Complement (invert all bits).
+ * 2. Add 1 to the One's Complement to get the Two's Complement.
+ * 3. Iterate from the rightmost bit to the left, adding 1 and carrying over as needed.
+ * 4. If a carry is still present after the leftmost bit, prepend '1' to handle overflow.
+ *
+ * @param binary The binary number as a string (only '0' and '1' characters allowed).
+ * @return The two's complement of the input binary string as a new binary string.
+ * @throws IllegalArgumentException If the input contains non-binary characters.
+ */
     public static String twosComplement(String binary) {
         if (!binary.matches("[01]+")) {
             throw new IllegalArgumentException("Input must contain only '0' and '1'.");

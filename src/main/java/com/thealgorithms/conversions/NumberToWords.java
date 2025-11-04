@@ -3,10 +3,11 @@ package com.thealgorithms.conversions;
 import java.math.BigDecimal;
 
 /**
- A Java-based utility for converting numeric values into their English word
- representations. Whether you need to convert a small number, a large number
- with millions and billions, or even a number with decimal places, this utility
- has you covered.
+ *
+ * A Java-based utility for converting numeric values into their English word
+ * representations. Whether you need to convert a small number, a large number
+ * with millions and billions, or even a number with decimal places, this utility
+ * has you covered.
  *
  */
 public final class NumberToWords {

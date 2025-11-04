@@ -3,6 +3,7 @@ package com.thealgorithms.conversions;
 import java.util.Arrays;
 
 /**
+ *
  * The RGB color model is an additive color model in which red, green, and blue
  * light are added together in various ways to reproduce a broad array of
  * colors. The name of the model comes from the initials of the three additive
@@ -48,13 +49,14 @@ public final class RgbHsvConversion {
     }
 
     /**
-     * Conversion from the HSV-representation to the RGB-representation.
-     *
-     * @param hue Hue of the color.
-     * @param saturation Saturation of the color.
-     * @param value Brightness-value of the color.
-     * @return The tuple of RGB-components.
-     */
+ *
+ * Conversion from the HSV-representation to the RGB-representation.
+ *
+ * @param hue Hue of the color.
+ * @param saturation Saturation of the color.
+ * @param value Brightness-value of the color.
+ * @return The tuple of RGB-components.
+ */
     public static int[] hsvToRgb(double hue, double saturation, double value) {
         if (hue < 0 || hue > 360) {
             throw new IllegalArgumentException("hue should be between 0 and 360");
@@ -77,13 +79,14 @@ public final class RgbHsvConversion {
     }
 
     /**
-     * Conversion from the RGB-representation to the HSV-representation.
-     *
-     * @param red Red-component of the color.
-     * @param green Green-component of the color.
-     * @param blue Blue-component of the color.
-     * @return The tuple of HSV-components.
-     */
+ *
+ * Conversion from the RGB-representation to the HSV-representation.
+ *
+ * @param red Red-component of the color.
+ * @param green Green-component of the color.
+ * @param blue Blue-component of the color.
+ * @return The tuple of HSV-components.
+ */
     public static double[] rgbToHsv(int red, int green, int blue) {
         if (red < 0 || red > 255) {
             throw new IllegalArgumentException("red should be between 0 and 255");

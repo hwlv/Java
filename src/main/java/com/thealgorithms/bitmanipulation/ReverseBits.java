@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * This class provides a method to reverse the bits of a 32-bit integer.
  * Reversing the bits means that the least significant bit (LSB) becomes
  * the most significant bit (MSB) and vice versa.
@@ -23,11 +24,12 @@ public final class ReverseBits {
     }
 
     /**
-     * Reverses the bits of a 32-bit integer.
-     *
-     * @param n the integer whose bits are to be reversed
-     * @return the integer obtained by reversing the bits of the input
-     */
+ *
+ * Reverses the bits of a 32-bit integer.
+ *
+ * @param n the integer whose bits are to be reversed
+ * @return the integer obtained by reversing the bits of the input
+ */
     public static int reverseBits(int n) {
         int result = 0;
         int bitCount = 32;

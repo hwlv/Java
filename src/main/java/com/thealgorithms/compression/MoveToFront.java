@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 /**
+ *
  * Implementation of the Move-to-Front (MTF) transform and its inverse.
  * <p>
  * MTF is a data transformation algorithm that encodes each symbol in the input
@@ -23,13 +24,13 @@ import java.util.stream.Collectors;
  *
  * <p><b>How it works:</b>
  * <ol>
- *   <li>Maintain a list of symbols (the alphabet), initially in a fixed order</li>
- *   <li>For each input symbol:
- *     <ul>
- *       <li>Output its current index in the list</li>
- *       <li>Move that symbol to the front of the list</li>
- *     </ul>
- *   </li>
+ * <li>Maintain a list of symbols (the alphabet), initially in a fixed order</li>
+ * <li>For each input symbol:
+ * <ul>
+ * <li>Output its current index in the list</li>
+ * <li>Move that symbol to the front of the list</li>
+ * </ul>
+ * </li>
  * </ol>
  * This means frequently occurring symbols quickly move to the front and are encoded
  * with small indices (often 0), while rare symbols remain near the back.
@@ -37,8 +38,8 @@ import java.util.stream.Collectors;
  *
  * <p><b>Time Complexity:</b>
  * <ul>
- *   <li>Forward transform: O(n × m) where n is input length and m is alphabet size</li>
- *   <li>Inverse transform: O(n × m)</li>
+ * <li>Forward transform: O(n × m) where n is input length and m is alphabet size</li>
+ * <li>Inverse transform: O(n × m)</li>
  * </ul>
  * Note: Using {@link LinkedList} for O(1) insertions and O(m) search operations.
  * </p>
@@ -67,27 +68,28 @@ public final class MoveToFront {
     }
 
     /**
-     * Performs the forward Move-to-Front transform.
-     * <p>
-     * Converts the input string into a list of integers, where each integer represents
-     * the position of the corresponding character in a dynamically-maintained alphabet list.
-     * </p>
-     *
-     * <p><b>Note:</b> All characters in the input text must exist in the provided alphabet,
-     * otherwise an {@link IllegalArgumentException} is thrown. The alphabet should contain
-     * all unique characters that may appear in the input.</p>
-     *
-     * @param text the input string to transform; if empty, returns an empty list
-     * @param initialAlphabet a string containing the initial ordered set of symbols
-     *                        (e.g., "$abn" or the full ASCII set); must not be empty
-     *                        when {@code text} is non-empty
-     * @return a list of integers representing the transformed data, where each integer
-     *         is the index of the corresponding input character in the current alphabet state
-     * @throws IllegalArgumentException if {@code text} is non-empty and {@code initialAlphabet}
-     *                                  is {@code null} or empty
-     * @throws IllegalArgumentException if any character in {@code text} is not found in
-     *                                  {@code initialAlphabet}
-     */
+ *
+ * Performs the forward Move-to-Front transform.
+ * <p>
+ * Converts the input string into a list of integers, where each integer represents
+ * the position of the corresponding character in a dynamically-maintained alphabet list.
+ * </p>
+ *
+ * <p><b>Note:</b> All characters in the input text must exist in the provided alphabet,
+ * otherwise an {@link IllegalArgumentException} is thrown. The alphabet should contain
+ * all unique characters that may appear in the input.</p>
+ *
+ * @param text the input string to transform; if empty, returns an empty list
+ * @param initialAlphabet a string containing the initial ordered set of symbols
+ * (e.g., "$abn" or the full ASCII set); must not be empty
+ * when {@code text} is non-empty
+ * @return a list of integers representing the transformed data, where each integer
+ * is the index of the corresponding input character in the current alphabet state
+ * @throws IllegalArgumentException if {@code text} is non-empty and {@code initialAlphabet}
+ * is {@code null} or empty
+ * @throws IllegalArgumentException if any character in {@code text} is not found in
+ * {@code initialAlphabet}
+ */
     public static List<Integer> transform(String text, String initialAlphabet) {
         if (text == null || text.isEmpty()) {
             return new ArrayList<>();
@@ -118,24 +120,25 @@ public final class MoveToFront {
     }
 
     /**
-     * Performs the inverse Move-to-Front transform.
-     * <p>
-     * Reconstructs the original string from the list of indices produced by the
-     * forward transform. This requires the exact same initial alphabet that was
-     * used in the forward transform.
-     * </p>
-     *
-     * <p><b>Important:</b> The {@code initialAlphabet} parameter must be identical
-     * to the one used in the forward transform, including character order, or the
-     * output will be incorrect.</p>
-     *
-     * @param indices The list of integers from the forward transform.
-     * @param initialAlphabet the exact same initial alphabet string used for the forward transform;
-     *                        if {@code null} or empty, returns an empty string
-     * @return the original, untransformed string
-     * @throws IllegalArgumentException if any index in {@code indices} is negative or
-     *                                  exceeds the current alphabet size
-     */
+ *
+ * Performs the inverse Move-to-Front transform.
+ * <p>
+ * Reconstructs the original string from the list of indices produced by the
+ * forward transform. This requires the exact same initial alphabet that was
+ * used in the forward transform.
+ * </p>
+ *
+ * <p><b>Important:</b> The {@code initialAlphabet} parameter must be identical
+ * to the one used in the forward transform, including character order, or the
+ * output will be incorrect.</p>
+ *
+ * @param indices The list of integers from the forward transform.
+ * @param initialAlphabet the exact same initial alphabet string used for the forward transform;
+ * if {@code null} or empty, returns an empty string
+ * @return the original, untransformed string
+ * @throws IllegalArgumentException if any index in {@code indices} is negative or
+ * exceeds the current alphabet size
+ */
     public static String inverseTransform(Collection<Integer> indices, String initialAlphabet) {
         if (indices == null || indices.isEmpty() || initialAlphabet == null || initialAlphabet.isEmpty()) {
             return "";

@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * Converts turkish character to latin character
  *
  * @author Özgün Gökşenli
@@ -10,15 +11,17 @@ public final class TurkishToLatinConversion {
     }
 
     /**
-     * This method converts a turkish character to latin character.
-     * Steps:
-     * 1. Define turkish characters and their corresponding latin characters
-     * 2. Replace all turkish characters with their corresponding latin characters
-     * 3. Return the converted string
-     *
-     * @param param String paramter
-     * @return String
-     */
+ *
+ * This method converts a turkish character to latin character.
+ * Steps:
+ * 1. Define turkish characters and their corresponding latin characters
+ * 2. Replace all turkish characters with their corresponding latin characters
+ * 3. Return the converted string
+ *
+ * @param param String paramter
+ * @return String
+ * @返回 字符串
+ */
     public static String convertTurkishToLatin(String param) {
         char[] turkishChars = new char[] {
             0x131,

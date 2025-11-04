@@ -9,12 +9,13 @@ public final class BinaryToOctal {
     }
 
     /**
-     * This method converts a binary number to an octal number.
-     *
-     * @param binary The binary number
-     * @return The octal number
-     * @throws IllegalArgumentException if the input is not a valid binary number
-     */
+ *
+ * This method converts a binary number to an octal number.
+ *
+ * @param binary The binary number
+ * @return The octal number
+ * @throws IllegalArgumentException if the input is not a valid binary number
+ */
     public static String convertBinaryToOctal(int binary) {
         if (binary == 0) {
             return "0";

@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
+ *
  * An implementation of the Arithmetic Coding algorithm.
  *
  * <p>
@@ -45,12 +46,13 @@ public final class ArithmeticCoding {
     }
 
     /**
-     * Compresses a string using the Arithmetic Coding algorithm.
-     *
-     * @param uncompressed The string to be compressed.
-     * @return The compressed representation as a BigDecimal number.
-     * @throws IllegalArgumentException if the input string is null or empty.
-     */
+ *
+ * Compresses a string using the Arithmetic Coding algorithm.
+ *
+ * @param uncompressed The string to be compressed.
+ * @return The compressed representation as a BigDecimal number.
+ * @throws IllegalArgumentException if the input string is null or empty.
+ */
     public static BigDecimal compress(String uncompressed) {
         if (uncompressed == null || uncompressed.isEmpty()) {
             throw new IllegalArgumentException("Input string cannot be null or empty.");
@@ -73,13 +75,14 @@ public final class ArithmeticCoding {
     }
 
     /**
-     * Decompresses a BigDecimal number back into the original string.
-     *
-     * @param compressed       The compressed BigDecimal number.
-     * @param length           The length of the original uncompressed string.
-     * @param probabilityTable The probability table used during compression.
-     * @return The original, uncompressed string.
-     */
+ *
+ * Decompresses a BigDecimal number back into the original string.
+ *
+ * @param compressed       The compressed BigDecimal number.
+ * @param length           The length of the original uncompressed string.
+ * @param probabilityTable The probability table used during compression.
+ * @return The original, uncompressed string.
+ */
     public static String decompress(BigDecimal compressed, int length, Map<Character, Symbol> probabilityTable) {
         StringBuilder decompressed = new StringBuilder();
 
@@ -118,13 +121,14 @@ public final class ArithmeticCoding {
     }
 
     /**
-     * Calculates the frequency and probability range for each character in the
-     * input string in a deterministic order.
-     *
-     * @param text The input string.
-     * @return A map from each character to a Symbol object containing its
-     * probability range.
-     */
+ *
+ * Calculates the frequency and probability range for each character in the
+ * input string in a deterministic order.
+ *
+ * @param text The input string.
+ * @return A map from each character to a Symbol object containing its
+ * probability range.
+ */
     public static Map<Character, Symbol> calculateProbabilities(String text) {
         Map<Character, Integer> frequencies = new HashMap<>();
         for (char c : text.toCharArray()) {
@@ -150,8 +154,9 @@ public final class ArithmeticCoding {
     }
 
     /**
-     * Helper class to store the probability range [low, high) for a symbol.
-     */
+ *
+ * Helper class to store the probability range [low, high) for a symbol.
+ */
     public record Symbol(BigDecimal low, BigDecimal high) {
     }
 }

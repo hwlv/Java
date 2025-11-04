@@ -3,6 +3,7 @@ package com.thealgorithms.conversions;
 import java.util.Map;
 
 /**
+ *
  * A utility class to convert integers to their English word representation.
  *
  * <p>The class supports conversion of numbers from 0 to 2,147,483,647
@@ -12,14 +13,14 @@ import java.util.Map;
  *
  * <h2>Example Usage</h2>
  * <pre>
- *   IntegerToEnglish.integerToEnglishWords(12345);
- *   // Output: "Twelve Thousand Three Hundred Forty Five"
+ * IntegerToEnglish.integerToEnglishWords(12345);
+ * // Output: "Twelve Thousand Three Hundred Forty Five"
  * </pre>
  *
  * <p>This class uses two maps:</p>
  * <ul>
- *   <li>BASE_NUMBERS_MAP: Holds English words for numbers 0-20, multiples of 10 up to 90, and 100.</li>
- *   <li>THOUSAND_POWER_MAP: Maps powers of 1000 (e.g., Thousand, Million, Billion).</li>
+ * <li>BASE_NUMBERS_MAP: Holds English words for numbers 0-20, multiples of 10 up to 90, and 100.</li>
+ * <li>THOUSAND_POWER_MAP: Maps powers of 1000 (e.g., Thousand, Million, Billion).</li>
  * </ul>
  */
 public final class IntegerToEnglish {
@@ -34,11 +35,12 @@ public final class IntegerToEnglish {
     }
 
     /**
-     * Converts numbers less than 1000 into English words.
-     *
-     * @param number the integer value (0-999) to convert
-     * @return the English word representation of the input number
-     */
+ *
+ * Converts numbers less than 1000 into English words.
+ *
+ * @param number the integer value (0-999) to convert
+ * @return the English word representation of the input number
+ */
     private static String convertToWords(int number) {
         int remainder = number % 100;
         StringBuilder result = new StringBuilder();
@@ -70,11 +72,12 @@ public final class IntegerToEnglish {
     }
 
     /**
-     * Converts a non-negative integer to its English word representation.
-     *
-     * @param number the integer to convert (0-2,147,483,647)
-     * @return the English word representation of the input number
-     */
+ *
+ * Converts a non-negative integer to its English word representation.
+ *
+ * @param number the integer to convert (0-2,147,483,647)
+ * @return the English word representation of the input number
+ */
     public static String integerToEnglishWords(int number) {
         if (number == 0) {
             return "Zero";

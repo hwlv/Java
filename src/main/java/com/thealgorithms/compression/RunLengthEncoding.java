@@ -1,6 +1,7 @@
 package com.thealgorithms.compression;
 
 /**
+ *
  * An implementation of the Run-Length Encoding (RLE) algorithm.
  *
  * <p>Run-Length Encoding is a simple form of lossless data compression in which
@@ -26,17 +27,19 @@ package com.thealgorithms.compression;
 public final class RunLengthEncoding {
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private RunLengthEncoding() {
     }
 
     /**
-     * Compresses a string using the Run-Length Encoding algorithm.
-     *
-     * @param text The string to be compressed. Must not be null.
-     * @return The compressed string. Returns an empty string if the input is empty.
-     */
+ *
+ * Compresses a string using the Run-Length Encoding algorithm.
+ *
+ * @param text The string to be compressed. Must not be null.
+ * @return The compressed string. Returns an empty string if the input is empty.
+ */
     public static String compress(String text) {
         if (text == null || text.isEmpty()) {
             return "";
@@ -59,11 +62,12 @@ public final class RunLengthEncoding {
     }
 
     /**
-     * Decompresses a string that was compressed using the Run-Length Encoding algorithm.
-     *
-     * @param compressedText The compressed string. Must not be null.
-     * @return The original, uncompressed string.
-     */
+ *
+ * Decompresses a string that was compressed using the Run-Length Encoding algorithm.
+ *
+ * @param compressedText The compressed string. Must not be null.
+ * @return The original, uncompressed string.
+ */
     public static String decompress(String compressedText) {
         if (compressedText == null || compressedText.isEmpty()) {
             return "";

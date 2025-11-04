@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * A utility class for performing single-bit operations on integers.
  * These operations include flipping, setting, clearing, and getting
  * individual bits at specified positions.
@@ -23,45 +24,49 @@ public final class SingleBitOperations {
     }
 
     /**
-     * Flips (toggles) the bit at the specified position.
-     *
-     * @param num the input number
-     * @param bit the position of the bit to flip (0-indexed)
-     * @return the new number after flipping the specified bit
-     */
+ *
+ * Flips (toggles) the bit at the specified position.
+ *
+ * @param num the input number
+ * @param bit the position of the bit to flip (0-indexed)
+ * @return the new number after flipping the specified bit
+ */
     public static int flipBit(final int num, final int bit) {
         return num ^ (1 << bit);
     }
 
     /**
-     * Sets the bit at the specified position to 1.
-     *
-     * @param num the input number
-     * @param bit the position of the bit to set (0-indexed)
-     * @return the new number after setting the specified bit to 1
-     */
+ *
+ * Sets the bit at the specified position to 1.
+ *
+ * @param num the input number
+ * @param bit the position of the bit to set (0-indexed)
+ * @return the new number after setting the specified bit to 1
+ */
     public static int setBit(final int num, final int bit) {
         return num | (1 << bit);
     }
 
     /**
-     * Clears the bit at the specified position (sets it to 0).
-     *
-     * @param num the input number
-     * @param bit the position of the bit to clear (0-indexed)
-     * @return the new number after clearing the specified bit
-     */
+ *
+ * Clears the bit at the specified position (sets it to 0).
+ *
+ * @param num the input number
+ * @param bit the position of the bit to clear (0-indexed)
+ * @return the new number after clearing the specified bit
+ */
     public static int clearBit(final int num, final int bit) {
         return num & ~(1 << bit);
     }
 
     /**
-     * Gets the bit value (0 or 1) at the specified position.
-     *
-     * @param num the input number
-     * @param bit the position of the bit to retrieve (0-indexed)
-     * @return 1 if the bit is set, 0 otherwise
-     */
+ *
+ * Gets the bit value (0 or 1) at the specified position.
+ *
+ * @param num the input number
+ * @param bit the position of the bit to retrieve (0-indexed)
+ * @return 1 if the bit is set, 0 otherwise
+ */
     public static int getBit(final int num, final int bit) {
         return (num >> bit) & 1;
     }

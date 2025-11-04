@@ -8,11 +8,12 @@ import java.util.Collection;
 import java.util.List;
 
 /**
- A Java-based utility for converting English word representations of numbers
- into their numeric form. This utility supports whole numbers, decimals,
- large values up to trillions, and even scientific notation where applicable.
- It ensures accurate parsing while handling edge cases like negative numbers,
- improper word placements, and ambiguous inputs.
+ *
+ * A Java-based utility for converting English word representations of numbers
+ * into their numeric form. This utility supports whole numbers, decimals,
+ * large values up to trillions, and even scientific notation where applicable.
+ * It ensures accurate parsing while handling edge cases like negative numbers,
+ * improper word placements, and ambiguous inputs.
  *
  */
 

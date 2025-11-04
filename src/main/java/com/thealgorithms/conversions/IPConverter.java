@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * Converts an IPv4 address to its binary equivalent and vice-versa.
  * IP to Binary: Converts an IPv4 address to its binary equivalent.
  * Example: 127.3.4.5 -> 01111111.00000011.00000100.00000101
@@ -15,10 +16,11 @@ public final class IPConverter {
     }
 
     /**
-     * Converts an IPv4 address to its binary equivalent.
-     * @param ip The IPv4 address to convert.
-     * @return The binary equivalent of the IPv4 address.
-     */
+ *
+ * Converts an IPv4 address to its binary equivalent.
+ * @param ip The IPv4 address to convert.
+ * @return The binary equivalent of the IPv4 address.
+ */
     public static String ipToBinary(String ip) {
         StringBuilder binary = new StringBuilder();
         for (String octet : ip.split("\\.")) {
@@ -28,10 +30,11 @@ public final class IPConverter {
     }
 
     /**
-     * Converts a single octet to its 8-bit binary representation.
-     * @param octet The octet to convert (0-255).
-     * @return The 8-bit binary representation as a String.
-     */
+ *
+ * Converts a single octet to its 8-bit binary representation.
+ * @param octet The octet to convert (0-255).
+ * @return The 8-bit binary representation as a String.
+ */
     private static String octetToBinary(int octet) {
         char[] binary = {'0', '0', '0', '0', '0', '0', '0', '0'};
         for (int i = 7; i >= 0; i--) {
@@ -44,10 +47,11 @@ public final class IPConverter {
     }
 
     /**
-     * Converts a binary equivalent to an IPv4 address.
-     * @param binary The binary equivalent to convert.
-     * @return The IPv4 address of the binary equivalent.
-     */
+ *
+ * Converts a binary equivalent to an IPv4 address.
+ * @param binary The binary equivalent to convert.
+ * @return The IPv4 address of the binary equivalent.
+ */
     public static String binaryToIP(String binary) {
         StringBuilder ip = new StringBuilder();
         for (String octet : binary.split("\\.")) {

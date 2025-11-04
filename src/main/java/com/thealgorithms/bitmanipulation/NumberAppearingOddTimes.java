@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * This class provides a method to find the element that appears an
  * odd number of times in an array. All other elements in the array
  * must appear an even number of times for the logic to work.
@@ -25,12 +26,13 @@ public final class NumberAppearingOddTimes {
     }
 
     /**
-     * Finds the element in the array that appears an odd number of times.
-     *
-     * @param arr the input array containing integers, where all elements
-     *            except one appear an even number of times.
-     * @return the integer that appears an odd number of times.
-     */
+ *
+ * Finds the element in the array that appears an odd number of times.
+ *
+ * @param arr the input array containing integers, where all elements
+ * except one appear an even number of times.
+ * @return the integer that appears an odd number of times.
+ */
     public static int findOddOccurrence(int[] arr) {
         int result = 0;
         for (int num : arr) {

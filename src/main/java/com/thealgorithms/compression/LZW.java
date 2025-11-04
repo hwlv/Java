@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
+ *
  * An implementation of the Lempel-Ziv-Welch (LZW) algorithm.
  *
  * <p>
@@ -42,18 +43,20 @@ import java.util.Map;
 public final class LZW {
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private LZW() {
     }
 
     /**
-     * Compresses a string using the LZW algorithm.
-     *
-     * @param uncompressed The string to be compressed. Can be null.
-     * @return A list of integers representing the compressed data. Returns an empty
-     * list if the input is null or empty.
-     */
+ *
+ * Compresses a string using the LZW algorithm.
+ *
+ * @param uncompressed The string to be compressed. Can be null.
+ * @return A list of integers representing the compressed data. Returns an empty
+ * list if the input is null or empty.
+ */
     public static List<Integer> compress(String uncompressed) {
         if (uncompressed == null || uncompressed.isEmpty()) {
             return new ArrayList<>();
@@ -89,13 +92,15 @@ public final class LZW {
     }
 
     /**
-     * Decompresses a list of integers back into a string using the LZW algorithm.
-     *
-     * @param compressed A list of integers representing the compressed data. Can be
-     *                   null.
-     * @return The original, uncompressed string. Returns an empty string if the
-     * input is null or empty.
-     */
+ *
+ * Decompresses a list of integers back into a string using the LZW algorithm.
+ *
+ * @param compressed A list of integers representing the compressed data. Can be
+ * null.
+ * 空值的.
+ * @return The original, uncompressed string. Returns an empty string if the
+ * input is null or empty.
+ */
     public static String decompress(List<Integer> compressed) {
         if (compressed == null || compressed.isEmpty()) {
             return "";

@@ -3,6 +3,7 @@ package com.thealgorithms.bitmanipulation;
 import java.util.List;
 
 /**
+ *
  * Implements various Boolean algebra gates (AND, OR, NOT, XOR, NAND, NOR)
  */
 public final class BooleanAlgebraGates {
@@ -12,22 +13,25 @@ public final class BooleanAlgebraGates {
     }
 
     /**
-     * Represents a Boolean gate that takes multiple inputs and returns a result.
-     */
+ *
+ * Represents a Boolean gate that takes multiple inputs and returns a result.
+ */
     interface BooleanGate {
         /**
-         * Evaluates the gate with the given inputs.
-         *
-         * @param inputs The input values for the gate.
-         * @return The result of the evaluation.
-         */
+ *
+ * Evaluates the gate with the given inputs.
+ *
+ * @param inputs The input values for the gate.
+ * @return The result of the evaluation.
+ */
         boolean evaluate(List<Boolean> inputs);
     }
 
     /**
-     * AND Gate implementation.
-     * Returns true if all inputs are true; otherwise, false.
-     */
+ *
+ * AND Gate implementation.
+ * Returns true if all inputs are true; otherwise, false.
+ */
     static class ANDGate implements BooleanGate {
         @Override
         public boolean evaluate(List<Boolean> inputs) {
@@ -41,9 +45,10 @@ public final class BooleanAlgebraGates {
     }
 
     /**
-     * OR Gate implementation.
-     * Returns true if at least one input is true; otherwise, false.
-     */
+ *
+ * OR Gate implementation.
+ * Returns true if at least one input is true; otherwise, false.
+ */
     static class ORGate implements BooleanGate {
         @Override
         public boolean evaluate(List<Boolean> inputs) {
@@ -57,25 +62,28 @@ public final class BooleanAlgebraGates {
     }
 
     /**
-     * NOT Gate implementation (Unary operation).
-     * Negates a single input value.
-     */
+ *
+ * NOT Gate implementation (Unary operation).
+ * Negates a single input value.
+ */
     static class NOTGate {
         /**
-         * Evaluates the negation of the input.
-         *
-         * @param input The input value to be negated.
-         * @return The negated value.
-         */
+ *
+ * Evaluates the negation of the input.
+ *
+ * @param input The input value to be negated.
+ * @return The negated value.
+ */
         public boolean evaluate(boolean input) {
             return !input;
         }
     }
 
     /**
-     * XOR Gate implementation.
-     * Returns true if an odd number of inputs are true; otherwise, false.
-     */
+ *
+ * XOR Gate implementation.
+ * Returns true if an odd number of inputs are true; otherwise, false.
+ */
     static class XORGate implements BooleanGate {
         @Override
         public boolean evaluate(List<Boolean> inputs) {
@@ -88,9 +96,10 @@ public final class BooleanAlgebraGates {
     }
 
     /**
-     * NAND Gate implementation.
-     * Returns true if at least one input is false; otherwise, false.
-     */
+ *
+ * NAND Gate implementation.
+ * Returns true if at least one input is false; otherwise, false.
+ */
     static class NANDGate implements BooleanGate {
         @Override
         public boolean evaluate(List<Boolean> inputs) {
@@ -99,9 +108,10 @@ public final class BooleanAlgebraGates {
     }
 
     /**
-     * NOR Gate implementation.
-     * Returns true if all inputs are false; otherwise, false.
-     */
+ *
+ * NOR Gate implementation.
+ * Returns true if all inputs are false; otherwise, false.
+ */
     static class NORGate implements BooleanGate {
         @Override
         public boolean evaluate(List<Boolean> inputs) {

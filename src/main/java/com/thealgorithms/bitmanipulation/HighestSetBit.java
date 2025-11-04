@@ -3,6 +3,7 @@ package com.thealgorithms.bitmanipulation;
 import java.util.Optional;
 
 /**
+ *
  * Find Highest Set Bit
  *
  * This class provides a utility method to calculate the position of the highest
@@ -23,17 +24,18 @@ public final class HighestSetBit {
     }
 
     /**
-     * Finds the highest (most significant) set bit in the given integer.
-     * The method returns the position (index) of the highest set bit as an {@link Optional}.
-     *
-     * - If the number is 0, no bits are set, and the method returns {@link Optional#empty()}.
-     * - If the number is negative, the method throws {@link IllegalArgumentException}.
-     *
-     * @param num The input integer for which the highest set bit is to be found. It must be non-negative.
-     * @return An {@link Optional} containing the index of the highest set bit (zero-based).
-     *         Returns {@link Optional#empty()} if the number is 0.
-     * @throws IllegalArgumentException if the input number is negative.
-     */
+ *
+ * Finds the highest (most significant) set bit in the given integer.
+ * The method returns the position (index) of the highest set bit as an {@link Optional}.
+ *
+ * - If the number is 0, no bits are set, and the method returns {@link Optional#empty()}.
+ * - If the number is negative, the method throws {@link IllegalArgumentException}.
+ *
+ * @param num The input integer for which the highest set bit is to be found. It must be non-negative.
+ * @return An {@link Optional} containing the index of the highest set bit (zero-based).
+ * Returns {@link Optional#empty()} if the number is 0.
+ * @throws IllegalArgumentException if the input number is negative.
+ */
     public static Optional<Integer> findHighestSetBit(int num) {
         if (num < 0) {
             throw new IllegalArgumentException("Input cannot be negative");

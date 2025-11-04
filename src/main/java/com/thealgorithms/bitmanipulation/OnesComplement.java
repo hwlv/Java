@@ -1,11 +1,12 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * @author - https://github.com/Monk-AbhinayVerma
  * @Wikipedia - https://en.wikipedia.org/wiki/Ones%27_complement
- *            The class OnesComplement computes the complement of binary number
- *            and returns
- *            the complemented binary string.
+ * The class OnesComplement computes the complement of binary number
+ * and returns
+ * the complemented binary string.
  * @return the complimented binary string
  */
 public final class OnesComplement {
@@ -13,12 +14,13 @@ public final class OnesComplement {
     }
 
     /**
-     * Returns the 1's complement of a binary string.
-     *
-     * @param binary A string representing a binary number (e.g., "1010").
-     * @return A string representing the 1's complement.
-     * @throws IllegalArgumentException if the input is null or contains characters other than '0' or '1'.
-     */
+ *
+ * Returns the 1's complement of a binary string.
+ *
+ * @param binary A string representing a binary number (e.g., "1010").
+ * @return A string representing the 1's complement.
+ * @throws IllegalArgumentException if the input is null or contains characters other than '0' or '1'.
+ */
     public static String onesComplement(String binary) {
         if (binary == null || binary.isEmpty()) {
             throw new IllegalArgumentException("Input must be a non-empty binary string.");

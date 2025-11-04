@@ -8,20 +8,26 @@ import java.util.List;
 import java.util.Random;
 
 /**
+ *
  * Randomized Closest Pair of Points Algorithm
+ * randomized closest 键值对 of points 算法
  *
  * Use Case:
  * - Efficiently finds the closest pair of points in a 2D plane.
+ * - efficiently finds the closest 键值对 of points in a 2d plane.
  * - Applicable in computational geometry, clustering, and graphics.
  *
  * Time Complexity:
+ * 时间复杂度:
  * - Expected: O(n log n) using randomized divide and conquer
+ * - expected: o(n log n) using randomized 分治
  *
- * @see <a href="https://en.wikipedia.org/wiki/Closest_pair_of_points_problem">Closest Pair of Points - Wikipedia</a>
+ * @see <a href="https:// en.wikipedia.org/wiki/Closest_pair_of_points_problem">Closest Pair of Points - Wikipedia</a> / en.wikipedia.org/wiki/closest_pair_of_points_problem">closest 键值对 of points - wikipedia</a>
+ * @see <a href="https://en.wikipedia.org/wiki/closest_pair_of_points_problem">closest 键值对 of points - wikipedia</a>
  */
 public final class RandomizedClosestPair {
 
-    // Prevent instantiation of utility class
+    // Prevent instantiation of utility class / prevent instantiation of 工具 类
     private RandomizedClosestPair() {
         throw new UnsupportedOperationException("Utility class");
     }

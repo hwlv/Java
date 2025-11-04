@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * An implementation of the Lempel-Ziv 77 (LZ77) compression algorithm.
  * <p>
  * LZ77 is a lossless data compression algorithm that works by finding repeated
@@ -35,22 +36,24 @@ public final class LZ77 {
     }
 
     /**
-     * Represents a token in the LZ77 compressed output.
-     * Stores the offset back into the window, the length of the match,
-     * and the next character after the match (or END_OF_STREAM if at end).
-     */
+ *
+ * Represents a token in the LZ77 compressed output.
+ * Stores the offset back into the window, the length of the match,
+ * and the next character after the match (or END_OF_STREAM if at end).
+ */
     public record Token(int offset, int length, char nextChar) {
     }
 
     /**
-     * Compresses the input text using the LZ77 algorithm.
-     *
-     * @param text The input string to compress. Must not be null.
-     * @param windowSize The size of the sliding window (search buffer). Must be positive.
-     * @param lookaheadBufferSize The size of the lookahead buffer. Must be positive.
-     * @return A list of {@link Token} objects representing the compressed data.
-     * @throws IllegalArgumentException if windowSize or lookaheadBufferSize are not positive.
-     */
+ *
+ * Compresses the input text using the LZ77 algorithm.
+ *
+ * @param text The input string to compress. Must not be null.
+ * @param windowSize The size of the sliding window (search buffer). Must be positive.
+ * @param lookaheadBufferSize The size of the lookahead buffer. Must be positive.
+ * @return A list of {@link Token} objects representing the compressed data.
+ * @throws IllegalArgumentException if windowSize or lookaheadBufferSize are not positive.
+ */
     public static List<Token> compress(String text, int windowSize, int lookaheadBufferSize) {
         if (text == null) {
             return new ArrayList<>();
@@ -124,21 +127,23 @@ public final class LZ77 {
     }
 
     /**
-     * Compresses the input text using the LZ77 algorithm with default buffer sizes.
-     *
-     * @param text The input string to compress. Must not be null.
-     * @return A list of {@link Token} objects representing the compressed data.
-     */
+ *
+ * Compresses the input text using the LZ77 algorithm with default buffer sizes.
+ *
+ * @param text The input string to compress. Must not be null.
+ * @return A list of {@link Token} objects representing the compressed data.
+ */
     public static List<Token> compress(String text) {
         return compress(text, DEFAULT_WINDOW_SIZE, DEFAULT_LOOKAHEAD_BUFFER_SIZE);
     }
 
     /**
-     * Decompresses a list of LZ77 tokens back into the original string.
-     *
-     * @param compressedData The list of {@link Token} objects. Must not be null.
-     * @return The original, uncompressed string.
-     */
+ *
+ * Decompresses a list of LZ77 tokens back into the original string.
+ *
+ * @param compressedData The list of {@link Token} objects. Must not be null.
+ * @return The original, uncompressed string.
+ */
     public static String decompress(List<Token> compressedData) {
         if (compressedData == null) {
             return "";

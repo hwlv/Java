@@ -8,6 +8,7 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 /**
+ *
  * An implementation of the Shannon-Fano algorithm for generating prefix codes.
  *
  * <p>Shannon-Fano coding is an entropy encoding technique for lossless data
@@ -39,15 +40,17 @@ import java.util.stream.Collectors;
 public final class ShannonFano {
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private ShannonFano() {
     }
 
     /**
-     * A private inner class to represent a symbol and its frequency.
-     * Implements Comparable to allow sorting based on frequency.
-     */
+ *
+ * A private inner class to represent a symbol and its frequency.
+ * Implements Comparable to allow sorting based on frequency.
+ */
     private static class Symbol implements Comparable<Symbol> {
         final char character;
         final int frequency;
@@ -60,16 +63,17 @@ public final class ShannonFano {
 
         @Override
         public int compareTo(Symbol other) {
-            return Integer.compare(other.frequency, this.frequency); // Sort descending
+            return Integer.compare(other.frequency, this.frequency); // Sort descending / 排序 降序的
         }
     }
 
     /**
-     * Generates Shannon-Fano codes for the symbols in a given text.
-     *
-     * @param text The input string for which to generate codes. Must not be null.
-     * @return A map where keys are characters and values are their corresponding Shannon-Fano codes.
-     */
+ *
+ * Generates Shannon-Fano codes for the symbols in a given text.
+ *
+ * @param text The input string for which to generate codes. Must not be null.
+ * @return A map where keys are characters and values are their corresponding Shannon-Fano codes.
+ */
     public static Map<Character, String> generateCodes(String text) {
         if (text == null || text.isEmpty()) {
             return Collections.emptyMap();
@@ -98,14 +102,15 @@ public final class ShannonFano {
     }
 
     /**
-     * Recursively builds the Shannon-Fano code tree by partitioning the list of symbols.
-     * Uses index-based approach to avoid sublist creation issues.
-     *
-     * @param symbols The sorted list of symbols to be processed.
-     * @param start   The start index of the current partition.
-     * @param end     The end index of the current partition (inclusive).
-     * @param prefix  The current prefix code being built for the symbols in this partition.
-     */
+ *
+ * Recursively builds the Shannon-Fano code tree by partitioning the list of symbols.
+ * Uses index-based approach to avoid sublist creation issues.
+ *
+ * @param symbols The sorted list of symbols to be processed.
+ * @param start   The start index of the current partition.
+ * @param end     The end index of the current partition (inclusive).
+ * @param prefix  The current prefix code being built for the symbols in this partition.
+ */
     private static void buildCodeTree(List<Symbol> symbols, int start, int end, String prefix) {
         // The initial check in generateCodes ensures start <= end is always true here.
         // The base case is when a partition has only one symbol.
@@ -123,15 +128,16 @@ public final class ShannonFano {
     }
 
     /**
-     * Finds the index that splits the range into two parts with the most balanced frequency sums.
-     * This method tries every possible split point and returns the index that minimizes the
-     * absolute difference between the two partition sums.
-     *
-     * @param symbols The sorted list of symbols.
-     * @param start   The start index of the range.
-     * @param end     The end index of the range (inclusive).
-     * @return The index of the last element in the first partition.
-     */
+ *
+ * Finds the index that splits the range into two parts with the most balanced frequency sums.
+ * This method tries every possible split point and returns the index that minimizes the
+ * absolute difference between the two partition sums.
+ *
+ * @param symbols The sorted list of symbols.
+ * @param start   The start index of the range.
+ * @param end     The end index of the range (inclusive).
+ * @return The index of the last element in the first partition.
+ */
     private static int findSplitIndex(List<Symbol> symbols, int start, int end) {
         // Calculate total frequency for the entire range
         long totalFrequency = 0;

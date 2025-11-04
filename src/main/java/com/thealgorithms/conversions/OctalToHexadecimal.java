@@ -1,6 +1,7 @@
 package com.thealgorithms.conversions;
 
 /**
+ *
  * Class for converting an Octal number to its Hexadecimal equivalent.
  *
  * @author Tanmay Joshi
@@ -14,12 +15,13 @@ public final class OctalToHexadecimal {
     }
 
     /**
-     * Converts an Octal number (as a string) to its Decimal equivalent.
-     *
-     * @param octalNumber The Octal number as a string
-     * @return The Decimal equivalent of the Octal number
-     * @throws IllegalArgumentException if the input contains invalid octal digits
-     */
+ *
+ * Converts an Octal number (as a string) to its Decimal equivalent.
+ *
+ * @param octalNumber The Octal number as a string
+ * @return The Decimal equivalent of the Octal number
+ * @throws IllegalArgumentException if the input contains invalid octal digits
+ */
     public static int octalToDecimal(String octalNumber) {
         if (octalNumber == null || octalNumber.isEmpty()) {
             throw new IllegalArgumentException("Input cannot be null or empty");
@@ -39,11 +41,12 @@ public final class OctalToHexadecimal {
     }
 
     /**
-     * Converts a Decimal number to its Hexadecimal equivalent.
-     *
-     * @param decimalNumber The Decimal number
-     * @return The Hexadecimal equivalent of the Decimal number
-     */
+ *
+ * Converts a Decimal number to its Hexadecimal equivalent.
+ *
+ * @param decimalNumber The Decimal number
+ * @return The Hexadecimal equivalent of the Decimal number
+ */
     public static String decimalToHexadecimal(int decimalNumber) {
         if (decimalNumber == 0) {
             return "0";

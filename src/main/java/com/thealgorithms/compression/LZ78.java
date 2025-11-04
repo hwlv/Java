@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
+ *
  * An implementation of the Lempel-Ziv 78 (LZ78) compression algorithm.
  * <p>
  * LZ78 is a dictionary-based lossless data compression algorithm. It processes
@@ -32,39 +33,44 @@ import java.util.Map;
 public final class LZ78 {
 
     /**
-     * Special character used to mark end of stream when needed.
-     */
+ *
+ * Special character used to mark end of stream when needed.
+ */
     private static final char END_OF_STREAM = '\u0000';
 
     /**
-     * Private constructor to prevent instantiation of this utility class.
-     */
+ *
+ * Private constructor to prevent instantiation of this utility class.
+ */
     private LZ78() {
     }
 
     /**
-     * Represents a token in the LZ78 compressed output.
-     * Stores the index of the matching prefix in the dictionary and the next character.
-     * Index 0 represents the empty string (no prefix).
-     */
+ *
+ * Represents a token in the LZ78 compressed output.
+ * Stores the index of the matching prefix in the dictionary and the next character.
+ * Index 0 represents the empty string (no prefix).
+ */
     public record Token(int index, char nextChar) {
     }
 
     /**
-     * A node in the dictionary trie structure.
-     * Each node represents a phrase and can have child nodes for extended phrases.
-     */
+ *
+ * A node in the dictionary trie structure.
+ * Each node represents a phrase and can have child nodes for extended phrases.
+ */
     private static final class TrieNode {
         Map<Character, TrieNode> children = new HashMap<>();
         int index = -1; // -1 means not assigned yet
     }
 
     /**
-     * Compresses the input text using the LZ78 algorithm.
-     *
-     * @param text The input string to compress. Must not be null.
-     * @return A list of {@link Token} objects representing the compressed data.
-     */
+ *
+ * Compresses the input text using the LZ78 algorithm.
+ *
+ * @param text The input string to compress. Must not be null.
+ * @return A list of {@link Token} objects representing the compressed data.
+ */
     public static List<Token> compress(String text) {
         if (text == null || text.isEmpty()) {
             return new ArrayList<>();
@@ -105,11 +111,12 @@ public final class LZ78 {
     }
 
     /**
-     * Decompresses a list of LZ78 tokens back into the original string.
-     *
-     * @param compressedData The list of {@link Token} objects. Must not be null.
-     * @return The original, uncompressed string.
-     */
+ *
+ * Decompresses a list of LZ78 tokens back into the original string.
+ *
+ * @param compressedData The list of {@link Token} objects. Must not be null.
+ * @return The original, uncompressed string.
+ */
     public static String decompress(List<Token> compressedData) {
         if (compressedData == null || compressedData.isEmpty()) {
             return "";

@@ -6,6 +6,7 @@ import java.util.InputMismatchException;
 import java.util.Scanner;
 
 /**
+ *
  * Class for converting from "any" base to "any" other base, when "any" means
  * from 2-36. Works by going from base 1 to decimal to base 2. Includes
  * auxiliary method for determining whether a number is valid for a given base.
@@ -18,8 +19,9 @@ public final class AnyBaseToAnyBase {
     }
 
     /**
-     * Smallest and largest base you want to accept as valid input
-     */
+ *
+ * Smallest and largest base you want to accept as valid input
+ */
     static final int MINIMUM_BASE = 2;
 
     static final int MAXIMUM_BASE = 36;
@@ -60,8 +62,9 @@ public final class AnyBaseToAnyBase {
     }
 
     /**
-     * Checks if a number (as a String) is valid for a given base.
-     */
+ *
+ * Checks if a number (as a String) is valid for a given base.
+ */
     public static boolean validForBase(String n, int base) {
         char[] validDigits = {
             '0',
@@ -121,14 +124,15 @@ public final class AnyBaseToAnyBase {
     }
 
     /**
-     * Method to convert any integer from base b1 to base b2. Works by
-     * converting from b1 to decimal, then decimal to b2.
-     *
-     * @param n The integer to be converted.
-     * @param b1 Beginning base.
-     * @param b2 End base.
-     * @return n in base b2.
-     */
+ *
+ * Method to convert any integer from base b1 to base b2. Works by
+ * converting from b1 to decimal, then decimal to b2.
+ *
+ * @param n The integer to be converted.
+ * @param b1 Beginning base.
+ * @param b2 End base.
+ * @return n in base b2.
+ */
     public static String base2base(String n, int b1, int b2) {
         // Declare variables: decimal value of n,
         // character of base b1, character of base b2,

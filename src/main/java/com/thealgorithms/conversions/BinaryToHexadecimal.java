@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * Converts any Binary Number to a Hexadecimal Number
  *
  * @author Nishita Aggarwal
@@ -19,12 +20,13 @@ public final class BinaryToHexadecimal {
     }
 
     /**
-     * Converts a binary number to a hexadecimal number.
-     *
-     * @param binary The binary number to convert.
-     * @return The hexadecimal representation of the binary number.
-     * @throws IllegalArgumentException If the binary number contains digits other than 0 and 1.
-     */
+ *
+ * Converts a binary number to a hexadecimal number.
+ *
+ * @param binary The binary number to convert.
+ * @return The hexadecimal representation of the binary number.
+ * @throws IllegalArgumentException If the binary number contains digits other than 0 and 1.
+ */
     public static String binToHex(int binary) {
         Map<Integer, String> hexMap = initializeHexMap();
         StringBuilder hex = new StringBuilder();
@@ -46,10 +48,11 @@ public final class BinaryToHexadecimal {
     }
 
     /**
-     * Initializes the hexadecimal map with decimal to hexadecimal mappings.
-     *
-     * @return The initialized map containing mappings from decimal numbers to hexadecimal digits.
-     */
+ *
+ * Initializes the hexadecimal map with decimal to hexadecimal mappings.
+ *
+ * @return The initialized map containing mappings from decimal numbers to hexadecimal digits.
+ */
     private static Map<Integer, String> initializeHexMap() {
         Map<Integer, String> hexMap = new HashMap<>();
         for (int i = 0; i < BASE_DECIMAL; i++) {

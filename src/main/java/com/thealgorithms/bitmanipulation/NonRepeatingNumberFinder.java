@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * A utility class to find the non-repeating number in an array where every other number repeats.
  * This class contains a method to identify the single unique number using bit manipulation.
  *
@@ -20,11 +21,12 @@ public final class NonRepeatingNumberFinder {
     }
 
     /**
-     * Finds the non-repeating number in the given array.
-     *
-     * @param arr an array of integers where every number except one appears twice
-     * @return the integer that appears only once in the array or 0 if the array is empty
-     */
+ *
+ * Finds the non-repeating number in the given array.
+ *
+ * @param arr an array of integers where every number except one appears twice
+ * @return the integer that appears only once in the array or 0 if the array is empty
+ */
     public static int findNonRepeatingNumber(int[] arr) {
         int result = 0;
         for (int num : arr) {

@@ -1,6 +1,7 @@
 package com.thealgorithms.bitmanipulation;
 
 /**
+ *
  * CountLeadingZeros class contains a method to count the number of leading zeros in the binary representation of a number.
  * The number of leading zeros is the number of zeros before the leftmost 1 bit.
  * For example, the number 5 has 29 leading zeros in its 32-bit binary representation.
@@ -15,13 +16,14 @@ public final class CountLeadingZeros {
     }
 
     /**
-     * Counts the number of leading zeros in the binary representation of a number.
-     * Method: Keep shifting the mask to the right until the leftmost bit is 1.
-     * The number of shifts is the number of leading zeros.
-     *
-     * @param num The input number.
-     * @return The number of leading zeros.
-     */
+ *
+ * Counts the number of leading zeros in the binary representation of a number.
+ * Method: Keep shifting the mask to the right until the leftmost bit is 1.
+ * The number of shifts is the number of leading zeros.
+ *
+ * @param num The input number.
+ * @return The number of leading zeros.
+ */
     public static int countLeadingZeros(int num) {
         if (num == 0) {
             return 32;
