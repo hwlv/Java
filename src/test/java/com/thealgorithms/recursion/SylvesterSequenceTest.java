@@ -16,7 +16,9 @@ class SylvesterSequenceTest {
 
     /**
      * Provides test cases for valid Sylvester sequence numbers.
+      * 翻译：Provides test cases for valid Sylvester sequence numbers.
      * Format: { n, expectedValue }
+      * 翻译：Format: { n, expectedValue }
      */
     static Stream<Object[]> validSylvesterNumbers() {
         return Stream.of(new Object[] {1, BigInteger.valueOf(2)}, new Object[] {2, BigInteger.valueOf(3)}, new Object[] {3, BigInteger.valueOf(7)}, new Object[] {4, BigInteger.valueOf(43)}, new Object[] {5, BigInteger.valueOf(1807)}, new Object[] {6, new BigInteger("3263443")},
@@ -31,6 +33,7 @@ class SylvesterSequenceTest {
 
     /**
      * Test edge case for n <= 0 which should throw IllegalArgumentException
+      * Test 边 case for n <= 0 which should throw IllegalArgumentException
      */
     @ParameterizedTest
     @ValueSource(ints = {0, -1, -10, -100})
@@ -40,6 +43,7 @@ class SylvesterSequenceTest {
 
     /**
      * Test a larger number to ensure no overflow occurs.
+      * 翻译：Test a larger number to ensure no overflow occurs.
      */
     @Test
     void testSylvesterLargeNumber() {

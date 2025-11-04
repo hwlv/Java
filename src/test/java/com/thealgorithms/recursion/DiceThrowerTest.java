@@ -11,6 +11,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for DiceThrower
+  * Test 类 for DiceThrower
  *
  * @author BEASTSHRIRAM
  */

@@ -17,7 +17,7 @@ public class RandomSchedulingTest {
 
     @BeforeEach
     public void setup() {
-        mockRandom = mock(Random.class); // Mocking Random for predictable behavior
+        mockRandom = mock(Random.class); // Mocking Random for predictable behavior // 翻译：Mocking Random for predictable behavior
     }
 
     @Test
@@ -54,7 +54,7 @@ public class RandomSchedulingTest {
     public void testSingleTask() {
         // Arrange
         List<String> tasks = List.of("SingleTask");
-        when(mockRandom.nextInt(anyInt())).thenReturn(0); // No real shuffle
+        when(mockRandom.nextInt(anyInt())).thenReturn(0); // No real shuffle // 翻译：No real shuffle
         randomScheduling = new RandomScheduling(tasks, mockRandom);
 
         // Act
@@ -74,7 +74,7 @@ public class RandomSchedulingTest {
         List<String> result = randomScheduling.schedule();
 
         // Assert
-        assertEquals(List.of(), result); // Should return an empty list
+        assertEquals(List.of(), result); // Should return an empty list // Should 返回 an empty 列表
     }
 
     @Test

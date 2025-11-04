@@ -26,7 +26,7 @@ public class LotterySchedulingTest {
 
         // Mock the sequence of random numbers (winning tickets)
         // This sequence ensures that P1 (10 tickets), P3 (8 tickets), and P2 (5 tickets) are selected.
-        when(mockRandom.nextInt(23)).thenReturn(5, 18, 11); // winning tickets for P1, P3, and P2
+        when(mockRandom.nextInt(23)).thenReturn(5, 18, 11); // winning tickets for P1, P3, and P2 // 翻译：winning tickets for P1, P3, and P2
 
         List<LotteryScheduling.Process> executedProcesses = lotteryScheduling.scheduleProcesses();
 
@@ -50,9 +50,9 @@ public class LotterySchedulingTest {
     }
 
     private List<LotteryScheduling.Process> createProcesses() {
-        LotteryScheduling.Process process1 = new LotteryScheduling.Process("P1", 10, 10); // 10 tickets
-        LotteryScheduling.Process process2 = new LotteryScheduling.Process("P2", 5, 5); // 5 tickets
-        LotteryScheduling.Process process3 = new LotteryScheduling.Process("P3", 8, 8); // 8 tickets
+        LotteryScheduling.Process process1 = new LotteryScheduling.Process("P1", 10, 10); // 10 tickets // 翻译：10 tickets
+        LotteryScheduling.Process process2 = new LotteryScheduling.Process("P2", 5, 5); // 5 tickets // 翻译：5 tickets
+        LotteryScheduling.Process process3 = new LotteryScheduling.Process("P3", 8, 8); // 8 tickets // 翻译：8 tickets
 
         List<LotteryScheduling.Process> processes = new ArrayList<>();
         processes.add(process1);

@@ -10,7 +10,7 @@ import org.junit.jupiter.api.Test;
 
 class MonteCarloIntegrationTest {
 
-    private static final double EPSILON = 0.03; // Allow 3% error margin
+    private static final double EPSILON = 0.03; // Allow 3% error margin // 翻译：Allow 3% error margin
 
     @Test
     void testConstantFunction() {
@@ -41,7 +41,7 @@ class MonteCarloIntegrationTest {
         // Integral of f(x) = x^2 from 0 to 1 is 1/3
         Function<Double, Double> quadratic = x -> x * x;
         double result = approximate(quadratic, 0, 1, 50000000);
-        assertEquals(1.0 / 3.0, result, EPSILON / 2); // Larger sample size, smaller error margin
+        assertEquals(1.0 / 3.0, result, EPSILON / 2); // Larger sample size, smaller error margin // 翻译：Larger sample size, smaller error margin
     }
 
     @Test
@@ -49,7 +49,7 @@ class MonteCarloIntegrationTest {
         Function<Double, Double> linear = Function.identity();
         double result1 = approximate(linear, 0, 1, 10000, 42L);
         double result2 = approximate(linear, 0, 1, 10000, 42L);
-        assertEquals(result1, result2, 0.0); // Exactly equal
+        assertEquals(result1, result2, 0.0); // Exactly equal // 翻译：Exactly equal
     }
 
     @Test
@@ -70,7 +70,7 @@ class MonteCarloIntegrationTest {
     void testInvalidInterval() {
         Function<Double, Double> linear = Function.identity();
         Exception exception = assertThrows(IllegalArgumentException.class, () -> {
-            approximate(linear, 2, 1, 1000); // b <= a
+            approximate(linear, 2, 1, 1000); // b <= a // 翻译：b <= a
         });
         assertNotNull(exception);
     }

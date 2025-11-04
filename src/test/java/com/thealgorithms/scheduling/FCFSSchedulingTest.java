@@ -12,7 +12,7 @@ public class FCFSSchedulingTest {
     @Test
     public void testingProcesses() {
         List<ProcessDetails> processes = addProcessesForFCFS();
-        final FCFSScheduling fcfsScheduling = new FCFSScheduling(processes); // for sending to FCFS
+        final FCFSScheduling fcfsScheduling = new FCFSScheduling(processes); // for sending to FCFS // 翻译：for sending to FCFS
 
         fcfsScheduling.scheduleProcesses();
 

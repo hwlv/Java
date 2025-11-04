@@ -6,11 +6,13 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the RandomizedQuickSort class.
+  * 单元测试，用于 the RandomizedQuickSort 类.
  */
 public class RandomizedQuickSortTest {
 
     /**
      * Tests sorting of an array with multiple elements, including duplicates.
+      * Tests 排序 of an 数组 with multiple elements, including duplicates.
      */
     @Test
     public void testRandomizedQuickSortMultipleElements() {
@@ -22,6 +24,7 @@ public class RandomizedQuickSortTest {
 
     /**
      * Tests sorting of an empty array.
+      * Tests 排序 of an empty 数组.
      */
     @Test
     public void testRandomizedQuickSortEmptyArray() {
@@ -33,6 +36,7 @@ public class RandomizedQuickSortTest {
 
     /**
      * Tests sorting of an array with a single element.
+      * Tests 排序 of an 数组 with a single element.
      */
     @Test
     public void testRandomizedQuickSortSingleElement() {
