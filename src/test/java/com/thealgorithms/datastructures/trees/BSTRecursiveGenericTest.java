@@ -9,6 +9,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for BSTRecursiveGeneric class.
  * Covers insertion, deletion, search, traversal, sorting, and display.
  *
@@ -21,8 +22,9 @@ class BSTRecursiveGenericTest {
     private BSTRecursiveGeneric<String> stringTree;
 
     /**
-     * Initializes test trees before each test.
-     */
+ *
+ * Initializes test trees before each test.
+ */
     @BeforeEach
     void setUp() {
         intTree = new BSTRecursiveGeneric<>();
@@ -30,8 +32,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests insertion and search of integer values.
-     */
+ *
+ * Tests insertion and search of integer values.
+ */
     @Test
     void testAddAndFindInteger() {
         intTree.add(10);
@@ -44,8 +47,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests insertion and search of string values.
-     */
+ *
+ * Tests insertion and search of string values.
+ */
     @Test
     void testAddAndFindString() {
         stringTree.add("apple");
@@ -56,8 +60,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests deletion of existing and non-existing elements.
-     */
+ *
+ * Tests deletion of existing and non-existing elements.
+ */
     @Test
     void testRemoveElements() {
         intTree.add(10);
@@ -71,8 +76,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests inorder traversal output.
-     */
+ *
+ * Tests inorder traversal output.
+ */
     @Test
     void testInorderTraversal() {
         intTree.add(20);
@@ -83,8 +89,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests preorder traversal output.
-     */
+ *
+ * Tests preorder traversal output.
+ */
     @Test
     void testPreorderTraversal() {
         intTree.add(20);
@@ -95,8 +102,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests postorder traversal output.
-     */
+ *
+ * Tests postorder traversal output.
+ */
     @Test
     void testPostorderTraversal() {
         intTree.add(20);
@@ -107,8 +115,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests inorderSort returns sorted list.
-     */
+ *
+ * Tests inorderSort returns sorted list.
+ */
     @Test
     void testInorderSort() {
         intTree.add(30);
@@ -119,8 +128,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests prettyDisplay method for visual tree structure.
-     */
+ *
+ * Tests prettyDisplay method for visual tree structure.
+ */
     @Test
     void testPrettyDisplay() {
         intTree.add(50);
@@ -135,8 +145,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests edge case: empty tree.
-     */
+ *
+ * Tests edge case: empty tree.
+ */
     @Test
     void testEmptyTree() {
         assertFalse(intTree.find(1));
@@ -145,8 +156,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests edge case: single node tree.
-     */
+ *
+ * Tests edge case: single node tree.
+ */
     @Test
     void testSingleNodeTree() {
         intTree.add(42);
@@ -156,8 +168,9 @@ class BSTRecursiveGenericTest {
     }
 
     /**
-     * Tests duplicate insertions.
-     */
+ *
+ * Tests duplicate insertions.
+ */
     @Test
     void testDuplicateInsertions() {
         intTree.add(10);

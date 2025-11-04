@@ -22,7 +22,7 @@ class MatrixRankTest {
             Arguments.of((Object) new double[][] {}), // empty matrix
             Arguments.of((Object) new double[][] {{}, {}}), // empty row
             Arguments.of((Object) null), // null matrix
-            Arguments.of((Object) new double[][] {{1, 2}, null}) // null row
+            Arguments.of((Object) new double[][] {{1, 2}, null}) // null row / 空值的 row
         );
     }
 

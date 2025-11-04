@@ -19,7 +19,7 @@ public class QueueTest {
         Assertions.assertTrue(queue.insert(1));
         Assertions.assertTrue(queue.insert(2));
         Assertions.assertTrue(queue.insert(3));
-        Assertions.assertFalse(queue.insert(4)); // Queue is full
+        Assertions.assertFalse(queue.insert(4)); // Queue is full / 队列 is 满的
 
         Assertions.assertEquals(1, queue.peekFront());
         Assertions.assertEquals(3, queue.peekRear());
@@ -261,7 +261,7 @@ public class QueueTest {
         // Test that internal array indexing wraps around correctly
         queue.insert(1);
         queue.insert(2);
-        queue.insert(3); // Queue full
+        queue.insert(3); // Queue full / 队列 满的
 
         // Remove one element
         queue.remove(); // removes 1

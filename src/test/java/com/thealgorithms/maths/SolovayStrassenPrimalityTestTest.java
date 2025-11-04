@@ -10,6 +10,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 
 /**
+ *
  * Unit tests for the {@link SolovayStrassenPrimalityTest} class.
  * This class tests the functionality of the Solovay-Strassen primality test implementation.
  */
@@ -19,29 +20,32 @@ class SolovayStrassenPrimalityTestTest {
     private SolovayStrassenPrimalityTest testInstance;
 
     /**
-     * Sets up a new instance of {@link SolovayStrassenPrimalityTest}
-     * before each test case, using a fixed random seed for consistency.
-     */
+ *
+ * Sets up a new instance of {@link SolovayStrassenPrimalityTest}
+ * before each test case, using a fixed random seed for consistency.
+ */
     @BeforeEach
     void setUp() {
         testInstance = SolovayStrassenPrimalityTest.getSolovayStrassenPrimalityTest(RANDOM_SEED);
     }
 
     /**
-     * Provides test cases for prime numbers with various values of n and k (iterations).
-     *
-     * @return an array of objects containing pairs of n and k values
-     */
+ *
+ * Provides test cases for prime numbers with various values of n and k (iterations).
+ *
+ * @return an array of objects containing pairs of n and k values
+ */
     static Object[][] primeNumbers() {
         return new Object[][] {{2, 1}, {3, 1}, {5, 5}, {7, 10}, {11, 20}, {13, 10}, {17, 5}, {19, 1}};
     }
 
     /**
-     * Tests known prime numbers with various values of n and k (iterations).
-     *
-     * @param n the number to be tested for primality
-     * @param k the number of iterations to use in the primality test
-     */
+ *
+ * Tests known prime numbers with various values of n and k (iterations).
+ *
+ * @param n the number to be tested for primality
+ * @param k the number of iterations to use in the primality test
+ */
     @ParameterizedTest
     @MethodSource("primeNumbers")
     void testPrimeNumbersWithDifferentNAndK(int n, int k) {
@@ -49,20 +53,22 @@ class SolovayStrassenPrimalityTestTest {
     }
 
     /**
-     * Provides test cases for composite numbers with various values of n and k (iterations).
-     *
-     * @return an array of objects containing pairs of n and k values
-     */
+ *
+ * Provides test cases for composite numbers with various values of n and k (iterations).
+ *
+ * @return an array of objects containing pairs of n and k values
+ */
     static Object[][] compositeNumbers() {
         return new Object[][] {{4, 1}, {6, 5}, {8, 10}, {9, 20}, {10, 1}, {12, 5}, {15, 10}};
     }
 
     /**
-     * Tests known composite numbers with various values of n and k (iterations).
-     *
-     * @param n the number to be tested for primality
-     * @param k the number of iterations to use in the primality test
-     */
+ *
+ * Tests known composite numbers with various values of n and k (iterations).
+ *
+ * @param n the number to be tested for primality
+ * @param k the number of iterations to use in the primality test
+ */
     @ParameterizedTest
     @MethodSource("compositeNumbers")
     void testCompositeNumbersWithDifferentNAndK(int n, int k) {
@@ -70,9 +76,10 @@ class SolovayStrassenPrimalityTestTest {
     }
 
     /**
-     * Tests edge cases for the primality test.
-     * This includes negative numbers and small integers (0 and 1).
-     */
+ *
+ * Tests edge cases for the primality test.
+ * This includes negative numbers and small integers (0 and 1).
+ */
     @Test
     void testEdgeCases() {
         assertFalse(testInstance.solovayStrassen(-1, 10), "-1 should not be prime");
@@ -100,9 +107,10 @@ class SolovayStrassenPrimalityTestTest {
     }
 
     /**
-     * Tests the Jacobi symbol calculation directly for known values.
-     * This verifies that the Jacobi symbol method behaves as expected.
-     */
+ *
+ * Tests the Jacobi symbol calculation directly for known values.
+ * This verifies that the Jacobi symbol method behaves as expected.
+ */
     @Test
     void testJacobiSymbolCalculation() {
         // Jacobi symbol (a/n) where n is odd and positive

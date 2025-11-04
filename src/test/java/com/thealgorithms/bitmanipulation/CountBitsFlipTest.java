@@ -7,13 +7,14 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for CountBitsFlip.
  * Covers:
- *  - simple examples
- *  - zeros and identical values
- *  - negative numbers and two's complement edge cases
- *  - Long.MIN_VALUE / Long.MAX_VALUE
- *  - randomized consistency checks between two implementations
+ * - simple examples
+ * - zeros and identical values
+ * - negative numbers and two's complement edge cases
+ * - Long.MIN_VALUE / Long.MAX_VALUE
+ * - randomized consistency checks between two implementations
  */
 @DisplayName("CountBitsFlip Tests")
 class CountBitsFlipTest {

@@ -175,7 +175,7 @@ class BagTest {
         bag.add(list1);
         bag.add(list2);
         bag.add(emptyList);
-        bag.add(list1); // Duplicate
+        bag.add(list1); // Duplicate / 重复的
 
         assertEquals(4, bag.size(), "Bag should contain 4 list elements");
         assertTrue(bag.contains(list1), "Bag should contain list1");

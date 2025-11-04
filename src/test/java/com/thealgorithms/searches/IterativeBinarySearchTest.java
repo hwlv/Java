@@ -5,13 +5,15 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the IterativeBinarySearch class.
  */
 class IterativeBinarySearchTest {
 
     /**
-     * Test for basic binary search functionality when the element is found.
-     */
+ *
+ * Test for basic binary search functionality when the element is found.
+ */
     @Test
     void testBinarySearchFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
@@ -22,8 +24,9 @@ class IterativeBinarySearchTest {
     }
 
     /**
-     * Test for binary search when the element is not present in the array.
-     */
+ *
+ * Test for binary search when the element is not present in the array.
+ */
     @Test
     void testBinarySearchNotFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
@@ -33,8 +36,9 @@ class IterativeBinarySearchTest {
     }
 
     /**
-     * Test for binary search with the first element as the key.
-     */
+ *
+ * Test for binary search with the first element as the key.
+ */
     @Test
     void testBinarySearchFirstElement() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
@@ -44,8 +48,9 @@ class IterativeBinarySearchTest {
     }
 
     /**
-     * Test for binary search with the last element as the key.
-     */
+ *
+ * Test for binary search with the last element as the key.
+ */
     @Test
     void testBinarySearchLastElement() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
@@ -55,8 +60,9 @@ class IterativeBinarySearchTest {
     }
 
     /**
-     * Test for binary search with a single element present.
-     */
+ *
+ * Test for binary search with a single element present.
+ */
     @Test
     void testBinarySearchSingleElementFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
@@ -66,8 +72,9 @@ class IterativeBinarySearchTest {
     }
 
     /**
-     * Test for binary search with a single element not present.
-     */
+ *
+ * Test for binary search with a single element not present.
+ */
     @Test
     void testBinarySearchSingleElementNotFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
@@ -77,19 +84,21 @@ class IterativeBinarySearchTest {
     }
 
     /**
-     * Test for binary search with an empty array.
-     */
+ *
+ * Test for binary search with an empty array.
+ */
     @Test
     void testBinarySearchEmptyArray() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
-        Integer[] array = {}; // Empty array
+        Integer[] array = {}; // Empty array / 空的 数组
         Integer key = 1; // Key not present
         assertEquals(-1, binarySearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
-     * Test for binary search on a large array.
-     */
+ *
+ * Test for binary search on a large array.
+ */
     @Test
     void testBinarySearchLargeArray() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
@@ -102,8 +111,9 @@ class IterativeBinarySearchTest {
     }
 
     /**
-     * Test for binary search on large array with a non-existent key.
-     */
+ *
+ * Test for binary search on large array with a non-existent key.
+ */
     @Test
     void testBinarySearchLargeArrayNotFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();

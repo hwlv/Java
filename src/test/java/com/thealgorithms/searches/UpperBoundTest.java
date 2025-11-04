@@ -76,7 +76,7 @@ class UpperBoundTest {
 
     @Test
     void testUpperBoundEdgeCase() {
-        // Edge case: empty array
+        // Edge case: empty array / 边界情况: 空的 数组
         Integer[] emptyArray = {};
         int index = upperBound.find(emptyArray, 5);
 

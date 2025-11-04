@@ -10,6 +10,7 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for {@link KaprekarNumbers}.
  * Tests various Kaprekar numbers and edge cases to ensure full coverage.
  */

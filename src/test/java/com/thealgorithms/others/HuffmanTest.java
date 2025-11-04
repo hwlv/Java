@@ -5,6 +5,7 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for Huffman coding algorithm.
  * Tests various scenarios including normal cases, edge cases, and error
  * conditions.

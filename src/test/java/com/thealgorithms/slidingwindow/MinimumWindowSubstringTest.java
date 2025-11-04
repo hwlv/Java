@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Finds the minimum window substring in {@code s} that contains all characters of {@code t}.
  *
  * @param s The input string to search within
@@ -15,8 +16,9 @@ import org.junit.jupiter.api.Test;
 public class MinimumWindowSubstringTest {
 
     /**
-     * Tests for MinimumWindowSubstring.minWindow.
-     */
+ *
+ * Tests for MinimumWindowSubstring.minWindow.
+ */
     @Test
     public void testMinimumWindowSubstring() {
         assertEquals("BANC", MinimumWindowSubstring.minWindow("ADOBECODEBANC", "ABC"));

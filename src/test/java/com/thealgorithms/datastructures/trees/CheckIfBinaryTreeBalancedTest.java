@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test check both implemented ways, iterative and recursive algorithms.
  *
  * @author Albina Gimaletdinova on 26/06/2023
@@ -25,12 +26,14 @@ public class CheckIfBinaryTreeBalancedTest {
     }
 
     /*
-     9    <-- Math.abs(height(left) - height(right)) == 0
-    / \
-   7   13
-  /\   / \
- 3  8 10 20
-*/
+ * *
+ * 9    <-- Math.abs(height(left) - height(right)) == 0
+ * / \
+ * 7   13
+ * /\   / \
+ * 3  8 10 20
+ * *
+ */
     @Test
     public void testBinaryTreeIsBalancedEqualSubtreeHeights() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {9, 7, 13, 3, 8, 10, 20});
@@ -39,12 +42,14 @@ public class CheckIfBinaryTreeBalancedTest {
     }
 
     /*
-     9    <-- Math.abs(height(left) - height(right)) == 1
-    / \
-   7   13
-  /\
- 3  8
-*/
+ * *
+ * 9    <-- Math.abs(height(left) - height(right)) == 1
+ * / \
+ * 7   13
+ * /\
+ * 3  8
+ * *
+ */
     @Test
     public void testBinaryTreeIsBalancedWithDifferentHeights() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {9, 7, 13, 3, 8});
@@ -53,12 +58,14 @@ public class CheckIfBinaryTreeBalancedTest {
     }
 
     /*
-         9  <-- only left tree exists, Math.abs(height(left) - height(right)) > 1
-        /
-       7
-      /\
-     3  8
-    */
+ * *
+ * 9  <-- only left tree exists, Math.abs(height(left) - height(right)) > 1
+ * /
+ * 7
+ * /\
+ * 3  8
+ * *
+ */
     @Test
     public void testBinaryTreeNotBalanced() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {9, 7, null, 3, 8});
@@ -67,14 +74,16 @@ public class CheckIfBinaryTreeBalancedTest {
     }
 
     /*
-         9    <-- Math.abs(height(left) - height(right)) > 1
-        / \
-       7   13
-      /\
-     3  8
-    /
-   11
-*/
+ * *
+ * 9    <-- Math.abs(height(left) - height(right)) > 1
+ * / \
+ * 7   13
+ * /\
+ * 3  8
+ * /
+ * 11
+ * *
+ */
     @Test
     public void testBinaryTreeNotBalancedBecauseLeftTreeNotBalanced() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {9, 7, 13, 3, 8, null, null, 11});

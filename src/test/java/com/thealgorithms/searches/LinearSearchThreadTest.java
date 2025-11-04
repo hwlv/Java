@@ -8,8 +8,9 @@ import org.junit.jupiter.api.Test;
 class LinearSearchThreadTest {
 
     /**
-     * Test for finding an element that is present in the array.
-     */
+ *
+ * Test for finding an element that is present in the array.
+ */
     @Test
     void testSearcherFound() throws InterruptedException {
         int[] array = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
@@ -20,8 +21,9 @@ class LinearSearchThreadTest {
     }
 
     /**
-     * Test for finding an element that is not present in the array.
-     */
+ *
+ * Test for finding an element that is not present in the array.
+ */
     @Test
     void testSearcherNotFound() throws InterruptedException {
         int[] array = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
@@ -32,8 +34,9 @@ class LinearSearchThreadTest {
     }
 
     /**
-     * Test for searching a segment of the array.
-     */
+ *
+ * Test for searching a segment of the array.
+ */
     @Test
     void testSearcherSegmentFound() throws InterruptedException {
         int[] array = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
@@ -44,20 +47,22 @@ class LinearSearchThreadTest {
     }
 
     /**
-     * Test for searching an empty array segment.
-     */
+ *
+ * Test for searching an empty array segment.
+ */
     @Test
     void testSearcherEmptySegment() throws InterruptedException {
         int[] array = {};
-        Searcher searcher = new Searcher(array, 0, 0, 1); // Empty array
+        Searcher searcher = new Searcher(array, 0, 0, 1); // Empty array / 空的 数组
         searcher.start();
         searcher.join();
         assertFalse(searcher.getResult(), "The element should not be found in an empty segment.");
     }
 
     /**
-     * Test for searching with random numbers.
-     */
+ *
+ * Test for searching with random numbers.
+ */
     @Test
     void testSearcherRandomNumbers() throws InterruptedException {
         int size = 200;

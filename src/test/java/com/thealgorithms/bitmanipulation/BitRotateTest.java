@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for BitRotate class covering typical, boundary, and edge cases.
  * Tests verify correct behavior for 32-bit circular bit rotations.
  *

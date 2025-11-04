@@ -6,13 +6,15 @@ import java.util.Random;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the LinearSearch class.
  */
 class LinearSearchTest {
 
     /**
-     * Test for finding an element present in the array.
-     */
+ *
+ * Test for finding an element present in the array.
+ */
     @Test
     void testLinearSearchFound() {
         LinearSearch linearSearch = new LinearSearch();
@@ -22,8 +24,9 @@ class LinearSearchTest {
     }
 
     /**
-     * Test for finding the first element in the array.
-     */
+ *
+ * Test for finding the first element in the array.
+ */
     @Test
     void testLinearSearchFirstElement() {
         LinearSearch linearSearch = new LinearSearch();
@@ -33,8 +36,9 @@ class LinearSearchTest {
     }
 
     /**
-     * Test for finding the last element in the array.
-     */
+ *
+ * Test for finding the last element in the array.
+ */
     @Test
     void testLinearSearchLastElement() {
         LinearSearch linearSearch = new LinearSearch();
@@ -44,8 +48,9 @@ class LinearSearchTest {
     }
 
     /**
-     * Test for finding an element not present in the array.
-     */
+ *
+ * Test for finding an element not present in the array.
+ */
     @Test
     void testLinearSearchNotFound() {
         LinearSearch linearSearch = new LinearSearch();
@@ -55,19 +60,21 @@ class LinearSearchTest {
     }
 
     /**
-     * Test for finding an element in an empty array.
-     */
+ *
+ * Test for finding an element in an empty array.
+ */
     @Test
     void testLinearSearchEmptyArray() {
         LinearSearch linearSearch = new LinearSearch();
-        Integer[] array = {}; // Empty array
+        Integer[] array = {}; // Empty array / 空的 数组
         Integer key = 1; // Key not present
         assertEquals(-1, linearSearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
-     * Test for finding an element in a large array.
-     */
+ *
+ * Test for finding an element in a large array.
+ */
     @Test
     void testLinearSearchLargeArray() {
         LinearSearch linearSearch = new LinearSearch();
@@ -80,8 +87,9 @@ class LinearSearchTest {
     }
 
     /**
-     * Test for finding an element in a large array when it is not present.
-     */
+ *
+ * Test for finding an element in a large array when it is not present.
+ */
     @Test
     void testLinearSearchLargeArrayNotFound() {
         LinearSearch linearSearch = new LinearSearch();
@@ -94,8 +102,9 @@ class LinearSearchTest {
     }
 
     /**
-     * Test for finding multiple occurrences of the same element in the array.
-     */
+ *
+ * Test for finding multiple occurrences of the same element in the array.
+ */
     @Test
     void testLinearSearchMultipleOccurrences() {
         LinearSearch linearSearch = new LinearSearch();
@@ -105,8 +114,9 @@ class LinearSearchTest {
     }
 
     /**
-     * Test for performance with random large array.
-     */
+ *
+ * Test for performance with random large array.
+ */
     @Test
     void testLinearSearchRandomArray() {
         LinearSearch linearSearch = new LinearSearch();

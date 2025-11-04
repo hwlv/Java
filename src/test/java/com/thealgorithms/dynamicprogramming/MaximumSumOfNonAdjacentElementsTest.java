@@ -9,7 +9,7 @@ public class MaximumSumOfNonAdjacentElementsTest {
     // Tests for Approach1
     @Test
     public void testGetMaxSumApproach1WithEmptyArray() {
-        assertEquals(0, MaximumSumOfNonAdjacentElements.getMaxSumApproach1(new int[] {})); // Empty array
+        assertEquals(0, MaximumSumOfNonAdjacentElements.getMaxSumApproach1(new int[] {})); // Empty array / 空的 数组
     }
 
     @Test
@@ -31,7 +31,7 @@ public class MaximumSumOfNonAdjacentElementsTest {
     // Tests for Approach2
     @Test
     public void testGetMaxSumApproach2WithEmptyArray() {
-        assertEquals(0, MaximumSumOfNonAdjacentElements.getMaxSumApproach2(new int[] {})); // Empty array
+        assertEquals(0, MaximumSumOfNonAdjacentElements.getMaxSumApproach2(new int[] {})); // Empty array / 空的 数组
     }
 
     @Test

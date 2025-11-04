@@ -4,6 +4,7 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the BinaryTree class.
  */
 public class BinaryTreeTest {

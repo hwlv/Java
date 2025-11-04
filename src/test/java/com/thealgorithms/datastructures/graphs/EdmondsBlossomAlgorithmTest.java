@@ -11,6 +11,7 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the EdmondsBlossomAlgorithm class.
  *
  * These tests ensure that the Edmonds' Blossom Algorithm implementation
@@ -20,12 +21,13 @@ import org.junit.jupiter.api.Test;
 public class EdmondsBlossomAlgorithmTest {
 
     /**
-     * Helper method to convert a list of matching pairs into a sorted 2D array.
-     * Sorting ensures consistent ordering of pairs and vertices for easier comparison in tests.
-     *
-     * @param matching List of matched pairs returned by the algorithm.
-     * @return A sorted 2D array of matching pairs.
-     */
+ *
+ * Helper method to convert a list of matching pairs into a sorted 2D array.
+ * Sorting ensures consistent ordering of pairs and vertices for easier comparison in tests.
+ *
+ * @param matching List of matched pairs returned by the algorithm.
+ * @return A sorted 2D array of matching pairs.
+ */
     private int[][] convertMatchingToArray(Collection<int[]> matching) {
         // Convert the list of pairs into an array
         int[][] result = matching.toArray(new int[0][]);
@@ -41,9 +43,10 @@ public class EdmondsBlossomAlgorithmTest {
     }
 
     /**
-     * Test Case 1: A triangle graph where vertices 0, 1, and 2 form a cycle.
-     * The expected maximum matching is a single pair (0, 1) or any equivalent pair from the cycle.
-     */
+ *
+ * Test Case 1: A triangle graph where vertices 0, 1, and 2 form a cycle.
+ * The expected maximum matching is a single pair (0, 1) or any equivalent pair from the cycle.
+ */
     @Test
     public void testCase1() {
         List<int[]> edges = Arrays.asList(new int[] {0, 1}, new int[] {1, 2}, new int[] {2, 0});
@@ -54,10 +57,11 @@ public class EdmondsBlossomAlgorithmTest {
     }
 
     /**
-     * Test Case 2: A disconnected graph where vertices 0, 1, 2 form one component,
-     * and vertices 3, 4 form another. The expected maximum matching is two pairs:
-     * (0, 1) and (3, 4).
-     */
+ *
+ * Test Case 2: A disconnected graph where vertices 0, 1, 2 form one component,
+ * and vertices 3, 4 form another. The expected maximum matching is two pairs:
+ * (0, 1) and (3, 4).
+ */
     @Test
     public void testCase2() {
         List<int[]> edges = Arrays.asList(new int[] {0, 1}, new int[] {1, 2}, new int[] {3, 4});
@@ -68,10 +72,11 @@ public class EdmondsBlossomAlgorithmTest {
     }
 
     /**
-     * Test Case 3: A cycle graph involving vertices 0, 1, 2, 3 forming a cycle,
-     * with an additional edge (4, 5) outside the cycle.
-     * The expected maximum matching is (0, 1) and (4, 5).
-     */
+ *
+ * Test Case 3: A cycle graph involving vertices 0, 1, 2, 3 forming a cycle,
+ * with an additional edge (4, 5) outside the cycle.
+ * The expected maximum matching is (0, 1) and (4, 5).
+ */
     @Test
     public void testCase3() {
         List<int[]> edges = Arrays.asList(new int[] {0, 1}, new int[] {1, 2}, new int[] {2, 3}, new int[] {3, 0}, new int[] {4, 5});
@@ -83,9 +88,10 @@ public class EdmondsBlossomAlgorithmTest {
     }
 
     /**
-     * Test Case 4: A graph with no edges.
-     * Since there are no edges, the expected matching is an empty set.
-     */
+ *
+ * Test Case 4: A graph with no edges.
+ * Since there are no edges, the expected matching is an empty set.
+ */
     @Test
     public void testCaseNoMatching() {
         List<int[]> edges = Collections.emptyList(); // No edges
@@ -96,10 +102,11 @@ public class EdmondsBlossomAlgorithmTest {
     }
 
     /**
-     * Test Case 5: A more complex graph with multiple cycles and extra edges.
-     * This tests the algorithm's ability to handle larger, more intricate graphs.
-     * The expected matching is {{0, 1}, {2, 5}, {3, 4}}.
-     */
+ *
+ * Test Case 5: A more complex graph with multiple cycles and extra edges.
+ * This tests the algorithm's ability to handle larger, more intricate graphs.
+ * The expected matching is {{0, 1}, {2, 5}, {3, 4}}.
+ */
     @Test
     public void testCaseLargeGraph() {
         List<int[]> edges = Arrays.asList(new int[] {0, 1}, new int[] {1, 2}, new int[] {2, 3}, new int[] {3, 4}, new int[] {4, 5}, new int[] {5, 0}, new int[] {1, 4}, new int[] {2, 5});

@@ -9,6 +9,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
 /**
+ *
  * Test cases for Base64 encoding and decoding.
  *
  * Author: Nithin U.

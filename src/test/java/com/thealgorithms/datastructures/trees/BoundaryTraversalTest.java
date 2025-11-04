@@ -8,6 +8,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  *
+ *
  */
 public class BoundaryTraversalTest {
 
@@ -28,13 +29,15 @@ public class BoundaryTraversalTest {
     }
 
     /*
-        1
-       / \
-      2   3
-     / \ / \
-    4  5 6  7
-
-    */
+ * *
+ * 1
+ * / \
+ * 2   3
+ * / \ / \
+ * 4  5 6  7
+ *
+ * *
+ */
     @Test
     public void testCompleteBinaryTree() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {1, 2, 3, 4, 5, 6, 7});
@@ -46,18 +49,20 @@ public class BoundaryTraversalTest {
     }
 
     /*
-        1
-       / \
-      2   7
-     /     \
-    3       8
-     \     /
-      4   9
-         / \
-        5   6
-           / \
-         10  11
-    */
+ * *
+ * 1
+ * / \
+ * 2   7
+ * /     \
+ * 3       8
+ * \     /
+ * 4   9
+ * / \
+ * 5   6
+ * / \
+ * 10  11
+ * *
+ */
     @Test
     public void testBoundaryTraversal() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {1, 2, 7, 3, null, null, 8, null, 4, 9, null, 5, 6, 10, 11});
@@ -69,14 +74,16 @@ public class BoundaryTraversalTest {
     }
 
     /*
-          1
-         /
-        2
-       /
-      3
-     /
-    4
-    */
+ * *
+ * 1
+ * /
+ * 2
+ * /
+ * 3
+ * /
+ * 4
+ * *
+ */
     @Test
     public void testLeftSkewedTree() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {1, 2, null, 3, null, 4, null});
@@ -88,14 +95,16 @@ public class BoundaryTraversalTest {
     }
 
     /*
-              5
-               \
-                6
-                 \
-                  7
-                   \
-                    8
-    */
+ * *
+ * 5
+ * \
+ * 6
+ * \
+ * 7
+ * \
+ * 8
+ * *
+ */
     @Test
     public void testRightSkewedTree() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {5, null, 6, null, 7, null, 8});

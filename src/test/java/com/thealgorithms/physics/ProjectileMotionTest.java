@@ -7,6 +7,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for the general-purpose ProjectileMotion calculator.
  *
  */

@@ -6,13 +6,15 @@ import java.util.stream.IntStream;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the InterpolationSearch class.
  */
 class InterpolationSearchTest {
 
     /**
-     * Test for basic interpolation search functionality when the element is found.
-     */
+ *
+ * Test for basic interpolation search functionality when the element is found.
+ */
     @Test
     void testInterpolationSearchFound() {
         InterpolationSearch interpolationSearch = new InterpolationSearch();
@@ -23,8 +25,9 @@ class InterpolationSearchTest {
     }
 
     /**
-     * Test for interpolation search when the element is not present in the array.
-     */
+ *
+ * Test for interpolation search when the element is not present in the array.
+ */
     @Test
     void testInterpolationSearchNotFound() {
         InterpolationSearch interpolationSearch = new InterpolationSearch();
@@ -34,8 +37,9 @@ class InterpolationSearchTest {
     }
 
     /**
-     * Test for interpolation search with the first element as the key.
-     */
+ *
+ * Test for interpolation search with the first element as the key.
+ */
     @Test
     void testInterpolationSearchFirstElement() {
         InterpolationSearch interpolationSearch = new InterpolationSearch();
@@ -45,8 +49,9 @@ class InterpolationSearchTest {
     }
 
     /**
-     * Test for interpolation search with a single element not present.
-     */
+ *
+ * Test for interpolation search with a single element not present.
+ */
     @Test
     void testInterpolationSearchSingleElementNotFound() {
         InterpolationSearch interpolationSearch = new InterpolationSearch();
@@ -56,19 +61,21 @@ class InterpolationSearchTest {
     }
 
     /**
-     * Test for interpolation search with an empty array.
-     */
+ *
+ * Test for interpolation search with an empty array.
+ */
     @Test
     void testInterpolationSearchEmptyArray() {
         InterpolationSearch interpolationSearch = new InterpolationSearch();
-        int[] array = {}; // Empty array
+        int[] array = {}; // Empty array / 空的 数组
         int key = 1; // Key not present
         assertEquals(-1, interpolationSearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
-     * Test for interpolation search on large uniformly distributed array.
-     */
+ *
+ * Test for interpolation search on large uniformly distributed array.
+ */
     @Test
     void testInterpolationSearchLargeUniformArray() {
         InterpolationSearch interpolationSearch = new InterpolationSearch();
@@ -78,8 +85,9 @@ class InterpolationSearchTest {
     }
 
     /**
-     * Test for interpolation search on large non-uniformly distributed array.
-     */
+ *
+ * Test for interpolation search on large non-uniformly distributed array.
+ */
     @Test
     void testInterpolationSearchLargeNonUniformArray() {
         InterpolationSearch interpolationSearch = new InterpolationSearch();

@@ -7,6 +7,7 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * @author Albina Gimaletdinova on 13/01/2023
  */
 public class VerticalOrderTraversalTest {
@@ -22,12 +23,14 @@ public class VerticalOrderTraversalTest {
     }
 
     /*
-         1
-        / \
-       2   3
-      /\   /\
-     4  5 6  7
-    */
+ * *
+ * 1
+ * / \
+ * 2   3
+ * /\   /\
+ * 4  5 6  7
+ * *
+ */
     @Test
     public void testVerticalTraversalCompleteTree() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {1, 2, 3, 4, 5, 6, 7});
@@ -35,14 +38,16 @@ public class VerticalOrderTraversalTest {
     }
 
     /*
-         1
-        / \
-       2   3
-      /\   /\
-     4  5 6  7
-        /  \
-       8    9
-    */
+ * *
+ * 1
+ * / \
+ * 2   3
+ * /\   /\
+ * 4  5 6  7
+ * /  \
+ * 8    9
+ * *
+ */
     @Test
     public void testVerticalTraversalDifferentHeight() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {1, 2, 3, 4, 5, 6, 7, null, null, 8, null, null, 9});

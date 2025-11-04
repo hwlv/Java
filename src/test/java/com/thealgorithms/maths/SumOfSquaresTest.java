@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for SumOfSquares
  *
  * @author BEASTSHRIRAM
@@ -62,7 +63,7 @@ class SumOfSquaresTest {
 
     @Test
     void testEdgeCases() {
-        // Test edge case
+        // Test edge case / 测试 边界情况
         assertEquals(1, SumOfSquares.minSquares(0)); // 0^2
     }
 }

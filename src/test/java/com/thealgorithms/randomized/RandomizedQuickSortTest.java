@@ -5,13 +5,15 @@ import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the RandomizedQuickSort class.
  */
 public class RandomizedQuickSortTest {
 
     /**
-     * Tests sorting of an array with multiple elements, including duplicates.
-     */
+ *
+ * Tests sorting of an array with multiple elements, including duplicates.
+ */
     @Test
     public void testRandomizedQuickSortMultipleElements() {
         int[] arr = {3, 6, 8, 10, 1, 2, 1};
@@ -21,8 +23,9 @@ public class RandomizedQuickSortTest {
     }
 
     /**
-     * Tests sorting of an empty array.
-     */
+ *
+ * Tests sorting of an empty array.
+ */
     @Test
     public void testRandomizedQuickSortEmptyArray() {
         int[] arr = {};
@@ -32,8 +35,9 @@ public class RandomizedQuickSortTest {
     }
 
     /**
-     * Tests sorting of an array with a single element.
-     */
+ *
+ * Tests sorting of an array with a single element.
+ */
     @Test
     public void testRandomizedQuickSortSingleElement() {
         int[] arr = {5};

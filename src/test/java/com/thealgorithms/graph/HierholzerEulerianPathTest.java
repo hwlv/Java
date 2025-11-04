@@ -9,6 +9,7 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for {@link HierholzerEulerianPath}.
  *
  * This test suite validates Hierholzer's Algorithm implementation
@@ -16,12 +17,12 @@ import org.junit.jupiter.api.Test;
  *
  * <p>Coverage includes:
  * <ul>
- *   <li>Basic Eulerian Circuit</li>
- *   <li>Eulerian Path</li>
- *   <li>Disconnected graphs</li>
- *   <li>Single-node graphs</li>
- *   <li>Graphs with no edges</li>
- *   <li>Graphs that do not have any Eulerian Path/Circuit</li>
+ * <li>Basic Eulerian Circuit</li>
+ * <li>Eulerian Path</li>
+ * <li>Disconnected graphs</li>
+ * <li>Single-node graphs</li>
+ * <li>Graphs with no edges</li>
+ * <li>Graphs that do not have any Eulerian Path/Circuit</li>
  * </ul>
  * </p>
  */

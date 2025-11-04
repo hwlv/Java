@@ -7,13 +7,15 @@ import java.util.Random;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the SentinelLinearSearch class.
  */
 class SentinelLinearSearchTest {
 
     /**
-     * Test for finding an element present in the array.
-     */
+ *
+ * Test for finding an element present in the array.
+ */
     @Test
     void testSentinelLinearSearchFound() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -23,8 +25,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for finding the first element in the array.
-     */
+ *
+ * Test for finding the first element in the array.
+ */
     @Test
     void testSentinelLinearSearchFirstElement() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -34,8 +37,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for finding the last element in the array.
-     */
+ *
+ * Test for finding the last element in the array.
+ */
     @Test
     void testSentinelLinearSearchLastElement() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -45,8 +49,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for finding an element not present in the array.
-     */
+ *
+ * Test for finding an element not present in the array.
+ */
     @Test
     void testSentinelLinearSearchNotFound() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -56,19 +61,21 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for finding an element in an empty array.
-     */
+ *
+ * Test for finding an element in an empty array.
+ */
     @Test
     void testSentinelLinearSearchEmptyArray() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
-        Integer[] array = {}; // Empty array
+        Integer[] array = {}; // Empty array / 空的 数组
         Integer key = 1; // Key not present
         assertEquals(-1, sentinelLinearSearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
-     * Test for finding an element in a single-element array when present.
-     */
+ *
+ * Test for finding an element in a single-element array when present.
+ */
     @Test
     void testSentinelLinearSearchSingleElementFound() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -78,8 +85,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for finding an element in a single-element array when not present.
-     */
+ *
+ * Test for finding an element in a single-element array when not present.
+ */
     @Test
     void testSentinelLinearSearchSingleElementNotFound() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -89,8 +97,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for finding multiple occurrences of the same element in the array.
-     */
+ *
+ * Test for finding multiple occurrences of the same element in the array.
+ */
     @Test
     void testSentinelLinearSearchMultipleOccurrences() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -100,8 +109,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for finding an element in a large array.
-     */
+ *
+ * Test for finding an element in a large array.
+ */
     @Test
     void testSentinelLinearSearchLargeArray() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -114,8 +124,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for finding an element in a large array when it is not present.
-     */
+ *
+ * Test for finding an element in a large array when it is not present.
+ */
     @Test
     void testSentinelLinearSearchLargeArrayNotFound() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -128,8 +139,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for performance with random large array.
-     */
+ *
+ * Test for performance with random large array.
+ */
     @Test
     void testSentinelLinearSearchRandomArray() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -140,41 +152,45 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test for handling null array.
-     */
+ *
+ * Test for handling null array.
+ */
     @Test
     void testSentinelLinearSearchNullArray() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
-        Integer[] array = null; // Null array
+        Integer[] array = null; // Null array / 空值的 数组
         Integer key = 1; // Any key
         assertThrows(IllegalArgumentException.class, () -> sentinelLinearSearch.find(array, key), "Should throw IllegalArgumentException for null array.");
     }
 
     /**
-     * Test for handling null key in array with null elements.
-     */
+ *
+ * Test for handling null key in array with null elements.
+ */
     @Test
     void testSentinelLinearSearchNullKey() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
         Integer[] array = {1, null, 3, 4, null}; // Array with null elements
-        Integer key = null; // Null key
+        Integer key = null; // Null key / 空值的 键
         assertEquals(1, sentinelLinearSearch.find(array, key), "The index of the first null element should be 1.");
     }
 
     /**
-     * Test for handling null key when not present in array.
-     */
+ *
+ * Test for handling null key when not present in array.
+ */
     @Test
     void testSentinelLinearSearchNullKeyNotFound() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
         Integer[] array = {1, 2, 3, 4, 5}; // Array without null elements
-        Integer key = null; // Null key
+        Integer key = null; // Null key / 空值的 键
         assertEquals(-1, sentinelLinearSearch.find(array, key), "Null key should not be found in array without null elements.");
     }
 
     /**
-     * Test with String array to verify generic functionality.
-     */
+ *
+ * Test with String array to verify generic functionality.
+ */
     @Test
     void testSentinelLinearSearchStringArray() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -184,8 +200,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test with String array when element not found.
-     */
+ *
+ * Test with String array when element not found.
+ */
     @Test
     void testSentinelLinearSearchStringArrayNotFound() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -195,8 +212,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test that the original array is not modified after search.
-     */
+ *
+ * Test that the original array is not modified after search.
+ */
     @Test
     void testSentinelLinearSearchArrayIntegrity() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();
@@ -213,8 +231,9 @@ class SentinelLinearSearchTest {
     }
 
     /**
-     * Test edge case where the key is the same as the last element.
-     */
+ *
+ * Test edge case where the key is the same as the last element.
+ */
     @Test
     void testSentinelLinearSearchKeyEqualsLastElement() {
         SentinelLinearSearch sentinelLinearSearch = new SentinelLinearSearch();

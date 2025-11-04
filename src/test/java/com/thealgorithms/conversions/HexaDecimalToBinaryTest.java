@@ -6,14 +6,16 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
 /**
+ *
  * Unit tests for the {@link EndianConverter} class.
  */
 public class HexaDecimalToBinaryTest {
 
     /**
-     * Parameterized test to validate the conversion from little-endian to big-endian.
-     * Hexadecimal values are passed as strings and converted to integers during the test.
-     */
+ *
+ * Parameterized test to validate the conversion from little-endian to big-endian.
+ * Hexadecimal values are passed as strings and converted to integers during the test.
+ */
     @ParameterizedTest
     @CsvSource({
         "0x78563412, 0x12345678", "0x00000000, 0x00000000", "0x00000001, 0x01000000",
@@ -28,8 +30,9 @@ public class HexaDecimalToBinaryTest {
     }
 
     /**
-     * Parameterized test to validate the conversion from big-endian to little-endian.
-     */
+ *
+ * Parameterized test to validate the conversion from big-endian to little-endian.
+ */
     @ParameterizedTest
     @CsvSource({
         "0x12345678, 0x78563412", "0x00000000, 0x00000000", "0x01000000, 0x00000001",

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * @author Albina Gimaletdinova on 12/01/2023
  */
 public class SameTreesCheckTest {
@@ -28,12 +29,14 @@ public class SameTreesCheckTest {
     }
 
     /*
-         1                 1
-        / \               / \
-       2   3             2   3
-      /\   /\           /\   /\
-     4  5 6  7         4  5 6  7
-     */
+ * *
+ * 1                 1
+ * / \               / \
+ * 2   3             2   3
+ * /\   /\           /\   /\
+ * 4  5 6  7         4  5 6  7
+ * *
+ */
     @Test
     public void testSameTreesIsSuccessful() {
         final BinaryTree.Node p = TreeTestUtils.createTree(new Integer[] {1, 2, 3, 4, 5, 6, 7});
@@ -42,12 +45,14 @@ public class SameTreesCheckTest {
     }
 
     /*
-         1                 1
-        / \               / \
-       2   3             2   3
-      /\   /\           /\   /
-     4  5 6  7         4  5 6
-     */
+ * *
+ * 1                 1
+ * / \               / \
+ * 2   3             2   3
+ * /\   /\           /\   /
+ * 4  5 6  7         4  5 6
+ * *
+ */
     @Test
     public void testSameTreesFails() {
         final BinaryTree.Node p = TreeTestUtils.createTree(new Integer[] {1, 2, 3, 4, 5, 6, 7});
@@ -56,10 +61,12 @@ public class SameTreesCheckTest {
     }
 
     /*
-       1    1
-      /      \
-     2        2
-     */
+ * *
+ * 1    1
+ * /      \
+ * 2        2
+ * *
+ */
     @Test
     public void testTreesWithDifferentStructure() {
         final BinaryTree.Node p = TreeTestUtils.createTree(new Integer[] {1, 2});

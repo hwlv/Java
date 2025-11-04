@@ -9,6 +9,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.NullAndEmptySource;
 
 /**
+ *
  * Test case for Highest Set Bit
  * @author Abhinay Verma(https://github.com/Monk-AbhinayVerma)
  */

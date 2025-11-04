@@ -34,12 +34,14 @@ public class KosarajuTest {
         List<List<Integer>> actualResult = kosaraju.kosaraju(n, adjList);
         List<List<Integer>> expectedResult = new ArrayList<>();
         /*
-            Expected result:
-            {0, 1, 2}
-            {3}
-            {5, 4, 6}
-            {7}
-        */
+ * *
+ * Expected result:
+ * {0, 1, 2}
+ * {3}
+ * {5, 4, 6}
+ * {7}
+ * *
+ */
         expectedResult.add(Arrays.asList(1, 2, 0));
         expectedResult.add(List.of(3));
         expectedResult.add(Arrays.asList(5, 6, 4));
@@ -69,9 +71,11 @@ public class KosarajuTest {
         List<List<Integer>> actualResult = kosaraju.kosaraju(n, adjList);
         List<List<Integer>> expectedResult = new ArrayList<>();
         /*
-            Expected result:
-            {0, 1, 2, 3, 4, 5, 6, 7}
-        */
+ * *
+ * Expected result:
+ * {0, 1, 2, 3, 4, 5, 6, 7}
+ * *
+ */
         expectedResult.add(Arrays.asList(1, 2, 3, 4, 5, 6, 7, 0));
 
         assertEquals(expectedResult, actualResult);
@@ -99,10 +103,12 @@ public class KosarajuTest {
 
         List<List<Integer>> expectedResult = new ArrayList<>();
         /*
-            Expected result:
-            {0, 1, 2}
-            {3, 4}
-        */
+ * *
+ * Expected result:
+ * {0, 1, 2}
+ * {3, 4}
+ * *
+ */
         expectedResult.add(Arrays.asList(4, 3));
         expectedResult.add(Arrays.asList(1, 2, 0));
 

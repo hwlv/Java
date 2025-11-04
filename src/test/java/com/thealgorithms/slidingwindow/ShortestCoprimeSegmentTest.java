@@ -6,6 +6,7 @@ import java.util.Arrays;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for ShortestCoprimeSegment algorithm
  *
  * @author DomTr (<a href="https://github.com/DomTr">...</a>)

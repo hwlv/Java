@@ -15,6 +15,7 @@ import java.util.Vector;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for {@link Means}.
  * <p>
  * This class provides comprehensive test coverage for all mean calculation

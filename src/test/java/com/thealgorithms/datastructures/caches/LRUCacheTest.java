@@ -75,11 +75,11 @@ public class LRUCacheTest {
         cache.put(1, null);
         assertNull(cache.get(1));
 
-        // Update null to non-null
+        // Update null to non-null / 更新 空值的 to 非空的
         cache.put(1, 100);
         assertEquals(100, cache.get(1));
 
-        // Update non-null to null
+        // Update non-null to null / 更新 非空的 to 空值的
         cache.put(1, null);
         assertNull(cache.get(1));
     }

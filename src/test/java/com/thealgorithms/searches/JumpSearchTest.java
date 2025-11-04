@@ -5,13 +5,15 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the JumpSearch class.
  */
 class JumpSearchTest {
 
     /**
-     * Test for finding an element present in the array.
-     */
+ *
+ * Test for finding an element present in the array.
+ */
     @Test
     void testJumpSearchFound() {
         JumpSearch jumpSearch = new JumpSearch();
@@ -21,8 +23,9 @@ class JumpSearchTest {
     }
 
     /**
-     * Test for finding the first element in the array.
-     */
+ *
+ * Test for finding the first element in the array.
+ */
     @Test
     void testJumpSearchFirstElement() {
         JumpSearch jumpSearch = new JumpSearch();
@@ -32,8 +35,9 @@ class JumpSearchTest {
     }
 
     /**
-     * Test for finding the last element in the array.
-     */
+ *
+ * Test for finding the last element in the array.
+ */
     @Test
     void testJumpSearchLastElement() {
         JumpSearch jumpSearch = new JumpSearch();
@@ -43,8 +47,9 @@ class JumpSearchTest {
     }
 
     /**
-     * Test for finding an element not present in the array.
-     */
+ *
+ * Test for finding an element not present in the array.
+ */
     @Test
     void testJumpSearchNotFound() {
         JumpSearch jumpSearch = new JumpSearch();
@@ -54,19 +59,21 @@ class JumpSearchTest {
     }
 
     /**
-     * Test for finding an element in an empty array.
-     */
+ *
+ * Test for finding an element in an empty array.
+ */
     @Test
     void testJumpSearchEmptyArray() {
         JumpSearch jumpSearch = new JumpSearch();
-        Integer[] array = {}; // Empty array
+        Integer[] array = {}; // Empty array / 空的 数组
         Integer key = 1; // Key not present
         assertEquals(-1, jumpSearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
-     * Test for finding an element in a large array.
-     */
+ *
+ * Test for finding an element in a large array.
+ */
     @Test
     void testJumpSearchLargeArray() {
         JumpSearch jumpSearch = new JumpSearch();
@@ -79,8 +86,9 @@ class JumpSearchTest {
     }
 
     /**
-     * Test for finding an element in a large array when it is not present.
-     */
+ *
+ * Test for finding an element in a large array when it is not present.
+ */
     @Test
     void testJumpSearchLargeArrayNotFound() {
         JumpSearch jumpSearch = new JumpSearch();

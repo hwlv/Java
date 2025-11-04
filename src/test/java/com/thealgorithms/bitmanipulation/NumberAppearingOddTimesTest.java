@@ -10,9 +10,10 @@ import org.junit.jupiter.params.provider.MethodSource;
 class NumberAppearingOddTimesTest {
 
     /**
-     * Parameterized test for findOddOccurrence method. Tests multiple
-     * input arrays and their expected results.
-     */
+ *
+ * Parameterized test for findOddOccurrence method. Tests multiple
+ * input arrays and their expected results.
+ */
     @ParameterizedTest
     @MethodSource("provideTestCases")
     void testFindOddOccurrence(int[] input, int expected) {
@@ -20,9 +21,10 @@ class NumberAppearingOddTimesTest {
     }
 
     /**
-     * Provides test cases for the parameterized test.
-     * Each test case consists of an input array and the expected result.
-     */
+ *
+ * Provides test cases for the parameterized test.
+ * Each test case consists of an input array and the expected result.
+ */
     private static Stream<Arguments> provideTestCases() {
         return Stream.of(
             // Single element appearing odd times (basic case)

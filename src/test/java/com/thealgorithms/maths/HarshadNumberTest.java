@@ -4,6 +4,7 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for {@link HarshadNumber}.
  * Tests various scenarios including positive cases, edge cases, and exception
  * handling.

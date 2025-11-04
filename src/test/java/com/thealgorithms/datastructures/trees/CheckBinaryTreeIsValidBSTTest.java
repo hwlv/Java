@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * @author Albina Gimaletdinova on 17/02/2023
  */
 public class CheckBinaryTreeIsValidBSTTest {
@@ -21,12 +22,14 @@ public class CheckBinaryTreeIsValidBSTTest {
     }
 
     /*
-         9
-        / \
-       7   13
-      /\   / \
-     3  8 10 20
-    */
+ * *
+ * 9
+ * / \
+ * 7   13
+ * /\   / \
+ * 3  8 10 20
+ * *
+ */
     @Test
     public void testBinaryTreeIsBST() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {9, 7, 13, 3, 8, 10, 20});
@@ -34,12 +37,14 @@ public class CheckBinaryTreeIsValidBSTTest {
     }
 
     /*
-         9
-        / \
-       7   13
-      /\   / \
-     3  8 10 13 <--- duplicated node
-    */
+ * *
+ * 9
+ * / \
+ * 7   13
+ * /\   / \
+ * 3  8 10 13 <--- duplicated node
+ * *
+ */
     @Test
     public void testBinaryTreeWithDuplicatedNodesIsNotBST() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {9, 7, 13, 3, 8, 10, 13});
@@ -47,12 +52,14 @@ public class CheckBinaryTreeIsValidBSTTest {
     }
 
     /*
-         9
-        / \
-       7   13
-      /\   / \
-     3  8 10 12 <---- violates BST rule, needs to be more than 13 (parent node)
-    */
+ * *
+ * 9
+ * / \
+ * 7   13
+ * /\   / \
+ * 3  8 10 12 <---- violates BST rule, needs to be more than 13 (parent node)
+ * *
+ */
     @Test
     public void testBinaryTreeIsNotBST() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {9, 7, 13, 3, 8, 10, 12});

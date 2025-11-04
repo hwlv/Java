@@ -8,6 +8,7 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the {@link WusLine} class.
  */
 class WusLineTest {

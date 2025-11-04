@@ -8,6 +8,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the Gravitation utility class.
  */
 final class GravitationTest {

@@ -13,8 +13,9 @@ class PiApproximationTest {
     private static final double TIGHT_DELTA = 0.1; // Tighter tolerance for large samples
 
     /**
-     * Test with known points that are all inside the quarter circle.
-     */
+ *
+ * Test with known points that are all inside the quarter circle.
+ */
     @Test
     public void testAllPointsInside() {
         List<PiApproximation.Point> points = new ArrayList<>();
@@ -28,8 +29,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test with known points that are all outside the quarter circle.
-     */
+ *
+ * Test with known points that are all outside the quarter circle.
+ */
     @Test
     public void testAllPointsOutside() {
         List<PiApproximation.Point> points = new ArrayList<>();
@@ -42,8 +44,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test with mixed points (some inside, some outside).
-     */
+ *
+ * Test with mixed points (some inside, some outside).
+ */
     @Test
     public void testMixedPoints() {
         List<PiApproximation.Point> points = new ArrayList<>();
@@ -60,8 +63,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test with boundary point (on the circle).
-     */
+ *
+ * Test with boundary point (on the circle).
+ */
     @Test
     public void testBoundaryPoint() {
         List<PiApproximation.Point> points = new ArrayList<>();
@@ -74,8 +78,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test with small random sample (moderate accuracy expected).
-     */
+ *
+ * Test with small random sample (moderate accuracy expected).
+ */
     @Test
     public void testSmallRandomSample() {
         List<PiApproximation.Point> points = PiApproximation.generateRandomPoints(1000);
@@ -86,8 +91,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test with large random sample (better accuracy expected).
-     */
+ *
+ * Test with large random sample (better accuracy expected).
+ */
     @Test
     public void testLargeRandomSample() {
         List<PiApproximation.Point> points = PiApproximation.generateRandomPoints(100000);
@@ -98,8 +104,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test that result is always positive.
-     */
+ *
+ * Test that result is always positive.
+ */
     @Test
     public void testResultIsPositive() {
         List<PiApproximation.Point> points = PiApproximation.generateRandomPoints(1000);
@@ -109,8 +116,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test that result is bounded (0 ≤ result ≤ 4).
-     */
+ *
+ * Test that result is bounded (0 ≤ result ≤ 4).
+ */
     @Test
     public void testResultIsBounded() {
         List<PiApproximation.Point> points = PiApproximation.generateRandomPoints(1000);
@@ -120,8 +128,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test with single point inside.
-     */
+ *
+ * Test with single point inside.
+ */
     @Test
     public void testSinglePointInside() {
         List<PiApproximation.Point> points = new ArrayList<>();
@@ -132,8 +141,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test with single point outside.
-     */
+ *
+ * Test with single point outside.
+ */
     @Test
     public void testSinglePointOutside() {
         List<PiApproximation.Point> points = new ArrayList<>();
@@ -144,8 +154,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test that generated points are within valid range [0, 1].
-     */
+ *
+ * Test that generated points are within valid range [0, 1].
+ */
     @Test
     public void testGeneratedPointsInRange() {
         List<PiApproximation.Point> points = PiApproximation.generateRandomPoints(100);
@@ -157,8 +168,9 @@ class PiApproximationTest {
     }
 
     /**
-     * Test that the correct number of points are generated.
-     */
+ *
+ * Test that the correct number of points are generated.
+ */
     @Test
     public void testCorrectNumberOfPointsGenerated() {
         int expectedSize = 500;

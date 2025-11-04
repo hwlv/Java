@@ -9,6 +9,7 @@ import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
 
 /**
+ *
  * Parameterized tests for NumbersDifferentSigns class, which checks
  * if two integers have different signs using bitwise XOR.
  *

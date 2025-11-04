@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * @author D Sunil (https://github.com/sunilnitdgp)
  * @see PerfectBinarySearch
  */

@@ -5,13 +5,15 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for {@code Tribonacci}.
  */
 public class TribonacciTest {
 
     /**
-     * Tests the Tribonacci computation for a set of known values.
-     */
+ *
+ * Tests the Tribonacci computation for a set of known values.
+ */
     @Test
     public void testKnownValues() {
         assertEquals(0, Tribonacci.compute(0), "The 0th Tribonacci should be 0.");

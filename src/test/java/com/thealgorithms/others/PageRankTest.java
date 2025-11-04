@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for PageRank algorithm implementation
  *
  * @author Hardvan
@@ -16,9 +17,10 @@ class PageRankTest {
     private static final double EPSILON = 0.0001; // Tolerance for floating point comparisons
 
     /**
-     * Test basic PageRank calculation with a simple 3-node graph
-     * Graph: 1 -> 2, 2 -> 3, 3 -> 1
-     */
+ *
+ * Test basic PageRank calculation with a simple 3-node graph
+ * Graph: 1 -> 2, 2 -> 3, 3 -> 1
+ */
     @Test
     void testSimpleThreeNodeGraph() {
         PageRank pageRank = new PageRank(3);
@@ -39,8 +41,9 @@ class PageRankTest {
     }
 
     /**
-     * Test PageRank with a two-node graph where one node points to another
-     */
+ *
+ * Test PageRank with a two-node graph where one node points to another
+ */
     @Test
     void testTwoNodeGraph() {
         PageRank pageRank = new PageRank(2);
@@ -57,8 +60,9 @@ class PageRankTest {
     }
 
     /**
-     * Test PageRank with a single node (no links)
-     */
+ *
+ * Test PageRank with a single node (no links)
+ */
     @Test
     void testSingleNode() {
         PageRank pageRank = new PageRank(1);
@@ -71,9 +75,10 @@ class PageRankTest {
     }
 
     /**
-     * Test PageRank with a hub-and-spoke configuration
-     * Node 1 is the hub, pointing to nodes 2, 3, and 4
-     */
+ *
+ * Test PageRank with a hub-and-spoke configuration
+ * Node 1 is the hub, pointing to nodes 2, 3, and 4
+ */
     @Test
     void testHubAndSpokeGraph() {
         PageRank pageRank = new PageRank(4);
@@ -97,8 +102,9 @@ class PageRankTest {
     }
 
     /**
-     * Test PageRank with multiple iterations
-     */
+ *
+ * Test PageRank with multiple iterations
+ */
     @Test
     void testMultipleIterations() {
         PageRank pageRank = new PageRank(3);
@@ -115,8 +121,9 @@ class PageRankTest {
     }
 
     /**
-     * Test getPageRank method for individual node
-     */
+ *
+ * Test getPageRank method for individual node
+ */
     @Test
     void testGetPageRank() {
         PageRank pageRank = new PageRank(2);
@@ -132,8 +139,9 @@ class PageRankTest {
     }
 
     /**
-     * Test getAllPageRanks method
-     */
+ *
+ * Test getAllPageRanks method
+ */
     @Test
     void testGetAllPageRanks() {
         PageRank pageRank = new PageRank(2);
@@ -149,8 +157,9 @@ class PageRankTest {
     }
 
     /**
-     * Test that self-loops are not allowed
-     */
+ *
+ * Test that self-loops are not allowed
+ */
     @Test
     void testNoSelfLoops() {
         PageRank pageRank = new PageRank(2);
@@ -166,24 +175,27 @@ class PageRankTest {
     }
 
     /**
-     * Test exception when node count is too small
-     */
+ *
+ * Test exception when node count is too small
+ */
     @Test
     void testInvalidNodeCountTooSmall() {
         assertThrows(IllegalArgumentException.class, () -> new PageRank(0));
     }
 
     /**
-     * Test exception when node count is too large
-     */
+ *
+ * Test exception when node count is too large
+ */
     @Test
     void testInvalidNodeCountTooLarge() {
         assertThrows(IllegalArgumentException.class, () -> new PageRank(11));
     }
 
     /**
-     * Test exception for invalid damping factor (negative)
-     */
+ *
+ * Test exception for invalid damping factor (negative)
+ */
     @Test
     void testInvalidDampingFactorNegative() {
         PageRank pageRank = new PageRank(2);
@@ -193,8 +205,9 @@ class PageRankTest {
     }
 
     /**
-     * Test exception for invalid damping factor (greater than 1)
-     */
+ *
+ * Test exception for invalid damping factor (greater than 1)
+ */
     @Test
     void testInvalidDampingFactorTooLarge() {
         PageRank pageRank = new PageRank(2);
@@ -204,8 +217,9 @@ class PageRankTest {
     }
 
     /**
-     * Test exception for invalid iterations (less than 1)
-     */
+ *
+ * Test exception for invalid iterations (less than 1)
+ */
     @Test
     void testInvalidIterations() {
         PageRank pageRank = new PageRank(2);
@@ -215,8 +229,9 @@ class PageRankTest {
     }
 
     /**
-     * Test exception when getting PageRank for invalid node
-     */
+ *
+ * Test exception when getting PageRank for invalid node
+ */
     @Test
     void testGetPageRankInvalidNode() {
         PageRank pageRank = new PageRank(2);
@@ -226,8 +241,9 @@ class PageRankTest {
     }
 
     /**
-     * Test exception when getting PageRank for node less than 1
-     */
+ *
+ * Test exception when getting PageRank for node less than 1
+ */
     @Test
     void testGetPageRankNodeLessThanOne() {
         PageRank pageRank = new PageRank(2);
@@ -237,8 +253,9 @@ class PageRankTest {
     }
 
     /**
-     * Test complex graph with multiple incoming and outgoing links
-     */
+ *
+ * Test complex graph with multiple incoming and outgoing links
+ */
     @Test
     void testComplexGraph() {
         PageRank pageRank = new PageRank(4);
@@ -260,8 +277,9 @@ class PageRankTest {
     }
 
     /**
-     * Test that PageRank values sum after 2 iterations
-     */
+ *
+ * Test that PageRank values sum after 2 iterations
+ */
     @Test
     void testPageRankSum() {
         PageRank pageRank = new PageRank(5);
@@ -285,8 +303,9 @@ class PageRankTest {
     }
 
     /**
-     * Test graph with isolated node (no incoming or outgoing links)
-     */
+ *
+ * Test graph with isolated node (no incoming or outgoing links)
+ */
     @Test
     void testGraphWithIsolatedNode() {
         PageRank pageRank = new PageRank(3);
@@ -303,8 +322,9 @@ class PageRankTest {
     }
 
     /**
-     * Test verbose mode (should not throw exception)
-     */
+ *
+ * Test verbose mode (should not throw exception)
+ */
     @Test
     void testVerboseMode() {
         PageRank pageRank = new PageRank(2);

@@ -9,6 +9,7 @@ import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
 
 /**
+ *
  * Test class for {@link MaximumSumOfDistinctSubarraysWithLengthK}.
  *
  * This class contains comprehensive test cases to verify the correctness of the
@@ -17,12 +18,13 @@ import org.junit.jupiter.params.provider.MethodSource;
 class MaximumSumOfDistinctSubarraysWithLengthKTest {
 
     /**
-     * Parameterized test for various input scenarios.
-     *
-     * @param expected the expected maximum sum
-     * @param k        the subarray size
-     * @param arr      the input array
-     */
+ *
+ * Parameterized test for various input scenarios.
+ *
+ * @param expected the expected maximum sum
+ * @param k        the subarray size
+ * @param arr      the input array
+ */
     @ParameterizedTest
     @MethodSource("inputStream")
     void testMaximumSubarraySum(long expected, int k, int[] arr) {
@@ -30,18 +32,19 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
     }
 
     /**
-     * Provides test cases for the parameterized test.
-     *
-     * Test cases cover:
-     * - Normal cases with distinct and duplicate elements
-     * - Edge cases (empty array, k = 0, k > array length)
-     * - Single element arrays
-     * - Arrays with all duplicates
-     * - Negative numbers
-     * - Large sums
-     *
-     * @return stream of test arguments
-     */
+ *
+ * Provides test cases for the parameterized test.
+ *
+ * Test cases cover:
+ * - Normal cases with distinct and duplicate elements
+ * - Edge cases (empty array, k = 0, k > array length)
+ * - Single element arrays
+ * - Arrays with all duplicates
+ * - Negative numbers
+ * - Large sums
+ *
+ * @return stream of test arguments
+ */
     private static Stream<Arguments> inputStream() {
         return Stream.of(
             // Normal case: [5, 4, 2] has distinct elements with sum 11, but [4, 2, 9] also
@@ -66,15 +69,16 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
             Arguments.of(10L, 1, new int[] {10}),
             // All duplicates with k = 2
             Arguments.of(0L, 2, new int[] {7, 7, 7, 7}),
-            // Empty array
+            // Empty array / 空的 数组
             Arguments.of(0L, 3, new int[] {}),
             // k much larger than array length
             Arguments.of(0L, 10, new int[] {1, 2, 3}));
     }
 
     /**
-     * Test with a larger array and larger k value.
-     */
+ *
+ * Test with a larger array and larger k value.
+ */
     @Test
     void testLargerArray() {
         int[] arr = new int[] {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
@@ -84,8 +88,9 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
     }
 
     /**
-     * Test with negative k value.
-     */
+ *
+ * Test with negative k value.
+ */
     @Test
     void testNegativeK() {
         int[] arr = new int[] {1, 2, 3, 4, 5};
@@ -94,8 +99,10 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
     }
 
     /**
-     * Test with null array.
-     */
+ *
+ * Test with null array.
+ * 测试 with 空值的 数组.
+ */
     @Test
     void testNullArray() {
         int[] nullArray = null;
@@ -104,8 +111,9 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
     }
 
     /**
-     * Test with array containing duplicates at boundaries.
-     */
+ *
+ * Test with array containing duplicates at boundaries.
+ */
     @Test
     void testDuplicatesAtBoundaries() {
         int[] arr = new int[] {1, 1, 2, 3, 4, 4};
@@ -115,8 +123,9 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
     }
 
     /**
-     * Test with large numbers to verify long return type.
-     */
+ *
+ * Test with large numbers to verify long return type.
+ */
     @Test
     void testLargeNumbers() {
         int[] arr = new int[] {1000000, 2000000, 3000000, 4000000};
@@ -127,8 +136,9 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
     }
 
     /**
-     * Test where multiple windows have the same maximum sum.
-     */
+ *
+ * Test where multiple windows have the same maximum sum.
+ */
     @Test
     void testMultipleMaxWindows() {
         int[] arr = new int[] {1, 2, 3, 4, 3, 2, 1};
@@ -138,8 +148,9 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
     }
 
     /**
-     * Test with only two elements and k=2.
-     */
+ *
+ * Test with only two elements and k=2.
+ */
     @Test
     void testTwoElementsDistinct() {
         int[] arr = new int[] {5, 10};
@@ -148,8 +159,9 @@ class MaximumSumOfDistinctSubarraysWithLengthKTest {
     }
 
     /**
-     * Test with only two elements (duplicates) and k=2.
-     */
+ *
+ * Test with only two elements (duplicates) and k=2.
+ */
     @Test
     void testTwoElementsDuplicate() {
         int[] arr = new int[] {5, 5};

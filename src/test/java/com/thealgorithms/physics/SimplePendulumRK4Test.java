@@ -5,6 +5,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for SimplePendulumRK4.
  * Tests numerical accuracy, physical correctness, and edge cases.
  */

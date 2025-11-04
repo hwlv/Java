@@ -81,9 +81,10 @@ public class ConvexHullTest {
     }
 
     /**
-     * Helper method to verify if points are in counter-clockwise order.
-     * Uses the signed area method: positive area means CCW.
-     */
+ *
+ * Helper method to verify if points are in counter-clockwise order.
+ * Uses the signed area method: positive area means CCW.
+ */
     private boolean isCounterClockwise(List<Point> points) {
         if (points.size() < 3) {
             return true; // Less than 3 points, trivially true

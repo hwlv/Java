@@ -38,11 +38,13 @@ public class CrosswordSolverTest {
         List<String> words = Arrays.asList("cat", "dog", "car");
         assertTrue(CrosswordSolver.solveCrossword(puzzle, words));
 
-        /* Solved crossword:
-         * c d c
-         * a o a
-         * t g r
-         */
+        /*
+ * * Solved crossword:
+ * * c d c
+ * * a o a
+ * * t g r
+ * *
+ */
 
         assertEquals('c', puzzle[0][0]);
         assertEquals('a', puzzle[1][0]);

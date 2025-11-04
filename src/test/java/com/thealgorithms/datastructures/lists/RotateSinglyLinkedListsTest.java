@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test cases for RotateSinglyLinkedLists.
  * Author: Bama Charan Chhandogi (https://github.com/BamaCharanChhandogi)
  */
@@ -44,7 +45,7 @@ public class RotateSinglyLinkedListsTest {
 
     @Test
     public void testRotateRightEmptyList() {
-        // Rotate an empty list
+        // Rotate an empty list / 旋转 an 空的 列表
         assertNull(rotator.rotateRight(null, 2));
     }
 

@@ -7,6 +7,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * JUnit test class for GroundToGroundProjectileMotion
  *
  * Contains unit tests for projectile motion calculations using JUnit 5

@@ -43,7 +43,7 @@ class SkipListTest {
         skipList = createSkipList();
         assertTrue(skipList.contains("b"));
         assertTrue(skipList.contains("a"));
-        assertFalse(skipList.contains("z")); // negative test
+        assertFalse(skipList.contains("z")); // negative test / 负的 测试
     }
 
     @Test

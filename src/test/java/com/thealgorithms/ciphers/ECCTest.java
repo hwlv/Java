@@ -7,6 +7,7 @@ import java.math.BigInteger;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * ECCTest - Unit tests for the ECC (Elliptic Curve Cryptography) implementation.
  * This class contains various test cases to validate the encryption and decryption functionalities.
  * It ensures the correctness and randomness of ECC operations.
@@ -17,8 +18,9 @@ public class ECCTest {
     ECC ecc = new ECC(256); // Generate a 256-bit ECC key pair. Calls generateKeys(bits) to create keys including privateKey and publicKey.
 
     /**
-     * Test the encryption functionality: convert plaintext to ciphertext and output relevant encryption data.
-     */
+ *
+ * Test the encryption functionality: convert plaintext to ciphertext and output relevant encryption data.
+ */
     @Test
     void testEncrypt() {
         String textToEncrypt = "Elliptic Curve Cryptography";
@@ -47,8 +49,9 @@ public class ECCTest {
     }
 
     /**
-     * Test the decryption functionality: convert ciphertext back to plaintext using known private key and elliptic curve parameters.
-     */
+ *
+ * Test the decryption functionality: convert ciphertext back to plaintext using known private key and elliptic curve parameters.
+ */
     @Test
     void testDecryptWithKnownValues() {
         // 1. Define the known private key
@@ -81,8 +84,9 @@ public class ECCTest {
     }
 
     /**
-     * Test that encrypting the same plaintext with ECC produces different ciphertexts.
-     */
+ *
+ * Test that encrypting the same plaintext with ECC produces different ciphertexts.
+ */
     @Test
     void testCipherTextRandomness() {
         String message = "Elliptic Curve Cryptography";
@@ -94,8 +98,9 @@ public class ECCTest {
     }
 
     /**
-     * Test the entire ECC encryption and decryption process.
-     */
+ *
+ * Test the entire ECC encryption and decryption process.
+ */
     @Test
     void testECCEncryptionAndDecryption() {
         String textToEncrypt = "Elliptic Curve Cryptography";

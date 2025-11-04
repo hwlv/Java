@@ -12,8 +12,9 @@ import org.junit.jupiter.params.provider.MethodSource;
 public class ConvolutionFFTTest {
 
     /**
-     * Helper method to create a complex signal from an array of doubles.
-     */
+ *
+ * Helper method to create a complex signal from an array of doubles.
+ */
     private ArrayList<FFT.Complex> createComplexSignal(double[] values) {
         ArrayList<FFT.Complex> signal = new ArrayList<>();
         for (double value : values) {
@@ -23,8 +24,9 @@ public class ConvolutionFFTTest {
     }
 
     /**
-     * Helper method to compare two complex signals for equality within a small margin of error.
-     */
+ *
+ * Helper method to compare two complex signals for equality within a small margin of error.
+ */
     private void assertComplexArrayEquals(List<FFT.Complex> expected, List<FFT.Complex> result, double delta) {
         assertEquals(expected.size(), result.size(), "Signal lengths are not equal.");
         for (int i = 0; i < expected.size(); i++) {

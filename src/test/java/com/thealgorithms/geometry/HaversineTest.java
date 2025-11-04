@@ -9,6 +9,7 @@ import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
 
 /**
+ *
  * Unit tests for the Haversine formula implementation.
  * This class uses parameterized tests to verify the distance calculation
  * between various geographical coordinates.
@@ -20,11 +21,12 @@ final class HaversineTest {
     private static final double DELTA = 1.0;
 
     /**
-     * Provides test cases for the haversine distance calculation.
-     * Each argument contains: lat1, lon1, lat2, lon2, and the expected distance in kilometers.
-     *
-     * @return a stream of arguments for the parameterized test.
-     */
+ *
+ * Provides test cases for the haversine distance calculation.
+ * Each argument contains: lat1, lon1, lat2, lon2, and the expected distance in kilometers.
+ *
+ * @return a stream of arguments for the parameterized test.
+ */
     static Stream<Arguments> haversineTestProvider() {
         return Stream.of(
             // Case 1: Distance between Paris, France and Tokyo, Japan
@@ -42,14 +44,15 @@ final class HaversineTest {
     }
 
     /**
-     * Tests the haversine method with various sets of coordinates.
-     *
-     * @param lat1             Latitude of the first point.
-     * @param lon1             Longitude of the first point.
-     * @param lat2             Latitude of the second point.
-     * @param lon2             Longitude of the second point.
-     * @param expectedDistance The expected distance in kilometers.
-     */
+ *
+ * Tests the haversine method with various sets of coordinates.
+ *
+ * @param lat1             Latitude of the first point.
+ * @param lon1             Longitude of the first point.
+ * @param lat2             Latitude of the second point.
+ * @param lon2             Longitude of the second point.
+ * @param expectedDistance The expected distance in kilometers.
+ */
     @ParameterizedTest
     @MethodSource("haversineTestProvider")
     @DisplayName("Test Haversine distance calculation for various coordinates")

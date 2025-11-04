@@ -78,8 +78,9 @@ class MergeKSortedLinkedListTest {
     }
 
     /**
-     * Helper method to extract values from the linked list into an array for assertion.
-     */
+ *
+ * Helper method to extract values from the linked list into an array for assertion.
+ */
     private int[] getListValues(Node head) {
         int[] values = new int[100]; // assuming max length for simplicity
         int i = 0;

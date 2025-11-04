@@ -10,8 +10,9 @@ import org.junit.jupiter.api.Test;
 class MonteCarloTreeSearchTest {
 
     /**
-     * Test the creation of a node and its initial state.
-     */
+ *
+ * Test the creation of a node and its initial state.
+ */
     @Test
     void testNodeCreation() {
         MonteCarloTreeSearch.Node node = new MonteCarloTreeSearch().new Node(null, true);
@@ -23,8 +24,9 @@ class MonteCarloTreeSearchTest {
     }
 
     /**
-     * Test adding child nodes to a parent node.
-     */
+ *
+ * Test adding child nodes to a parent node.
+ */
     @Test
     void testAddChildNodes() {
         MonteCarloTreeSearch mcts = new MonteCarloTreeSearch();
@@ -40,8 +42,9 @@ class MonteCarloTreeSearchTest {
     }
 
     /**
-     * Test the UCT selection of a promising node.
-     */
+ *
+ * Test the UCT selection of a promising node.
+ */
     @Test
     void testGetPromisingNode() {
         MonteCarloTreeSearch mcts = new MonteCarloTreeSearch();
@@ -64,8 +67,9 @@ class MonteCarloTreeSearchTest {
     }
 
     /**
-     * Test simulation of random play and backpropagation.
-     */
+ *
+ * Test simulation of random play and backpropagation.
+ */
     @Test
     void testSimulateRandomPlay() {
         MonteCarloTreeSearch mcts = new MonteCarloTreeSearch();
@@ -83,8 +87,9 @@ class MonteCarloTreeSearchTest {
     }
 
     /**
-     * Test retrieving the winning node based on scores.
-     */
+ *
+ * Test retrieving the winning node based on scores.
+ */
     @Test
     void testGetWinnerNode() {
         MonteCarloTreeSearch mcts = new MonteCarloTreeSearch();
@@ -110,8 +115,9 @@ class MonteCarloTreeSearchTest {
     }
 
     /**
-     * Test the full Monte Carlo Tree Search process.
-     */
+ *
+ * Test the full Monte Carlo Tree Search process.
+ */
     @Test
     void testMonteCarloTreeSearch() {
         MonteCarloTreeSearch mcts = new MonteCarloTreeSearch();

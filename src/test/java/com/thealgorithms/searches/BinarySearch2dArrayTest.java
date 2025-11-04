@@ -9,7 +9,7 @@ import org.junit.jupiter.api.Test;
 public class BinarySearch2dArrayTest {
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void binarySearch2dArrayTestMiddle() {
         int[][] arr = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
         int target = 6;
@@ -21,7 +21,7 @@ public class BinarySearch2dArrayTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void binarySearch2dArrayTestMiddleSide() {
         int[][] arr = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
         int target = 8;
@@ -33,7 +33,7 @@ public class BinarySearch2dArrayTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void binarySearch2dArrayTestUpper() {
         int[][] arr = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
         int target = 2;
@@ -45,7 +45,7 @@ public class BinarySearch2dArrayTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void binarySearch2dArrayTestUpperSide() {
         int[][] arr = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
         int target = 1;
@@ -57,7 +57,7 @@ public class BinarySearch2dArrayTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void binarySearch2dArrayTestLower() {
         int[][] arr = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
         int target = 10;
@@ -69,7 +69,7 @@ public class BinarySearch2dArrayTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void binarySearch2dArrayTestLowerSide() {
         int[][] arr = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
         int target = 11;
@@ -81,7 +81,7 @@ public class BinarySearch2dArrayTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void binarySearch2dArrayTestNotFound() {
         int[][] arr = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
         int target = 101;
@@ -93,8 +93,9 @@ public class BinarySearch2dArrayTest {
     }
 
     /**
-     * Test if the method works with input arrays consisting only of one row.
-     */
+ *
+ * Test if the method works with input arrays consisting only of one row.
+ */
     @Test
     public void binarySearch2dArrayTestOneRow() {
         int[][] arr = {{1, 2, 3, 4}};
@@ -109,8 +110,9 @@ public class BinarySearch2dArrayTest {
     }
 
     /**
-     * Test if the method works with the target in the middle of the input.
-     */
+ *
+ * Test if the method works with the target in the middle of the input.
+ */
     @Test
     public void binarySearch2dArrayTestTargetInMiddle() {
         int[][] arr = {{1, 2, 3, 4, 5}, {6, 7, 8, 9, 10}, {11, 12, 13, 14, 15}};
@@ -125,9 +127,10 @@ public class BinarySearch2dArrayTest {
     }
 
     /**
-     * Test if the method works with the target in the middle column,
-     * in the row above the middle row.
-     */
+ *
+ * Test if the method works with the target in the middle column,
+ * in the row above the middle row.
+ */
     @Test
     public void binarySearch2dArrayTestTargetAboveMiddleRowInMiddleColumn() {
         int[][] arr = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
@@ -144,8 +147,9 @@ public class BinarySearch2dArrayTest {
     }
 
     /**
-     * Test if the method works with an empty array.
-     */
+ *
+ * Test if the method works with an empty array.
+ */
     @Test
     public void binarySearch2dArrayTestEmptyArray() {
         int[][] arr = {};

@@ -8,8 +8,9 @@ import org.junit.jupiter.api.Test;
 class SaddlebackSearchTest {
 
     /**
-     * Test searching for an element that exists in the array.
-     */
+ *
+ * Test searching for an element that exists in the array.
+ */
     @Test
     void testFindElementExists() {
         int[][] arr = {{-10, -5, -3, 4, 9}, {-6, -2, 0, 5, 10}, {-4, -1, 1, 6, 12}, {2, 3, 7, 8, 13}, {100, 120, 130, 140, 150}};
@@ -19,8 +20,9 @@ class SaddlebackSearchTest {
     }
 
     /**
-     * Test searching for an element that does not exist in the array.
-     */
+ *
+ * Test searching for an element that does not exist in the array.
+ */
     @Test
     void testFindElementNotExists() {
         int[][] arr = {{-10, -5, -3, 4, 9}, {-6, -2, 0, 5, 10}, {-4, -1, 1, 6, 12}, {2, 3, 7, 8, 13}, {100, 120, 130, 140, 150}};
@@ -30,8 +32,9 @@ class SaddlebackSearchTest {
     }
 
     /**
-     * Test searching for the smallest element in the array.
-     */
+ *
+ * Test searching for the smallest element in the array.
+ */
     @Test
     void testFindSmallestElement() {
         int[][] arr = {{-10, -5, -3, 4, 9}, {-6, -2, 0, 5, 10}, {-4, -1, 1, 6, 12}, {2, 3, 7, 8, 13}, {100, 120, 130, 140, 150}};
@@ -41,8 +44,9 @@ class SaddlebackSearchTest {
     }
 
     /**
-     * Test searching for the largest element in the array.
-     */
+ *
+ * Test searching for the largest element in the array.
+ */
     @Test
     void testFindLargestElement() {
         int[][] arr = {{-10, -5, -3, 4, 9}, {-6, -2, 0, 5, 10}, {-4, -1, 1, 6, 12}, {2, 3, 7, 8, 13}, {100, 120, 130, 140, 150}};
@@ -52,8 +56,9 @@ class SaddlebackSearchTest {
     }
 
     /**
-     * Test searching in an empty array.
-     */
+ *
+ * Test searching in an empty array.
+ */
     @Test
     void testFindInEmptyArray() {
         int[][] arr = {};
@@ -62,8 +67,9 @@ class SaddlebackSearchTest {
     }
 
     /**
-     * Test searching in a single element array that matches the search key.
-     */
+ *
+ * Test searching in a single element array that matches the search key.
+ */
     @Test
     void testFindSingleElementExists() {
         int[][] arr = {{5}};
@@ -73,8 +79,9 @@ class SaddlebackSearchTest {
     }
 
     /**
-     * Test searching in a single element array that does not match the search key.
-     */
+ *
+ * Test searching in a single element array that does not match the search key.
+ */
     @Test
     void testFindSingleElementNotExists() {
         int[][] arr = {{5}};

@@ -98,8 +98,10 @@ public class BogoSortTest {
     }
 
     /**
-     * Custom Comparable class for testing.
-     **/
+ *
+ * Custom Comparable class for testing.
+ *
+ */
     static class Person implements Comparable<Person> {
         String name;
         int age;

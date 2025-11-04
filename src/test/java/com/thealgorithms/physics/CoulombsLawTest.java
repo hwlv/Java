@@ -8,6 +8,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the CoulombsLaw utility class.
  */
 final class CoulombsLawTest {

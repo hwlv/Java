@@ -10,6 +10,7 @@ import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
 
 /**
+ *
  * Comprehensive test suite for {@link LowestBasePalindrome}.
  * Tests all public methods including edge cases and exception handling.
  *

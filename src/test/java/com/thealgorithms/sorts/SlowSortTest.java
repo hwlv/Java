@@ -6,6 +6,7 @@ import java.util.Objects;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * @author Rebecca Velez (https://github.com/rebeccavelez)
  * @see SlowSort
  */
@@ -111,8 +112,10 @@ public class SlowSortTest {
     }
 
     /**
-     * Custom Comparable class for testing.
-     **/
+ *
+ * Custom Comparable class for testing.
+ *
+ */
     static class Person implements Comparable<Person> {
         String name;
         int age;

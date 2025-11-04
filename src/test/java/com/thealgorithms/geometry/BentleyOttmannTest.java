@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Comprehensive unit tests for {@link BentleyOttmann}.
  *
  * <p>This test suite validates the correctness of the Bentley–Ottmann algorithm

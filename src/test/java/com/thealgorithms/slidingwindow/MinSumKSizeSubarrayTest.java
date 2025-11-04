@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the MinSumKSizeSubarray class.
  *
  * @author Rashi Dashore (https://github.com/rashi07dashore)
@@ -12,8 +13,9 @@ import org.junit.jupiter.api.Test;
 class MinSumKSizeSubarrayTest {
 
     /**
-     * Test for the basic case of finding the minimum sum.
-     */
+ *
+ * Test for the basic case of finding the minimum sum.
+ */
     @Test
     void testMinSumKSizeSubarray() {
         int[] arr = {2, 1, 5, 1, 3, 2};
@@ -23,8 +25,9 @@ class MinSumKSizeSubarrayTest {
     }
 
     /**
-     * Test for a different array and subarray size.
-     */
+ *
+ * Test for a different array and subarray size.
+ */
     @Test
     void testMinSumKSizeSubarrayWithDifferentValues() {
         int[] arr = {1, 2, 3, 4, 5};
@@ -34,19 +37,21 @@ class MinSumKSizeSubarrayTest {
     }
 
     /**
-     * Test for edge case with insufficient elements.
-     */
+ *
+ * Test for edge case with insufficient elements.
+ */
     @Test
     void testMinSumKSizeSubarrayWithInsufficientElements() {
         int[] arr = {1, 2};
         int k = 3; // Not enough elements
-        int expectedMinSum = -1; // Edge case
+        int expectedMinSum = -1; // Edge case / 边界情况
         assertEquals(expectedMinSum, MinSumKSizeSubarray.minSumKSizeSubarray(arr, k));
     }
 
     /**
-     * Test for large array.
-     */
+ *
+ * Test for large array.
+ */
     @Test
     void testMinSumKSizeSubarrayWithLargeArray() {
         int[] arr = {5, 4, 3, 2, 1, 0, -1, -2, -3, -4};
@@ -56,8 +61,9 @@ class MinSumKSizeSubarrayTest {
     }
 
     /**
-     * Test for array with negative numbers.
-     */
+ *
+ * Test for array with negative numbers.
+ */
     @Test
     void testMinSumKSizeSubarrayWithNegativeNumbers() {
         int[] arr = {-1, -2, -3, -4, -5};
@@ -67,8 +73,9 @@ class MinSumKSizeSubarrayTest {
     }
 
     /**
-     * Test for the case where k equals the array length.
-     */
+ *
+ * Test for the case where k equals the array length.
+ */
     @Test
     void testMinSumKSizeSubarrayWithKEqualToArrayLength() {
         int[] arr = {1, 2, 3, 4, 5};

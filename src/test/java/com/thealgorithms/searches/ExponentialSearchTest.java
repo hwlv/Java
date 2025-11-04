@@ -6,13 +6,15 @@ import java.util.stream.IntStream;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the ExponentialSearch class.
  */
 class ExponentialSearchTest {
 
     /**
-     * Test for basic exponential search functionality.
-     */
+ *
+ * Test for basic exponential search functionality.
+ */
     @Test
     void testExponentialSearchFound() {
         ExponentialSearch exponentialSearch = new ExponentialSearch();
@@ -23,8 +25,9 @@ class ExponentialSearchTest {
     }
 
     /**
-     * Test for exponential search with the first element as the key.
-     */
+ *
+ * Test for exponential search with the first element as the key.
+ */
     @Test
     void testExponentialSearchFirstElement() {
         ExponentialSearch exponentialSearch = new ExponentialSearch();
@@ -35,8 +38,9 @@ class ExponentialSearchTest {
     }
 
     /**
-     * Test for exponential search with the last element as the key.
-     */
+ *
+ * Test for exponential search with the last element as the key.
+ */
     @Test
     void testExponentialSearchLastElement() {
         ExponentialSearch exponentialSearch = new ExponentialSearch();
@@ -47,8 +51,9 @@ class ExponentialSearchTest {
     }
 
     /**
-     * Test for exponential search with a single element present.
-     */
+ *
+ * Test for exponential search with a single element present.
+ */
     @Test
     void testExponentialSearchSingleElementFound() {
         ExponentialSearch exponentialSearch = new ExponentialSearch();
@@ -59,20 +64,22 @@ class ExponentialSearchTest {
     }
 
     /**
-     * Test for exponential search with an empty array.
-     */
+ *
+ * Test for exponential search with an empty array.
+ */
     @Test
     void testExponentialSearchEmptyArray() {
         ExponentialSearch exponentialSearch = new ExponentialSearch();
-        Integer[] array = {}; // Empty array
+        Integer[] array = {}; // Empty array / 空的 数组
         int key = 1; // Key not present
         int expectedIndex = -1; // Key not found
         assertEquals(expectedIndex, exponentialSearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
-     * Test for exponential search on large array.
-     */
+ *
+ * Test for exponential search on large array.
+ */
     @Test
     void testExponentialSearchLargeArray() {
         ExponentialSearch exponentialSearch = new ExponentialSearch();

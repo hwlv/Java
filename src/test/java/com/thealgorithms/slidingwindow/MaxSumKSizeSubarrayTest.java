@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the MaxSumKSizeSubarray class.
  *
  * @author Your Name (https://github.com/Chiefpatwal)
@@ -12,8 +13,9 @@ import org.junit.jupiter.api.Test;
 class MaxSumKSizeSubarrayTest {
 
     /**
-     * Test for the basic case of finding the maximum sum.
-     */
+ *
+ * Test for the basic case of finding the maximum sum.
+ */
     @Test
     void testMaxSumKSizeSubarray() {
         int[] arr = {1, 2, 3, 4, 5};
@@ -23,8 +25,9 @@ class MaxSumKSizeSubarrayTest {
     }
 
     /**
-     * Test for a different array and subarray size.
-     */
+ *
+ * Test for a different array and subarray size.
+ */
     @Test
     void testMaxSumKSizeSubarrayWithDifferentValues() {
         int[] arr = {2, 1, 5, 1, 3, 2};
@@ -34,19 +37,21 @@ class MaxSumKSizeSubarrayTest {
     }
 
     /**
-     * Test for edge case with insufficient elements.
-     */
+ *
+ * Test for edge case with insufficient elements.
+ */
     @Test
     void testMaxSumKSizeSubarrayWithInsufficientElements() {
         int[] arr = {1, 2};
         int k = 3; // Not enough elements
-        int expectedMaxSum = -1; // Edge case
+        int expectedMaxSum = -1; // Edge case / 边界情况
         assertEquals(expectedMaxSum, MaxSumKSizeSubarray.maxSumKSizeSubarray(arr, k));
     }
 
     /**
-     * Test for large array.
-     */
+ *
+ * Test for large array.
+ */
     @Test
     void testMaxSumKSizeSubarrayWithLargeArray() {
         int[] arr = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
@@ -56,8 +61,9 @@ class MaxSumKSizeSubarrayTest {
     }
 
     /**
-     * Test for array with negative numbers.
-     */
+ *
+ * Test for array with negative numbers.
+ */
     @Test
     void testMaxSumKSizeSubarrayWithNegativeNumbers() {
         int[] arr = {-1, -2, -3, -4, -5};
@@ -67,8 +73,9 @@ class MaxSumKSizeSubarrayTest {
     }
 
     /**
-     * Test for the case where k equals the array length.
-     */
+ *
+ * Test for the case where k equals the array length.
+ */
     @Test
     void testMaxSumKSizeSubarrayWithKEqualToArrayLength() {
         int[] arr = {1, 2, 3, 4, 5};

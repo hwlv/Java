@@ -7,13 +7,15 @@ import java.util.stream.IntStream;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the FibonacciSearch class.
  */
 class FibonacciSearchTest {
 
     /**
-     * Test for basic Fibonacci search functionality.
-     */
+ *
+ * Test for basic Fibonacci search functionality.
+ */
     @Test
     void testFibonacciSearchFound() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();
@@ -24,8 +26,9 @@ class FibonacciSearchTest {
     }
 
     /**
-     * Test for Fibonacci search when the element is not present.
-     */
+ *
+ * Test for Fibonacci search when the element is not present.
+ */
     @Test
     void testFibonacciSearchNotFound() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();
@@ -36,8 +39,9 @@ class FibonacciSearchTest {
     }
 
     /**
-     * Test for Fibonacci search with the first element as the key.
-     */
+ *
+ * Test for Fibonacci search with the first element as the key.
+ */
     @Test
     void testFibonacciSearchFirstElement() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();
@@ -48,8 +52,9 @@ class FibonacciSearchTest {
     }
 
     /**
-     * Test for Fibonacci search with the last element as the key.
-     */
+ *
+ * Test for Fibonacci search with the last element as the key.
+ */
     @Test
     void testFibonacciSearchLastElement() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();
@@ -60,8 +65,9 @@ class FibonacciSearchTest {
     }
 
     /**
-     * Test for Fibonacci search with a single element present.
-     */
+ *
+ * Test for Fibonacci search with a single element present.
+ */
     @Test
     void testFibonacciSearchSingleElementFound() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();
@@ -72,8 +78,9 @@ class FibonacciSearchTest {
     }
 
     /**
-     * Test for Fibonacci search with a single element not present.
-     */
+ *
+ * Test for Fibonacci search with a single element not present.
+ */
     @Test
     void testFibonacciSearchSingleElementNotFound() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();
@@ -84,12 +91,13 @@ class FibonacciSearchTest {
     }
 
     /**
-     * Test for Fibonacci search with an empty array.
-     */
+ *
+ * Test for Fibonacci search with an empty array.
+ */
     @Test
     void testFibonacciSearchEmptyArray() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();
-        Integer[] array = {}; // Empty array
+        Integer[] array = {}; // Empty array / 空的 数组
         int key = 1; // Key not present
         assertThrows(IllegalArgumentException.class, () -> fibonacciSearch.find(array, key), "An empty array should throw an IllegalArgumentException.");
     }
@@ -106,13 +114,14 @@ class FibonacciSearchTest {
     void testFibonacciSearchNullKey() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();
         Integer[] array = {1, 2, 4, 8, 16};
-        Integer key = null; // Null key
+        Integer key = null; // Null key / 空值的 键
         assertThrows(IllegalArgumentException.class, () -> fibonacciSearch.find(array, key), "A null key should throw an IllegalArgumentException.");
     }
 
     /**
-     * Test for Fibonacci search on large array.
-     */
+ *
+ * Test for Fibonacci search on large array.
+ */
     @Test
     void testFibonacciSearchLargeArray() {
         FibonacciSearch fibonacciSearch = new FibonacciSearch();

@@ -8,9 +8,10 @@ import org.junit.jupiter.api.Test;
 public class ConstrainedShortestPathTest {
 
     /**
-     * Tests a simple linear graph to verify if the solver calculates the shortest path correctly.
-     * Expected: The minimal path cost from node 0 to node 2 should be 5 while not exceeding the resource limit.
-     */
+ *
+ * Tests a simple linear graph to verify if the solver calculates the shortest path correctly.
+ * Expected: The minimal path cost from node 0 to node 2 should be 5 while not exceeding the resource limit.
+ */
     @Test
     public void testSimpleGraph() {
         Graph graph = new Graph(3);
@@ -24,9 +25,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests a graph where no valid path exists due to resource constraints.
-     * Expected: The solver should return -1, indicating no path is feasible.
-     */
+ *
+ * Tests a graph where no valid path exists due to resource constraints.
+ * Expected: The solver should return -1, indicating no path is feasible.
+ */
     @Test
     public void testNoPath() {
         Graph graph = new Graph(3);
@@ -40,9 +42,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests a graph with multiple paths between source and destination.
-     * Expected: The solver should choose the path with the minimal cost of 5, considering the resource limit.
-     */
+ *
+ * Tests a graph with multiple paths between source and destination.
+ * Expected: The solver should choose the path with the minimal cost of 5, considering the resource limit.
+ */
     @Test
     public void testMultiplePaths() {
         Graph graph = new Graph(4);
@@ -58,9 +61,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Verifies that the solver allows a path exactly matching the resource limit.
-     * Expected: The path is valid with a total cost of 5.
-     */
+ *
+ * Verifies that the solver allows a path exactly matching the resource limit.
+ * Expected: The path is valid with a total cost of 5.
+ */
     @Test
     public void testExactResourceLimit() {
         Graph graph = new Graph(3);
@@ -74,9 +78,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests a disconnected graph where the destination node cannot be reached.
-     * Expected: The solver should return -1, as the destination is unreachable.
-     */
+ *
+ * Tests a disconnected graph where the destination node cannot be reached.
+ * Expected: The solver should return -1, as the destination is unreachable.
+ */
     @Test
     public void testDisconnectedGraph() {
         Graph graph = new Graph(4);
@@ -90,9 +95,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests a graph with cycles to ensure the solver does not fall into infinite loops and correctly calculates costs.
-     * Expected: The solver should compute the minimal path cost of 6.
-     */
+ *
+ * Tests a graph with cycles to ensure the solver does not fall into infinite loops and correctly calculates costs.
+ * Expected: The solver should compute the minimal path cost of 6.
+ */
     @Test
     public void testGraphWithCycles() {
         Graph graph = new Graph(4);
@@ -108,9 +114,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests the solver's performance and correctness on a large linear graph with 1000 nodes.
-     * Expected: The solver should efficiently calculate the shortest path with a cost of 999.
-     */
+ *
+ * Tests the solver's performance and correctness on a large linear graph with 1000 nodes.
+ * Expected: The solver should efficiently calculate the shortest path with a cost of 999.
+ */
     @Test
     public void testLargeGraphPerformance() {
         int nodeCount = 1000;
@@ -126,9 +133,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests a graph with isolated nodes to ensure the solver recognizes unreachable destinations.
-     * Expected: The solver should return -1 for unreachable nodes.
-     */
+ *
+ * Tests a graph with isolated nodes to ensure the solver recognizes unreachable destinations.
+ * Expected: The solver should return -1 for unreachable nodes.
+ */
     @Test
     public void testIsolatedNodes() {
         Graph graph = new Graph(5);
@@ -142,9 +150,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests a cyclic large graph with multiple overlapping paths.
-     * Expected: The solver should calculate the shortest path cost of 5.
-     */
+ *
+ * Tests a cyclic large graph with multiple overlapping paths.
+ * Expected: The solver should calculate the shortest path cost of 5.
+ */
     @Test
     public void testCyclicLargeGraph() {
         Graph graph = new Graph(10);
@@ -160,9 +169,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests a large complex graph with multiple paths and varying resource constraints.
-     * Expected: The solver should identify the optimal path with a cost of 19 within the resource limit.
-     */
+ *
+ * Tests a large complex graph with multiple paths and varying resource constraints.
+ * Expected: The solver should identify the optimal path with a cost of 19 within the resource limit.
+ */
     @Test
     public void testLargeComplexGraph() {
         Graph graph = new Graph(10);
@@ -186,9 +196,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Edge case test where the graph has only one node and no edges.
-     * Expected: The minimal path cost is 0, as the start and destination are the same.
-     */
+ *
+ * Edge case test where the graph has only one node and no edges.
+ * Expected: The minimal path cost is 0, as the start and destination are the same.
+ */
     @Test
     public void testSingleNodeGraph() {
         Graph graph = new Graph(1);
@@ -200,9 +211,10 @@ public class ConstrainedShortestPathTest {
     }
 
     /**
-     * Tests a graph with multiple paths but a tight resource constraint.
-     * Expected: The solver should return -1 if no path can be found within the resource limit.
-     */
+ *
+ * Tests a graph with multiple paths but a tight resource constraint.
+ * Expected: The solver should return -1 if no path can be found within the resource limit.
+ */
     @Test
     public void testTightResourceConstraint() {
         Graph graph = new Graph(4);

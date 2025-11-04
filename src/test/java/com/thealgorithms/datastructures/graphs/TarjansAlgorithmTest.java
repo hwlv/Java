@@ -26,11 +26,13 @@ public class TarjansAlgorithmTest {
 
         var actualResult = tarjansAlgo.stronglyConnectedComponents(v, graph);
         /*
-            Expected result:
-            0, 1, 2
-            3
-            4
-        */
+ * *
+ * Expected result:
+ * 0, 1, 2
+ * 3
+ * 4
+ * *
+ */
         List<List<Integer>> expectedResult = new ArrayList<>();
         expectedResult.add(List.of(4));
         expectedResult.add(List.of(3));
@@ -58,9 +60,11 @@ public class TarjansAlgorithmTest {
         List<List<Integer>> actualResult = tarjansAlgo.stronglyConnectedComponents(n, adjList);
         List<List<Integer>> expectedResult = new ArrayList<>();
         /*
-            Expected result:
-            7, 6, 5, 4, 3, 2, 1, 0
-        */
+ * *
+ * Expected result:
+ * 7, 6, 5, 4, 3, 2, 1, 0
+ * *
+ */
         expectedResult.add(Arrays.asList(7, 6, 5, 4, 3, 2, 1, 0));
         assertEquals(expectedResult, actualResult);
     }

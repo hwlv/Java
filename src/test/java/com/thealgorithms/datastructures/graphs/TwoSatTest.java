@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Testcases for 2-SAT.
  * Please note thea whlie checking for boolean assignments always keep n + 1 elements and the first element should be always false.
  */
@@ -14,9 +15,10 @@ public class TwoSatTest {
     private TwoSat twoSat;
 
     /**
-     * Case 1: Basic satisfiable case.
-     * Simple 3 clauses with consistent assignments.
-     */
+ *
+ * Case 1: Basic satisfiable case.
+ * Simple 3 clauses with consistent assignments.
+ */
     @Test
     public void testSatisfiableBasicCase() {
         twoSat = new TwoSat(5);
@@ -33,9 +35,10 @@ public class TwoSatTest {
     }
 
     /**
-     * Case 2: Unsatisfiable due to direct contradiction.
-     * (x1 ∨ x1) ∧ (¬x1 ∨ ¬x1) makes x1 and ¬x1 both required.
-     */
+ *
+ * Case 2: Unsatisfiable due to direct contradiction.
+ * (x1 ∨ x1) ∧ (¬x1 ∨ ¬x1) makes x1 and ¬x1 both required.
+ */
     @Test
     public void testUnsatisfiableContradiction() {
         twoSat = new TwoSat(1);
@@ -49,9 +52,10 @@ public class TwoSatTest {
     }
 
     /**
-     * Case 3: Single variable, trivially satisfiable.
-     * Only (x1 ∨ x1) exists.
-     */
+ *
+ * Case 3: Single variable, trivially satisfiable.
+ * Only (x1 ∨ x1) exists.
+ */
     @Test
     public void testSingleVariableTrivialSatisfiable() {
         twoSat = new TwoSat(1);
@@ -66,9 +70,10 @@ public class TwoSatTest {
     }
 
     /**
-     * Case 4: Larger satisfiable system with dependencies.
-     * (x1 ∨ x2), (¬x2 ∨ x3), (¬x3 ∨ x4), (¬x4 ∨ x5)
-     */
+ *
+ * Case 4: Larger satisfiable system with dependencies.
+ * (x1 ∨ x2), (¬x2 ∨ x3), (¬x3 ∨ x4), (¬x4 ∨ x5)
+ */
     @Test
     public void testChainedDependenciesSatisfiable() {
         twoSat = new TwoSat(5);
@@ -88,10 +93,11 @@ public class TwoSatTest {
     }
 
     /**
-     * Case 5: Contradiction due to dependency cycle.
-     * (x1 ∨ x2), (¬x1 ∨ ¬x2), (x1 ∨ ¬x2), (¬x1 ∨ x2)
-     * These clauses form a circular dependency making it impossible.
-     */
+ *
+ * Case 5: Contradiction due to dependency cycle.
+ * (x1 ∨ x2), (¬x1 ∨ ¬x2), (x1 ∨ ¬x2), (¬x1 ∨ x2)
+ * These clauses form a circular dependency making it impossible.
+ */
     @Test
     public void testUnsatisfiableCycle() {
         twoSat = new TwoSat(2);
@@ -107,8 +113,9 @@ public class TwoSatTest {
     }
 
     /**
-     * Testcase from CSES
-     */
+ *
+ * Testcase from CSES
+ */
     @Test
     public void test6() {
         twoSat = new TwoSat(2);

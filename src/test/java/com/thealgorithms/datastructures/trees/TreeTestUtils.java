@@ -9,11 +9,12 @@ public final class TreeTestUtils {
     }
 
     /**
-     * Creates a binary tree with given values
-     *
-     * @param values: Level order representation of tree
-     * @return Root of a binary tree
-     */
+ *
+ * Creates a binary tree with given values
+ *
+ * @param values: Level order representation of tree
+ * @return Root of a binary tree
+ */
     public static Node createTree(final Integer[] values) {
         if (values == null || values.length == 0 || values[0] == null) {
             throw new IllegalArgumentException("Values array should not be empty or null.");

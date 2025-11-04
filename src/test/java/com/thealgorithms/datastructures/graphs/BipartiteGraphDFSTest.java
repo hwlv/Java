@@ -26,7 +26,7 @@ public class BipartiteGraphDFSTest {
     @Test
     public void testBipartiteGraphEvenCycle() {
         int numVertices = 4;
-        int[][] edges = {{0, 1}, {1, 2}, {2, 3}, {3, 0}}; // Even cycle
+        int[][] edges = {{0, 1}, {1, 2}, {2, 3}, {3, 0}}; // Even cycle / 偶数的 cycle
         ArrayList<ArrayList<Integer>> adj = createAdjacencyList(numVertices, edges);
         assertTrue(BipartiteGraphDFS.isBipartite(numVertices, adj), "Graph should be bipartite (even cycle)");
     }
@@ -34,7 +34,7 @@ public class BipartiteGraphDFSTest {
     @Test
     public void testBipartiteGraphOddCycle() {
         int numVertices = 5;
-        int[][] edges = {{0, 1}, {1, 2}, {2, 0}, {1, 3}, {3, 4}}; // Odd cycle
+        int[][] edges = {{0, 1}, {1, 2}, {2, 0}, {1, 3}, {3, 4}}; // Odd cycle / 奇数的 cycle
         ArrayList<ArrayList<Integer>> adj = createAdjacencyList(numVertices, edges);
         assertFalse(BipartiteGraphDFS.isBipartite(numVertices, adj), "Graph should not be bipartite (odd cycle)");
     }

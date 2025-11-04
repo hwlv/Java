@@ -7,6 +7,7 @@ import java.util.Arrays;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * author Alexandros Lemonaris
  */
 class NextFitCPUTest {

@@ -8,18 +8,20 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
 /**
+ *
  * Test class for the {@code MidpointCircle} class
  */
 class MidpointCircleTest {
 
     /**
-     * Parameterized test to check the generated points for different circles.
-     * The points are checked based on the expected center and radius.
-     *
-     * @param centerX The x-coordinate of the circle's center.
-     * @param centerY The y-coordinate of the circle's center.
-     * @param radius  The radius of the circle.
-     */
+ *
+ * Parameterized test to check the generated points for different circles.
+ * The points are checked based on the expected center and radius.
+ *
+ * @param centerX The x-coordinate of the circle's center.
+ * @param centerY The y-coordinate of the circle's center.
+ * @param radius  The radius of the circle.
+ */
     @ParameterizedTest
     @CsvSource({
         "0, 0, 3", // Circle centered at (0, 0) with radius 3
@@ -43,8 +45,9 @@ class MidpointCircleTest {
     }
 
     /**
-     * Test to ensure the algorithm generates points for a zero-radius circle.
-     */
+ *
+ * Test to ensure the algorithm generates points for a zero-radius circle.
+ */
     @Test
     void testZeroRadiusCircle() {
         List<int[]> points = MidpointCircle.generateCirclePoints(0, 0, 0);

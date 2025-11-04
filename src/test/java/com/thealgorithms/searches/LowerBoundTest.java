@@ -7,8 +7,9 @@ import org.junit.jupiter.api.Test;
 class LowerBoundTest {
 
     /**
-     * Test finding the lower bound for an element present in the array.
-     */
+ *
+ * Test finding the lower bound for an element present in the array.
+ */
     @Test
     void testLowerBoundElementPresent() {
         Integer[] array = {1, 2, 3, 4, 5};
@@ -21,8 +22,9 @@ class LowerBoundTest {
     }
 
     /**
-     * Test finding the lower bound for a value greater than the maximum element in the array.
-     */
+ *
+ * Test finding the lower bound for a value greater than the maximum element in the array.
+ */
     @Test
     void testLowerBoundElementGreaterThanMax() {
         Integer[] array = {1, 2, 3, 4, 5};
@@ -33,8 +35,9 @@ class LowerBoundTest {
     }
 
     /**
-     * Test finding the lower bound for a value less than the minimum element in the array.
-     */
+ *
+ * Test finding the lower bound for a value less than the minimum element in the array.
+ */
     @Test
     void testLowerBoundElementLessThanMin() {
         Integer[] array = {1, 2, 3, 4, 5};
@@ -45,8 +48,9 @@ class LowerBoundTest {
     }
 
     /**
-     * Test finding the lower bound for a non-existent value that falls between two elements.
-     */
+ *
+ * Test finding the lower bound for a non-existent value that falls between two elements.
+ */
     @Test
     void testLowerBoundNonExistentValue() {
         Integer[] array = {1, 2, 3, 4, 5};

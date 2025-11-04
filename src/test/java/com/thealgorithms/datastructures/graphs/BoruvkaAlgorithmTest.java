@@ -31,18 +31,20 @@ public class BoruvkaAlgorithmTest {
 
         final var graph = new Graph(9, edges);
         /*
-         * Adjacency matrix
-         *    0   1   2   3   4   5   6   7   8
-         * 0  0  10  12   0   0   0   0   0   0
-         * 1 10   0   9   8   0   0   0   0   0
-         * 2 12   9   0   0   3   1   0   0   0
-         * 3  0   8   0   0   7   0   8   5   0
-         * 4  0   0   3   7   0   3   0   0   0
-         * 5  0   0   1   0   3   0   0   6   0
-         * 6  0   0   0   8   0   0   0   9   2
-         * 7  0   0   0   5   0   6   9   0  11
-         * 8  0   0   0   0   0   0   2  11   0
-         */
+ * *
+ * * Adjacency matrix
+ * *    0   1   2   3   4   5   6   7   8
+ * * 0  0  10  12   0   0   0   0   0   0
+ * * 1 10   0   9   8   0   0   0   0   0
+ * * 2 12   9   0   0   3   1   0   0   0
+ * * 3  0   8   0   0   7   0   8   5   0
+ * * 4  0   0   3   7   0   3   0   0   0
+ * * 5  0   0   1   0   3   0   0   6   0
+ * * 6  0   0   0   8   0   0   0   9   2
+ * * 7  0   0   0   5   0   6   9   0  11
+ * * 8  0   0   0   0   0   0   2  11   0
+ * *
+ */
         final var result = BoruvkaAlgorithm.boruvkaMST(graph);
         assertEquals(8, result.size());
         assertEquals(43, computeTotalWeight(result));
@@ -57,11 +59,13 @@ public class BoruvkaAlgorithmTest {
         final var graph = new Graph(2, edges);
 
         /*
-         * Adjacency matrix
-         *    0  1
-         * 0  0  10
-         * 1  10  0
-         */
+ * *
+ * * Adjacency matrix
+ * *    0  1
+ * * 0  0  10
+ * * 1  10  0
+ * *
+ */
         final var result = BoruvkaAlgorithm.boruvkaMST(graph);
         assertEquals(1, result.size());
         assertEquals(10, computeTotalWeight(result));
@@ -80,13 +84,15 @@ public class BoruvkaAlgorithmTest {
         final var graph = new Graph(4, edges);
 
         /*
-         * Adjacency matrix
-         *    0  1  2  3
-         * 0  0  7  2  5
-         * 1  7  0  3  4
-         * 2  2  3  0  1
-         * 3  5  4  1  0
-         */
+ * *
+ * * Adjacency matrix
+ * *    0  1  2  3
+ * * 0  0  7  2  5
+ * * 1  7  0  3  4
+ * * 2  2  3  0  1
+ * * 3  5  4  1  0
+ * *
+ */
         final var result = BoruvkaAlgorithm.boruvkaMST(graph);
         assertEquals(3, result.size());
         assertEquals(6, computeTotalWeight(result));
@@ -178,11 +184,12 @@ public class BoruvkaAlgorithmTest {
     }
 
     /**
-     * Computes the total weight of the Minimum Spanning Tree
-     *
-     * @param result list of edges in the Minimum Spanning Tree
-     * @return the total weight of the Minimum Spanning Tree
-     */
+ *
+ * Computes the total weight of the Minimum Spanning Tree
+ *
+ * @param result list of edges in the Minimum Spanning Tree
+ * @return the total weight of the Minimum Spanning Tree
+ */
     int computeTotalWeight(final Iterable<BoruvkaAlgorithm.Edge> result) {
         int totalWeight = 0;
         for (final var edge : result) {

@@ -14,9 +14,11 @@ class TopologicalSortTest {
     @Test
     void successTest() {
         /*
-         * Professor Bumstead example DAG. Each directed edge means that garment u must be put on
-         * before garment v.
-         * */
+ * *
+ * * Professor Bumstead example DAG. Each directed edge means that garment u must be put on
+ * * before garment v.
+ * * *
+ */
         Graph graph = new Graph();
         graph.addEdge("shirt", "tie", "belt");
         graph.addEdge("tie", "jacket");
@@ -43,9 +45,11 @@ class TopologicalSortTest {
     @Test
     public void failureTest() {
         /*
-         * Graph example from Geeks For Geeks
-         * https://www.geeksforgeeks.org/tree-back-edge-and-cross-edges-in-dfs-of-graph/
-         * */
+ * *
+ * * Graph example from Geeks For Geeks
+ * * https://www.geeksforgeeks.org/tree-back-edge-and-cross-edges-in-dfs-of-graph/
+ * * *
+ */
         Graph graph = new Graph();
         graph.addEdge("1", "2", "3", "8");
         graph.addEdge("2", "4");

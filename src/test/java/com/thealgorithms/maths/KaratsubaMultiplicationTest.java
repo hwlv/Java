@@ -9,6 +9,7 @@ import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
 
 /**
+ *
  * Unit test class for {@link KaratsubaMultiplication} class.
  *
  * <p>
@@ -20,11 +21,12 @@ import org.junit.jupiter.params.provider.MethodSource;
 class KaratsubaMultiplicationTest {
 
     /**
-     * Provides test data for the parameterized test.
-     * Each entry in the stream contains three elements: x, y, and the expected result.
-     *
-     * @return a stream of arguments for the parameterized test
-     */
+ *
+ * Provides test data for the parameterized test.
+ * Each entry in the stream contains three elements: x, y, and the expected result.
+ *
+ * @return a stream of arguments for the parameterized test
+ */
     static Stream<Arguments> provideTestCases() {
         return Stream.of(
             // Test case 1: Two small numbers
@@ -40,16 +42,17 @@ class KaratsubaMultiplicationTest {
     }
 
     /**
-     * Parameterized test for Karatsuba multiplication.
-     *
-     * <p>
-     * This method runs the Karatsuba multiplication algorithm for multiple test cases.
-     * </p>
-     *
-     * @param x the first number to multiply
-     * @param y the second number to multiply
-     * @param expected the expected result of x * y
-     */
+ *
+ * Parameterized test for Karatsuba multiplication.
+ *
+ * <p>
+ * This method runs the Karatsuba multiplication algorithm for multiple test cases.
+ * </p>
+ *
+ * @param x the first number to multiply
+ * @param y the second number to multiply
+ * @param expected the expected result of x * y
+ */
     @ParameterizedTest
     @MethodSource("provideTestCases")
     void testKaratsubaMultiplication(BigInteger x, BigInteger y, BigInteger expected) {

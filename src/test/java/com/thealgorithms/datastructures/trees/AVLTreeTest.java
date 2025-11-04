@@ -21,7 +21,7 @@ public class AVLTreeTest {
         assertTrue(avlTree.insert(10));
         assertTrue(avlTree.insert(20));
         assertTrue(avlTree.insert(5));
-        assertFalse(avlTree.insert(10)); // Duplicate
+        assertFalse(avlTree.insert(10)); // Duplicate / 重复的
     }
 
     @Test

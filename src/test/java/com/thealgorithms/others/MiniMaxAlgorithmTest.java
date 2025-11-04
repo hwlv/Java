@@ -8,6 +8,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for MiniMaxAlgorithm
  * Tests the minimax algorithm implementation for game tree evaluation
  */

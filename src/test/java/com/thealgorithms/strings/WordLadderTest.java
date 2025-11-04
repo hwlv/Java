@@ -12,14 +12,15 @@ import org.junit.jupiter.params.provider.CsvSource;
 public class WordLadderTest {
 
     /**
-     * Test 1:
-     * Input: beginWord = "hit", endWord = "cog", wordList =
-     * ["hot","dot","dog","lot","log","cog"]
-     * Output: 5
-     * Explanation: One shortest transformation sequence is
-     * "hit" -> "hot" -> "dot" -> "dog" -> cog"
-     * which is 5 words long.
-     */
+ *
+ * Test 1:
+ * Input: beginWord = "hit", endWord = "cog", wordList =
+ * ["hot","dot","dog","lot","log","cog"]
+ * Output: 5
+ * Explanation: One shortest transformation sequence is
+ * "hit" -> "hot" -> "dot" -> "dog" -> cog"
+ * which is 5 words long.
+ */
     @Test
     public void testWordLadder() {
 
@@ -28,13 +29,14 @@ public class WordLadderTest {
     }
 
     /**
-     * Test 2:
-     * Input: beginWord = "hit", endWord = "cog", wordList =
-     * ["hot","dot","dog","lot","log"]
-     * Output: 0
-     * Explanation: The endWord "cog" is not in wordList,
-     * therefore there is no valid transformation sequence.
-     */
+ *
+ * Test 2:
+ * Input: beginWord = "hit", endWord = "cog", wordList =
+ * ["hot","dot","dog","lot","log"]
+ * Output: 0
+ * Explanation: The endWord "cog" is not in wordList,
+ * therefore there is no valid transformation sequence.
+ */
     @Test
     public void testWordLadder2() {
 
@@ -43,13 +45,14 @@ public class WordLadderTest {
     }
 
     /**
-     * Test 3:
-     * Input: beginWord = "hit", endWord = "cog", wordList =
-     * []
-     * Output: 0
-     * Explanation: The wordList is empty (corner case),
-     * therefore there is no valid transformation sequence.
-     */
+ *
+ * Test 3:
+ * Input: beginWord = "hit", endWord = "cog", wordList =
+ * []
+ * Output: 0
+ * Explanation: The wordList is empty (corner case),
+ * therefore there is no valid transformation sequence.
+ */
     @Test
     public void testWordLadder3() {
 

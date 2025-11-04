@@ -6,6 +6,7 @@ import java.util.Objects;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * @author Aitor Fidalgo (https://github.com/aitorfi)
  * @see BubbleSort
  */
@@ -126,8 +127,10 @@ public class BubbleSortTest {
     }
 
     /**
-     * Custom Comparable class for testing.
-     **/
+ *
+ * Custom Comparable class for testing.
+ *
+ */
     static class Person implements Comparable<Person> {
         String name;
         int age;

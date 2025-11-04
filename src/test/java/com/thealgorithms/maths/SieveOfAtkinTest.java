@@ -7,6 +7,7 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the {@code SieveOfAtkin} class.
  */
 class SieveOfAtkinTest {

@@ -13,10 +13,11 @@ import org.junit.jupiter.api.Test;
 public class SinglyLinkedListTest {
 
     /**
-     * Initialize a list with natural order values with pre-defined length
-     * @param length
-     * @return linked list with pre-defined number of nodes
-     */
+ *
+ * Initialize a list with natural order values with pre-defined length
+ * @param length
+ * @return linked list with pre-defined number of nodes
+ */
     private SinglyLinkedList createSampleList(int length) {
         List<SinglyLinkedListNode> nodeList = new ArrayList<>();
         for (int i = 1; i <= length; i++) {
@@ -60,7 +61,7 @@ public class SinglyLinkedListTest {
         list = createSampleList(evenNumberOfNode);
         assertEquals(evenNumberOfNode / 2, list.middle().value);
 
-        // return null if empty
+        // return null if empty / 返回 空值的 if 空的
         list = new SinglyLinkedList();
         assertNull(list.middle());
 

@@ -6,15 +6,17 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the RodCutting class.
  * This test class verifies the correctness of the cutRod method for various input cases.
  */
 class RodCuttingTest {
 
     /**
-     * Test case for cutting a rod of length 1.
-     * The expected maximum obtainable value is the price of the piece of length 1.
-     */
+ *
+ * Test case for cutting a rod of length 1.
+ * The expected maximum obtainable value is the price of the piece of length 1.
+ */
     @Test
     void testCutRodLength1() {
         int[] prices = {1}; // Price for piece of length 1
@@ -24,9 +26,10 @@ class RodCuttingTest {
     }
 
     /**
-     * Test case for cutting a rod of length 2.
-     * The expected maximum obtainable value is the best price combination for length 2.
-     */
+ *
+ * Test case for cutting a rod of length 2.
+ * The expected maximum obtainable value is the best price combination for length 2.
+ */
     @Test
     void testCutRodLength2() {
         int[] prices = {1, 5}; // Prices for lengths 1 and 2
@@ -36,9 +39,10 @@ class RodCuttingTest {
     }
 
     /**
-     * Test case for cutting a rod of length 3.
-     * The expected maximum obtainable value is the best price combination for length 3.
-     */
+ *
+ * Test case for cutting a rod of length 3.
+ * The expected maximum obtainable value is the best price combination for length 3.
+ */
     @Test
     void testCutRodLength3() {
         int[] prices = {1, 5, 8}; // Prices for lengths 1, 2, and 3
@@ -48,9 +52,10 @@ class RodCuttingTest {
     }
 
     /**
-     * Test case for cutting a rod of length 4.
-     * The expected maximum obtainable value is the best price combination for length 4.
-     */
+ *
+ * Test case for cutting a rod of length 4.
+ * The expected maximum obtainable value is the best price combination for length 4.
+ */
     @Test
     void testCutRodLength4() {
         int[] prices = {1, 5, 8, 9}; // Prices for lengths 1, 2, 3, and 4
@@ -60,9 +65,10 @@ class RodCuttingTest {
     }
 
     /**
-     * Test case for cutting a rod of length 5.
-     * The expected maximum obtainable value is the best price combination for length 5.
-     */
+ *
+ * Test case for cutting a rod of length 5.
+ * The expected maximum obtainable value is the best price combination for length 5.
+ */
     @Test
     void testCutRodLength5() {
         int[] prices = {1, 5, 8, 9, 10}; // Prices for lengths 1, 2, 3, 4, and 5
@@ -72,9 +78,10 @@ class RodCuttingTest {
     }
 
     /**
-     * Test case for cutting a rod of length 0.
-     * The expected maximum obtainable value should be 0 since the rod has no length.
-     */
+ *
+ * Test case for cutting a rod of length 0.
+ * The expected maximum obtainable value should be 0 since the rod has no length.
+ */
     @Test
     void testCutRodLength0() {
         int[] prices = {1, 5, 8, 9, 10}; // Prices are irrelevant for length 0
@@ -84,9 +91,10 @@ class RodCuttingTest {
     }
 
     /**
-     * Test case for an empty prices array.
-     * The expected maximum obtainable value should still be 0 for any length.
-     */
+ *
+ * Test case for an empty prices array.
+ * The expected maximum obtainable value should still be 0 for any length.
+ */
     @Test
     void testCutRodEmptyPrices() {
         int[] prices = {};

@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the StoerWagner global minimum cut algorithm.
  *
  * These tests verify correctness of the implementation across

@@ -7,6 +7,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for ProcessDetails
  * Tests the ProcessDetails entity used in scheduling algorithms
  *

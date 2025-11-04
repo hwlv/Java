@@ -8,14 +8,15 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for {@link DampedOscillator}.
  *
  * <p>Tests focus on:
  * <ul>
- *   <li>Constructor validation</li>
- *   <li>Analytical displacement for underdamped and overdamped parameterizations</li>
- *   <li>Basic numeric integration sanity using explicit Euler for small step sizes</li>
- *   <li>Method argument validation (null/invalid inputs)</li>
+ * <li>Constructor validation</li>
+ * <li>Analytical displacement for underdamped and overdamped parameterizations</li>
+ * <li>Basic numeric integration sanity using explicit Euler for small step sizes</li>
+ * <li>Method argument validation (null/invalid inputs)</li>
  * </ul>
  */
 @DisplayName("DampedOscillator — unit tests")

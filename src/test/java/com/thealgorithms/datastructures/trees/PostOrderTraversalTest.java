@@ -7,6 +7,7 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Given tree is traversed in a 'post-order' way: LEFT -> RIGHT -> ROOT.
  *
  * @author Albina Gimaletdinova on 21/02/2023
@@ -19,12 +20,14 @@ public class PostOrderTraversalTest {
     }
 
     /*
-         1
-        / \
-       2   3
-      /\   /\
-     4  5 6  7
-    */
+ * *
+ * 1
+ * / \
+ * 2   3
+ * /\   /\
+ * 4  5 6  7
+ * *
+ */
     @Test
     public void testPostOrder() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {1, 2, 3, 4, 5, 6, 7});
@@ -35,14 +38,16 @@ public class PostOrderTraversalTest {
     }
 
     /*
-         5
-          \
-           6
-            \
-             7
-              \
-               8
-    */
+ * *
+ * 5
+ * \
+ * 6
+ * \
+ * 7
+ * \
+ * 8
+ * *
+ */
     @Test
     public void testPostOrderNonBalanced() {
         final BinaryTree.Node root = TreeTestUtils.createTree(new Integer[] {5, null, 6, null, 7, null, 8});

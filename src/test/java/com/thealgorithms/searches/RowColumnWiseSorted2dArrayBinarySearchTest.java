@@ -112,8 +112,9 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
     }
 
     /**
-     * Tests for a WIDE rectangular matrix (3 rows, 4 columns)
-     */
+ *
+ * Tests for a WIDE rectangular matrix (3 rows, 4 columns)
+ */
     private static final Integer[][] WIDE_RECTANGULAR_MATRIX = {
         {10, 20, 30, 40},
         {15, 25, 35, 45},
@@ -175,8 +176,9 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
     }
 
     /**
-     * Tests for a TALL rectangular matrix (4 rows, 3 columns)
-     */
+ *
+ * Tests for a TALL rectangular matrix (4 rows, 3 columns)
+ */
     private static final Integer[][] TALL_RECTANGULAR_MATRIX = {
         {10, 20, 30},
         {15, 25, 35},

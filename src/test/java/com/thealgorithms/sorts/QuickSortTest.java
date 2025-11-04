@@ -1,6 +1,7 @@
 package com.thealgorithms.sorts;
 
 /**
+ *
  * @author Akshay Dubey (https://github.com/itsAkshayDubey)
  * @see QuickSort
  */

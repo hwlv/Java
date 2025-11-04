@@ -6,14 +6,16 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the WineProblem class.
  * This test class verifies the correctness of the wine selling problem solutions.
  */
 class WineProblemTest {
 
     /**
-     * Test for wpRecursion method.
-     */
+ *
+ * Test for wpRecursion method.
+ */
     @Test
     void testWpRecursion() {
         int[] wines = {2, 3, 5, 1, 4}; // Prices of wines
@@ -22,8 +24,9 @@ class WineProblemTest {
     }
 
     /**
-     * Test for wptd method (Top-Down DP with Memoization).
-     */
+ *
+ * Test for wptd method (Top-Down DP with Memoization).
+ */
     @Test
     void testWptd() {
         int[] wines = {2, 3, 5, 1, 4}; // Prices of wines
@@ -32,8 +35,9 @@ class WineProblemTest {
     }
 
     /**
-     * Test for wpbu method (Bottom-Up DP with Tabulation).
-     */
+ *
+ * Test for wpbu method (Bottom-Up DP with Tabulation).
+ */
     @Test
     void testWpbu() {
         int[] wines = {2, 3, 5, 1, 4}; // Prices of wines
@@ -42,8 +46,9 @@ class WineProblemTest {
     }
 
     /**
-     * Test with a single wine.
-     */
+ *
+ * Test with a single wine.
+ */
     @Test
     void testSingleWine() {
         int[] wines = {10}; // Only one wine
@@ -52,8 +57,9 @@ class WineProblemTest {
     }
 
     /**
-     * Test with multiple wines of the same price.
-     */
+ *
+ * Test with multiple wines of the same price.
+ */
     @Test
     void testSamePriceWines() {
         int[] wines = {5, 5, 5}; // All wines have the same price
@@ -62,8 +68,9 @@ class WineProblemTest {
     }
 
     /**
-     * Test with no wines.
-     */
+ *
+ * Test with no wines.
+ */
     @Test
     void testNoWines() {
         int[] wines = {};

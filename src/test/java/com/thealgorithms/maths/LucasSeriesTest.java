@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test cases for {@link LucasSeries} class.
  * Tests both recursive and iterative implementations for correctness,
  * edge cases, and error handling.
@@ -13,8 +14,9 @@ import org.junit.jupiter.api.Test;
 class LucasSeriesTest {
 
     /**
-     * Test the first Lucas number L(1) = 2
-     */
+ *
+ * Test the first Lucas number L(1) = 2
+ */
     @Test
     void testFirstLucasNumber() {
         assertEquals(2, LucasSeries.lucasSeries(1));
@@ -22,8 +24,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the second Lucas number L(2) = 1
-     */
+ *
+ * Test the second Lucas number L(2) = 1
+ */
     @Test
     void testSecondLucasNumber() {
         assertEquals(1, LucasSeries.lucasSeries(2));
@@ -31,8 +34,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the third Lucas number L(3) = 3
-     */
+ *
+ * Test the third Lucas number L(3) = 3
+ */
     @Test
     void testThirdLucasNumber() {
         assertEquals(3, LucasSeries.lucasSeries(3));
@@ -40,8 +44,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the fourth Lucas number L(4) = 4
-     */
+ *
+ * Test the fourth Lucas number L(4) = 4
+ */
     @Test
     void testFourthLucasNumber() {
         assertEquals(4, LucasSeries.lucasSeries(4));
@@ -49,8 +54,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the fifth Lucas number L(5) = 7
-     */
+ *
+ * Test the fifth Lucas number L(5) = 7
+ */
     @Test
     void testFifthLucasNumber() {
         assertEquals(7, LucasSeries.lucasSeries(5));
@@ -58,8 +64,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the sixth Lucas number L(6) = 11
-     */
+ *
+ * Test the sixth Lucas number L(6) = 11
+ */
     @Test
     void testSixthLucasNumber() {
         assertEquals(11, LucasSeries.lucasSeries(6));
@@ -67,8 +74,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the seventh Lucas number L(7) = 18
-     */
+ *
+ * Test the seventh Lucas number L(7) = 18
+ */
     @Test
     void testSeventhLucasNumber() {
         assertEquals(18, LucasSeries.lucasSeries(7));
@@ -76,8 +84,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the eighth Lucas number L(8) = 29
-     */
+ *
+ * Test the eighth Lucas number L(8) = 29
+ */
     @Test
     void testEighthLucasNumber() {
         assertEquals(29, LucasSeries.lucasSeries(8));
@@ -85,8 +94,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the ninth Lucas number L(9) = 47
-     */
+ *
+ * Test the ninth Lucas number L(9) = 47
+ */
     @Test
     void testNinthLucasNumber() {
         assertEquals(47, LucasSeries.lucasSeries(9));
@@ -94,8 +104,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the tenth Lucas number L(10) = 76
-     */
+ *
+ * Test the tenth Lucas number L(10) = 76
+ */
     @Test
     void testTenthLucasNumber() {
         assertEquals(76, LucasSeries.lucasSeries(10));
@@ -103,8 +114,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test the eleventh Lucas number L(11) = 123
-     */
+ *
+ * Test the eleventh Lucas number L(11) = 123
+ */
     @Test
     void testEleventhLucasNumber() {
         assertEquals(123, LucasSeries.lucasSeries(11));
@@ -112,8 +124,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test larger Lucas numbers to ensure correctness
-     */
+ *
+ * Test larger Lucas numbers to ensure correctness
+ */
     @Test
     void testLargerLucasNumbers() {
         assertEquals(199, LucasSeries.lucasSeries(12));
@@ -127,8 +140,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test that both methods produce the same results
-     */
+ *
+ * Test that both methods produce the same results
+ */
     @Test
     void testRecursiveAndIterativeConsistency() {
         for (int i = 1; i <= 15; i++) {
@@ -137,8 +151,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test invalid input: zero
-     */
+ *
+ * Test invalid input: zero
+ */
     @Test
     void testZeroInputThrowsException() {
         assertThrows(IllegalArgumentException.class, () -> LucasSeries.lucasSeries(0));
@@ -146,8 +161,9 @@ class LucasSeriesTest {
     }
 
     /**
-     * Test invalid input: negative number
-     */
+ *
+ * Test invalid input: negative number
+ */
     @Test
     void testNegativeInputThrowsException() {
         assertThrows(IllegalArgumentException.class, () -> LucasSeries.lucasSeries(-1));

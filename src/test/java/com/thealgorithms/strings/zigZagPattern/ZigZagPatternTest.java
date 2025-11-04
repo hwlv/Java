@@ -14,6 +14,6 @@ public class ZigZagPatternTest {
         // Edge cases
         Assertions.assertEquals("ABC", ZigZagPattern.encode("ABC", 1)); // Single row
         Assertions.assertEquals("A", ZigZagPattern.encode("A", 2)); // numRows > length of string
-        Assertions.assertEquals("", ZigZagPattern.encode("", 3)); // Empty string
+        Assertions.assertEquals("", ZigZagPattern.encode("", 3)); // Empty string / 空的 字符串
     }
 }

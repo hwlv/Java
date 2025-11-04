@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * @author georgioct@csd.auth.gr
  */
 public class OptimalJobSchedulingTest {

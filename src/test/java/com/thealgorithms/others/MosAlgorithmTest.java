@@ -9,6 +9,7 @@ import java.io.PrintStream;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test class for MosAlgorithm
  *
  * @author BEASTSHRIRAM

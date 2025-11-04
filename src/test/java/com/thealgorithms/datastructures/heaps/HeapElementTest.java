@@ -39,7 +39,7 @@ class HeapElementTest {
 
         assertEquals(element1, element2); // Same key and info
         assertNotEquals(element1, element3); // Different key
-        assertNotEquals(null, element1); // Check for null
+        assertNotEquals(null, element1); // Check for null / 检查 for 空值的
         assertNotEquals("String", element1); // Check for different type
     }
 

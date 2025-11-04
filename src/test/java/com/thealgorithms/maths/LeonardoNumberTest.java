@@ -4,6 +4,7 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test cases for {@link LeonardoNumber} class.
  * <p>
  * Tests both recursive and iterative implementations with various input values

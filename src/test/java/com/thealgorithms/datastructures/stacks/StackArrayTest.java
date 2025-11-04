@@ -174,7 +174,7 @@ class StackArrayTest {
 
     @Test
     void testWithDifferentDataTypes() {
-        // Test with String type
+        // Test with String type / 测试 with 字符串 类型
         StackArray<String> stringStack = new StackArray<>(3);
         stringStack.push("first");
         stringStack.push("second");

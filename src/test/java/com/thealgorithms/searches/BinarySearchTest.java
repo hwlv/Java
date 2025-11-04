@@ -6,13 +6,15 @@ import java.util.stream.IntStream;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the BinarySearch class.
  */
 class BinarySearchTest {
 
     /**
-     * Test for basic binary search functionality.
-     */
+ *
+ * Test for basic binary search functionality.
+ */
     @Test
     void testBinarySearchFound() {
         BinarySearch binarySearch = new BinarySearch();
@@ -23,8 +25,9 @@ class BinarySearchTest {
     }
 
     /**
-     * Test for binary search when the element is not present.
-     */
+ *
+ * Test for binary search when the element is not present.
+ */
     @Test
     void testBinarySearchNotFound() {
         BinarySearch binarySearch = new BinarySearch();
@@ -35,8 +38,9 @@ class BinarySearchTest {
     }
 
     /**
-     * Test for binary search with first element as the key.
-     */
+ *
+ * Test for binary search with first element as the key.
+ */
     @Test
     void testBinarySearchFirstElement() {
         BinarySearch binarySearch = new BinarySearch();
@@ -47,8 +51,9 @@ class BinarySearchTest {
     }
 
     /**
-     * Test for binary search with last element as the key.
-     */
+ *
+ * Test for binary search with last element as the key.
+ */
     @Test
     void testBinarySearchLastElement() {
         BinarySearch binarySearch = new BinarySearch();
@@ -59,8 +64,9 @@ class BinarySearchTest {
     }
 
     /**
-     * Test for binary search with a single element present.
-     */
+ *
+ * Test for binary search with a single element present.
+ */
     @Test
     void testBinarySearchSingleElementFound() {
         BinarySearch binarySearch = new BinarySearch();
@@ -71,8 +77,9 @@ class BinarySearchTest {
     }
 
     /**
-     * Test for binary search with a single element not present.
-     */
+ *
+ * Test for binary search with a single element not present.
+ */
     @Test
     void testBinarySearchSingleElementNotFound() {
         BinarySearch binarySearch = new BinarySearch();
@@ -83,20 +90,22 @@ class BinarySearchTest {
     }
 
     /**
-     * Test for binary search with an empty array.
-     */
+ *
+ * Test for binary search with an empty array.
+ */
     @Test
     void testBinarySearchEmptyArray() {
         BinarySearch binarySearch = new BinarySearch();
-        Integer[] array = {}; // Empty array
+        Integer[] array = {}; // Empty array / 空的 数组
         int key = 1; // Key not present
         int expectedIndex = -1; // Key not found
         assertEquals(expectedIndex, binarySearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
-     * Test for binary search on large array.
-     */
+ *
+ * Test for binary search on large array.
+ */
     @Test
     void testBinarySearchLargeArray() {
         BinarySearch binarySearch = new BinarySearch();

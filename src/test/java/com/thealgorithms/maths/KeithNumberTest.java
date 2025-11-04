@@ -7,14 +7,16 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Test cases for {@link KeithNumber}.
  */
 class KeithNumberTest {
 
     /**
-     * Tests single-digit Keith numbers.
-     * All single-digit numbers (1-9) are Keith numbers by definition.
-     */
+ *
+ * Tests single-digit Keith numbers.
+ * All single-digit numbers (1-9) are Keith numbers by definition.
+ */
     @Test
     void testSingleDigitKeithNumbers() {
         assertTrue(KeithNumber.isKeith(1));
@@ -29,9 +31,10 @@ class KeithNumberTest {
     }
 
     /**
-     * Tests two-digit Keith numbers.
-     * Known two-digit Keith numbers: 14, 19, 28, 47, 61, 75.
-     */
+ *
+ * Tests two-digit Keith numbers.
+ * Known two-digit Keith numbers: 14, 19, 28, 47, 61, 75.
+ */
     @Test
     void testTwoDigitKeithNumbers() {
         assertTrue(KeithNumber.isKeith(14));
@@ -43,9 +46,10 @@ class KeithNumberTest {
     }
 
     /**
-     * Tests three-digit Keith numbers.
-     * Known three-digit Keith numbers: 197, 742.
-     */
+ *
+ * Tests three-digit Keith numbers.
+ * Known three-digit Keith numbers: 197, 742.
+ */
     @Test
     void testThreeDigitKeithNumbers() {
         assertTrue(KeithNumber.isKeith(197));
@@ -53,10 +57,11 @@ class KeithNumberTest {
     }
 
     /**
-     * Tests four-digit Keith numbers.
-     * Known four-digit Keith numbers: 1104, 1537, 2208, 2580, 3684, 4788, 7385,
-     * 7647, 7909.
-     */
+ *
+ * Tests four-digit Keith numbers.
+ * Known four-digit Keith numbers: 1104, 1537, 2208, 2580, 3684, 4788, 7385,
+ * 7647, 7909.
+ */
     @Test
     void testFourDigitKeithNumbers() {
         assertTrue(KeithNumber.isKeith(1104));
@@ -65,8 +70,9 @@ class KeithNumberTest {
     }
 
     /**
-     * Tests two-digit non-Keith numbers.
-     */
+ *
+ * Tests two-digit non-Keith numbers.
+ */
     @Test
     void testTwoDigitNonKeithNumbers() {
         assertFalse(KeithNumber.isKeith(10));
@@ -80,8 +86,9 @@ class KeithNumberTest {
     }
 
     /**
-     * Tests three-digit non-Keith numbers.
-     */
+ *
+ * Tests three-digit non-Keith numbers.
+ */
     @Test
     void testThreeDigitNonKeithNumbers() {
         assertFalse(KeithNumber.isKeith(100));
@@ -95,34 +102,38 @@ class KeithNumberTest {
     }
 
     /**
-     * Tests validation for edge case 14 in detail.
-     * 14 is a Keith number: 1, 4, 5 (1+4), 9 (4+5), 14 (5+9).
-     */
+ *
+ * Tests validation for edge case 14 in detail.
+ * 14 is a Keith number: 1, 4, 5 (1+4), 9 (4+5), 14 (5+9).
+ */
     @Test
     void testKeithNumber14() {
         assertTrue(KeithNumber.isKeith(14));
     }
 
     /**
-     * Tests validation for edge case 197 in detail.
-     * 197 is a Keith number: 1, 9, 7, 17, 33, 57, 107, 197.
-     */
+ *
+ * Tests validation for edge case 197 in detail.
+ * 197 is a Keith number: 1, 9, 7, 17, 33, 57, 107, 197.
+ */
     @Test
     void testKeithNumber197() {
         assertTrue(KeithNumber.isKeith(197));
     }
 
     /**
-     * Tests that zero throws an IllegalArgumentException.
-     */
+ *
+ * Tests that zero throws an IllegalArgumentException.
+ */
     @Test
     void testZeroThrowsException() {
         assertThrows(IllegalArgumentException.class, () -> KeithNumber.isKeith(0));
     }
 
     /**
-     * Tests that negative numbers throw an IllegalArgumentException.
-     */
+ *
+ * Tests that negative numbers throw an IllegalArgumentException.
+ */
     @Test
     void testNegativeNumbersThrowException() {
         assertThrows(IllegalArgumentException.class, () -> KeithNumber.isKeith(-1));
@@ -131,8 +142,9 @@ class KeithNumberTest {
     }
 
     /**
-     * Tests various edge cases with larger numbers.
-     */
+ *
+ * Tests various edge cases with larger numbers.
+ */
     @Test
     void testLargerNumbers() {
         assertTrue(KeithNumber.isKeith(2208));
@@ -141,8 +153,9 @@ class KeithNumberTest {
     }
 
     /**
-     * Tests the expected behavior with all two-digit Keith numbers.
-     */
+ *
+ * Tests the expected behavior with all two-digit Keith numbers.
+ */
     @Test
     void testAllKnownTwoDigitKeithNumbers() {
         int[] knownKeithNumbers = {14, 19, 28, 47, 61, 75};

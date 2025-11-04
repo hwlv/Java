@@ -5,13 +5,15 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the IterativeTernarySearch class.
  */
 class IterativeTernarySearchTest {
 
     /**
-     * Test for basic ternary search functionality when the element is found.
-     */
+ *
+ * Test for basic ternary search functionality when the element is found.
+ */
     @Test
     void testTernarySearchFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
@@ -22,8 +24,9 @@ class IterativeTernarySearchTest {
     }
 
     /**
-     * Test for ternary search when the element is not present in the array.
-     */
+ *
+ * Test for ternary search when the element is not present in the array.
+ */
     @Test
     void testTernarySearchNotFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
@@ -33,8 +36,9 @@ class IterativeTernarySearchTest {
     }
 
     /**
-     * Test for ternary search with the first element as the key.
-     */
+ *
+ * Test for ternary search with the first element as the key.
+ */
     @Test
     void testTernarySearchFirstElement() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
@@ -44,8 +48,9 @@ class IterativeTernarySearchTest {
     }
 
     /**
-     * Test for ternary search with the last element as the key.
-     */
+ *
+ * Test for ternary search with the last element as the key.
+ */
     @Test
     void testTernarySearchLastElement() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
@@ -55,8 +60,9 @@ class IterativeTernarySearchTest {
     }
 
     /**
-     * Test for ternary search with a single element present.
-     */
+ *
+ * Test for ternary search with a single element present.
+ */
     @Test
     void testTernarySearchSingleElementFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
@@ -66,8 +72,9 @@ class IterativeTernarySearchTest {
     }
 
     /**
-     * Test for ternary search with a single element not present.
-     */
+ *
+ * Test for ternary search with a single element not present.
+ */
     @Test
     void testTernarySearchSingleElementNotFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
@@ -77,19 +84,21 @@ class IterativeTernarySearchTest {
     }
 
     /**
-     * Test for ternary search with an empty array.
-     */
+ *
+ * Test for ternary search with an empty array.
+ */
     @Test
     void testTernarySearchEmptyArray() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
-        Integer[] array = {}; // Empty array
+        Integer[] array = {}; // Empty array / 空的 数组
         Integer key = 1; // Key not present
         assertEquals(-1, ternarySearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
-     * Test for ternary search on a large array.
-     */
+ *
+ * Test for ternary search on a large array.
+ */
     @Test
     void testTernarySearchLargeArray() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
@@ -102,8 +111,9 @@ class IterativeTernarySearchTest {
     }
 
     /**
-     * Test for ternary search on large array with a non-existent key.
-     */
+ *
+ * Test for ternary search on large array with a non-existent key.
+ */
     @Test
     void testTernarySearchLargeArrayNotFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();

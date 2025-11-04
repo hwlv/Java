@@ -5,13 +5,15 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;
 
 /**
+ *
  * Unit tests for the Xs3Conversion class.
  */
 public class Xs3ConversionTest {
 
     /**
-     * Test the xs3ToBinary method with an XS-3 number.
-     */
+ *
+ * Test the xs3ToBinary method with an XS-3 number.
+ */
     @Test
     public void testXs3ToBinary() {
         int binary = Xs3Conversion.xs3ToBinary(0x4567);
@@ -19,8 +21,9 @@ public class Xs3ConversionTest {
     }
 
     /**
-     * Test the binaryToXs3 method with a binary number.
-     */
+ *
+ * Test the binaryToXs3 method with a binary number.
+ */
     @Test
     public void testBinaryToXs3() {
         int xs3 = Xs3Conversion.binaryToXs3(1234);
@@ -28,8 +31,9 @@ public class Xs3ConversionTest {
     }
 
     /**
-     * Test the xs3ToBinary method with zero.
-     */
+ *
+ * Test the xs3ToBinary method with zero.
+ */
     @Test
     public void testXs3ToBinaryZero() {
         int binary = Xs3Conversion.xs3ToBinary(0x0);
@@ -37,8 +41,9 @@ public class Xs3ConversionTest {
     }
 
     /**
-     * Test the binaryToXs3 method with zero.
-     */
+ *
+ * Test the binaryToXs3 method with zero.
+ */
     @Test
     public void testBinaryToXs3Zero() {
         int xs3 = Xs3Conversion.binaryToXs3(0);
@@ -46,8 +51,9 @@ public class Xs3ConversionTest {
     }
 
     /**
-     * Test the xs3ToBinary method with a single digit XS-3 number.
-     */
+ *
+ * Test the xs3ToBinary method with a single digit XS-3 number.
+ */
     @Test
     public void testXs3ToBinarySingleDigit() {
         int binary = Xs3Conversion.xs3ToBinary(0x5);
@@ -55,8 +61,9 @@ public class Xs3ConversionTest {
     }
 
     /**
-     * Test the binaryToXs3 method with a single digit binary number.
-     */
+ *
+ * Test the binaryToXs3 method with a single digit binary number.
+ */
     @Test
     public void testBinaryToXs3SingleDigit() {
         int xs3 = Xs3Conversion.binaryToXs3(2);

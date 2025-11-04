@@ -6,7 +6,7 @@ import org.junit.jupiter.api.Test;
 
 public class OrderAgnosticBinarySearchTest {
     @Test
-    // valid Test Case
+    // valid Test Case / 有效的 测试用例
     public void elementInMiddle() {
         int[] arr = {10, 20, 30, 40, 50};
         int answer = OrderAgnosticBinarySearch.binSearchAlgo(arr, 0, arr.length - 1, 30);
@@ -16,7 +16,7 @@ public class OrderAgnosticBinarySearchTest {
     }
 
     @Test
-    // valid Test Case
+    // valid Test Case / 有效的 测试用例
     public void rightHalfDescOrder() {
         int[] arr = {50, 40, 30, 20, 10};
         int answer = OrderAgnosticBinarySearch.binSearchAlgo(arr, 0, arr.length - 1, 10);
@@ -26,7 +26,7 @@ public class OrderAgnosticBinarySearchTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void leftHalfDescOrder() {
         int[] arr = {50, 40, 30, 20, 10};
         int answer = OrderAgnosticBinarySearch.binSearchAlgo(arr, 0, arr.length - 1, 50);
@@ -36,7 +36,7 @@ public class OrderAgnosticBinarySearchTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void rightHalfAscOrder() {
         int[] arr = {10, 20, 30, 40, 50};
         int answer = OrderAgnosticBinarySearch.binSearchAlgo(arr, 0, arr.length - 1, 50);
@@ -46,7 +46,7 @@ public class OrderAgnosticBinarySearchTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void leftHalfAscOrder() {
         int[] arr = {10, 20, 30, 40, 50};
         int answer = OrderAgnosticBinarySearch.binSearchAlgo(arr, 0, arr.length - 1, 10);
@@ -56,7 +56,7 @@ public class OrderAgnosticBinarySearchTest {
     }
 
     @Test
-    // valid test case
+    // valid test case / 有效的 测试用例
     public void elementNotFound() {
         int[] arr = {10, 20, 30, 40, 50};
         int answer = OrderAgnosticBinarySearch.binSearchAlgo(arr, 0, arr.length - 1, 100);
