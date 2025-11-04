@@ -6,13 +6,19 @@ import java.util.Random;
 
 /**
  * Reservoir Sampling Algorithm
+  * 翻译：Reservoir Sampling Algorithm
  *
  * Use Case:
+  * 翻译：Use Case:
  * - Efficient for selecting k random items from a stream of unknown size
+  * 翻译：- Efficient for selecting k random items from a stream of unknown size
  * - Used in streaming systems, big data, and memory-limited environments
+  * 翻译：- Used in streaming systems, big data, and memory-limited environments
  *
  * Time Complexity: O(n)
+  * 翻译：Time Complexity: O(n)
  * Space Complexity: O(k)
+  * 翻译：Space Complexity: O(k)
  *
  * @author Michael Alexander Montoya (@cureprotocols)
  * @see <a href="https://en.wikipedia.org/wiki/Reservoir_sampling">Reservoir Sampling - Wikipedia</a>
@@ -26,6 +32,7 @@ public final class ReservoirSampling {
 
     /**
      * Selects k random elements from a stream using reservoir sampling.
+      * 翻译：Selects k random elements from a stream using reservoir sampling.
      *
      * @param stream     The input stream as an array of integers.
      * @param sampleSize The number of elements to sample.

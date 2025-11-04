@@ -9,13 +9,19 @@ import java.util.Random;
 
 /**
  * Randomized Closest Pair of Points Algorithm
+  * 翻译：Randomized Closest Pair of Points Algorithm
  *
  * Use Case:
+  * 翻译：Use Case:
  * - Efficiently finds the closest pair of points in a 2D plane.
+  * 翻译：- Efficiently finds the closest pair of points in a 2D plane.
  * - Applicable in computational geometry, clustering, and graphics.
+  * - Applicable in computational geometry, clustering, and 图ics.
  *
  * Time Complexity:
+  * 翻译：Time Complexity:
  * - Expected: O(n log n) using randomized divide and conquer
+  * - Expected: O(n log n) using randomized 分治法
  *
  * @see <a href="https://en.wikipedia.org/wiki/Closest_pair_of_points_problem">Closest Pair of Points - Wikipedia</a>
  */

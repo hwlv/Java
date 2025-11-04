@@ -4,13 +4,17 @@ import java.math.BigInteger;
 
 /**
  * A utility class for calculating numbers in Sylvester's sequence.
+  * A utility 类 for calculating numbers in Sylvester's sequence.
  *
  * <p>Sylvester's sequence is a sequence of integers where each term is calculated
  * using the formula:
+  * 翻译：using the formula:
  * <pre>
  * a(n) = a(n-1) * (a(n-1) - 1) + 1
+  * 翻译：a(n) = a(n-1) * (a(n-1) - 1) + 1
  * </pre>
  * with the first term being 2.
+  * 翻译：with the first term being 2.
  *
  * <p>This class is final and cannot be instantiated.
  *
@@ -24,11 +28,14 @@ public final class SylvesterSequence {
 
     /**
      * Calculates the nth number in Sylvester's sequence.
+      * 翻译：Calculates the nth number in Sylvester's sequence.
      *
      * <p>The sequence is defined recursively, with the first term being 2:
      * <pre>
      * a(1) = 2
+      * 翻译：a(1) = 2
      * a(n) = a(n-1) * (a(n-1) - 1) + 1 for n > 1
+      * 翻译：a(n) = a(n-1) * (a(n-1) - 1) + 1 for n > 1
      * </pre>
      *
      * @param n the position in the sequence (must be greater than 0)

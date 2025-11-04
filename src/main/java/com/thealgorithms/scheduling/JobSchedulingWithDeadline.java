@@ -5,12 +5,18 @@ import java.util.Comparator;
 
 /**
  * A class that implements a job scheduling algorithm to maximize profit
+  * A 类 that implements a job scheduling 算法 to maximize profit
  * while adhering to job deadlines and arrival times.
+  * 翻译：while adhering to job deadlines and arrival times.
  *
  * This class provides functionality to schedule jobs based on their profit,
+  * This 类 provides 函数ality to schedule jobs based on their profit,
  * arrival time, and deadlines to ensure that the maximum number of jobs is completed
+  * 翻译：arrival time, and deadlines to ensure that the maximum number of jobs is completed
  * within the given timeframe. It sorts the jobs in decreasing order of profit
+  * within the given timeframe. It 排序 the jobs in decreasing order of profit
  * and attempts to assign them to the latest possible time slots.
+  * 翻译：and attempts to assign them to the latest possible time slots.
  */
 public final class JobSchedulingWithDeadline {
     private JobSchedulingWithDeadline() {
@@ -18,9 +24,12 @@ public final class JobSchedulingWithDeadline {
 
     /**
      * Represents a job with an ID, arrival time, deadline, and profit.
+      * 翻译：Represents a job with an ID, arrival time, deadline, and profit.
      *
      * Each job has a unique identifier, an arrival time (when it becomes available for scheduling),
+      * 翻译：Each job has a unique identifier, an arrival time (when it becomes available for scheduling),
      * a deadline by which it must be completed, and a profit associated with completing the job.
+      * 翻译：a deadline by which it must be completed, and a profit associated with completing the job.
      */
     static class Job {
         int jobId;
@@ -30,6 +39,7 @@ public final class JobSchedulingWithDeadline {
 
         /**
          * Constructs a Job instance with the specified job ID, arrival time, deadline, and profit.
+          * 翻译：Constructs a Job instance with the specified job ID, arrival time, deadline, and profit.
          *
          * @param jobId      Unique identifier for the job
          * @param arrivalTime Time when the job becomes available for scheduling
@@ -46,17 +56,25 @@ public final class JobSchedulingWithDeadline {
 
     /**
      * Schedules jobs to maximize profit while respecting their deadlines and arrival times.
+      * 翻译：Schedules jobs to maximize profit while respecting their deadlines and arrival times.
      *
      * This method sorts the jobs in descending order of profit and attempts
+      * 此方法 排序 the jobs in descending order of profit and attempts
      * to allocate them to time slots that are before or on their deadlines,
+      * 翻译：to allocate them to time slots that are before or on their deadlines,
      * provided they have arrived. The function returns an array where the first element
+      * provided they have arrived. The 函数 返回s an 数组 where the first element
      * is the total number of jobs scheduled and the second element is the total profit earned.
+      * 翻译：is the total number of jobs scheduled and the second element is the total profit earned.
      *
      * @param jobs An array of Job objects, each representing a job with an ID, arrival time,
      *             deadline, and profit.
+      * 翻译：deadline, and profit.
      * @return An array of two integers: the first element is the count of jobs
      *         that were successfully scheduled, and the second element is the
+      * 翻译：that were successfully scheduled, and the second element is the
      *         total profit earned from those jobs.
+      * 翻译：total profit earned from those jobs.
      */
     public static int[] jobSequencingWithDeadlines(Job[] jobs) {
         Arrays.sort(jobs, Comparator.comparingInt(job -> - job.profit));

@@ -5,15 +5,23 @@ import java.util.List;
 
 /**
  * DiceThrower - Generates all possible dice roll combinations that sum to a target
+  * 翻译：DiceThrower - Generates all possible dice roll combinations that sum to a target
  *
  * This algorithm uses recursive backtracking to find all combinations of dice rolls
+  * This 算法 uses recursive 回溯 to find all combinations of dice rolls
  * (faces 1-6) that sum to a given target value.
+  * 翻译：(faces 1-6) that sum to a given target value.
  *
  * Example: If target = 4, possible combinations include:
+  * 翻译：Example: If target = 4, possible combinations include:
  * - "1111" (1+1+1+1 = 4)
+  * 翻译：- "1111" (1+1+1+1 = 4)
  * - "13" (1+3 = 4)
+  * 翻译：- "13" (1+3 = 4)
  * - "22" (2+2 = 4)
+  * 翻译：- "22" (2+2 = 4)
  * - "4" (4 = 4)
+  * 翻译：- "4" (4 = 4)
  *
  * @author BEASTSHRIRAM
  * @see <a href="https://en.wikipedia.org/wiki/Backtracking">Backtracking Algorithm</a>
@@ -26,6 +34,7 @@ public final class DiceThrower {
 
     /**
      * Returns all possible dice roll combinations that sum to the target
+      * 翻译：Returns all possible dice roll combinations that sum to the target
      *
      * @param target the target sum to achieve with dice rolls
      * @return list of all possible combinations as strings
@@ -39,6 +48,7 @@ public final class DiceThrower {
 
     /**
      * Prints all possible dice roll combinations that sum to the target
+      * 翻译：Prints all possible dice roll combinations that sum to the target
      *
      * @param target the target sum to achieve with dice rolls
      */
@@ -51,6 +61,7 @@ public final class DiceThrower {
 
     /**
      * Recursive helper method to generate all combinations
+      * Recursive helper 方法 to 生成 all combinations
      *
      * @param current the current combination being built
      * @param remaining the remaining sum needed
@@ -76,6 +87,7 @@ public final class DiceThrower {
 
     /**
      * Recursive helper method to print all combinations
+      * Recursive helper 方法 to print all combinations
      *
      * @param current the current combination being built
      * @param remaining the remaining sum needed
@@ -95,6 +107,7 @@ public final class DiceThrower {
 
     /**
      * Demo method to show usage
+      * Demo 方法 to show usage
      *
      * @param args command line arguments
      */

@@ -6,8 +6,11 @@ import java.util.List;
 
 /**
  * The Earliest Deadline First (EDF) Scheduling class implements a dynamic scheduling algorithm.
+  * The Earliest Deadline First (EDF) Scheduling 类 implements a dynamic scheduling 算法.
  * It assigns the CPU to processes with the earliest deadlines, ensuring that deadlines are met if possible.
+  * It assigns the CPU to 处理es with the earliest deadlines, ensuring that deadlines are met if possible.
  * This scheduling algorithm is ideal for real-time systems where meeting deadlines is critical.
+  * This scheduling 算法 is ideal for real-time systems where meeting deadlines is critical.
  */
 public final class EDFScheduling {
     private EDFScheduling() {
@@ -17,6 +20,7 @@ public final class EDFScheduling {
 
     /**
      * Constructs an EDFScheduling object with a list of processes.
+      * Constructs an EDFScheduling object with a 列表 of 处理es.
      *
      * @param processes List of processes to be scheduled.
      */
@@ -26,8 +30,11 @@ public final class EDFScheduling {
 
     /**
      * Schedules the processes using Earliest Deadline First (EDF) scheduling.
+      * Schedules the 处理es using Earliest Deadline First (EDF) scheduling.
      * Processes are sorted by their deadlines, and the method simulates their execution.
+      * Processes are sorted by their deadlines, and the 方法 simulates their execution.
      * It calculates the waiting time and turnaround time for each process.
+      * It 计算s the waiting time and turnaround time for each 处理.
      *
      * @return List of processes after they have been executed in order of earliest deadline first.
      */
@@ -54,6 +61,7 @@ public final class EDFScheduling {
 
     /**
      * The Process class represents a process with an ID, burst time, deadline, waiting time, and turnaround time.
+      * The Process 类 represents a 处理 with an ID, burst time, deadline, waiting time, and turnaround time.
      */
     public static class Process {
         private String processId;

@@ -6,10 +6,14 @@ import java.util.List;
 
 /**
  * SlackTimeScheduling is an algorithm that prioritizes tasks based on their
+  * SlackTimeScheduling is an 算法 that prioritizes tasks based on their
  * slack time, which is defined as the difference between the task's deadline
+  * 翻译：slack time, which is defined as the difference between the task's deadline
  * and the time required to execute it. Tasks with less slack time are prioritized.
+  * 翻译：and the time required to execute it. Tasks with less slack time are prioritized.
  *
  * Use Case: Real-time systems with hard deadlines, such as robotics or embedded systems.
+  * 翻译：Use Case: Real-time systems with hard deadlines, such as robotics or embedded systems.
  *
  * @author Hardvan
  */
@@ -39,6 +43,7 @@ public class SlackTimeScheduling {
 
     /**
      * Adds a task to the scheduler.
+      * 翻译：Adds a task to the scheduler.
      *
      * @param name          the name of the task
      * @param executionTime the time required to execute the task
@@ -50,6 +55,7 @@ public class SlackTimeScheduling {
 
     /**
      * Schedules the tasks based on their slack time.
+      * 翻译：Schedules the tasks based on their slack time.
      *
      * @return the order in which the tasks should be executed
      */

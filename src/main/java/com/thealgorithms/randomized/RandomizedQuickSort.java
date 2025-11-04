@@ -2,7 +2,9 @@ package com.thealgorithms.randomized;
 
 /**
  * This class implements the Randomized QuickSort algorithm.
+  * This 类 implements the Randomized QuickSort 算法.
  * It selects a pivot randomly to improve performance on sorted or nearly sorted data.
+  * 翻译：It selects a pivot randomly to improve performance on sorted or nearly sorted data.
  * @author Vibhu Khera
  */
 public final class RandomizedQuickSort {
@@ -13,6 +15,7 @@ public final class RandomizedQuickSort {
 
     /**
      * Sorts the array using the randomized quicksort algorithm.
+      * Sorts the 数组 using the randomized quicksort 算法.
      *
      * @param arr the array to sort
      * @param low the starting index of the array
@@ -28,6 +31,7 @@ public final class RandomizedQuickSort {
 
     /**
      * Partitions the array around a pivot chosen randomly.
+      * Partitions the 数组 around a pivot chosen randomly.
      *
      * @param arr the array to partition
      * @param low the starting index
@@ -37,7 +41,7 @@ public final class RandomizedQuickSort {
     private static int partition(int[] arr, int low, int high) {
         int pivotIndex = low + (int) (Math.random() * (high - low + 1));
         int pivotValue = arr[pivotIndex];
-        swap(arr, pivotIndex, high); // Move pivot to end
+        swap(arr, pivotIndex, high); // Move pivot to end // 翻译：Move pivot to end
         int storeIndex = low;
         for (int i = low; i < high; i++) {
             if (arr[i] < pivotValue) {
@@ -45,12 +49,13 @@ public final class RandomizedQuickSort {
                 storeIndex++;
             }
         }
-        swap(arr, storeIndex, high); // Move pivot to its final place
+        swap(arr, storeIndex, high); // Move pivot to its final place // 翻译：Move pivot to its final place
         return storeIndex;
     }
 
     /**
      * Swaps two elements in the array, only if the indices are different.
+      * Swaps two elements in the 数组, only if the indices are different.
      *
      * @param arr the array in which elements are to be swapped
      * @param i the first index

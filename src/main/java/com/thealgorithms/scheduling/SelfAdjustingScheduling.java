@@ -4,12 +4,18 @@ import java.util.PriorityQueue;
 
 /**
  * SelfAdjustingScheduling is an algorithm where tasks dynamically adjust
+  * SelfAdjustingScheduling is an 算法 where tasks dynamically adjust
  * their priority based on real-time feedback, such as wait time and CPU usage.
+  * 翻译：their priority based on real-time feedback, such as wait time and CPU usage.
  * Tasks that wait longer will automatically increase their priority,
+  * 翻译：Tasks that wait longer will automatically increase their priority,
  * allowing for better responsiveness and fairness in task handling.
+  * 翻译：allowing for better responsiveness and fairness in task handling.
  *
  * Use Case: Real-time systems that require dynamic prioritization
+  * 翻译：Use Case: Real-time systems that require dynamic prioritization
  * of tasks to maintain system responsiveness and fairness.
+  * 翻译：of tasks to maintain system responsiveness and fairness.
  *
  * @author Hardvan
  */

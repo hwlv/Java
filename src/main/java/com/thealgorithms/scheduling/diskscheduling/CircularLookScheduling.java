@@ -6,14 +6,23 @@ import java.util.List;
 
 /**
  * Circular Look Scheduling (C-LOOK) is a disk scheduling algorithm similar to
+  * Circular Look Scheduling (C-LOOK) is a disk scheduling 算法 similar to
  * the C-SCAN algorithm but with a key difference. In C-LOOK, the disk arm also
+  * the C-SCAN 算法 but with a key difference. In C-LOOK, the disk arm also
  * moves in one direction to service requests, but instead of going all the way
+  * 翻译：moves in one direction to service requests, but instead of going all the way
  * to the end of the disk, it only goes as far as the furthest request in the
+  * 翻译：to the end of the disk, it only goes as far as the furthest request in the
  * current direction. After servicing the last request in the current direction,
+  * 翻译：current direction. After servicing the last request in the current direction,
  * the arm immediately jumps back to the closest request on the other side without
+  * 翻译：the arm immediately jumps back to the closest request on the other side without
  * moving to the disk's extreme ends. This reduces the unnecessary movement of the
+  * 翻译：moving to the disk's extreme ends. This reduces the unnecessary movement of the
  * disk arm, resulting in better performance compared to C-SCAN, while still
+  * disk arm, resulting in better performance 比较d to C-SCAN, while still
  * maintaining fair wait times for requests.
+  * 翻译：maintaining fair wait times for requests.
  */
 public class CircularLookScheduling {
     private int currentPosition;

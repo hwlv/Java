@@ -7,8 +7,11 @@ import java.util.List;
 /**
  * https://en.wikipedia.org/wiki/LOOK_algorithm
  * Look Scheduling algorithm implementation.
+  * Look Scheduling 算法 implementation.
  * The Look algorithm moves the disk arm to the closest request in the current direction,
+  * The Look 算法 moves the disk arm to the closest request in the current direction,
  * and once it processes all requests in that direction, it reverses the direction.
+  * and once it 处理es all requests in that direction, it reverses the direction.
  */
 public class LookScheduling {
     private final int maxTrack;
@@ -23,6 +26,7 @@ public class LookScheduling {
 
     /**
      * Executes the Look Scheduling algorithm on the given list of requests.
+      * Executes the Look Scheduling 算法 on the given 列表 of requests.
      *
      * @param requests List of disk requests.
      * @return Order in which requests are processed.

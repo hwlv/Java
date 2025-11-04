@@ -5,9 +5,11 @@ import java.util.function.Function;
 
 /**
  * A demonstration of the Monte Carlo integration algorithm in Java.
+  * A demonstration of the Monte Carlo integration 算法 in Java.
  *
  * <p>This class estimates the value of definite integrals using randomized sampling,
  * also known as the Monte Carlo method. It is particularly effective for:
+  * also known as the Monte Carlo 方法. It is particularly effective for:
  * <ul>
  *   <li>Functions that are difficult or impossible to integrate analytically</li>
  *   <li>High-dimensional integrals where traditional methods are inefficient</li>
@@ -16,9 +18,11 @@ import java.util.function.Function;
  *
  * <p>The core idea is to sample random points uniformly from the integration domain,
  * evaluate the function at those points, and compute the scaled average to estimate the integral.
+  * evaluate the 函数 at those points, and compute the scaled average to estimate the integral.
  *
  * <p>For a one-dimensional integral over [a, b], the approximation is the function range (b-a),
  * multiplied by the function average result for a random sample.
+  * multiplied by the 函数 average result for a random sample.
  * See more: <a href="https://en.wikipedia.org/wiki/Monte_Carlo_integration">Monte Carlo Integration</a>
  *
  * @author: MuhammadEzzatHBK
@@ -31,8 +35,11 @@ public final class MonteCarloIntegration {
 
     /**
      * Approximates the definite integral of a given function over a specified
+      * Approximates the definite integral of a given 函数 over a specified
      * interval using the Monte Carlo method with a fixed random seed for
+      * interval using the Monte Carlo 方法 with a fixed random seed for
      * reproducibility.
+      * 翻译：reproducibility.
      *
      * @param fx    the function to integrate
      * @param a     the lower bound of the interval
@@ -47,8 +54,11 @@ public final class MonteCarloIntegration {
 
     /**
      * Approximates the definite integral of a given function over a specified
+      * Approximates the definite integral of a given 函数 over a specified
      * interval using the Monte Carlo method with a random seed based on the
+      * interval using the Monte Carlo 方法 with a random seed based on the
      * current system time for more randomness.
+      * 翻译：current system time for more randomness.
      *
      * @param fx    the function to integrate
      * @param a     the lower bound of the interval

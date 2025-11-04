@@ -2,10 +2,15 @@ package com.thealgorithms.puzzlesandgames;
 
 /**
  * A class that provides methods to solve Sudoku puzzles of any n x n size
+  * A 类 that provides 方法s to solve Sudoku puzzles of any n x n size
  * using a backtracking approach, where n must be a perfect square.
+  * using a 回溯 approach, where n must be a perfect square.
  * The algorithm checks for safe number placements in rows, columns,
+  * The 算法 checks for safe number placements in rows, columns,
  * and subgrids (which are sqrt(n) x sqrt(n) in size) and recursively solves the puzzle.
+  * 翻译：and subgrids (which are sqrt(n) x sqrt(n) in size) and recursively solves the puzzle.
  * Though commonly used for 9x9 grids, it is adaptable to other valid Sudoku dimensions.
+  * 翻译：Though commonly used for 9x9 grids, it is adaptable to other valid Sudoku dimensions.
  */
 final class Sudoku {
 
@@ -14,11 +19,17 @@ final class Sudoku {
 
     /**
      * Checks if placing a number in a specific position on the Sudoku board is safe.
+      * 翻译：Checks if placing a number in a specific position on the Sudoku board is safe.
      * The number is considered safe if it does not violate any of the Sudoku rules:
+      * 翻译：The number is considered safe if it does not violate any of the Sudoku rules:
      * - It should not be present in the same row.
+      * 翻译：- It should not be present in the same row.
      * - It should not be present in the same column.
+      * 翻译：- It should not be present in the same column.
      * - It should not be present in the corresponding 3x3 subgrid.
+      * 翻译：- It should not be present in the corresponding 3x3 subgrid.
      * - It should not be present in the corresponding subgrid, which is sqrt(n) x sqrt(n) in size (e.g., for a 9x9 grid, the subgrid will be 3x3).
+      * 翻译：- It should not be present in the corresponding subgrid, which is sqrt(n) x sqrt(n) in size (e.g., for a 9x9 grid, the subgrid will be 3x3).
      *
      * @param board The current state of the Sudoku board.
      * @param row   The row index where the number is to be placed.
@@ -59,16 +70,27 @@ final class Sudoku {
 
     /**
      * Solves the Sudoku puzzle using backtracking.
+      * Solves the Sudoku puzzle using 回溯.
      * The algorithm finds an empty cell and tries placing numbers
+      * The 算法 finds an empty cell and tries placing numbers
      * from 1 to n, where n is the size of the board
+      * 翻译：from 1 to n, where n is the size of the board
      * (for example, from 1 to 9 in a standard 9x9 Sudoku).
+      * 翻译：(for example, from 1 to 9 in a standard 9x9 Sudoku).
      * The algorithm finds an empty cell and tries placing numbers from 1 to 9.
+      * The 算法 finds an empty cell and tries placing numbers from 1 to 9.
      * The standard version of Sudoku uses numbers from 1 to 9, so the algorithm can be
+      * The standard 版本 of Sudoku uses numbers from 1 to 9, so the 算法 can be
      * easily modified for other variations of the game.
+      * 翻译：easily modified for other variations of the game.
      * If a number placement is valid (checked via `isSafe`), the number is
+      * 翻译：If a number placement is valid (checked via `isSafe`), the number is
      * placed and the function recursively attempts to solve the rest of the puzzle.
+      * placed and the 函数 recursively attempts to solve the rest of the puzzle.
      * If no solution is possible, the number is removed (backtracked),
+      * 翻译：If no solution is possible, the number is removed (backtracked),
      * and the process is repeated.
+      * and the 处理 is repeated.
      *
      * @param board The current state of the Sudoku board.
      * @param n     The size of the Sudoku board (typically 9 for a standard puzzle).
@@ -117,7 +139,9 @@ final class Sudoku {
 
     /**
      * Prints the current state of the Sudoku board in a readable format.
+      * 翻译：Prints the current state of the Sudoku board in a readable format.
      * Each row is printed on a new line, with numbers separated by spaces.
+      * 翻译：Each row is printed on a new line, with numbers separated by spaces.
      *
      * @param board The current state of the Sudoku board.
      * @param n     The size of the Sudoku board (typically 9 for a standard puzzle).
@@ -141,8 +165,11 @@ final class Sudoku {
 
     /**
      * The driver method to demonstrate solving a Sudoku puzzle.
+      * The driver 方法 to demonstrate solving a Sudoku puzzle.
      * A sample 9x9 Sudoku puzzle is provided, and the program attempts to solve it
+      * 翻译：A sample 9x9 Sudoku puzzle is provided, and the program attempts to solve it
      * using the `solveSudoku` method. If a solution is found, it is printed to the console.
+      * using the `solveSudoku` 方法. If a solution is found, it is printed to the console.
      *
      * @param args Command-line arguments (not used in this program).
      */

@@ -6,14 +6,23 @@ import java.util.List;
 
 /**
  * Implementation of Shortest Remaining Time First Scheduling Algorithm.
+  * 翻译：Implementation of Shortest Remaining Time First Scheduling Algorithm.
  * In the SRTF scheduling algorithm, the process with the smallest amount of time remaining until completion is selected to execute.
+  * In the SRTF scheduling 算法, the 处理 with the smallest amount of time remaining until completion is selected to execute.
  * Example:
+  * 翻译：Example:
  * Consider the processes p1, p2 and the following table with info about their arrival and burst time:
+  * Consider the 处理es p1, p2 and the following table with info about their arrival and burst time:
  * Process | Burst Time | Arrival Time
+  * 翻译：Process | Burst Time | Arrival Time
  * P1      | 6 ms        | 0 ms
+  * 翻译：P1      | 6 ms        | 0 ms
  * P2      | 2 ms        | 1 ms
+  * 翻译：P2      | 2 ms        | 1 ms
  * In this example, P1 will be executed at time = 0 until time = 1 when P2 arrives. At time = 2, P2 will be executed until time = 4. At time 4, P2 is done, and P1 is executed again to be done.
+  * 翻译：In this example, P1 will be executed at time = 0 until time = 1 when P2 arrives. At time = 2, P2 will be executed until time = 4. At time 4, P2 is done, and P1 is executed again to be done.
  * That's a simple example of how the algorithm works.
+  * That's a simple example of how the 算法 works.
  * More information you can find here -> https://en.wikipedia.org/wiki/Shortest_remaining_time
  */
 public class SRTFScheduling {
@@ -22,6 +31,7 @@ public class SRTFScheduling {
 
     /**
      * Constructor
+      * 翻译：Constructor
      * @param processes ArrayList of ProcessDetails given as input
      */
     public SRTFScheduling(ArrayList<ProcessDetails> processes) {
@@ -32,7 +42,7 @@ public class SRTFScheduling {
 
     public void evaluateScheduling() {
         int time = 0;
-        int cr = 0; // cr=current running process, time= units of time
+        int cr = 0; // cr=current running process, time= units of time // cr=current running 处理, time= units of time
         int n = processes.size();
         int[] remainingTime = new int[n];
 

@@ -7,10 +7,14 @@ import java.util.Map;
 
 /**
  * MultiAgentScheduling assigns tasks to different autonomous agents
+  * 翻译：MultiAgentScheduling assigns tasks to different autonomous agents
  * who independently decide the execution order of their assigned tasks.
+  * 翻译：who independently decide the execution order of their assigned tasks.
  * The focus is on collaboration between agents to optimize the overall schedule.
+  * 翻译：The focus is on collaboration between agents to optimize the overall schedule.
  *
  * Use Case: Distributed scheduling in decentralized systems like IoT networks.
+  * 翻译：Use Case: Distributed scheduling in decentralized systems like IoT networks.
  *
  * @author Hardvan
  */
@@ -46,6 +50,7 @@ public class MultiAgentScheduling {
 
     /**
      * Assign a task to a specific agent.
+      * 翻译：Assign a task to a specific agent.
      *
      * @param agentName the name of the agent
      * @param task      the task to be assigned
@@ -59,6 +64,7 @@ public class MultiAgentScheduling {
 
     /**
      * Get the scheduled tasks for each agent.
+      * 翻译：Get the scheduled tasks for each agent.
      *
      * @return a map of agent names to their scheduled tasks
      */

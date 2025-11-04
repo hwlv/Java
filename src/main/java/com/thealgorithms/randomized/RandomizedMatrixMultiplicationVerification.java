@@ -10,6 +10,7 @@ public final class RandomizedMatrixMultiplicationVerification {
 
     /**
      * Verifies whether A × B == C using Freivalds' algorithm.
+      * Verifies whether A × B == C using Freivalds' 算法.
      * @param A Left matrix
      * @param B Right matrix
      * @param C Product matrix to verify

@@ -7,9 +7,13 @@ import java.util.Queue;
 
 /**
  * This class implements the Non-Preemptive Priority Scheduling algorithm.
+  * This 类 implements the Non-Preemptive Priority Scheduling 算法.
  * Processes are executed in order of their priority. The process with the
+  * Processes are executed in order of their priority. The 处理 with the
  * highest priority (lower priority number) is executed first,
+  * 翻译：highest priority (lower priority number) is executed first,
  * and once a process starts executing, it cannot be preempted.
+  * and once a 处理 starts executing, it cannot be preempted.
  */
 public final class NonPreemptivePriorityScheduling {
 
@@ -18,6 +22,7 @@ public final class NonPreemptivePriorityScheduling {
 
     /**
      * Represents a process with an ID, burst time, priority, arrival time, and start time.
+      * Represents a 处理 with an ID, burst time, priority, arrival time, and start time.
      */
     static class Process implements Comparable<Process> {
         int id;
@@ -28,6 +33,7 @@ public final class NonPreemptivePriorityScheduling {
 
         /**
          * Constructs a Process instance with the specified parameters.
+          * Constructs a Process instance with the specified 参数eters.
          *
          * @param id          Unique identifier for the process
          * @param arrivalTime Time when the process arrives in the system
@@ -44,12 +50,16 @@ public final class NonPreemptivePriorityScheduling {
 
         /**
          * Compare based on priority for scheduling. The process with the lowest
+          * Compare based on priority for scheduling. The 处理 with the lowest
          * priority is selected first.
+          * 翻译：priority is selected first.
          * If two processes have the same priority, the one that arrives earlier is selected.
+          * If two 处理es have the same priority, the one that arrives earlier is selected.
          *
          * @param other The other process to compare against
          * @return A negative integer, zero, or a positive integer as this process
          *         is less than, equal to, or greater than the specified process.
+          * is less than, equal to, or greater than the specified 处理.
          */
         @Override
         public int compareTo(Process other) {
@@ -62,6 +72,7 @@ public final class NonPreemptivePriorityScheduling {
 
     /**
      * Schedules processes based on their priority in a non-preemptive manner, considering their arrival times.
+      * Schedules 处理es based on their priority in a non-preemptive manner, considering their arrival times.
      *
      * @param processes Array of processes to be scheduled.
      * @return Array of processes in the order they are executed.
@@ -97,6 +108,7 @@ public final class NonPreemptivePriorityScheduling {
 
     /**
      * Calculates the average waiting time of the processes.
+      * Calculates the average waiting time of the 处理es.
      *
      * @param processes      Array of processes.
      * @param executionOrder Array of processes in execution order.
@@ -115,6 +127,7 @@ public final class NonPreemptivePriorityScheduling {
 
     /**
      * Calculates the average turn-around time of the processes.
+      * Calculates the average turn-around time of the 处理es.
      *
      * @param processes      Array of processes.
      * @param executionOrder Array of processes in execution order.

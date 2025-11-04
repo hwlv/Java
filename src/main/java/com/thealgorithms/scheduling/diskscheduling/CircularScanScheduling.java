@@ -6,12 +6,19 @@ import java.util.List;
 
 /**
  * Circular Scan Scheduling (C-SCAN) is a disk scheduling algorithm that
+  * Circular Scan Scheduling (C-SCAN) is a disk scheduling 算法 that
  * works by moving the disk arm in one direction to service requests until
+  * 翻译：works by moving the disk arm in one direction to service requests until
  * it reaches the end of the disk. Once it reaches the end, instead of reversing
+  * 翻译：it reaches the end of the disk. Once it reaches the end, instead of reversing
  * direction like in the SCAN algorithm, the arm moves back to the starting point
+  * direction like in the SCAN 算法, the arm moves back to the starting point
  * without servicing any requests. This ensures a more uniform wait time for all
+  * 翻译：without servicing any requests. This ensures a more uniform wait time for all
  * requests, especially those near the disk edges. The algorithm then continues in
+  * requests, especially those near the disk 边s. The 算法 then continues in
  * the same direction, making it effective for balancing service time across all disk sectors.
+  * 翻译：the same direction, making it effective for balancing service time across all disk sectors.
  */
 public class CircularScanScheduling {
     private int currentPosition;
@@ -26,7 +33,7 @@ public class CircularScanScheduling {
 
     public List<Integer> execute(List<Integer> requests) {
         if (requests.isEmpty()) {
-            return new ArrayList<>(); // Return empty list if there are no requests
+            return new ArrayList<>(); // Return empty list if there are no requests // Return empty 列表 if there are no requests
         }
 
         List<Integer> sortedRequests = new ArrayList<>(requests);

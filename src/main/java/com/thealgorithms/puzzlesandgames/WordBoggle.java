@@ -13,8 +13,11 @@ public final class WordBoggle {
     }
     /**
      * O(nm * 8^s + ws) time where n = width of boggle board, m = height of
+      * 翻译：O(nm * 8^s + ws) time where n = width of boggle board, m = height of
      * boggle board, s = length of longest word in string array, w = length of
+      * boggle board, s = length of longest word in 字符串 数组, w = length of
      * string array, 8 is due to 8 explorable neighbours O(nm + ws) space.
+      * 字符串 数组, 8 is due to 8 explorable neighbours O(nm + ws) space.
      */
     public static List<String> boggleBoard(char[][] board, String[] words) {
         Trie trie = new Trie();

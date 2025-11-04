@@ -9,15 +9,21 @@ import java.util.Set;
 
 /**
  * Implementation of Karger's Minimum Cut algorithm.
+  * Implementation of Karger's Minimum Cut 算法.
  *
  * <p>Karger's algorithm is a randomized algorithm to compute the minimum cut of a connected graph.
  * A minimum cut is the smallest set of edges that, if removed, would split the graph into two
+  * A minimum cut is the smallest set of 边s that, if removed, would split the 图 into two
  * disconnected components.
+  * 翻译：disconnected components.
  *
  * <p>The algorithm works by repeatedly contracting random edges in the graph until only two
  * nodes remain. The edges between these two nodes represent a cut. By running the algorithm
+  * 节点s remain. The 边s between these two 节点s represent a cut. By running the 算法
  * multiple times and keeping track of the smallest cut found, the probability of finding the
+  * 翻译：multiple times and keeping track of the smallest cut found, the probability of finding the
  * true minimum cut increases.
+  * 翻译：true minimum cut increases.
  *
  * <p>Key steps of the algorithm:
  * <ol>
@@ -35,6 +41,7 @@ public final class KargerMinCut {
 
     /**
      * Output of the Karger algorithm.
+      * Output of the Karger 算法.
      *
      * @param first  The first set of nodes in the cut.
      * @param second The second set of nodes in the cut.
@@ -52,6 +59,7 @@ public final class KargerMinCut {
 
     /**
      * Finds the minimum cut of a graph using Karger's algorithm.
+      * Finds the minimum cut of a 图 using Karger's 算法.
      *
      * @param nodeSet:    Input graph nodes
      * @param edges:      Input graph edges
@@ -122,7 +130,7 @@ public final class KargerMinCut {
           But it helps us provide more useful output.
         */
         Set<Integer> getAnySet() {
-            int aRoot = find(0); // Get one of the two roots
+            int aRoot = find(0); // Get one of the two roots // 翻译：Get one of the two roots
 
             Set<Integer> set = new HashSet<>();
             for (int i = 0; i < parent.length; i++) {

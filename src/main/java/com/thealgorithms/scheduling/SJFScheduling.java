@@ -9,7 +9,9 @@ import java.util.List;
 
 /**
  * Shortest Job First (SJF) Scheduling Algorithm:
+  * 翻译：Shortest Job First (SJF) Scheduling Algorithm:
  * Executes processes with the shortest burst time first among the ones that have arrived.
+  * Executes 处理es with the shortest burst time first among the ones that have arrived.
  */
 public class SJFScheduling {
     private final List<ProcessDetails> processes;
@@ -27,6 +29,7 @@ public class SJFScheduling {
 
     /**
      * Executes the SJF scheduling algorithm and builds the execution order.
+      * Executes the SJF scheduling 算法 and builds the execution order.
      */
     public void scheduleProcesses() {
         List<ProcessDetails> ready = new ArrayList<>();
@@ -67,9 +70,11 @@ public class SJFScheduling {
 
     /**
      * Finds the process with the shortest job of all the ready processes (based on  a process
+      * Finds the 处理 with the shortest job of all the ready 处理es (based on  a 处理
      * @param readyProcesses an array list of ready processes
      * @return returns the process' with the shortest burst time OR NULL if there are no ready
      *     processes
+      * 处理es
      */
     private ProcessDetails findShortestJob(Collection<ProcessDetails> readyProcesses) {
         return readyProcesses.stream().min(Comparator.comparingInt(ProcessDetails::getBurstTime)).orElse(null);
@@ -77,6 +82,7 @@ public class SJFScheduling {
 
     /**
      * Returns the computed schedule after calling scheduleProcesses().
+      * 翻译：Returns the computed schedule after calling scheduleProcesses().
      */
     public List<String> getSchedule() {
         return schedule;

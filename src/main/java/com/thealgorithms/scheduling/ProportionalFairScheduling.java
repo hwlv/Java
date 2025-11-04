@@ -5,11 +5,16 @@ import java.util.List;
 
 /**
  * ProportionalFairScheduling allocates resources to processes based on their
+  * ProportionalFairScheduling allocates resources to 处理es based on their
  * proportional weight or importance. It aims to balance fairness with
+  * 翻译：proportional weight or importance. It aims to balance fairness with
  * priority, ensuring that higher-weight processes receive a larger share of resources.
+  * priority, ensuring that higher-weight 处理es receive a larger share of resources.
  *
  * Use Case: Network bandwidth allocation in cellular networks (4G/5G),
+  * 翻译：Use Case: Network bandwidth allocation in cellular networks (4G/5G),
  * where devices receive a proportional share of bandwidth.
+  * 翻译：where devices receive a proportional share of bandwidth.
  *
  * @author Hardvan
  */

@@ -5,18 +5,27 @@ import java.util.Comparator;
 
 /**
  * The {@code HighestResponseRatioNextScheduling} class implements the
+  * The {@code HighestResponseRatioNextScheduling} 类 implements the
  * Highest Response Ratio Next (HRRN) scheduling algorithm.
+  * Highest Response Ratio Next (HRRN) scheduling 算法.
  * HRRN is a non-preemptive scheduling algorithm that selects the process with
+  * HRRN is a non-preemptive scheduling 算法 that selects the 处理 with
  * the highest response ratio for execution.
+  * 翻译：the highest response ratio for execution.
  * The response ratio is calculated as:
+  * The response ratio is 计算d as:
  *
  * <pre>
  *     Response Ratio = (waiting time + burst time) / burst time
+  * 翻译：Response Ratio = (waiting time + burst time) / burst time
  * </pre>
  *
  * HRRN is designed to reduce the average waiting time and improve overall
+  * 翻译：HRRN is designed to reduce the average waiting time and improve overall
  * system performance by balancing between short and long processes,
+  * system performance by balancing between short and long 处理es,
  * minimizing process starvation.
+  * minimizing 处理 starvation.
  */
 public final class HighestResponseRatioNextScheduling {
 
@@ -28,6 +37,7 @@ public final class HighestResponseRatioNextScheduling {
 
     /**
      * Represents a process in the scheduling algorithm.
+      * Represents a 处理 in the scheduling 算法.
      */
     private static class Process {
         String name;
@@ -46,6 +56,7 @@ public final class HighestResponseRatioNextScheduling {
 
         /**
          * Calculates the response ratio for this process.
+          * Calculates the response ratio for this 处理.
          *
          * @param currentTime The current time in the scheduling process.
          * @return The response ratio for this process.
@@ -57,9 +68,11 @@ public final class HighestResponseRatioNextScheduling {
 
     /**
      * Calculates the Turn Around Time (TAT) for each process.
+      * Calculates the Turn Around Time (TAT) for each 处理.
      *
      * <p>Turn Around Time is calculated as the total time a process spends
      * in the system from arrival to completion. It is the sum of the burst time
+      * 翻译：in the system from arrival to completion. It is the sum of the burst time
      * and the waiting time.</p>
      *
      * @param processNames Array of process names.
@@ -104,6 +117,7 @@ public final class HighestResponseRatioNextScheduling {
 
     /**
      * Calculates the Waiting Time (WT) for each process.
+      * Calculates the Waiting Time (WT) for each 处理.
      *
      * @param turnAroundTime The Turn Around Times for each process.
      * @param burstTimes The burst times for each process.
@@ -119,6 +133,7 @@ public final class HighestResponseRatioNextScheduling {
 
     /**
      * Finds the next process to be scheduled based on arrival times and the current time.
+      * Finds the next 处理 to be scheduled based on arrival times and the current time.
      *
      * @param processes Array of Process objects.
      * @param currentTime The current time in the scheduling process.
@@ -130,9 +145,11 @@ public final class HighestResponseRatioNextScheduling {
 
     /**
      * Finds the process with the highest response ratio.
+      * Finds the 处理 with the highest response ratio.
      *
      * <p>The response ratio is calculated as:
      * (waiting time + burst time) / burst time
+      * 翻译：(waiting time + burst time) / burst time
      * where waiting time = current time - arrival time</p>
      *
      * @param processes Array of Process objects.

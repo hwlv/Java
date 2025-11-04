@@ -5,6 +5,7 @@ import java.util.List;
 
 /**
  * Utility class to generate all subsets (power set) of a given string using recursion.
+  * Utility 类 to 生成 all subsets (power set) of a given 字符串 using 递归.
  *
  * <p>For example, the string "ab" will produce: ["ab", "a", "b", ""]
  */
@@ -15,6 +16,7 @@ public final class GenerateSubsets {
 
     /**
      * Generates all subsets (power set) of the given string using recursion.
+      * Generates all subsets (power set) of the given 字符串 using 递归.
      *
      * @param str the input string to generate subsets for
      * @return a list of all subsets of the input string
@@ -25,6 +27,7 @@ public final class GenerateSubsets {
 
     /**
      * Recursive helper method to generate subsets by including or excluding characters.
+      * Recursive helper 方法 to 生成 subsets by including or excluding characters.
      *
      * @param current the current prefix being built
      * @param remaining the remaining string to process

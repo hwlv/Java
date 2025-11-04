@@ -5,11 +5,16 @@ import java.util.Map;
 
 /**
  * FairShareScheduling allocates CPU resources equally among users or groups
+  * 翻译：FairShareScheduling allocates CPU resources equally among users or groups
  * instead of individual tasks. Each group gets a proportional share,
+  * 翻译：instead of individual tasks. Each group gets a proportional share,
  * preventing resource hogging by a single user's processes.
+  * preventing resource hogging by a single user's 处理es.
  *
  * Use Case: Multi-user systems where users submit multiple tasks simultaneously,
+  * 翻译：Use Case: Multi-user systems where users submit multiple tasks simultaneously,
  * such as cloud environments.
+  * 翻译：such as cloud environments.
  *
  * @author Hardvan
  */
@@ -31,7 +36,7 @@ public final class FairShareScheduling {
         }
     }
 
-    private final Map<String, User> users; // username -> User
+    private final Map<String, User> users; // username -> User // 翻译：username -> User
 
     public FairShareScheduling() {
         users = new HashMap<>();

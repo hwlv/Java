@@ -9,7 +9,9 @@ import java.util.Queue;
 /**
  * @author Md Asif Joardar
  * The Round-robin scheduling algorithm is a kind of preemptive First come, First Serve CPU
+  * The Round-robin scheduling 算法 is a kind of preemptive First come, First Serve CPU
  * Scheduling algorithm. This can be understood here -
+  * Scheduling 算法. This can be understood here -
  * https://www.scaler.com/topics/round-robin-scheduling-in-os/
  */
 
@@ -36,7 +38,7 @@ public class RRScheduling {
 
         Queue<Integer> queue = new LinkedList<>();
         queue.add(0);
-        int currentTime = 0; // keep track of the time
+        int currentTime = 0; // keep track of the time // 翻译：keep track of the time
         int completed = 0;
         int[] mark = new int[processesNumber];
         Arrays.fill(mark, 0);

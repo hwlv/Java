@@ -7,16 +7,25 @@ import java.util.List;
 /**
  * https://en.wikipedia.org/wiki/Elevator_algorithm
  * SCAN Scheduling algorithm implementation.
+  * SCAN Scheduling 算法 implementation.
  * The SCAN algorithm moves the disk arm towards one end of the disk, servicing all requests
+  * The SCAN 算法 moves the disk arm towards one end of the disk, servicing all requests
  * along the way until it reaches the end. Once it reaches the end, it reverses direction
+  * 翻译：along the way until it reaches the end. Once it reaches the end, it reverses direction
  * and services the requests on its way back.
+  * 翻译：and services the requests on its way back.
  *
  * This algorithm ensures that all requests are serviced in a fair manner,
+  * This 算法 ensures that all requests are serviced in a fair manner,
  * while minimizing the seek time for requests located close to the current position
+  * 翻译：while minimizing the seek time for requests located close to the current position
  * of the disk arm.
+  * 翻译：of the disk arm.
  *
  * The SCAN algorithm is particularly useful in environments with a large number of
+  * The SCAN 算法 is particularly useful in environments with a large number of
  * disk requests, as it reduces the overall movement of the disk arm compared to
+  * disk requests, as it reduces the overall movement of the disk arm 比较d to
  */
 public class ScanScheduling {
     private int headPosition;
@@ -57,7 +66,7 @@ public class ScanScheduling {
             // Head moving upward, process right-side requests first
             result.addAll(right);
             // After reaching the end of the disk, reverse direction and process left-side requests
-            result.add(diskSize - 1); // Simulate the head reaching the end of the disk
+            result.add(diskSize - 1); // Simulate the head reaching the end of the disk // 翻译：Simulate the head reaching the end of the disk
             Collections.reverse(left);
             result.addAll(left);
         } else {
@@ -65,7 +74,7 @@ public class ScanScheduling {
             Collections.reverse(left);
             result.addAll(left);
             // After reaching the start of the disk, reverse direction and process right-side requests
-            result.add(0); // Simulate the head reaching the start of the disk
+            result.add(0); // Simulate the head reaching the start of the disk // 翻译：Simulate the head reaching the start of the disk
             result.addAll(right);
         }
 
