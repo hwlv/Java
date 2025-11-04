@@ -8,6 +8,7 @@ class LowerBoundTest {
 
     /**
      * Test finding the lower bound for an element present in the array.
+      * Test finding the lower bound for an element present in the 数组.
      */
     @Test
     void testLowerBoundElementPresent() {
@@ -22,6 +23,7 @@ class LowerBoundTest {
 
     /**
      * Test finding the lower bound for a value greater than the maximum element in the array.
+      * Test finding the lower bound for a value greater than the maximum element in the 数组.
      */
     @Test
     void testLowerBoundElementGreaterThanMax() {
@@ -34,6 +36,7 @@ class LowerBoundTest {
 
     /**
      * Test finding the lower bound for a value less than the minimum element in the array.
+      * Test finding the lower bound for a value less than the minimum element in the 数组.
      */
     @Test
     void testLowerBoundElementLessThanMin() {
@@ -46,6 +49,7 @@ class LowerBoundTest {
 
     /**
      * Test finding the lower bound for a non-existent value that falls between two elements.
+      * 翻译：Test finding the lower bound for a non-existent value that falls between two elements.
      */
     @Test
     void testLowerBoundNonExistentValue() {

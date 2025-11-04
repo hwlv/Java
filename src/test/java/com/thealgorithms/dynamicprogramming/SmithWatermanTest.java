@@ -9,31 +9,32 @@ import org.junit.jupiter.params.provider.CsvSource;
 
 /**
  * Unit tests for the {@code SmithWaterman} class.
+  * 单元测试，用于 the {@code SmithWaterman} 类.
  */
 class SmithWatermanTest {
 
     @Test
     void testIdenticalStrings() {
         int score = SmithWaterman.align("GATTACA", "GATTACA", 2, -1, -2);
-        assertEquals(14, score); // full match, 7*2
+        assertEquals(14, score); // full match, 7*2 // 翻译：full match, 7*2
     }
 
     @Test
     void testPartialMatch() {
         int score = SmithWaterman.align("GATTACA", "TTAC", 2, -1, -2);
-        assertEquals(8, score); // best local alignment "TTAC"
+        assertEquals(8, score); // best local alignment "TTAC" // 翻译：best local alignment "TTAC"
     }
 
     @Test
     void testNoMatch() {
         int score = SmithWaterman.align("AAAA", "TTTT", 1, -1, -2);
-        assertEquals(0, score); // no alignment worth keeping
+        assertEquals(0, score); // no alignment worth keeping // 翻译：no alignment worth keeping
     }
 
     @Test
     void testInsertionDeletion() {
         int score = SmithWaterman.align("ACGT", "ACGGT", 1, -1, -2);
-        assertEquals(3, score); // local alignment "ACG"
+        assertEquals(3, score); // local alignment "ACG" // 翻译：local alignment "ACG"
     }
 
     @Test

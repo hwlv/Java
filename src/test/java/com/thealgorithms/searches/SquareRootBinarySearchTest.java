@@ -51,7 +51,7 @@ class SquareRootBinarySearchTest {
     @Test
     void testNegativeInput() {
         long input = -4;
-        long expected = 0; // Assuming the implementation should return 0 for negative input
+        long expected = 0; // Assuming the implementation should return 0 for negative input // Assuming the implementation should 返回 0 for negative input
         assertEquals(expected, SquareRootBinarySearch.squareRoot(input), "Square root of negative number should return 0");
     }
 }

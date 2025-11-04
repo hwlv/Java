@@ -49,15 +49,15 @@ public class IsogramTest {
             new IsogramTestCase("Python", true), new IsogramTestCase("BACKGROUND", true), new IsogramTestCase("Hello", false), new IsogramTestCase("PROGRAMMING", false),
 
             // Strings with symbols and numbers
-            new IsogramTestCase("abc@def", true), // all characters unique
-            new IsogramTestCase("test-case", false), // 't', 's', 'e' repeat
-            new IsogramTestCase("python123", true), // all characters unique
-            new IsogramTestCase("hello@123", false), // 'l' repeats
-            new IsogramTestCase("abc123!@#", true), // all characters unique
-            new IsogramTestCase("test123test", false), // 't', 'e', 's' repeat
-            new IsogramTestCase("1234567890", true), // all digits unique
-            new IsogramTestCase("12321", false), // '1' and '2' repeat
-            new IsogramTestCase("!@#$%^&*()", true) // all special characters unique
+            new IsogramTestCase("abc@def", true), // all characters unique // 翻译：all characters unique
+            new IsogramTestCase("test-case", false), // 't', 's', 'e' repeat // 翻译：'t', 's', 'e' repeat
+            new IsogramTestCase("python123", true), // all characters unique // 翻译：all characters unique
+            new IsogramTestCase("hello@123", false), // 'l' repeats // 翻译：'l' repeats
+            new IsogramTestCase("abc123!@#", true), // all characters unique // 翻译：all characters unique
+            new IsogramTestCase("test123test", false), // 't', 'e', 's' repeat // 翻译：'t', 'e', 's' repeat
+            new IsogramTestCase("1234567890", true), // all digits unique // 翻译：all digits unique
+            new IsogramTestCase("12321", false), // '1' and '2' repeat // 翻译：'1' and '2' repeat
+            new IsogramTestCase("!@#$%^&*()", true) // all special characters unique // 翻译：all special characters unique
         );
     }
 
@@ -108,10 +108,10 @@ public class IsogramTest {
     void testFullIsogramWithMixedCharacters() {
         // Test that full isogram method handles all character types without exceptions
         assertTrue(Isogram.isFullIsogram("abc123"));
-        assertFalse(Isogram.isFullIsogram("test@email")); // 'e' repeats
-        assertFalse(Isogram.isFullIsogram("hello123")); // 'l' repeats
+        assertFalse(Isogram.isFullIsogram("test@email")); // 'e' repeats // 翻译：'e' repeats
+        assertFalse(Isogram.isFullIsogram("hello123")); // 'l' repeats // 翻译：'l' repeats
         assertTrue(Isogram.isFullIsogram("1234567890"));
-        assertFalse(Isogram.isFullIsogram("12321")); // '1' and '2' repeat
+        assertFalse(Isogram.isFullIsogram("12321")); // '1' and '2' repeat // 翻译：'1' and '2' repeat
         assertTrue(Isogram.isFullIsogram("!@#$%^&*()"));
     }
 }

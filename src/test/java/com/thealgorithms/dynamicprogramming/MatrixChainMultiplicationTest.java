@@ -25,14 +25,14 @@ class MatrixChainMultiplicationTest {
     void testMatrixChainOrder() {
         // Create a list of matrices to be multiplied
         ArrayList<MatrixChainMultiplication.Matrix> matrices = new ArrayList<>();
-        matrices.add(new MatrixChainMultiplication.Matrix(1, 10, 20)); // A(1) = 10 x 20
-        matrices.add(new MatrixChainMultiplication.Matrix(2, 20, 30)); // A(2) = 20 x 30
+        matrices.add(new MatrixChainMultiplication.Matrix(1, 10, 20)); // A(1) = 10 x 20 // 翻译：A(1) = 10 x 20
+        matrices.add(new MatrixChainMultiplication.Matrix(2, 20, 30)); // A(2) = 20 x 30 // 翻译：A(2) = 20 x 30
 
         // Calculate matrix chain order
         MatrixChainMultiplication.Result result = MatrixChainMultiplication.calculateMatrixChainOrder(matrices);
 
         // Expected cost of multiplying A(1) and A(2)
-        int expectedCost = 6000; // The expected optimal cost of multiplying A(1)(10x20) and A(2)(20x30)
+        int expectedCost = 6000; // The expected optimal cost of multiplying A(1)(10x20) and A(2)(20x30) // 翻译：The expected optimal cost of multiplying A(1)(10x20) and A(2)(20x30)
         int actualCost = result.getM()[1][2];
 
         assertEquals(expectedCost, actualCost);
@@ -42,13 +42,13 @@ class MatrixChainMultiplicationTest {
     void testOptimalParentheses() {
         // Create a list of matrices to be multiplied
         ArrayList<MatrixChainMultiplication.Matrix> matrices = new ArrayList<>();
-        matrices.add(new MatrixChainMultiplication.Matrix(1, 10, 20)); // A(1) = 10 x 20
-        matrices.add(new MatrixChainMultiplication.Matrix(2, 20, 30)); // A(2) = 20 x 30
+        matrices.add(new MatrixChainMultiplication.Matrix(1, 10, 20)); // A(1) = 10 x 20 // 翻译：A(1) = 10 x 20
+        matrices.add(new MatrixChainMultiplication.Matrix(2, 20, 30)); // A(2) = 20 x 30 // 翻译：A(2) = 20 x 30
 
         // Calculate matrix chain order
         MatrixChainMultiplication.Result result = MatrixChainMultiplication.calculateMatrixChainOrder(matrices);
 
         // Check the optimal split for parentheses
-        assertEquals(1, result.getS()[1][2]); // s[1][2] should point to the optimal split
+        assertEquals(1, result.getS()[1][2]); // s[1][2] should point to the optimal split // 翻译：s[1][2] should point to the optimal split
     }
 }

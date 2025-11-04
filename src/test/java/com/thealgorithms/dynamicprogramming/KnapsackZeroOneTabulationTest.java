@@ -14,7 +14,7 @@ public class KnapsackZeroOneTabulationTest {
         int capacity = 50;
         int itemCount = values.length;
 
-        int expected = 220; // Best choice: item 1 (100) and item 2 (120)
+        int expected = 220; // Best choice: item 1 (100) and item 2 (120) // 翻译：Best choice: item 1 (100) and item 2 (120)
         int result = KnapsackZeroOneTabulation.compute(values, weights, capacity, itemCount);
         assertEquals(expected, result);
     }
@@ -52,10 +52,10 @@ public class KnapsackZeroOneTabulationTest {
 
     @Test
     public void mismatchedLengths() {
-        int[] values = {60, 100}; // Only 2 values
-        int[] weights = {10, 20, 30}; // 3 weights
+        int[] values = {60, 100}; // Only 2 values // 翻译：Only 2 values
+        int[] weights = {10, 20, 30}; // 3 weights // 翻译：3 weights
         int capacity = 50;
-        int itemCount = 2; // Matches `values.length`
+        int itemCount = 2; // Matches `values.length` // 翻译：Matches `values.length`
 
         // You could either expect 0 or throw an IllegalArgumentException in your compute function
         assertThrows(IllegalArgumentException.class, () -> { KnapsackZeroOneTabulation.compute(values, weights, capacity, itemCount); });

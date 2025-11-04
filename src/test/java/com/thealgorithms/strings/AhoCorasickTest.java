@@ -1,7 +1,9 @@
 /*
  * Tests For Aho-Corasick String Matching Algorithm
+  * 翻译：Tests For Aho-Corasick String Matching Algorithm
  *
  *            Author: Prabhat-Kumar-42
+  * 作者: Prabhat-Kumar-42
  *    GitHub: https://github.com/Prabhat-Kumar-42
  */
 
@@ -19,16 +21,21 @@ import org.junit.jupiter.api.Test;
 
 /**
  * This class contains test cases for the Aho-Corasick String Matching Algorithm.
+  * This 类 contains test cases for the Aho-Corasick String Matching Algorithm.
  * The Aho-Corasick algorithm is used to efficiently find all occurrences of multiple
+  * The Aho-Corasick 算法 is used to efficiently find all occurrences of multiple
  * patterns in a given text.
+  * 翻译：patterns in a given text.
  */
 class AhoCorasickTest {
-    private String[] patterns; // The array of patterns to search for
-    private String text; // The input text to search within
+    private String[] patterns; // The array of patterns to search for // The 数组 of patterns to search for
+    private String text; // The input text to search within // 翻译：The input text to search within
 
     /**
      * This method sets up the test environment before each test case.
+      * 此方法 sets up the test environment before each test case.
      * It initializes the patterns and text to be used for testing.
+      * It 初始化s the patterns and text to be used for testing.
      */
     @BeforeEach
     void setUp() {
@@ -38,7 +45,9 @@ class AhoCorasickTest {
 
     /**
      * Test searching for multiple patterns in the input text.
+      * 翻译：Test searching for multiple patterns in the input text.
      * The expected results are defined for each pattern.
+      * 翻译：The expected results are defined for each pattern.
      */
     @Test
     void testSearch() {
@@ -49,7 +58,9 @@ class AhoCorasickTest {
 
     /**
      * Test searching with an empty pattern array.
+      * Test searching with an empty pattern 数组.
      * The result should be an empty map.
+      * 翻译：The result should be an empty map.
      */
     @Test
     void testEmptyPatterns() {
@@ -60,7 +71,9 @@ class AhoCorasickTest {
 
     /**
      * Test searching for patterns that are not present in the input text.
+      * 翻译：Test searching for patterns that are not present in the input text.
      * The result should be an empty list for each pattern.
+      * The result should be an empty 列表 for each pattern.
      */
     @Test
     void testPatternNotFound() {
@@ -72,7 +85,9 @@ class AhoCorasickTest {
 
     /**
      * Test searching for patterns that start at the beginning of the input text.
+      * 翻译：Test searching for patterns that start at the beginning of the input text.
      * The expected position for each pattern is 0.
+      * 翻译：The expected position for each pattern is 0.
      */
     @Test
     void testPatternAtBeginning() {
@@ -84,7 +99,9 @@ class AhoCorasickTest {
 
     /**
      * Test searching for patterns that end at the end of the input text.
+      * 翻译：Test searching for patterns that end at the end of the input text.
      * The expected positions are 4, 3, and 2 for the patterns.
+      * 翻译：The expected positions are 4, 3, and 2 for the patterns.
      */
     @Test
     void testPatternAtEnd() {
@@ -96,8 +113,11 @@ class AhoCorasickTest {
 
     /**
      * Test searching for patterns with multiple occurrences in the input text.
+      * 翻译：Test searching for patterns with multiple occurrences in the input text.
      * The expected sizes are 1 and 1, and the expected positions are 2 and 3
+      * 翻译：The expected sizes are 1 and 1, and the expected positions are 2 and 3
      * for the patterns "AT" and "T" respectively.
+      * 翻译：for the patterns "AT" and "T" respectively.
      */
     @Test
     void testMultipleOccurrencesOfPattern() {
@@ -109,7 +129,9 @@ class AhoCorasickTest {
 
     /**
      * Test searching for patterns in a case-insensitive manner.
+      * 翻译：Test searching for patterns in a case-insensitive manner.
      * The search should consider patterns regardless of their case.
+      * 翻译：The search should consider patterns regardless of their case.
      */
     @Test
     void testCaseInsensitiveSearch() {

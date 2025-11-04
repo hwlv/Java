@@ -79,7 +79,7 @@ class PredecessorConstrainedDfsTest {
     void cycleProducesSkipsButNoInfiniteRecursion() {
         Map<String, List<String>> successors = new LinkedHashMap<>();
         successors.put("X", List.of("Y"));
-        successors.put("Y", List.of("X")); // 2-cycle
+        successors.put("Y", List.of("X")); // 2-cycle // 翻译：2-cycle
 
         var events = PredecessorConstrainedDfs.dfsRecursiveOrder(successors, "X");
         // Only X is visited; encountering Y from X causes skip because Y's parent X is visited,

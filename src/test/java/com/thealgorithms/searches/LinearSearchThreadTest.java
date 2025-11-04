@@ -9,6 +9,7 @@ class LinearSearchThreadTest {
 
     /**
      * Test for finding an element that is present in the array.
+      * Test for finding an element that is present in the 数组.
      */
     @Test
     void testSearcherFound() throws InterruptedException {
@@ -21,6 +22,7 @@ class LinearSearchThreadTest {
 
     /**
      * Test for finding an element that is not present in the array.
+      * Test for finding an element that is not present in the 数组.
      */
     @Test
     void testSearcherNotFound() throws InterruptedException {
@@ -33,6 +35,7 @@ class LinearSearchThreadTest {
 
     /**
      * Test for searching a segment of the array.
+      * Test for searching a segment of the 数组.
      */
     @Test
     void testSearcherSegmentFound() throws InterruptedException {
@@ -45,11 +48,12 @@ class LinearSearchThreadTest {
 
     /**
      * Test for searching an empty array segment.
+      * Test for searching an empty 数组 segment.
      */
     @Test
     void testSearcherEmptySegment() throws InterruptedException {
         int[] array = {};
-        Searcher searcher = new Searcher(array, 0, 0, 1); // Empty array
+        Searcher searcher = new Searcher(array, 0, 0, 1); // Empty array // Empty 数组
         searcher.start();
         searcher.join();
         assertFalse(searcher.getResult(), "The element should not be found in an empty segment.");
@@ -57,6 +61,7 @@ class LinearSearchThreadTest {
 
     /**
      * Test for searching with random numbers.
+      * 翻译：Test for searching with random numbers.
      */
     @Test
     void testSearcherRandomNumbers() throws InterruptedException {
@@ -65,7 +70,7 @@ class LinearSearchThreadTest {
         for (int i = 0; i < size; i++) {
             array[i] = (int) (Math.random() * 100);
         }
-        int target = array[(int) (Math.random() * size)]; // Randomly select a target that is present
+        int target = array[(int) (Math.random() * size)]; // Randomly select a target that is present // 翻译：Randomly select a target that is present
         Searcher searcher = new Searcher(array, 0, size, target);
         searcher.start();
         searcher.join();

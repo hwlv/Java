@@ -6,11 +6,13 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for {@code Tribonacci}.
+  * Test 类 for {@code Tribonacci}.
  */
 public class TribonacciTest {
 
     /**
      * Tests the Tribonacci computation for a set of known values.
+      * 翻译：Tests the Tribonacci computation for a set of known values.
      */
     @Test
     public void testKnownValues() {

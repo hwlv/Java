@@ -8,7 +8,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with all positive numbers.
+      * Test case for an 数组 with all positive numbers.
      * The expected maximum product is the product of all elements.
+      * 翻译：The expected maximum product is the product of all elements.
      */
     @Test
     void testAllPositiveNumbers() {
@@ -20,7 +22,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with positive and negative numbers.
+      * Test case for an 数组 with positive and negative numbers.
      * The expected maximum product is 24 (subarray [2, -3, -4]).
+      * The expected maximum product is 24 (sub数组 [2, -3, -4]).
      */
     @Test
     void testMixedPositiveAndNegative() {
@@ -32,7 +36,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array containing zeros.
+      * Test case for an 数组 containing zeros.
      * The expected maximum product is 24 (subarray [4, 6]).
+      * The expected maximum product is 24 (sub数组 [4, 6]).
      */
     @Test
     void testArrayWithZeros() {
@@ -44,7 +50,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with a single element.
+      * Test case for an 数组 with a single element.
      * The expected maximum product is the element itself.
+      * 翻译：The expected maximum product is the element itself.
      */
     @Test
     void testSingleElement() {
@@ -56,7 +64,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with all negative numbers.
+      * Test case for an 数组 with all negative numbers.
      * The expected maximum product is 12 (subarray [-3, -4]).
+      * The expected maximum product is 12 (sub数组 [-3, -4]).
      */
     @Test
     void testAllNegativeNumbers() {
@@ -68,7 +78,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with negative numbers where odd count of negatives
+      * Test case for an 数组 with negative numbers where odd count of negatives
      * breaks the chain. The expected maximum product is 60 (subarray [-2, -3, 10]).
+      * breaks the chain. The expected maximum product is 60 (sub数组 [-2, -3, 10]).
      */
     @Test
     void testOddNegativeNumbers() {
@@ -80,7 +92,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an empty array.
+      * Test case for an empty 数组.
      * The expected maximum product is 0.
+      * 翻译：The expected maximum product is 0.
      */
     @Test
     void testEmptyArray() {
@@ -92,7 +106,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for a null array.
+      * Test case for a null 数组.
      * The expected maximum product is 0.
+      * 翻译：The expected maximum product is 0.
      */
     @Test
     void testNullArray() {
@@ -104,7 +120,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with alternating positive and negative numbers.
+      * Test case for an 数组 with alternating positive and negative numbers.
      * The expected maximum product is 6 (subarray [2, 3]).
+      * The expected maximum product is 6 (sub数组 [2, 3]).
      */
     @Test
     void testAlternatingNumbers() {
@@ -116,7 +134,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with large positive and negative numbers.
+      * Test case for an 数组 with large positive and negative numbers.
      * The expected maximum product is 360 (subarray [6, -3, -20]).
+      * The expected maximum product is 360 (sub数组 [6, -3, -20]).
      */
     @Test
     void testLargeNumbers() {
@@ -128,7 +148,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with single negative number.
+      * Test case for an 数组 with single negative number.
      * The expected maximum product is the negative number itself.
+      * 翻译：The expected maximum product is the negative number itself.
      */
     @Test
     void testSingleNegativeElement() {
@@ -140,7 +162,9 @@ class MaximumProductSubarrayTest {
 
     /**
      * Test case for an array with multiple zeros.
+      * Test case for an 数组 with multiple zeros.
      * The expected maximum product is 6 (subarray [2, 3]).
+      * The expected maximum product is 6 (sub数组 [2, 3]).
      */
     @Test
     void testMultipleZeros() {

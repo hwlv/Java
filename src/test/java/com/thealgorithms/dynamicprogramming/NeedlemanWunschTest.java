@@ -9,13 +9,14 @@ import org.junit.jupiter.params.provider.CsvSource;
 
 /**
  * Unit Tests for the {@code NeedlemanWunsch} class
+  * Unit Tests for the {@code NeedlemanWunsch} 类
  */
 class NeedlemanWunschTest {
 
     @Test
     void testIdenticalStrings() {
         int score = NeedlemanWunsch.align("GATTACA", "GATTACA", 1, -1, -2);
-        assertEquals(7, score); // All matches, 7*1
+        assertEquals(7, score); // All matches, 7*1 // 翻译：All matches, 7*1
     }
 
     @Test
@@ -38,13 +39,13 @@ class NeedlemanWunschTest {
 
     @Test
     void testOneEmpty() {
-        assertEquals(-14, NeedlemanWunsch.align("GATTACA", "", 1, -1, -2)); // 7 gaps × -2
+        assertEquals(-14, NeedlemanWunsch.align("GATTACA", "", 1, -1, -2)); // 7 gaps × -2 // 翻译：7 gaps × -2
     }
 
     @Test
     void testGapHeavyAlignment() {
         int score = NeedlemanWunsch.align("AAAA", "AA", 1, -1, -2);
-        assertEquals(-2, score); // Two matches (2*1) + two gaps (2*-2)
+        assertEquals(-2, score); // Two matches (2*1) + two gaps (2*-2) // 翻译：Two matches (2*1) + two gaps (2*-2)
     }
 
     @ParameterizedTest

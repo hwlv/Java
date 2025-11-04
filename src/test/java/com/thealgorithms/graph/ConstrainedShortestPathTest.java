@@ -9,7 +9,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a simple linear graph to verify if the solver calculates the shortest path correctly.
+      * Tests a simple linear 图 to verify if the solver 计算s the shortest path correctly.
      * Expected: The minimal path cost from node 0 to node 2 should be 5 while not exceeding the resource limit.
+      * Expected: The minimal path cost from 节点 0 to 节点 2 should be 5 while not exceeding the resource limit.
      */
     @Test
     public void testSimpleGraph() {
@@ -25,7 +27,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a graph where no valid path exists due to resource constraints.
+      * Tests a 图 where no valid path exists due to resource constraints.
      * Expected: The solver should return -1, indicating no path is feasible.
+      * Expected: The solver should 返回 -1, indicating no path is feasible.
      */
     @Test
     public void testNoPath() {
@@ -41,7 +45,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a graph with multiple paths between source and destination.
+      * Tests a 图 with multiple paths between source and destination.
      * Expected: The solver should choose the path with the minimal cost of 5, considering the resource limit.
+      * 翻译：Expected: The solver should choose the path with the minimal cost of 5, considering the resource limit.
      */
     @Test
     public void testMultiplePaths() {
@@ -59,7 +65,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Verifies that the solver allows a path exactly matching the resource limit.
+      * 翻译：Verifies that the solver allows a path exactly matching the resource limit.
      * Expected: The path is valid with a total cost of 5.
+      * 翻译：Expected: The path is valid with a total cost of 5.
      */
     @Test
     public void testExactResourceLimit() {
@@ -75,7 +83,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a disconnected graph where the destination node cannot be reached.
+      * Tests a disconnected 图 where the destination 节点 cannot be reached.
      * Expected: The solver should return -1, as the destination is unreachable.
+      * Expected: The solver should 返回 -1, as the destination is unreachable.
      */
     @Test
     public void testDisconnectedGraph() {
@@ -91,7 +101,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a graph with cycles to ensure the solver does not fall into infinite loops and correctly calculates costs.
+      * Tests a 图 with cycles to ensure the solver does not fall into infinite loops and correctly 计算s costs.
      * Expected: The solver should compute the minimal path cost of 6.
+      * 翻译：Expected: The solver should compute the minimal path cost of 6.
      */
     @Test
     public void testGraphWithCycles() {
@@ -109,7 +121,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests the solver's performance and correctness on a large linear graph with 1000 nodes.
+      * Tests the solver's performance and correctness on a large linear 图 with 1000 节点s.
      * Expected: The solver should efficiently calculate the shortest path with a cost of 999.
+      * Expected: The solver should efficiently 计算 the shortest path with a cost of 999.
      */
     @Test
     public void testLargeGraphPerformance() {
@@ -127,7 +141,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a graph with isolated nodes to ensure the solver recognizes unreachable destinations.
+      * Tests a 图 with isolated 节点s to ensure the solver recognizes unreachable destinations.
      * Expected: The solver should return -1 for unreachable nodes.
+      * Expected: The solver should 返回 -1 for unreachable 节点s.
      */
     @Test
     public void testIsolatedNodes() {
@@ -143,7 +159,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a cyclic large graph with multiple overlapping paths.
+      * Tests a cyclic large 图 with multiple overlapping paths.
      * Expected: The solver should calculate the shortest path cost of 5.
+      * Expected: The solver should 计算 the shortest path cost of 5.
      */
     @Test
     public void testCyclicLargeGraph() {
@@ -161,7 +179,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a large complex graph with multiple paths and varying resource constraints.
+      * Tests a large complex 图 with multiple paths and varying resource constraints.
      * Expected: The solver should identify the optimal path with a cost of 19 within the resource limit.
+      * 翻译：Expected: The solver should identify the optimal path with a cost of 19 within the resource limit.
      */
     @Test
     public void testLargeComplexGraph() {
@@ -187,7 +207,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Edge case test where the graph has only one node and no edges.
+      * Edge case test where the 图 has only one 节点 and no 边s.
      * Expected: The minimal path cost is 0, as the start and destination are the same.
+      * 翻译：Expected: The minimal path cost is 0, as the start and destination are the same.
      */
     @Test
     public void testSingleNodeGraph() {
@@ -201,7 +223,9 @@ public class ConstrainedShortestPathTest {
 
     /**
      * Tests a graph with multiple paths but a tight resource constraint.
+      * Tests a 图 with multiple paths but a tight resource constraint.
      * Expected: The solver should return -1 if no path can be found within the resource limit.
+      * Expected: The solver should 返回 -1 if no path can be found within the resource limit.
      */
     @Test
     public void testTightResourceConstraint() {

@@ -21,7 +21,7 @@ class UpperBoundTest {
         int size = 100;
         int maxElement = 100;
         sortedArray = random.ints(size, 1, maxElement)
-                          .distinct() // Ensure all elements are unique
+                          .distinct() // Ensure all elements are unique // 翻译：Ensure all elements are unique
                           .sorted()
                           .boxed()
                           .toArray(Integer[] ::new);
@@ -29,7 +29,7 @@ class UpperBoundTest {
 
     @Test
     void testUpperBoundFound() {
-        int key = sortedArray[sortedArray.length - 1] + 1; // Test with a key larger than max element
+        int key = sortedArray[sortedArray.length - 1] + 1; // Test with a key larger than max element // 翻译：Test with a key larger than max element
         int index = upperBound.find(sortedArray, key);
 
         // The upper bound should be equal to the length of the array
@@ -38,7 +38,7 @@ class UpperBoundTest {
 
     @Test
     void testUpperBoundExactMatch() {
-        int key = sortedArray[sortedArray.length / 2]; // Choose a key from the middle of the array
+        int key = sortedArray[sortedArray.length / 2]; // Choose a key from the middle of the array // Choose a key from the middle of the 数组
         int index = upperBound.find(sortedArray, key);
 
         // The index should point to the first element greater than the key
@@ -48,7 +48,7 @@ class UpperBoundTest {
 
     @Test
     void testUpperBoundMultipleValues() {
-        Integer[] arrayWithDuplicates = new Integer[] {1, 1, 2, 3, 4, 4, 5, 6, 7, 8, 9}; // Test array with duplicates
+        Integer[] arrayWithDuplicates = new Integer[] {1, 1, 2, 3, 4, 4, 5, 6, 7, 8, 9}; // Test array with duplicates // Test 数组 with duplicates
         int key = 4;
         int index = upperBound.find(arrayWithDuplicates, key);
 
@@ -59,7 +59,7 @@ class UpperBoundTest {
 
     @Test
     void testUpperBoundLowerThanMin() {
-        int key = 0; // Test with a key lower than the minimum element
+        int key = 0; // Test with a key lower than the minimum element // 翻译：Test with a key lower than the minimum element
         int index = upperBound.find(sortedArray, key);
 
         assertEquals(0, index, "Upper bound for a key lower than minimum should be 0.");
@@ -68,7 +68,7 @@ class UpperBoundTest {
 
     @Test
     void testUpperBoundHigherThanMax() {
-        int key = sortedArray[sortedArray.length - 1] + 1; // Test with a key higher than maximum element
+        int key = sortedArray[sortedArray.length - 1] + 1; // Test with a key higher than maximum element // 翻译：Test with a key higher than maximum element
         int index = upperBound.find(sortedArray, key);
 
         assertEquals(sortedArray.length - 1, index, "Upper bound for a key higher than maximum should be the size of the array.");

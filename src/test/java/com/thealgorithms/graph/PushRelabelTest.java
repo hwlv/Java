@@ -41,7 +41,7 @@ class PushRelabelTest {
                 for (int i = 0; i < n; i++) {
                     for (int j = 0; j < n; j++) {
                         if (i != j && rnd.nextDouble() < 0.35) {
-                            cap[i][j] = rnd.nextInt(10); // capacities 0..9
+                            cap[i][j] = rnd.nextInt(10); // capacities 0..9 // 翻译：capacities 0..9
                         }
                     }
                 }

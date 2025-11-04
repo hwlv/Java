@@ -11,6 +11,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for Hopcroft–Karp algorithm.
+  * 单元测试，用于 Hopcroft–Karp 算法.
  *
  * @author ptzecher
  */
@@ -18,7 +19,7 @@ class HopcroftKarpTest {
 
     private static List<List<Integer>> adj(int nLeft) {
         List<List<Integer>> g = new ArrayList<>(nLeft);
-        for (int i = 0; i < nLeft; i++) { // braces required by Checkstyle
+        for (int i = 0; i < nLeft; i++) { // braces required by Checkstyle // 翻译：braces required by Checkstyle
             g.add(new ArrayList<>());
         }
         return g;
@@ -70,7 +71,7 @@ class HopcroftKarpTest {
     @DisplayName("Complete bipartite K(3,4) matches min(3,4)=3")
     void completeK34() {
         int nLeft = 3;
-        int nRight = 4; // split declarations
+        int nRight = 4; // split declarations // 翻译：split declarations
         List<List<Integer>> g = adj(nLeft);
         for (int u = 0; u < nLeft; u++) {
             g.get(u).addAll(Arrays.asList(0, 1, 2, 3));
@@ -128,6 +129,6 @@ class HopcroftKarpTest {
         g.get(3).addAll(Arrays.asList(0, 3));
 
         HopcroftKarp hk = new HopcroftKarp(4, 4, g);
-        assertEquals(4, hk.maxMatching()); // perfect matching exists
+        assertEquals(4, hk.maxMatching()); // perfect matching exists // 翻译：perfect matching exists
     }
 }

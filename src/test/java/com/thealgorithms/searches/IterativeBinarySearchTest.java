@@ -6,89 +6,98 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the IterativeBinarySearch class.
+  * 单元测试，用于 the IterativeBinarySearch 类.
  */
 class IterativeBinarySearchTest {
 
     /**
      * Test for basic binary search functionality when the element is found.
+      * Test for basic binary search 函数ality when the element is found.
      */
     @Test
     void testBinarySearchFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
         Integer[] array = {1, 2, 4, 8, 16, 32, 64, 128, 256, 512};
         Integer key = 128;
-        int expectedIndex = 7; // Index of the key in the array
+        int expectedIndex = 7; // Index of the key in the array // Index of the key in the 数组
         assertEquals(expectedIndex, binarySearch.find(array, key), "The index of the found element should be 7.");
     }
 
     /**
      * Test for binary search when the element is not present in the array.
+      * Test for binary search when the element is not present in the 数组.
      */
     @Test
     void testBinarySearchNotFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
         Integer[] array = {1, 2, 4, 8, 16};
-        Integer key = 6; // Element not present in the array
+        Integer key = 6; // Element not present in the array // Element not present in the 数组
         assertEquals(-1, binarySearch.find(array, key), "The element should not be found in the array.");
     }
 
     /**
      * Test for binary search with the first element as the key.
+      * 翻译：Test for binary search with the first element as the key.
      */
     @Test
     void testBinarySearchFirstElement() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
         Integer[] array = {1, 2, 4, 8, 16};
-        Integer key = 1; // First element
+        Integer key = 1; // First element // 翻译：First element
         assertEquals(0, binarySearch.find(array, key), "The index of the first element should be 0.");
     }
 
     /**
      * Test for binary search with the last element as the key.
+      * 翻译：Test for binary search with the last element as the key.
      */
     @Test
     void testBinarySearchLastElement() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
         Integer[] array = {1, 2, 4, 8, 16};
-        Integer key = 16; // Last element
+        Integer key = 16; // Last element // 翻译：Last element
         assertEquals(4, binarySearch.find(array, key), "The index of the last element should be 4.");
     }
 
     /**
      * Test for binary search with a single element present.
+      * 翻译：Test for binary search with a single element present.
      */
     @Test
     void testBinarySearchSingleElementFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
         Integer[] array = {1};
-        Integer key = 1; // Only element present
+        Integer key = 1; // Only element present // 翻译：Only element present
         assertEquals(0, binarySearch.find(array, key), "The index of the single element should be 0.");
     }
 
     /**
      * Test for binary search with a single element not present.
+      * 翻译：Test for binary search with a single element not present.
      */
     @Test
     void testBinarySearchSingleElementNotFound() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
         Integer[] array = {1};
-        Integer key = 2; // Key not present
+        Integer key = 2; // Key not present // 翻译：Key not present
         assertEquals(-1, binarySearch.find(array, key), "The element should not be found in the array.");
     }
 
     /**
      * Test for binary search with an empty array.
+      * Test for binary search with an empty 数组.
      */
     @Test
     void testBinarySearchEmptyArray() {
         IterativeBinarySearch binarySearch = new IterativeBinarySearch();
-        Integer[] array = {}; // Empty array
-        Integer key = 1; // Key not present
+        Integer[] array = {}; // Empty array // Empty 数组
+        Integer key = 1; // Key not present // 翻译：Key not present
         assertEquals(-1, binarySearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
      * Test for binary search on a large array.
+      * Test for binary search on a large 数组.
      */
     @Test
     void testBinarySearchLargeArray() {
@@ -96,13 +105,14 @@ class IterativeBinarySearchTest {
         Integer[] array = new Integer[10000];
         for (int i = 0; i < array.length; i++) {
             array[i] = i * 2;
-        } // Array from 0 to 19998, step 2
-        Integer key = 9998; // Present in the array
+        } // Array from 0 to 19998, step 2 // 翻译：Array from 0 to 19998, step 2
+        Integer key = 9998; // Present in the array // Present in the 数组
         assertEquals(4999, binarySearch.find(array, key), "The index of the found element should be 4999.");
     }
 
     /**
      * Test for binary search on large array with a non-existent key.
+      * Test for binary search on large 数组 with a non-existent key.
      */
     @Test
     void testBinarySearchLargeArrayNotFound() {
@@ -110,8 +120,8 @@ class IterativeBinarySearchTest {
         Integer[] array = new Integer[10000];
         for (int i = 0; i < array.length; i++) {
             array[i] = i * 2;
-        } // Array from 0 to 19998, step 2
-        Integer key = 9999; // Key not present
+        } // Array from 0 to 19998, step 2 // 翻译：Array from 0 to 19998, step 2
+        Integer key = 9999; // Key not present // 翻译：Key not present
         assertEquals(-1, binarySearch.find(array, key), "The element should not be found in the array.");
     }
 }

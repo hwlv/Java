@@ -10,9 +10,12 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for {@link HierholzerEulerianPath}.
+  * 单元测试，用于 {@link HierholzerEulerianPath}.
  *
  * This test suite validates Hierholzer's Algorithm implementation
+  * This test suite 验证s Hierholzer's Algorithm implementation
  * for finding Eulerian Paths and Circuits in directed graphs.
+  * for finding Eulerian Paths and Circuits in directed 图s.
  *
  * <p>Coverage includes:
  * <ul>
@@ -75,7 +78,7 @@ class HierholzerEulerianPathTest {
     void testDisconnectedGraph() {
         HierholzerEulerianPath.Graph graph = new HierholzerEulerianPath.Graph(4);
         graph.addEdge(0, 1);
-        graph.addEdge(2, 3); // disconnected component
+        graph.addEdge(2, 3); // disconnected component // 翻译：disconnected component
 
         HierholzerEulerianPath solver = new HierholzerEulerianPath(graph);
         List<Integer> result = solver.findEulerianPath();
@@ -87,7 +90,7 @@ class HierholzerEulerianPathTest {
     @Test
     void testGraphWithSelfLoop() {
         HierholzerEulerianPath.Graph graph = new HierholzerEulerianPath.Graph(3);
-        graph.addEdge(0, 0); // self loop
+        graph.addEdge(0, 0); // self loop // 翻译：self loop
         graph.addEdge(0, 1);
         graph.addEdge(1, 2);
         graph.addEdge(2, 0);

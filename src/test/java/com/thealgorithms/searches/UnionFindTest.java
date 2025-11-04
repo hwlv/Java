@@ -10,7 +10,7 @@ class UnionFindTest {
 
     @BeforeEach
     void setUp() {
-        uf = new UnionFind(10); // Initialize with 10 elements
+        uf = new UnionFind(10); // Initialize with 10 elements // 翻译：Initialize with 10 elements
     }
 
     @Test
@@ -31,10 +31,10 @@ class UnionFindTest {
     @Test
     void testUnionWithRank() {
         uf.union(0, 1);
-        uf.union(1, 2); // Make 0 the root of 2
+        uf.union(1, 2); // Make 0 the root of 2 // 翻译：Make 0 the root of 2
         uf.union(3, 4);
-        uf.union(4, 5); // Make 3 the root of 5
-        uf.union(0, 3); // Union two trees
+        uf.union(4, 5); // Make 3 the root of 5 // 翻译：Make 3 the root of 5
+        uf.union(0, 3); // Union two trees // Union two 树s
 
         assertEquals(5, uf.count(), "Count should decrease after unions.");
         assertEquals(0, uf.find(5), "Element 5 should point to root 0 after unions.");
@@ -44,7 +44,7 @@ class UnionFindTest {
     void testFindOperation() {
         uf.union(2, 3);
         uf.union(4, 5);
-        uf.union(3, 5); // Connect 2-3 and 4-5
+        uf.union(3, 5); // Connect 2-3 and 4-5 // 翻译：Connect 2-3 and 4-5
 
         assertEquals(2, uf.find(3), "Find operation should return the root of the set.");
         assertEquals(2, uf.find(5), "Find operation should return the root of the set.");
@@ -55,7 +55,7 @@ class UnionFindTest {
         uf.union(0, 1);
         uf.union(2, 3);
         uf.union(4, 5);
-        uf.union(1, 3); // Connect 0-1-2-3
+        uf.union(1, 3); // Connect 0-1-2-3 // 翻译：Connect 0-1-2-3
         uf.union(5, 6);
 
         assertEquals(5, uf.count(), "Count should reflect the number of disjoint sets after multiple unions.");
@@ -69,7 +69,7 @@ class UnionFindTest {
     @Test
     void testUnionSameSet() {
         uf.union(1, 2);
-        uf.union(1, 2); // Union same elements again
+        uf.union(1, 2); // Union same elements again // 翻译：Union same elements again
 
         assertEquals(9, uf.count(), "Count should not decrease if union is called on the same set.");
     }

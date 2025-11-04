@@ -11,7 +11,7 @@ public class KadaneAlgorithmTest {
     void testMaxSumWithPositiveValues() {
         // Test with all positive numbers
         int[] input = {89, 56, 98, 123, 26, 75, 12, 40, 39, 68, 91};
-        int expectedMaxSum = 89 + 56 + 98 + 123 + 26 + 75 + 12 + 40 + 39 + 68 + 91; // sum of all elements
+        int expectedMaxSum = 89 + 56 + 98 + 123 + 26 + 75 + 12 + 40 + 39 + 68 + 91; // sum of all elements // 翻译：sum of all elements
         assertTrue(KadaneAlgorithm.maxSum(input, expectedMaxSum));
     }
 
@@ -19,7 +19,7 @@ public class KadaneAlgorithmTest {
     void testMaxSumWithMixedValues() {
         // Test with mixed positive and negative numbers
         int[] input = {1, -2, 3, 4, -1, 2, 1, -5, 4};
-        int expectedMaxSum = 3 + 4 + -1 + 2 + 1; // max subarray is [3, 4, -1, 2, 1]
+        int expectedMaxSum = 3 + 4 + -1 + 2 + 1; // max subarray is [3, 4, -1, 2, 1] // max sub数组 is [3, 4, -1, 2, 1]
         assertTrue(KadaneAlgorithm.maxSum(input, expectedMaxSum));
     }
 
@@ -27,7 +27,7 @@ public class KadaneAlgorithmTest {
     void testMaxSumWithAllNegativeValues() {
         // Test with all negative numbers
         int[] input = {-2, -3, -1, -4};
-        int expectedMaxSum = -1; // max subarray is the least negative number
+        int expectedMaxSum = -1; // max subarray is the least negative number // max sub数组 is the least negative number
         assertTrue(KadaneAlgorithm.maxSum(input, expectedMaxSum));
     }
 
@@ -35,12 +35,12 @@ public class KadaneAlgorithmTest {
     void testMaxSumWithSingleElement() {
         // Test with a single positive element
         int[] input = {10};
-        int expectedMaxSum = 10; // max subarray is the single element
+        int expectedMaxSum = 10; // max subarray is the single element // max sub数组 is the single element
         assertTrue(KadaneAlgorithm.maxSum(input, expectedMaxSum));
 
         // Test with a single negative element
         input = new int[] {-10};
-        expectedMaxSum = -10; // max subarray is the single element
+        expectedMaxSum = -10; // max subarray is the single element // max sub数组 is the single element
         assertTrue(KadaneAlgorithm.maxSum(input, expectedMaxSum));
     }
 
@@ -48,7 +48,7 @@ public class KadaneAlgorithmTest {
     void testMaxSumWithZero() {
         // Test with zeros in the array
         int[] input = {0, -1, 2, -2, 0, 3};
-        int expectedMaxSum = 3; // max subarray is [2, -2, 0, 3]
+        int expectedMaxSum = 3; // max subarray is [2, -2, 0, 3] // max sub数组 is [2, -2, 0, 3]
         assertTrue(KadaneAlgorithm.maxSum(input, expectedMaxSum));
     }
 

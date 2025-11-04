@@ -6,89 +6,98 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the IterativeTernarySearch class.
+  * 单元测试，用于 the IterativeTernarySearch 类.
  */
 class IterativeTernarySearchTest {
 
     /**
      * Test for basic ternary search functionality when the element is found.
+      * Test for basic ternary search 函数ality when the element is found.
      */
     @Test
     void testTernarySearchFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
         Integer[] array = {1, 2, 4, 8, 16, 32, 64, 128, 256, 512};
         Integer key = 128;
-        int expectedIndex = 7; // Index of the key in the array
+        int expectedIndex = 7; // Index of the key in the array // Index of the key in the 数组
         assertEquals(expectedIndex, ternarySearch.find(array, key), "The index of the found element should be 7.");
     }
 
     /**
      * Test for ternary search when the element is not present in the array.
+      * Test for ternary search when the element is not present in the 数组.
      */
     @Test
     void testTernarySearchNotFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
         Integer[] array = {1, 2, 4, 8, 16};
-        Integer key = 6; // Element not present in the array
+        Integer key = 6; // Element not present in the array // Element not present in the 数组
         assertEquals(-1, ternarySearch.find(array, key), "The element should not be found in the array.");
     }
 
     /**
      * Test for ternary search with the first element as the key.
+      * 翻译：Test for ternary search with the first element as the key.
      */
     @Test
     void testTernarySearchFirstElement() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
         Integer[] array = {1, 2, 4, 8, 16};
-        Integer key = 1; // First element
+        Integer key = 1; // First element // 翻译：First element
         assertEquals(0, ternarySearch.find(array, key), "The index of the first element should be 0.");
     }
 
     /**
      * Test for ternary search with the last element as the key.
+      * 翻译：Test for ternary search with the last element as the key.
      */
     @Test
     void testTernarySearchLastElement() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
         Integer[] array = {1, 2, 4, 8, 16};
-        Integer key = 16; // Last element
+        Integer key = 16; // Last element // 翻译：Last element
         assertEquals(4, ternarySearch.find(array, key), "The index of the last element should be 4.");
     }
 
     /**
      * Test for ternary search with a single element present.
+      * 翻译：Test for ternary search with a single element present.
      */
     @Test
     void testTernarySearchSingleElementFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
         Integer[] array = {1};
-        Integer key = 1; // Only element present
+        Integer key = 1; // Only element present // 翻译：Only element present
         assertEquals(0, ternarySearch.find(array, key), "The index of the single element should be 0.");
     }
 
     /**
      * Test for ternary search with a single element not present.
+      * 翻译：Test for ternary search with a single element not present.
      */
     @Test
     void testTernarySearchSingleElementNotFound() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
         Integer[] array = {1};
-        Integer key = 2; // Key not present
+        Integer key = 2; // Key not present // 翻译：Key not present
         assertEquals(-1, ternarySearch.find(array, key), "The element should not be found in the array.");
     }
 
     /**
      * Test for ternary search with an empty array.
+      * Test for ternary search with an empty 数组.
      */
     @Test
     void testTernarySearchEmptyArray() {
         IterativeTernarySearch ternarySearch = new IterativeTernarySearch();
-        Integer[] array = {}; // Empty array
-        Integer key = 1; // Key not present
+        Integer[] array = {}; // Empty array // Empty 数组
+        Integer key = 1; // Key not present // 翻译：Key not present
         assertEquals(-1, ternarySearch.find(array, key), "The element should not be found in an empty array.");
     }
 
     /**
      * Test for ternary search on a large array.
+      * Test for ternary search on a large 数组.
      */
     @Test
     void testTernarySearchLargeArray() {
@@ -96,13 +105,14 @@ class IterativeTernarySearchTest {
         Integer[] array = new Integer[10000];
         for (int i = 0; i < array.length; i++) {
             array[i] = i * 2;
-        } // Array from 0 to 19998, step 2
-        Integer key = 9998; // Present in the array
+        } // Array from 0 to 19998, step 2 // 翻译：Array from 0 to 19998, step 2
+        Integer key = 9998; // Present in the array // Present in the 数组
         assertEquals(4999, ternarySearch.find(array, key), "The index of the found element should be 4999.");
     }
 
     /**
      * Test for ternary search on large array with a non-existent key.
+      * Test for ternary search on large 数组 with a non-existent key.
      */
     @Test
     void testTernarySearchLargeArrayNotFound() {
@@ -110,8 +120,8 @@ class IterativeTernarySearchTest {
         Integer[] array = new Integer[10000];
         for (int i = 0; i < array.length; i++) {
             array[i] = i * 2;
-        } // Array from 0 to 19998, step 2
-        Integer key = 9999; // Key not present
+        } // Array from 0 to 19998, step 2 // 翻译：Array from 0 to 19998, step 2
+        Integer key = 9999; // Key not present // 翻译：Key not present
         assertEquals(-1, ternarySearch.find(array, key), "The element should not be found in the array.");
     }
 }

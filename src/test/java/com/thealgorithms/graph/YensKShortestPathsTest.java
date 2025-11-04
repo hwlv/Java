@@ -35,7 +35,7 @@ class YensKShortestPathsTest {
         // 3) 0-1-2-3 (cost 3) -> tie with 0-2-3; tie-broken lexicographically by nodes
         assertEquals(3, paths.size());
         assertEquals(List.of(0, 1, 3), paths.get(0));
-        assertEquals(List.of(0, 1, 2, 3), paths.get(1)); // lexicographically before [0,2,3]
+        assertEquals(List.of(0, 1, 2, 3), paths.get(1)); // lexicographically before [0,2,3] // lexico图ically before [0,2,3]
         assertEquals(List.of(0, 2, 3), paths.get(2));
     }
 

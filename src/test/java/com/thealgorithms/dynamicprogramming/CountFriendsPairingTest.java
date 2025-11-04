@@ -18,7 +18,7 @@ public class CountFriendsPairingTest {
     @Test
     void testMismatchSequence() {
         int n = 5;
-        int[] wrongSequence = {1, 2, 2, 2, 3}; // An incorrect sequence
+        int[] wrongSequence = {1, 2, 2, 2, 3}; // An incorrect sequence // 翻译：An incorrect sequence
 
         assertFalse(CountFriendsPairing.countFriendsPairing(n, wrongSequence));
     }

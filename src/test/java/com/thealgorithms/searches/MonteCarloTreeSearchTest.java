@@ -11,6 +11,7 @@ class MonteCarloTreeSearchTest {
 
     /**
      * Test the creation of a node and its initial state.
+      * Test the creation of a 节点 and its initial state.
      */
     @Test
     void testNodeCreation() {
@@ -24,6 +25,7 @@ class MonteCarloTreeSearchTest {
 
     /**
      * Test adding child nodes to a parent node.
+      * Test adding child 节点s to a parent 节点.
      */
     @Test
     void testAddChildNodes() {
@@ -41,6 +43,7 @@ class MonteCarloTreeSearchTest {
 
     /**
      * Test the UCT selection of a promising node.
+      * Test the UCT selection of a promising 节点.
      */
     @Test
     void testGetPromisingNode() {
@@ -65,12 +68,13 @@ class MonteCarloTreeSearchTest {
 
     /**
      * Test simulation of random play and backpropagation.
+      * 翻译：Test simulation of random play and backpropagation.
      */
     @Test
     void testSimulateRandomPlay() {
         MonteCarloTreeSearch mcts = new MonteCarloTreeSearch();
         MonteCarloTreeSearch.Node node = mcts.new Node(null, true);
-        node.visitCount = 10; // Simulating existing visits
+        node.visitCount = 10; // Simulating existing visits // 翻译：Simulating existing visits
 
         // Simulate random play
         mcts.simulateRandomPlay(node);
@@ -84,6 +88,7 @@ class MonteCarloTreeSearchTest {
 
     /**
      * Test retrieving the winning node based on scores.
+      * Test retrieving the winning 节点 based on scores.
      */
     @Test
     void testGetWinnerNode() {
@@ -92,7 +97,7 @@ class MonteCarloTreeSearchTest {
 
         // Create child nodes with varying scores
         MonteCarloTreeSearch.Node winningNode = mcts.new Node(parentNode, false);
-        winningNode.score = 10; // Highest score
+        winningNode.score = 10; // Highest score // 翻译：Highest score
         parentNode.childNodes.add(winningNode);
 
         MonteCarloTreeSearch.Node losingNode = mcts.new Node(parentNode, false);
@@ -111,6 +116,7 @@ class MonteCarloTreeSearchTest {
 
     /**
      * Test the full Monte Carlo Tree Search process.
+      * Test the full Monte Carlo Tree Search 处理.
      */
     @Test
     void testMonteCarloTreeSearch() {

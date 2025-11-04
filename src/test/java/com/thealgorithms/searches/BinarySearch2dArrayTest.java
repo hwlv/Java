@@ -94,6 +94,7 @@ public class BinarySearch2dArrayTest {
 
     /**
      * Test if the method works with input arrays consisting only of one row.
+      * Test if the 方法 works with input 数组s consisting only of one row.
      */
     @Test
     public void binarySearch2dArrayTestOneRow() {
@@ -110,6 +111,7 @@ public class BinarySearch2dArrayTest {
 
     /**
      * Test if the method works with the target in the middle of the input.
+      * Test if the 方法 works with the target in the middle of the input.
      */
     @Test
     public void binarySearch2dArrayTestTargetInMiddle() {
@@ -126,7 +128,9 @@ public class BinarySearch2dArrayTest {
 
     /**
      * Test if the method works with the target in the middle column,
+      * Test if the 方法 works with the target in the middle column,
      * in the row above the middle row.
+      * 翻译：in the row above the middle row.
      */
     @Test
     public void binarySearch2dArrayTestTargetAboveMiddleRowInMiddleColumn() {
@@ -145,6 +149,7 @@ public class BinarySearch2dArrayTest {
 
     /**
      * Test if the method works with an empty array.
+      * Test if the 方法 works with an empty 数组.
      */
     @Test
     public void binarySearch2dArrayTestEmptyArray() {

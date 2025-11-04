@@ -11,7 +11,7 @@ public class KnapsackTest {
         int[] weights = {2, 3, 4, 5};
         int[] values = {3, 4, 5, 6};
         int weightCapacity = 5;
-        int expected = 7; // Maximum value should be 7 (items 1 and 4).
+        int expected = 7; // Maximum value should be 7 (items 1 and 4). // 翻译：Maximum value should be 7 (items 1 and 4).
         int result = Knapsack.knapSack(weightCapacity, weights, values);
         assertEquals(expected, result);
     }
@@ -21,7 +21,7 @@ public class KnapsackTest {
         int[] weights = {};
         int[] values = {};
         int weightCapacity = 10;
-        int expected = 0; // With no items, the result should be 0.
+        int expected = 0; // With no items, the result should be 0. // 翻译：With no items, the result should be 0.
         int result = Knapsack.knapSack(weightCapacity, weights, values);
         assertEquals(expected, result);
     }
@@ -31,7 +31,7 @@ public class KnapsackTest {
         int[] weights = {2, 3, 4};
         int[] values = {3, 4, 5};
         int weightCapacity = 0;
-        int expected = 0; // With no capacity, the result should be 0.
+        int expected = 0; // With no capacity, the result should be 0. // 翻译：With no capacity, the result should be 0.
         int result = Knapsack.knapSack(weightCapacity, weights, values);
         assertEquals(expected, result);
     }
@@ -41,7 +41,7 @@ public class KnapsackTest {
         int[] weights = {2, 3, 4, 5};
         int[] values = {3, 4, 5, 6};
         int weightCapacity = 10;
-        int expected = 13; // Maximum value should be 13 (items 1, 3, and 4).
+        int expected = 13; // Maximum value should be 13 (items 1, 3, and 4). // 翻译：Maximum value should be 13 (items 1, 3, and 4).
         int result = Knapsack.knapSack(weightCapacity, weights, values);
         assertEquals(expected, result);
     }
@@ -49,7 +49,7 @@ public class KnapsackTest {
     @Test
     public void testKnapSackThrowsForInputsOfDifferentLength() {
         int[] weights = {2, 3, 4};
-        int[] values = {3, 4, 5, 6}; // Different length values array.
+        int[] values = {3, 4, 5, 6}; // Different length values array. // Different length values 数组.
         int weightCapacity = 5;
         assertThrows(IllegalArgumentException.class, () -> { Knapsack.knapSack(weightCapacity, weights, values); });
     }

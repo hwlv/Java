@@ -8,7 +8,9 @@ class MatrixChainRecursiveTopDownMemoisationTest {
 
     /**
      * Test case for four matrices with dimensions 1x2, 2x3, 3x4, and 4x5.
+      * 翻译：Test case for four matrices with dimensions 1x2, 2x3, 3x4, and 4x5.
      * The expected minimum number of multiplications is 38.
+      * 翻译：The expected minimum number of multiplications is 38.
      */
     @Test
     void testFourMatrices() {
@@ -20,7 +22,9 @@ class MatrixChainRecursiveTopDownMemoisationTest {
 
     /**
      * Test case for three matrices with dimensions 10x20, 20x30, and 30x40.
+      * 翻译：Test case for three matrices with dimensions 10x20, 20x30, and 30x40.
      * The expected minimum number of multiplications is 6000.
+      * 翻译：The expected minimum number of multiplications is 6000.
      */
     @Test
     void testThreeMatrices() {
@@ -32,7 +36,9 @@ class MatrixChainRecursiveTopDownMemoisationTest {
 
     /**
      * Test case for two matrices with dimensions 5x10 and 10x20.
+      * 翻译：Test case for two matrices with dimensions 5x10 and 10x20.
      * The expected minimum number of multiplications is 1000.
+      * 翻译：The expected minimum number of multiplications is 1000.
      */
     @Test
     void testTwoMatrices() {
@@ -44,11 +50,13 @@ class MatrixChainRecursiveTopDownMemoisationTest {
 
     /**
      * Test case for a single matrix.
+      * 翻译：Test case for a single matrix.
      * The expected minimum number of multiplications is 0, as there are no multiplications needed.
+      * 翻译：The expected minimum number of multiplications is 0, as there are no multiplications needed.
      */
     @Test
     void testSingleMatrix() {
-        int[] dimensions = {10, 20}; // Single matrix dimensions
+        int[] dimensions = {10, 20}; // Single matrix dimensions // 翻译：Single matrix dimensions
         int expected = 0;
         int actual = MatrixChainRecursiveTopDownMemoisation.memoizedMatrixChain(dimensions);
         assertEquals(expected, actual, "The minimum number of multiplications should be 0.");
@@ -56,12 +64,14 @@ class MatrixChainRecursiveTopDownMemoisationTest {
 
     /**
      * Test case for matrices with varying dimensions.
+      * 翻译：Test case for matrices with varying dimensions.
      * The expected minimum number of multiplications is calculated based on the dimensions provided.
+      * The expected minimum number of multiplications is 计算d based on the dimensions provided.
      */
     @Test
     void testVaryingDimensions() {
-        int[] dimensions = {2, 3, 4, 5, 6}; // Dimensions for 4 matrices
-        int expected = 124; // Expected value needs to be calculated based on the problem
+        int[] dimensions = {2, 3, 4, 5, 6}; // Dimensions for 4 matrices // 翻译：Dimensions for 4 matrices
+        int expected = 124; // Expected value needs to be calculated based on the problem // Expected value needs to be 计算d based on the problem
         int actual = MatrixChainRecursiveTopDownMemoisation.memoizedMatrixChain(dimensions);
         assertEquals(expected, actual, "The minimum number of multiplications should be 124.");
     }

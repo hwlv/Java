@@ -35,7 +35,7 @@ public class BoyerMooreTest {
         BoyerMoore bm = new BoyerMoore("CDE");
         String text = "ABCDEFGCDE";
         int index = bm.search(text);
-        assertEquals(2, index); // Primera ocurrencia de "CDE"
+        assertEquals(2, index); // Primera ocurrencia de "CDE" // 翻译：Primera ocurrencia de "CDE"
     }
 
     @Test
@@ -50,6 +50,6 @@ public class BoyerMooreTest {
     public void testStaticSearchMethod() {
         String text = "ABCDEFGCDE";
         int index = BoyerMoore.staticSearch(text, "CDE");
-        assertEquals(2, index); // Primera ocurrencia de "CDE"
+        assertEquals(2, index); // Primera ocurrencia de "CDE" // 翻译：Primera ocurrencia de "CDE"
     }
 }

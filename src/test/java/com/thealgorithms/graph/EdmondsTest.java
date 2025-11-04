@@ -80,7 +80,7 @@ class EdmondsTest {
         int root = 0;
         List<Edmonds.Edge> edges = new ArrayList<>();
         edges.add(new Edmonds.Edge(0, 1, 10));
-        edges.add(new Edmonds.Edge(2, 3, 5)); // Node 2 and 3 are unreachable from root 0
+        edges.add(new Edmonds.Edge(2, 3, 5)); // Node 2 and 3 are unreachable from root 0 // 翻译：Node 2 and 3 are unreachable from root 0
 
         long result = Edmonds.findMinimumSpanningArborescence(n, edges, root);
         assertEquals(-1, result);
@@ -91,7 +91,7 @@ class EdmondsTest {
         int n = 3;
         int root = 0;
         List<Edmonds.Edge> edges = new ArrayList<>();
-        edges.add(new Edmonds.Edge(0, 1, 10)); // Node 2 is unreachable
+        edges.add(new Edmonds.Edge(0, 1, 10)); // Node 2 is unreachable // 翻译：Node 2 is unreachable
 
         long result = Edmonds.findMinimumSpanningArborescence(n, edges, root);
         assertEquals(-1, result);
@@ -154,7 +154,7 @@ class EdmondsTest {
         // It connects two nodes (1 and 2) that are part of the SAME cycle.
         // After contracting cycle {1, 2} into a supernode C, this edge becomes (C, C),
         // which means newU == newV. This will trigger the `false` branch of the `if`.
-        edges.add(new Edmonds.Edge(1, 1, 100)); // Also a self-loop on a cycle node.
+        edges.add(new Edmonds.Edge(1, 1, 100)); // Also a self-loop on a cycle node. // Also a self-loop on a cycle 节点.
 
         // Add another edge to ensure node 3 is reachable
         edges.add(new Edmonds.Edge(1, 3, 10));

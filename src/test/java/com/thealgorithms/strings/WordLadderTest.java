@@ -13,12 +13,19 @@ public class WordLadderTest {
 
     /**
      * Test 1:
+      * 翻译：Test 1:
      * Input: beginWord = "hit", endWord = "cog", wordList =
+      * 翻译：Input: beginWord = "hit", endWord = "cog", wordList =
      * ["hot","dot","dog","lot","log","cog"]
+      * 翻译：["hot","dot","dog","lot","log","cog"]
      * Output: 5
+      * 翻译：Output: 5
      * Explanation: One shortest transformation sequence is
+      * Explanation: One shortest 转换ation sequence is
      * "hit" -> "hot" -> "dot" -> "dog" -> cog"
+      * 翻译："hit" -> "hot" -> "dot" -> "dog" -> cog"
      * which is 5 words long.
+      * 翻译：which is 5 words long.
      */
     @Test
     public void testWordLadder() {
@@ -29,11 +36,17 @@ public class WordLadderTest {
 
     /**
      * Test 2:
+      * 翻译：Test 2:
      * Input: beginWord = "hit", endWord = "cog", wordList =
+      * 翻译：Input: beginWord = "hit", endWord = "cog", wordList =
      * ["hot","dot","dog","lot","log"]
+      * 翻译：["hot","dot","dog","lot","log"]
      * Output: 0
+      * 翻译：Output: 0
      * Explanation: The endWord "cog" is not in wordList,
+      * 翻译：Explanation: The endWord "cog" is not in wordList,
      * therefore there is no valid transformation sequence.
+      * therefore there is no valid 转换ation sequence.
      */
     @Test
     public void testWordLadder2() {
@@ -44,11 +57,17 @@ public class WordLadderTest {
 
     /**
      * Test 3:
+      * 翻译：Test 3:
      * Input: beginWord = "hit", endWord = "cog", wordList =
+      * 翻译：Input: beginWord = "hit", endWord = "cog", wordList =
      * []
+      * 翻译：[]
      * Output: 0
+      * 翻译：Output: 0
      * Explanation: The wordList is empty (corner case),
+      * 翻译：Explanation: The wordList is empty (corner case),
      * therefore there is no valid transformation sequence.
+      * therefore there is no valid 转换ation sequence.
      */
     @Test
     public void testWordLadder3() {

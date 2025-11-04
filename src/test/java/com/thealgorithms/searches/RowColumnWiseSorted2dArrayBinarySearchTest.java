@@ -113,6 +113,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     /**
      * Tests for a WIDE rectangular matrix (3 rows, 4 columns)
+      * 翻译：Tests for a WIDE rectangular matrix (3 rows, 4 columns)
      */
     private static final Integer[][] WIDE_RECTANGULAR_MATRIX = {
         {10, 20, 30, 40},
@@ -122,7 +123,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestWideMatrixMiddle() {
-        Integer target = 25; // A value in the middle
+        Integer target = 25; // A value in the middle // 翻译：A value in the middle
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(WIDE_RECTANGULAR_MATRIX, target);
         int[] expected = {1, 1};
         assertEquals(expected[0], ans[0]);
@@ -131,7 +132,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestWideMatrixTopRightCorner() {
-        Integer target = 40; // The top-right corner element
+        Integer target = 40; // The top-right corner element // 翻译：The top-right corner element
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(WIDE_RECTANGULAR_MATRIX, target);
         int[] expected = {0, 3};
         assertEquals(expected[0], ans[0]);
@@ -140,7 +141,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestWideMatrixBottomLeftCorner() {
-        Integer target = 18; // The bottom-left corner element
+        Integer target = 18; // The bottom-left corner element // 翻译：The bottom-left corner element
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(WIDE_RECTANGULAR_MATRIX, target);
         int[] expected = {2, 0};
         assertEquals(expected[0], ans[0]);
@@ -149,7 +150,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestWideMatrixTopLeftCorner() {
-        Integer target = 10; // The top-left corner element
+        Integer target = 10; // The top-left corner element // 翻译：The top-left corner element
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(WIDE_RECTANGULAR_MATRIX, target);
         int[] expected = {0, 0};
         assertEquals(expected[0], ans[0]);
@@ -158,7 +159,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestWideMatrixBottomRightCorner() {
-        Integer target = 48; // The bottom-right corner element
+        Integer target = 48; // The bottom-right corner element // 翻译：The bottom-right corner element
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(WIDE_RECTANGULAR_MATRIX, target);
         int[] expected = {2, 3};
         assertEquals(expected[0], ans[0]);
@@ -167,7 +168,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestWideMatrixNotFound() {
-        Integer target = 99; // A value that does not exist
+        Integer target = 99; // A value that does not exist // 翻译：A value that does not exist
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(WIDE_RECTANGULAR_MATRIX, target);
         int[] expected = {-1, -1};
         assertEquals(expected[0], ans[0]);
@@ -176,6 +177,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     /**
      * Tests for a TALL rectangular matrix (4 rows, 3 columns)
+      * 翻译：Tests for a TALL rectangular matrix (4 rows, 3 columns)
      */
     private static final Integer[][] TALL_RECTANGULAR_MATRIX = {
         {10, 20, 30},
@@ -186,7 +188,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestTallMatrixMiddle() {
-        Integer target = 28; // A value in the middle
+        Integer target = 28; // A value in the middle // 翻译：A value in the middle
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(TALL_RECTANGULAR_MATRIX, target);
         int[] expected = {2, 1};
         assertEquals(expected[0], ans[0]);
@@ -195,7 +197,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestTallMatrixTopRightCorner() {
-        Integer target = 30; // The top-right corner element
+        Integer target = 30; // The top-right corner element // 翻译：The top-right corner element
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(TALL_RECTANGULAR_MATRIX, target);
         int[] expected = {0, 2};
         assertEquals(expected[0], ans[0]);
@@ -204,7 +206,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestTallMatrixBottomLeftCorner() {
-        Integer target = 21; // The bottom-left corner element
+        Integer target = 21; // The bottom-left corner element // 翻译：The bottom-left corner element
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(TALL_RECTANGULAR_MATRIX, target);
         int[] expected = {3, 0};
         assertEquals(expected[0], ans[0]);
@@ -213,7 +215,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestTallMatrixTopLeftCorner() {
-        Integer target = 10; // The top-left corner element
+        Integer target = 10; // The top-left corner element // 翻译：The top-left corner element
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(TALL_RECTANGULAR_MATRIX, target);
         int[] expected = {0, 0};
         assertEquals(expected[0], ans[0]);
@@ -222,7 +224,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestTallMatrixBottomRightCorner() {
-        Integer target = 41; // The bottom-right corner element
+        Integer target = 41; // The bottom-right corner element // 翻译：The bottom-right corner element
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(TALL_RECTANGULAR_MATRIX, target);
         int[] expected = {3, 2};
         assertEquals(expected[0], ans[0]);
@@ -231,7 +233,7 @@ public class RowColumnWiseSorted2dArrayBinarySearchTest {
 
     @Test
     public void rowColumnSorted2dArrayBinarySearchTestTallMatrixNotFound() {
-        Integer target = 5; // A value that does not exist
+        Integer target = 5; // A value that does not exist // 翻译：A value that does not exist
         int[] ans = RowColumnWiseSorted2dArrayBinarySearch.search(TALL_RECTANGULAR_MATRIX, target);
         int[] expected = {-1, -1};
         assertEquals(expected[0], ans[0]);
