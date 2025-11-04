@@ -6,7 +6,9 @@ import java.util.PriorityQueue;
 import java.util.Queue;
 
 /**
+ *
  * This class implements the Non-Preemptive Priority Scheduling algorithm.
+ * this 类 implements the non-preemptive priority scheduling 算法.
  * Processes are executed in order of their priority. The process with the
  * highest priority (lower priority number) is executed first,
  * and once a process starts executing, it cannot be preempted.
@@ -17,8 +19,11 @@ public final class NonPreemptivePriorityScheduling {
     }
 
     /**
-     * Represents a process with an ID, burst time, priority, arrival time, and start time.
-     */
+ *
+ *
+ *
+ * Represents a process with an ID, burst time, priority, arrival time, and start time.
+ */
     static class Process implements Comparable<Process> {
         int id;
         int arrivalTime;
@@ -27,13 +32,16 @@ public final class NonPreemptivePriorityScheduling {
         int priority;
 
         /**
-         * Constructs a Process instance with the specified parameters.
-         *
-         * @param id          Unique identifier for the process
-         * @param arrivalTime Time when the process arrives in the system
-         * @param burstTime   Time required for the process execution
-         * @param priority    Priority of the process
-         */
+ *
+ * Constructs a Process instance with the specified parameters.
+ * constructs a process 实例 with the specified parameters.
+ *
+ * @param id          Unique identifier for the process
+ * @param id          唯一的 identifier for the process
+ * @param arrivalTime Time when the process arrives in the system
+ * @param burstTime   Time required for the process execution
+ * @param priority    Priority of the process
+ */
         Process(int id, int arrivalTime, int burstTime, int priority) {
             this.id = id;
             this.arrivalTime = arrivalTime;
@@ -43,14 +51,18 @@ public final class NonPreemptivePriorityScheduling {
         }
 
         /**
-         * Compare based on priority for scheduling. The process with the lowest
-         * priority is selected first.
-         * If two processes have the same priority, the one that arrives earlier is selected.
-         *
-         * @param other The other process to compare against
-         * @return A negative integer, zero, or a positive integer as this process
-         *         is less than, equal to, or greater than the specified process.
-         */
+ *
+ * Compare based on priority for scheduling. The process with the lowest
+ * 比较 based on priority for scheduling. the process with the lowest
+ * priority is selected first.
+ * If two processes have the same priority, the one that arrives earlier is selected.
+ *
+ * @param other The other process to compare against
+ * @param other the other process to 比较 against
+ * @return A negative integer, zero, or a positive integer as this process
+ * @返回 a 负的 integer, zero, or a 正的 integer as this process
+ * is less than, equal to, or greater than the specified process.
+ */
         @Override
         public int compareTo(Process other) {
             if (this.priority == other.priority) {
@@ -61,11 +73,14 @@ public final class NonPreemptivePriorityScheduling {
     }
 
     /**
-     * Schedules processes based on their priority in a non-preemptive manner, considering their arrival times.
-     *
-     * @param processes Array of processes to be scheduled.
-     * @return Array of processes in the order they are executed.
-     */
+ *
+ * Schedules processes based on their priority in a non-preemptive manner, considering their arrival times.
+ *
+ * @param processes Array of processes to be scheduled.
+ * @param processes 数组 of processes to be scheduled.
+ * @return Array of processes in the order they are executed.
+ * @返回 数组 of processes in the order they are executed.
+ */
     public static Process[] scheduleProcesses(Process[] processes) {
         PriorityQueue<Process> pq = new PriorityQueue<>();
         Queue<Process> waitingQueue = new LinkedList<>();
@@ -76,7 +91,7 @@ public final class NonPreemptivePriorityScheduling {
         Collections.addAll(waitingQueue, processes);
 
         while (!waitingQueue.isEmpty() || !pq.isEmpty()) {
-            // Add processes that have arrived to the priority queue
+            // Add processes that have arrived to the priority queue / 添加 processes that have arrived to the priority 队列
             while (!waitingQueue.isEmpty() && waitingQueue.peek().arrivalTime <= currentTime) {
                 pq.add(waitingQueue.poll());
             }
@@ -96,12 +111,17 @@ public final class NonPreemptivePriorityScheduling {
     }
 
     /**
-     * Calculates the average waiting time of the processes.
-     *
-     * @param processes      Array of processes.
-     * @param executionOrder Array of processes in execution order.
-     * @return Average waiting time.
-     */
+ *
+ * Calculates the average waiting time of the processes.
+ * calculates the 平均值 waiting time of the processes.
+ *
+ * @param processes      Array of processes.
+ * @param processes      数组 of processes.
+ * @param executionOrder Array of processes in execution order.
+ * @param executionorder 数组 of processes in execution order.
+ * @return Average waiting time.
+ * @返回 平均值 waiting time.
+ */
     public static double calculateAverageWaitingTime(Process[] processes, Process[] executionOrder) {
         int totalWaitingTime = 0;
 
@@ -114,12 +134,17 @@ public final class NonPreemptivePriorityScheduling {
     }
 
     /**
-     * Calculates the average turn-around time of the processes.
-     *
-     * @param processes      Array of processes.
-     * @param executionOrder Array of processes in execution order.
-     * @return Average turn-around time.
-     */
+ *
+ * Calculates the average turn-around time of the processes.
+ * calculates the 平均值 turn-around time of the processes.
+ *
+ * @param processes      Array of processes.
+ * @param processes      数组 of processes.
+ * @param executionOrder Array of processes in execution order.
+ * @param executionorder 数组 of processes in execution order.
+ * @return Average turn-around time.
+ * @返回 平均值 turn-around time.
+ */
     public static double calculateAverageTurnaroundTime(Process[] processes, Process[] executionOrder) {
         int totalTurnaroundTime = 0;
 

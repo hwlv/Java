@@ -3,6 +3,7 @@ package com.thealgorithms.stacks;
 import java.util.Stack;
 
 /**
+ *
  * Converts a prefix expression to an infix expression using a stack.
  *
  * The input prefix expression should consist of
@@ -14,22 +15,24 @@ public final class PrefixToInfix {
     }
 
     /**
-     * Determines if a given character is a valid arithmetic operator.
-     *
-     * @param token the character to check
-     * @return true if the character is an operator, false otherwise
-     */
+ *
+ * Determines if a given character is a valid arithmetic operator.
+ *
+ * @param token the character to check
+ * @return true if the character is an operator, false otherwise
+ */
     public static boolean isOperator(char token) {
         return token == '+' || token == '-' || token == '/' || token == '*' || token == '^';
     }
 
     /**
-     * Converts a valid prefix expression to an infix expression.
-     *
-     * @param prefix the prefix expression to convert
-     * @return the equivalent infix expression
-     * @throws NullPointerException     if the prefix expression is null
-     */
+ *
+ * Converts a valid prefix expression to an infix expression.
+ *
+ * @param prefix the prefix expression to convert
+ * @return the equivalent infix expression
+ * @throws NullPointerException     if the prefix expression is null
+ */
     public static String getPrefixToInfix(String prefix) {
         if (prefix == null) {
             throw new NullPointerException("Null prefix expression");

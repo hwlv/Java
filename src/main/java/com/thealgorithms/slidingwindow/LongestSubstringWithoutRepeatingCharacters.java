@@ -2,6 +2,7 @@ package com.thealgorithms.slidingwindow;
 import java.util.HashSet;
 
 /**
+ *
  * The Longest Substring Without Repeating Characters algorithm finds the length of
  * the longest substring without repeating characters in a given string.
  *
@@ -21,11 +22,12 @@ public final class LongestSubstringWithoutRepeatingCharacters {
     }
 
     /**
-     * This method finds the length of the longest substring without repeating characters.
-     *
-     * @param s is the input string
-     * @return the length of the longest substring without repeating characters
-     */
+ *
+ * This method finds the length of the longest substring without repeating characters.
+ *
+ * @param s is the input string
+ * @return the length of the longest substring without repeating characters
+ */
     public static int lengthOfLongestSubstring(String s) {
         int maxLength = 0;
         int left = 0;

@@ -5,6 +5,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
+ *
  * Utility class for converting an infix arithmetic expression
  * into its equivalent postfix (Reverse Polish Notation) form.
  * <p>
@@ -18,21 +19,22 @@ public final class InfixToPostfix {
     }
 
     /**
-     * Converts a given infix expression string to a postfix expression string.
-     * <p>
-     * The method first checks if the brackets in the input expression are balanced
-     * by calling {@code BalancedBrackets.isBalanced} on the filtered brackets.
-     * If the brackets are not balanced, it throws an IllegalArgumentException.
-     * </p>
-     * <p>
-     * Supported operators are: {@code +, -, *, /, ^}
-     * and operands can be letters or digits.
-     * </p>
-     *
-     * @param infixExpression the arithmetic expression in infix notation
-     * @return the equivalent postfix notation expression
-     * @throws IllegalArgumentException if the brackets in the expression are unbalanced
-     */
+ *
+ * Converts a given infix expression string to a postfix expression string.
+ * <p>
+ * The method first checks if the brackets in the input expression are balanced
+ * by calling {@code BalancedBrackets.isBalanced} on the filtered brackets.
+ * If the brackets are not balanced, it throws an IllegalArgumentException.
+ * </p>
+ * <p>
+ * Supported operators are: {@code +, -, *, /, ^}
+ * and operands can be letters or digits.
+ * </p>
+ *
+ * @param infixExpression the arithmetic expression in infix notation
+ * @return the equivalent postfix notation expression
+ * @throws IllegalArgumentException if the brackets in the expression are unbalanced
+ */
     public static String infix2PostFix(String infixExpression) {
         if (!BalancedBrackets.isBalanced(filterBrackets(infixExpression))) {
             throw new IllegalArgumentException("Invalid expression: unbalanced brackets.");
@@ -72,12 +74,13 @@ public final class InfixToPostfix {
     }
 
     /**
-     * Returns the precedence level of the given operator.
-     *
-     * @param operator the operator character (e.g., '+', '-', '*', '/', '^')
-     * @return the precedence value: higher means higher precedence,
-     *         or -1 if the character is not a recognized operator
-     */
+ *
+ * Returns the precedence level of the given operator.
+ *
+ * @param operator the operator character (e.g., '+', '-', '*', '/', '^')
+ * @return the precedence value: higher means higher precedence,
+ * or -1 if the character is not a recognized operator
+ */
     private static int precedence(char operator) {
         return switch (operator) {
             case '+', '-' -> 0;
@@ -88,12 +91,13 @@ public final class InfixToPostfix {
     }
 
     /**
-     * Extracts only the bracket characters from the input string.
-     * Supports parentheses (), curly braces {}, square brackets [], and angle brackets &lt;&gt;.
-     *
-     * @param input the original expression string
-     * @return a string containing only bracket characters from the input
-     */
+ *
+ * Extracts only the bracket characters from the input string.
+ * Supports parentheses (), curly braces {}, square brackets [], and angle brackets &lt;&gt;.
+ *
+ * @param input the original expression string
+ * @return a string containing only bracket characters from the input
+ */
     private static String filterBrackets(String input) {
         Pattern pattern = Pattern.compile("[^(){}\\[\\]<>]");
         Matcher matcher = pattern.matcher(input);

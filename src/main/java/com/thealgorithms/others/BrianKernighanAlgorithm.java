@@ -3,6 +3,7 @@ package com.thealgorithms.others;
 import java.util.Scanner;
 
 /**
+ *
  * @author Nishita Aggarwal
  * <p>
  * Brian Kernighan’s Algorithm
@@ -25,9 +26,10 @@ public final class BrianKernighanAlgorithm {
     }
 
     /**
-     * @param num: number in which we count the set bits
-     * @return int: Number of set bits
-     */
+ *
+ * @param num: number in which we count the set bits
+ * @return int: Number of set bits
+ */
     static int countSetBits(int num) {
         int cnt = 0;
         while (num != 0) {
@@ -38,8 +40,9 @@ public final class BrianKernighanAlgorithm {
     }
 
     /**
-     * @param args : command line arguments
-     */
+ *
+ * @param args : command line arguments
+ */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int num = sc.nextInt();

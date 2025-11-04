@@ -5,7 +5,8 @@ import java.util.Collection;
 import java.util.List;
 
 /**
- *https://en.wikipedia.org/wiki/Shortest_seek_first
+ *
+ * https://en.wikipedia.org/wiki/Shortest_seek_first
  * Shortest Seek First (SFF) Scheduling algorithm implementation.
  * The SFF algorithm selects the next request to be serviced based on the shortest distance
  * from the current position of the disk arm. It continuously evaluates all pending requests

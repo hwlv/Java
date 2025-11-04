@@ -6,6 +6,7 @@ import java.util.Map;
 import java.util.PriorityQueue;
 
 /**
+ *
  * Node class representing a node in the Huffman tree.
  * Each node contains a character, its frequency, and references to left and
  * right children.
@@ -17,11 +18,12 @@ class HuffmanNode {
     HuffmanNode right;
 
     /**
-     * Constructor for HuffmanNode.
-     *
-     * @param c    the character stored in this node
-     * @param data the frequency of the character
-     */
+ *
+ * Constructor for HuffmanNode.
+ *
+ * @param c    the character stored in this node
+ * @param data the frequency of the character
+ */
     HuffmanNode(char c, int data) {
         this.c = c;
         this.data = data;
@@ -30,8 +32,9 @@ class HuffmanNode {
     }
 
     /**
-     * Default constructor for HuffmanNode.
-     */
+ *
+ * Default constructor for HuffmanNode.
+ */
     HuffmanNode() {
         this.left = null;
         this.right = null;
@@ -39,6 +42,7 @@ class HuffmanNode {
 }
 
 /**
+ *
  * Comparator class for comparing HuffmanNode objects based on their frequency
  * data.
  * Used to maintain min-heap property in the priority queue.
@@ -51,6 +55,7 @@ class HuffmanComparator implements Comparator<HuffmanNode> {
 }
 
 /**
+ *
  * Implementation of Huffman Coding algorithm for data compression.
  * Huffman Coding is a greedy algorithm that assigns variable-length codes to
  * characters
@@ -62,21 +67,22 @@ class HuffmanComparator implements Comparator<HuffmanNode> {
  * Space Complexity: O(n)
  *
  * @see <a href="https://en.wikipedia.org/wiki/Huffman_coding">Huffman
- *      Coding</a>
+ * Coding</a>
  */
 public final class Huffman {
     private Huffman() {
     }
 
     /**
-     * Builds a Huffman tree from the given character array and their frequencies.
-     *
-     * @param charArray array of characters
-     * @param charFreq  array of frequencies corresponding to the characters
-     * @return root node of the Huffman tree
-     * @throws IllegalArgumentException if arrays are null, empty, or have different
-     *                                  lengths
-     */
+ *
+ * Builds a Huffman tree from the given character array and their frequencies.
+ *
+ * @param charArray array of characters
+ * @param charFreq  array of frequencies corresponding to the characters
+ * @return root node of the Huffman tree
+ * @throws IllegalArgumentException if arrays are null, empty, or have different
+ * lengths
+ */
     public static HuffmanNode buildHuffmanTree(char[] charArray, int[] charFreq) {
         if (charArray == null || charFreq == null) {
             throw new IllegalArgumentException("Character array and frequency array cannot be null");
@@ -118,11 +124,12 @@ public final class Huffman {
     }
 
     /**
-     * Generates Huffman codes for all characters in the tree.
-     *
-     * @param root root node of the Huffman tree
-     * @return map of characters to their Huffman codes
-     */
+ *
+ * Generates Huffman codes for all characters in the tree.
+ *
+ * @param root root node of the Huffman tree
+ * @return map of characters to their Huffman codes
+ */
     public static Map<Character, String> generateCodes(HuffmanNode root) {
         Map<Character, String> huffmanCodes = new HashMap<>();
         if (root != null) {
@@ -132,12 +139,13 @@ public final class Huffman {
     }
 
     /**
-     * Helper method to recursively generate Huffman codes by traversing the tree.
-     *
-     * @param node         current node in the tree
-     * @param code         current code being built
-     * @param huffmanCodes map to store character-to-code mappings
-     */
+ *
+ * Helper method to recursively generate Huffman codes by traversing the tree.
+ *
+ * @param node         current node in the tree
+ * @param code         current code being built
+ * @param huffmanCodes map to store character-to-code mappings
+ */
     private static void generateCodesHelper(HuffmanNode node, String code, Map<Character, String> huffmanCodes) {
         if (node == null) {
             return;
@@ -159,12 +167,13 @@ public final class Huffman {
     }
 
     /**
-     * Prints Huffman codes for all characters in the tree.
-     * This method is kept for backward compatibility and demonstration purposes.
-     *
-     * @param root root node of the Huffman tree
-     * @param code current code being built (initially empty string)
-     */
+ *
+ * Prints Huffman codes for all characters in the tree.
+ * This method is kept for backward compatibility and demonstration purposes.
+ *
+ * @param root root node of the Huffman tree
+ * @param code current code being built (initially empty string)
+ */
     public static void printCode(HuffmanNode root, String code) {
         if (root == null) {
             return;
@@ -186,10 +195,11 @@ public final class Huffman {
     }
 
     /**
-     * Demonstrates the Huffman coding algorithm with sample data.
-     *
-     * @param args command line arguments (not used)
-     */
+ *
+ * Demonstrates the Huffman coding algorithm with sample data.
+ *
+ * @param args command line arguments (not used)
+ */
     public static void main(String[] args) {
         // Sample characters and their frequencies
         char[] charArray = {'a', 'b', 'c', 'd', 'e', 'f'};

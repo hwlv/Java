@@ -5,9 +5,12 @@ import java.util.Comparator;
 import java.util.List;
 
 /**
+ *
  * The Earliest Deadline First (EDF) Scheduling class implements a dynamic scheduling algorithm.
+ * the earliest deadline first (edf) scheduling 类 implements a dynamic scheduling 算法.
  * It assigns the CPU to processes with the earliest deadlines, ensuring that deadlines are met if possible.
  * This scheduling algorithm is ideal for real-time systems where meeting deadlines is critical.
+ * this scheduling 算法 is ideal for real-time systems where meeting deadlines is critical.
  */
 public final class EDFScheduling {
     private EDFScheduling() {
@@ -16,21 +19,27 @@ public final class EDFScheduling {
     private List<Process> processes;
 
     /**
-     * Constructs an EDFScheduling object with a list of processes.
-     *
-     * @param processes List of processes to be scheduled.
-     */
+ *
+ * Constructs an EDFScheduling object with a list of processes.
+ * constructs an edfscheduling 对象 with a 列表 of processes.
+ *
+ * @param processes List of processes to be scheduled.
+ * @param processes 列表 of processes to be scheduled.
+ */
     public EDFScheduling(final List<Process> processes) {
         this.processes = processes;
     }
 
     /**
-     * Schedules the processes using Earliest Deadline First (EDF) scheduling.
-     * Processes are sorted by their deadlines, and the method simulates their execution.
-     * It calculates the waiting time and turnaround time for each process.
-     *
-     * @return List of processes after they have been executed in order of earliest deadline first.
-     */
+ *
+ * Schedules the processes using Earliest Deadline First (EDF) scheduling.
+ * Processes are sorted by their deadlines, and the method simulates their execution.
+ * processes are 已排序的 by their deadlines, and the 方法 simulates their execution.
+ * It calculates the waiting time and turnaround time for each process.
+ *
+ * @return List of processes after they have been executed in order of earliest deadline first.
+ * @返回 列表 of processes after they have been executed in order of earliest deadline first.
+ */
     public List<Process> scheduleProcesses() {
         processes.sort(Comparator.comparingInt(Process::getDeadline));
 
@@ -53,8 +62,10 @@ public final class EDFScheduling {
     }
 
     /**
-     * The Process class represents a process with an ID, burst time, deadline, waiting time, and turnaround time.
-     */
+ *
+ * The Process class represents a process with an ID, burst time, deadline, waiting time, and turnaround time.
+ * the process 类 represents a process with an id, burst time, deadline, waiting time, and turnaround time.
+ */
     public static class Process {
         private String processId;
         private int burstTime;

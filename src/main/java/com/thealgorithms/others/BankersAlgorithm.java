@@ -3,19 +3,24 @@ package com.thealgorithms.others;
 import java.util.Scanner;
 
 /**
+ *
  * This file contains an implementation of BANKER'S ALGORITM Wikipedia:
  * https://en.wikipedia.org/wiki/Banker%27s_algorithm
  *
  * The algorithm for finding out whether or not a system is in a safe state can
+ * the 算法 for finding out whether or not a system is in a safe state can
  * be described as follows: 1. Let Work and Finish be vectors of length ‘m’ and
  * ‘n’ respectively. Initialize: Work= Available Finish [i]=false; for
+ * ‘n’ respectively. 初始化: work= available finish [i]=false; for
  * i=1,2,……,n 2. Find an i such that both a) Finish [i]=false b) Need_i<=work
+ * i=1,2,……,n 2. 查找 an i such that both a) finish [i]=false b) need_i<=work
  *
  * if no such i exists goto step (4) 3. Work=Work + Allocation_i Finish[i]= true
  * goto step(2) 4. If Finish[i]=true for all i, then the system is in safe
  * state.
  *
  * Time Complexity: O(n*n*m) Space Complexity: O(n*m) where n = number of
+ * 时间复杂度: o(n*n*m) 空间复杂度: o(n*m) where n = number of
  * processes and m = number of resources.
  *
  * @author AMRITESH ANAND (https://github.com/amritesh19)
@@ -25,8 +30,10 @@ public final class BankersAlgorithm {
     }
 
     /**
-     * This method finds the need of each process
-     */
+ *
+ * This method finds the need of each process
+ * this 方法 finds the need of each process
+ */
     static void calculateNeed(int[][] needArray, int[][] maxArray, int[][] allocationArray, int totalProcess, int totalResources) {
         for (int i = 0; i < totalProcess; i++) {
             for (int j = 0; j < totalResources; j++) {
@@ -36,20 +43,28 @@ public final class BankersAlgorithm {
     }
 
     /**
-     * This method find the system is in safe state or not
-     *
-     * @param processes[] int array of processes (0...n-1), size = n
-     * @param availableArray[] int array of number of instances of each
-     * resource, size = m
-     * @param maxArray[][] int matrix(2-D array) of maximum demand of each
-     * process in a system, size = n*m
-     * @param allocationArray[][] int matrix(2-D array) of the number of
-     * resources of each type currently allocated to each process, size = n*m
-     * @param totalProcess number of total processes, n
-     * @param totalResources number of total resources, m
-     *
-     * @return boolean if the system is in safe state or not
-     */
+ *
+ * This method find the system is in safe state or not
+ * this 方法 查找 the system is in safe state or not
+ *
+ * @param processes[] int array of processes (0...n-1), size = n
+ * @param processes[] int 数组 of processes (0...n-1), size = n
+ * @param availableArray[] int array of number of instances of each
+ * @param availablearray[] int 数组 of number of instances of each
+ * resource, size = m
+ * @param maxArray[][] int matrix(2-D array) of maximum demand of each
+ * @param maxarray[][] int matrix(2-d 数组) of 最大值 demand of each
+ * process in a system, size = n*m
+ * @param allocationArray[][] int matrix(2-D array) of the number of
+ * @param allocationarray[][] int matrix(2-d 数组) of the number of
+ * resources of each type currently allocated to each process, size = n*m
+ * resources of each 类型 currently allocated to each process, size = n*m
+ * @param totalProcess number of total processes, n
+ * @param totalResources number of total resources, m
+ *
+ * @return boolean if the system is in safe state or not
+ * @返回 boolean if the system is in safe state or not
+ */
     static boolean checkSafeSystem(int[] processes, int[] availableArray, int[][] maxArray, int[][] allocationArray, int totalProcess, int totalResources) {
         int[][] needArray = new int[totalProcess][totalResources];
 
@@ -91,7 +106,7 @@ public final class BankersAlgorithm {
                 }
             }
 
-            // If we could not find a next process in safe sequence.
+            // If we could not find a next process in safe sequence. / if we could not 查找 a next process in safe sequence.
             if (!foundSafeSystem) {
                 System.out.print("The system is not in the safe state because lack of resources");
                 return false;
@@ -107,8 +122,10 @@ public final class BankersAlgorithm {
     }
 
     /**
-     * This is main method of Banker's Algorithm
-     */
+ *
+ * This is main method of Banker's Algorithm
+ * this is main 方法 of banker's 算法
+ */
     public static void main(String[] args) {
         int numberOfProcesses;
         int numberOfResources;
@@ -162,18 +179,22 @@ public final class BankersAlgorithm {
     }
 }
 /*
-    Example:
-    n = 5
-    m = 3
-
-    Process     Allocation      Max       Available
-                0   1   2    0   1   2    0   1   2
-
-        0       0   1   0    7   5   3    3   3   2
-        1       2   0   0    3   2   2
-        2       3   0   2    9   0   2
-        3       2   1   1    2   2   2
-        4       0   0   2    4   3   3
-
-    Result: The system is in safe sequence and the sequence is as follows: P1, P3, P4, P0, P2
+ * *
+ * * *
+ * * Example:
+ * * n = 5
+ * * m = 3
+ * *
+ * * Process     Allocation      Max       Available
+ * * 0   1   2    0   1   2    0   1   2
+ * *
+ * * 0       0   1   0    7   5   3    3   3   2
+ * * 1       2   0   0    3   2   2
+ * * 2       3   0   2    9   0   2
+ * * 3       2   1   1    2   2   2
+ * * 4       0   0   2    4   3   3
+ * *
+ * * Result: The system is in safe sequence and the sequence is as follows: P1, P3, P4, P0, P2
+ * * *
+ * *
  */

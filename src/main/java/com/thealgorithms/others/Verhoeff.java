@@ -3,6 +3,7 @@ package com.thealgorithms.others;
 import java.util.Objects;
 
 /**
+ *
  * The Verhoeff algorithm is a checksum formula for error detection developed by
  * the Dutch mathematician Jacobus Verhoeff and was first published in 1969. It
  * was the first decimal check digit algorithm which detects all single-digit
@@ -28,14 +29,15 @@ public final class Verhoeff {
     }
 
     /**
-     * Table {@code d}. Based on multiplication in the dihedral group D5 and is
-     * simply the Cayley table of the group. Note that this group is not
-     * commutative, that is, for some values of {@code j} and {@code k},
-     * {@code d(j,k) ≠ d(k, j)}.
-     *
-     * @see <a href="https://en.wikipedia.org/wiki/Dihedral_group">Wiki.
-     * Dihedral group</a>
-     */
+ *
+ * Table {@code d}. Based on multiplication in the dihedral group D5 and is
+ * simply the Cayley table of the group. Note that this group is not
+ * commutative, that is, for some values of {@code j} and {@code k},
+ * {@code d(j,k) ≠ d(k, j)}.
+ *
+ * @see <a href="https://en.wikipedia.org/wiki/Dihedral_group">Wiki.
+ * Dihedral group</a>
+ */
     private static final byte[][] MULTIPLICATION_TABLE = {
         {0, 1, 2, 3, 4, 5, 6, 7, 8, 9},
         {1, 2, 3, 4, 0, 6, 7, 8, 9, 5},
@@ -50,9 +52,10 @@ public final class Verhoeff {
     };
 
     /**
-     * The inverse table {@code inv}. Represents the multiplicative inverse of a
-     * digit, that is, the value that satisfies {@code d(j, inv(j)) = 0}.
-     */
+ *
+ * The inverse table {@code inv}. Represents the multiplicative inverse of a
+ * digit, that is, the value that satisfies {@code d(j, inv(j)) = 0}.
+ */
     private static final byte[] MULTIPLICATIVE_INVERSE = {
         0,
         4,
@@ -67,11 +70,12 @@ public final class Verhoeff {
     };
 
     /**
-     * The permutation table {@code p}. Applies a permutation to each digit
-     * based on its position in the number. This is actually a single
-     * permutation {@code (1 5 8 9 4 2 7 0)(3 6)} applied iteratively; i.e.
-     * {@code p(i+j,n) = p(i, p(j,n))}.
-     */
+ *
+ * The permutation table {@code p}. Applies a permutation to each digit
+ * based on its position in the number. This is actually a single
+ * permutation {@code (1 5 8 9 4 2 7 0)(3 6)} applied iteratively; i.e.
+ * {@code p(i+j,n) = p(i, p(j,n))}.
+ */
     private static final byte[][] PERMUTATION_TABLE = {
         {0, 1, 2, 3, 4, 5, 6, 7, 8, 9},
         {1, 5, 7, 6, 2, 8, 3, 0, 9, 4},
@@ -84,14 +88,15 @@ public final class Verhoeff {
     };
 
     /**
-     * Check input digits by Verhoeff algorithm.
-     *
-     * @param digits input to check
-     * @return true if check was successful, false otherwise
-     * @throws IllegalArgumentException if input parameter contains not only
-     * digits
-     * @throws NullPointerException if input is null
-     */
+ *
+ * Check input digits by Verhoeff algorithm.
+ *
+ * @param digits input to check
+ * @return true if check was successful, false otherwise
+ * @throws IllegalArgumentException if input parameter contains not only
+ * digits
+ * @throws NullPointerException if input is null
+ */
     public static boolean verhoeffCheck(String digits) {
         checkInput(digits);
         int[] numbers = toIntArray(digits);
@@ -108,15 +113,16 @@ public final class Verhoeff {
     }
 
     /**
-     * Calculate check digit for initial digits and add it tho the last
-     * position.
-     *
-     * @param initialDigits initial value
-     * @return digits with the checksum in the last position
-     * @throws IllegalArgumentException if input parameter contains not only
-     * digits
-     * @throws NullPointerException if input is null
-     */
+ *
+ * Calculate check digit for initial digits and add it tho the last
+ * position.
+ *
+ * @param initialDigits initial value
+ * @return digits with the checksum in the last position
+ * @throws IllegalArgumentException if input parameter contains not only
+ * digits
+ * @throws NullPointerException if input is null
+ */
     public static String addVerhoeffChecksum(String initialDigits) {
         checkInput(initialDigits);
 

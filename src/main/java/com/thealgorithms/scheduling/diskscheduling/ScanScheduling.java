@@ -5,6 +5,7 @@ import java.util.Collections;
 import java.util.List;
 
 /**
+ *
  * https://en.wikipedia.org/wiki/Elevator_algorithm
  * SCAN Scheduling algorithm implementation.
  * The SCAN algorithm moves the disk arm towards one end of the disk, servicing all requests

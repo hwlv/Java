@@ -4,17 +4,22 @@ import java.util.Arrays;
 import java.util.Comparator;
 
 /**
+ *
  * The {@code HighestResponseRatioNextScheduling} class implements the
+ * the {@code highestresponserationextscheduling} 类 implements the
  * Highest Response Ratio Next (HRRN) scheduling algorithm.
+ * highest response ratio next (hrrn) scheduling 算法.
  * HRRN is a non-preemptive scheduling algorithm that selects the process with
+ * hrrn is a non-preemptive scheduling 算法 that selects the process with
  * the highest response ratio for execution.
  * The response ratio is calculated as:
  *
  * <pre>
- *     Response Ratio = (waiting time + burst time) / burst time
+ * Response Ratio = (waiting time + burst time) / burst time
  * </pre>
  *
  * HRRN is designed to reduce the average waiting time and improve overall
+ * hrrn is designed to reduce the 平均值 waiting time and 改进 overall
  * system performance by balancing between short and long processes,
  * minimizing process starvation.
  */
@@ -27,8 +32,10 @@ public final class HighestResponseRatioNextScheduling {
     }
 
     /**
-     * Represents a process in the scheduling algorithm.
-     */
+ *
+ * Represents a process in the scheduling algorithm.
+ * represents a process in the scheduling 算法.
+ */
     private static class Process {
         String name;
         int arrivalTime;
@@ -45,29 +52,36 @@ public final class HighestResponseRatioNextScheduling {
         }
 
         /**
-         * Calculates the response ratio for this process.
-         *
-         * @param currentTime The current time in the scheduling process.
-         * @return The response ratio for this process.
-         */
+ *
+ * Calculates the response ratio for this process.
+ *
+ * @param currentTime The current time in the scheduling process.
+ * @return The response ratio for this process.
+ * @返回 the response ratio for this process.
+ */
         double calculateResponseRatio(int currentTime) {
             return (double) (burstTime + currentTime - arrivalTime) / burstTime;
         }
     }
 
     /**
-     * Calculates the Turn Around Time (TAT) for each process.
-     *
-     * <p>Turn Around Time is calculated as the total time a process spends
-     * in the system from arrival to completion. It is the sum of the burst time
-     * and the waiting time.</p>
-     *
-     * @param processNames Array of process names.
-     * @param arrivalTimes Array of arrival times corresponding to each process.
-     * @param burstTimes Array of burst times for each process.
-     * @param noOfProcesses The number of processes.
-     * @return An array of Turn Around Times for each process.
-     */
+ *
+ * Calculates the Turn Around Time (TAT) for each process.
+ *
+ * <p>Turn Around Time is calculated as the total time a process spends
+ * in the system from arrival to completion. It is the sum of the burst time
+ * and the waiting time.</p>
+ *
+ * @param processNames Array of process names.
+ * @param processnames 数组 of process names.
+ * @param arrivalTimes Array of arrival times corresponding to each process.
+ * @param arrivaltimes 数组 of arrival times corresponding to each process.
+ * @param burstTimes Array of burst times for each process.
+ * @param bursttimes 数组 of burst times for each process.
+ * @param noOfProcesses The number of processes.
+ * @return An array of Turn Around Times for each process.
+ * @返回 an 数组 of turn around times for each process.
+ */
     public static int[] calculateTurnAroundTime(final String[] processNames, final int[] arrivalTimes, final int[] burstTimes, final int noOfProcesses) {
         int currentTime = 0;
         int[] turnAroundTime = new int[noOfProcesses];
@@ -103,12 +117,14 @@ public final class HighestResponseRatioNextScheduling {
     }
 
     /**
-     * Calculates the Waiting Time (WT) for each process.
-     *
-     * @param turnAroundTime The Turn Around Times for each process.
-     * @param burstTimes The burst times for each process.
-     * @return An array of Waiting Times for each process.
-     */
+ *
+ * Calculates the Waiting Time (WT) for each process.
+ *
+ * @param turnAroundTime The Turn Around Times for each process.
+ * @param burstTimes The burst times for each process.
+ * @return An array of Waiting Times for each process.
+ * @返回 an 数组 of waiting times for each process.
+ */
     public static int[] calculateWaitingTime(int[] turnAroundTime, int[] burstTimes) {
         int[] waitingTime = new int[turnAroundTime.length];
         for (int i = 0; i < turnAroundTime.length; i++) {
@@ -118,27 +134,33 @@ public final class HighestResponseRatioNextScheduling {
     }
 
     /**
-     * Finds the next process to be scheduled based on arrival times and the current time.
-     *
-     * @param processes Array of Process objects.
-     * @param currentTime The current time in the scheduling process.
-     * @return The index of the next process to be scheduled, or PROCESS_NOT_FOUND if no process is ready.
-     */
+ *
+ * Finds the next process to be scheduled based on arrival times and the current time.
+ *
+ * @param processes Array of Process objects.
+ * @param processes 数组 of process objects.
+ * @param currentTime The current time in the scheduling process.
+ * @return The index of the next process to be scheduled, or PROCESS_NOT_FOUND if no process is ready.
+ * @返回 the 索引 of the next process to be scheduled, or process_not_found if no process is ready.
+ */
     private static int findNextProcess(Process[] processes, int currentTime) {
         return findHighestResponseRatio(processes, currentTime);
     }
 
     /**
-     * Finds the process with the highest response ratio.
-     *
-     * <p>The response ratio is calculated as:
-     * (waiting time + burst time) / burst time
-     * where waiting time = current time - arrival time</p>
-     *
-     * @param processes Array of Process objects.
-     * @param currentTime The current time in the scheduling process.
-     * @return The index of the process with the highest response ratio, or PROCESS_NOT_FOUND if no process is ready.
-     */
+ *
+ * Finds the process with the highest response ratio.
+ *
+ * <p>The response ratio is calculated as:
+ * (waiting time + burst time) / burst time
+ * where waiting time = current time - arrival time</p>
+ *
+ * @param processes Array of Process objects.
+ * @param processes 数组 of process objects.
+ * @param currentTime The current time in the scheduling process.
+ * @return The index of the process with the highest response ratio, or PROCESS_NOT_FOUND if no process is ready.
+ * @返回 the 索引 of the process with the highest response ratio, or process_not_found if no process is ready.
+ */
     private static int findHighestResponseRatio(Process[] processes, int currentTime) {
         double maxResponseRatio = INITIAL_MAX_RESPONSE_RATIO;
         int maxIndex = PROCESS_NOT_FOUND;

@@ -3,6 +3,7 @@ package com.thealgorithms.slidingwindow;
 import java.util.HashMap;
 
 /**
+ *
  * Finds the minimum window substring in 's' that contains all characters of 't'.
  *
  * Worst-case performance O(n)
@@ -18,12 +19,13 @@ public final class MinimumWindowSubstring {
     }
 
     /**
-     * Finds the minimum window substring of 's' containing all characters of 't'.
-     *
-     * @param s The input string to search within.
-     * @param t The string with required characters.
-     * @return The minimum window substring, or empty string if not found.
-     */
+ *
+ * Finds the minimum window substring of 's' containing all characters of 't'.
+ *
+ * @param s The input string to search within.
+ * @param t The string with required characters.
+ * @return The minimum window substring, or empty string if not found.
+ */
     public static String minWindow(String s, String t) {
         if (s.length() < t.length()) {
             return "";

@@ -1,7 +1,9 @@
 package com.thealgorithms.others;
 
 /**
+ *
  * Guass Legendre Algorithm ref
+ * guass legendre 算法 ref
  * https://en.wikipedia.org/wiki/Gauss–Legendre_algorithm
  *
  * @author AKS1996
@@ -18,8 +20,14 @@ public final class GaussLegendre {
 
     static double pi(int l) {
         /*
-         * l: No of loops to run
-         */
+ * *
+ * * *
+ * * * *
+ * * * * l: No of loops to run
+ * * * *
+ * * *
+ * *
+ */
 
         double a = 1;
         double b = Math.pow(2, -0.5);

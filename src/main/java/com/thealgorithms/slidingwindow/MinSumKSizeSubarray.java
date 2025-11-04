@@ -1,5 +1,6 @@
 package com.thealgorithms.slidingwindow;
 /**
+ *
  * The Sliding Window algorithm is used to find the minimum sum of a subarray
  * of a fixed size k within a given array.
  *
@@ -21,12 +22,13 @@ public final class MinSumKSizeSubarray {
     }
 
     /**
-     * This method finds the minimum sum of a subarray of a given size k.
-     *
-     * @param arr is the input array where the minimum sum needs to be found
-     * @param k   is the size of the subarray
-     * @return the minimum sum of the subarray of size k
-     */
+ *
+ * This method finds the minimum sum of a subarray of a given size k.
+ *
+ * @param arr is the input array where the minimum sum needs to be found
+ * @param k   is the size of the subarray
+ * @return the minimum sum of the subarray of size k
+ */
     public static int minSumKSizeSubarray(int[] arr, int k) {
         if (arr.length < k) {
             return -1; // Edge case: not enough elements

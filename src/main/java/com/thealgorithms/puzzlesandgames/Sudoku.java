@@ -1,6 +1,7 @@
 package com.thealgorithms.puzzlesandgames;
 
 /**
+ *
  * A class that provides methods to solve Sudoku puzzles of any n x n size
  * using a backtracking approach, where n must be a perfect square.
  * The algorithm checks for safe number placements in rows, columns,
@@ -13,19 +14,20 @@ final class Sudoku {
     }
 
     /**
-     * Checks if placing a number in a specific position on the Sudoku board is safe.
-     * The number is considered safe if it does not violate any of the Sudoku rules:
-     * - It should not be present in the same row.
-     * - It should not be present in the same column.
-     * - It should not be present in the corresponding 3x3 subgrid.
-     * - It should not be present in the corresponding subgrid, which is sqrt(n) x sqrt(n) in size (e.g., for a 9x9 grid, the subgrid will be 3x3).
-     *
-     * @param board The current state of the Sudoku board.
-     * @param row   The row index where the number is to be placed.
-     * @param col   The column index where the number is to be placed.
-     * @param num   The number to be placed on the board.
-     * @return True if the placement is safe, otherwise false.
-     */
+ *
+ * Checks if placing a number in a specific position on the Sudoku board is safe.
+ * The number is considered safe if it does not violate any of the Sudoku rules:
+ * - It should not be present in the same row.
+ * - It should not be present in the same column.
+ * - It should not be present in the corresponding 3x3 subgrid.
+ * - It should not be present in the corresponding subgrid, which is sqrt(n) x sqrt(n) in size (e.g., for a 9x9 grid, the subgrid will be 3x3).
+ *
+ * @param board The current state of the Sudoku board.
+ * @param row   The row index where the number is to be placed.
+ * @param col   The column index where the number is to be placed.
+ * @param num   The number to be placed on the board.
+ * @return True if the placement is safe, otherwise false.
+ */
     public static boolean isSafe(int[][] board, int row, int col, int num) {
         // Check the row for duplicates
         for (int d = 0; d < board.length; d++) {
@@ -58,22 +60,23 @@ final class Sudoku {
     }
 
     /**
-     * Solves the Sudoku puzzle using backtracking.
-     * The algorithm finds an empty cell and tries placing numbers
-     * from 1 to n, where n is the size of the board
-     * (for example, from 1 to 9 in a standard 9x9 Sudoku).
-     * The algorithm finds an empty cell and tries placing numbers from 1 to 9.
-     * The standard version of Sudoku uses numbers from 1 to 9, so the algorithm can be
-     * easily modified for other variations of the game.
-     * If a number placement is valid (checked via `isSafe`), the number is
-     * placed and the function recursively attempts to solve the rest of the puzzle.
-     * If no solution is possible, the number is removed (backtracked),
-     * and the process is repeated.
-     *
-     * @param board The current state of the Sudoku board.
-     * @param n     The size of the Sudoku board (typically 9 for a standard puzzle).
-     * @return True if the Sudoku puzzle is solvable, false otherwise.
-     */
+ *
+ * Solves the Sudoku puzzle using backtracking.
+ * The algorithm finds an empty cell and tries placing numbers
+ * from 1 to n, where n is the size of the board
+ * (for example, from 1 to 9 in a standard 9x9 Sudoku).
+ * The algorithm finds an empty cell and tries placing numbers from 1 to 9.
+ * The standard version of Sudoku uses numbers from 1 to 9, so the algorithm can be
+ * easily modified for other variations of the game.
+ * If a number placement is valid (checked via `isSafe`), the number is
+ * placed and the function recursively attempts to solve the rest of the puzzle.
+ * If no solution is possible, the number is removed (backtracked),
+ * and the process is repeated.
+ *
+ * @param board The current state of the Sudoku board.
+ * @param n     The size of the Sudoku board (typically 9 for a standard puzzle).
+ * @return True if the Sudoku puzzle is solvable, false otherwise.
+ */
     public static boolean solveSudoku(int[][] board, int n) {
         int row = -1;
         int col = -1;
@@ -116,12 +119,13 @@ final class Sudoku {
     }
 
     /**
-     * Prints the current state of the Sudoku board in a readable format.
-     * Each row is printed on a new line, with numbers separated by spaces.
-     *
-     * @param board The current state of the Sudoku board.
-     * @param n     The size of the Sudoku board (typically 9 for a standard puzzle).
-     */
+ *
+ * Prints the current state of the Sudoku board in a readable format.
+ * Each row is printed on a new line, with numbers separated by spaces.
+ *
+ * @param board The current state of the Sudoku board.
+ * @param n     The size of the Sudoku board (typically 9 for a standard puzzle).
+ */
     public static void print(int[][] board, int n) {
         // Print the board in a nxn grid format
         // if n=9, print the board in a 9x9 grid format
@@ -140,12 +144,13 @@ final class Sudoku {
     }
 
     /**
-     * The driver method to demonstrate solving a Sudoku puzzle.
-     * A sample 9x9 Sudoku puzzle is provided, and the program attempts to solve it
-     * using the `solveSudoku` method. If a solution is found, it is printed to the console.
-     *
-     * @param args Command-line arguments (not used in this program).
-     */
+ *
+ * The driver method to demonstrate solving a Sudoku puzzle.
+ * A sample 9x9 Sudoku puzzle is provided, and the program attempts to solve it
+ * using the `solveSudoku` method. If a solution is found, it is printed to the console.
+ *
+ * @param args Command-line arguments (not used in this program).
+ */
     public static void main(String[] args) {
         int[][] board = new int[][] {
             {3, 0, 6, 5, 0, 8, 4, 0, 0},

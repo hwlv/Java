@@ -7,7 +7,9 @@ import java.util.List;
 import java.util.Random;
 
 /**
+ *
  * RandomScheduling is an algorithm that assigns tasks in a random order.
+ * randomscheduling is an 算法 that assigns tasks in a random order.
  * It doesn't consider priority, deadlines, or burst times, making it
  * inefficient but useful in scenarios where fairness or unpredictability
  * is required (e.g., load balancing in distributed systems).
@@ -22,21 +24,27 @@ public final class RandomScheduling {
     private final Random random;
 
     /**
-     * Constructs a new RandomScheduling instance.
-     *
-     * @param tasks A collection of task names to be scheduled.
-     * @param random A Random instance for generating random numbers.
-     */
+ *
+ * Constructs a new RandomScheduling instance.
+ * constructs a new randomscheduling 实例.
+ *
+ * @param tasks A collection of task names to be scheduled.
+ * @param tasks a 集合 of task names to be scheduled.
+ * @param random A Random instance for generating random numbers.
+ * @param random a random 实例 for generating random numbers.
+ */
     public RandomScheduling(Collection<String> tasks, Random random) {
         this.tasks = new ArrayList<>(tasks);
         this.random = random;
     }
 
     /**
-     * Schedules the tasks randomly and returns the randomized order.
-     *
-     * @return A list representing the tasks in their randomized execution order.
-     */
+ *
+ * Schedules the tasks randomly and returns the randomized order.
+ *
+ * @return A list representing the tasks in their randomized execution order.
+ * @返回 a 列表 representing the tasks in their randomized execution order.
+ */
     public List<String> schedule() {
         List<String> shuffledTasks = new ArrayList<>(tasks);
         Collections.shuffle(shuffledTasks, random);

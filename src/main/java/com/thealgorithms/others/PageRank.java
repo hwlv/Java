@@ -3,26 +3,33 @@ package com.thealgorithms.others;
 import java.util.Scanner;
 
 /**
+ *
  * PageRank Algorithm Implementation
+ * pagerank 算法 implementation
  *
  * <p>
  * The PageRank algorithm is used by Google Search to rank web pages in their
+ * the pagerank 算法 is used by google 搜索 to rank web pages in their
  * search engine
+ * 搜索 engine
  * results. It was named after Larry Page, one of the founders of Google.
  * PageRank is a way of
  * measuring the importance of website pages.
  *
  * <p>
  * Algorithm: 1. Initialize PageRank values for all pages to 1/N (where N is the
+ * 算法: 1. 初始化 pagerank values for all pages to 1/n (where n is the
  * total number
  * of pages) 2. For each iteration: - For each page, calculate the new PageRank
+ * of pages) 2. for each 迭代: - for each page, 计算 the new pagerank
  * by summing the
  * contributions from all incoming links - Apply the damping factor: PR(page) =
  * (1-d) + d *
  * sum(PR(incoming_page) / outgoing_links(incoming_page)) 3. Repeat until
  * convergence
  *
- * @see <a href="https://en.wikipedia.org/wiki/PageRank">PageRank Algorithm</a>
+ * @see <a href="https:// en.wikipedia.org/wiki/PageRank">PageRank Algorithm</a> / en.wikipedia.org/wiki/pagerank">pagerank 算法</a>
+ * @see <a href="https://en.wikipedia.org/wiki/pagerank">pagerank 算法</a>
  */
 public final class PageRank {
 
@@ -35,12 +42,15 @@ public final class PageRank {
     private int nodeCount;
 
     /**
-     * Constructor to initialize PageRank with specified number of nodes
-     *
-     * @param numberOfNodes the number of nodes/pages in the graph
-     * @throws IllegalArgumentException if numberOfNodes is less than 1 or greater
-     *                                  than MAX_NODES
-     */
+ *
+ * Constructor to initialize PageRank with specified number of nodes
+ * constructor to 初始化 pagerank with specified number of nodes
+ *
+ * @param numberOfNodes the number of nodes/pages in the graph
+ * @param numberofnodes the number of nodes/pages in the 图
+ * @throws IllegalArgumentException if numberOfNodes is less than 1 or greater
+ * than MAX_NODES
+ */
     public PageRank(int numberOfNodes) {
         if (numberOfNodes < 1 || numberOfNodes > MAX_NODES) {
             throw new IllegalArgumentException("Number of nodes must be between 1 and " + MAX_NODES);
@@ -51,18 +61,23 @@ public final class PageRank {
     }
 
     /**
-     * Default constructor for interactive mode
-     */
+ *
+ *
+ *
+ * Default constructor for interactive mode
+ */
     public PageRank() {
         this.adjacencyMatrix = new int[MAX_NODES][MAX_NODES];
         this.pageRankValues = new double[MAX_NODES];
     }
 
     /**
-     * Main method for interactive PageRank calculation
-     *
-     * @param args command line arguments (not used)
-     */
+ *
+ * Main method for interactive PageRank calculation
+ * main 方法 for interactive pagerank calculation
+ *
+ * @param args command line arguments (not used)
+ */
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
             System.out.print("Enter the Number of WebPages: ");
@@ -83,12 +98,17 @@ public final class PageRank {
     }
 
     /**
-     * Sets an edge in the adjacency matrix
-     *
-     * @param from  source node (1-indexed)
-     * @param to    destination node (1-indexed)
-     * @param value 1 if edge exists, 0 otherwise
-     */
+ *
+ * Sets an edge in the adjacency matrix
+ * sets an 边 in the adjacency matrix
+ *
+ * @param from  source node (1-indexed)
+ * @param from  source 节点 (1-indexed)
+ * @param to    destination node (1-indexed)
+ * @param to    destination 节点 (1-indexed)
+ * @param value 1 if edge exists, 0 otherwise
+ * @param 值 1 if 边 exists, 0 otherwise
+ */
     public void setEdge(int from, int to, int value) {
         if (from == to) {
             adjacencyMatrix[from][to] = 0; // No self-loops
@@ -98,10 +118,12 @@ public final class PageRank {
     }
 
     /**
-     * Sets the adjacency matrix for the graph
-     *
-     * @param matrix the adjacency matrix (1-indexed)
-     */
+ *
+ * Sets the adjacency matrix for the graph
+ * sets the adjacency matrix for the 图
+ *
+ * @param matrix the adjacency matrix (1-indexed)
+ */
     public void setAdjacencyMatrix(int[][] matrix) {
         for (int i = 1; i <= nodeCount; i++) {
             for (int j = 1; j <= nodeCount; j++) {
@@ -111,11 +133,15 @@ public final class PageRank {
     }
 
     /**
-     * Gets the PageRank value for a specific node
-     *
-     * @param node the node index (1-indexed)
-     * @return the PageRank value
-     */
+ *
+ * Gets the PageRank value for a specific node
+ * gets the pagerank 值 for a specific 节点
+ *
+ * @param node the node index (1-indexed)
+ * @param 节点 the 节点 索引 (1-indexed)
+ * @return the PageRank value
+ * @返回 the pagerank 值
+ */
     public double getPageRank(int node) {
         if (node < 1 || node > nodeCount) {
             throw new IllegalArgumentException("Node index out of bounds");
@@ -124,33 +150,39 @@ public final class PageRank {
     }
 
     /**
-     * Gets all PageRank values
-     *
-     * @return array of PageRank values (1-indexed)
-     */
+ *
+ * Gets all PageRank values
+ *
+ * @return array of PageRank values (1-indexed)
+ * @返回 数组 of pagerank values (1-indexed)
+ */
     public double[] getAllPageRanks() {
         return pageRankValues.clone();
     }
 
     /**
-     * Calculates PageRank using the default damping factor and iterations
-     *
-     * @param totalNodes the total number of nodes
-     * @return array of PageRank values
-     */
+ *
+ * Calculates PageRank using the default damping factor and iterations
+ *
+ * @param totalNodes the total number of nodes
+ * @return array of PageRank values
+ * @返回 数组 of pagerank values
+ */
     public double[] calculatePageRank(int totalNodes) {
         return calculatePageRank(totalNodes, DEFAULT_DAMPING_FACTOR, DEFAULT_ITERATIONS, false);
     }
 
     /**
-     * Calculates PageRank with custom parameters
-     *
-     * @param totalNodes    the total number of nodes
-     * @param dampingFactor the damping factor (typically 0.85)
-     * @param iterations    number of iterations to perform
-     * @param verbose       whether to print detailed output
-     * @return array of PageRank values
-     */
+ *
+ * Calculates PageRank with custom parameters
+ *
+ * @param totalNodes    the total number of nodes
+ * @param dampingFactor the damping factor (typically 0.85)
+ * @param iterations    number of iterations to perform
+ * @param verbose       whether to print detailed output
+ * @return array of PageRank values
+ * @返回 数组 of pagerank values
+ */
     public double[] calculatePageRank(int totalNodes, double dampingFactor, int iterations, boolean verbose) {
         validateInputParameters(totalNodes, dampingFactor, iterations);
 
@@ -173,13 +205,15 @@ public final class PageRank {
     }
 
     /**
-     * Validates input parameters for PageRank calculation
-     *
-     * @param totalNodes    the total number of nodes
-     * @param dampingFactor the damping factor
-     * @param iterations    number of iterations
-     * @throws IllegalArgumentException if parameters are invalid
-     */
+ *
+ * Validates input parameters for PageRank calculation
+ *
+ * @param totalNodes    the total number of nodes
+ * @param dampingFactor the damping factor
+ * @param iterations    number of iterations
+ * @throws IllegalArgumentException if parameters are invalid
+ * @throws illegalargumentexception if parameters are 无效的
+ */
     private void validateInputParameters(int totalNodes, double dampingFactor, int iterations) {
         if (totalNodes < 1 || totalNodes > MAX_NODES) {
             throw new IllegalArgumentException("Total nodes must be between 1 and " + MAX_NODES);
@@ -193,12 +227,14 @@ public final class PageRank {
     }
 
     /**
-     * Initializes PageRank values for all nodes
-     *
-     * @param totalNodes      the total number of nodes
-     * @param initialPageRank the initial PageRank value
-     * @param verbose         whether to print output
-     */
+ *
+ * Initializes PageRank values for all nodes
+ *
+ * @param totalNodes      the total number of nodes
+ * @param initialPageRank the initial PageRank value
+ * @param initialpagerank the initial pagerank 值
+ * @param verbose         whether to print output
+ */
     private void initializePageRanks(int totalNodes, double initialPageRank, boolean verbose) {
         for (int i = 1; i <= totalNodes; i++) {
             pageRankValues[i] = initialPageRank;
@@ -211,13 +247,16 @@ public final class PageRank {
     }
 
     /**
-     * Performs the iterative PageRank calculation
-     *
-     * @param totalNodes    the total number of nodes
-     * @param dampingFactor the damping factor
-     * @param iterations    number of iterations
-     * @param verbose       whether to print output
-     */
+ *
+ *
+ *
+ * Performs the iterative PageRank calculation
+ *
+ * @param totalNodes    the total number of nodes
+ * @param dampingFactor the damping factor
+ * @param iterations    number of iterations
+ * @param verbose       whether to print output
+ */
     private void performIterations(int totalNodes, double dampingFactor, int iterations, boolean verbose) {
         for (int iteration = 1; iteration <= iterations; iteration++) {
             double[] tempPageRank = storeCurrentPageRanks(totalNodes);
@@ -232,11 +271,14 @@ public final class PageRank {
     }
 
     /**
-     * Stores current PageRank values in a temporary array
-     *
-     * @param totalNodes the total number of nodes
-     * @return temporary array with current PageRank values
-     */
+ *
+ * Stores current PageRank values in a temporary array
+ * stores current pagerank values in a temporary 数组
+ *
+ * @param totalNodes the total number of nodes
+ * @return temporary array with current PageRank values
+ * @返回 temporary 数组 with current pagerank values
+ */
     private double[] storeCurrentPageRanks(int totalNodes) {
         double[] tempPageRank = new double[MAX_NODES];
         for (int i = 1; i <= totalNodes; i++) {
@@ -247,11 +289,13 @@ public final class PageRank {
     }
 
     /**
-     * Calculates new PageRank values based on incoming links
-     *
-     * @param totalNodes   the total number of nodes
-     * @param tempPageRank temporary array with previous PageRank values
-     */
+ *
+ * Calculates new PageRank values based on incoming links
+ *
+ * @param totalNodes   the total number of nodes
+ * @param tempPageRank temporary array with previous PageRank values
+ * @param temppagerank temporary 数组 with previous pagerank values
+ */
     private void calculateNewPageRanks(int totalNodes, double[] tempPageRank) {
         for (int targetNode = 1; targetNode <= totalNodes; targetNode++) {
             for (int sourceNode = 1; sourceNode <= totalNodes; sourceNode++) {
@@ -266,11 +310,14 @@ public final class PageRank {
     }
 
     /**
-     * Applies the damping factor to all PageRank values
-     *
-     * @param totalNodes    the total number of nodes
-     * @param dampingFactor the damping factor
-     */
+ *
+ *
+ *
+ * Applies the damping factor to all PageRank values
+ *
+ * @param totalNodes    the total number of nodes
+ * @param dampingFactor the damping factor
+ */
     private void applyDampingFactor(int totalNodes, double dampingFactor) {
         for (int i = 1; i <= totalNodes; i++) {
             pageRankValues[i] = (1 - dampingFactor) + dampingFactor * pageRankValues[i];
@@ -278,12 +325,16 @@ public final class PageRank {
     }
 
     /**
-     * Counts the number of outgoing links from a node
-     *
-     * @param node       the source node (1-indexed)
-     * @param totalNodes total number of nodes
-     * @return the count of outgoing links
-     */
+ *
+ * Counts the number of outgoing links from a node
+ * counts the number of outgoing links from a 节点
+ *
+ * @param node       the source node (1-indexed)
+ * @param 节点       the source 节点 (1-indexed)
+ * @param totalNodes total number of nodes
+ * @return the count of outgoing links
+ * @返回 the count of outgoing links
+ */
     private int countOutgoingLinks(int node, int totalNodes) {
         int count = 0;
         for (int i = 1; i <= totalNodes; i++) {
@@ -295,10 +346,13 @@ public final class PageRank {
     }
 
     /**
-     * Prints the PageRank values for all nodes
-     *
-     * @param totalNodes the total number of nodes
-     */
+ *
+ *
+ *
+ * Prints the PageRank values for all nodes
+ *
+ * @param totalNodes the total number of nodes
+ */
     private void printPageRanks(int totalNodes) {
         for (int i = 1; i <= totalNodes; i++) {
             System.out.printf("PageRank of %d: %.6f%n", i, pageRankValues[i]);

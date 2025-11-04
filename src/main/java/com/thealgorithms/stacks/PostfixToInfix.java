@@ -3,6 +3,7 @@ package com.thealgorithms.stacks;
 import java.util.Stack;
 
 /**
+ *
  * Postfix to Infix implementation via Stack
  *
  * Function: String getPostfixToInfix(String postfix)
@@ -21,25 +22,27 @@ public final class PostfixToInfix {
     }
 
     /**
-     * Determines if a given character is a valid arithmetic operator.
-     *
-     * @param token the character to check
-     * @return true if the character is an operator, false otherwise
-     */
+ *
+ * Determines if a given character is a valid arithmetic operator.
+ *
+ * @param token the character to check
+ * @return true if the character is an operator, false otherwise
+ */
     public static boolean isOperator(char token) {
         return token == '+' || token == '-' || token == '/' || token == '*' || token == '^';
     }
 
     /**
-     * Validates whether a given string is a valid postfix expression.
-     *
-     * A valid postfix expression must meet these criteria:
-     * 1. It should have at least one operator and two operands.
-     * 2. The number of operands should always be greater than the number of operators at any point in the traversal.
-     *
-     * @param postfix the postfix expression string to validate
-     * @return true if the expression is valid, false otherwise
-     */
+ *
+ * Validates whether a given string is a valid postfix expression.
+ *
+ * A valid postfix expression must meet these criteria:
+ * 1. It should have at least one operator and two operands.
+ * 2. The number of operands should always be greater than the number of operators at any point in the traversal.
+ *
+ * @param postfix the postfix expression string to validate
+ * @return true if the expression is valid, false otherwise
+ */
     public static boolean isValidPostfixExpression(String postfix) {
         if (postfix.length() == 1 && (Character.isAlphabetic(postfix.charAt(0)))) {
             return true;
@@ -67,12 +70,13 @@ public final class PostfixToInfix {
     }
 
     /**
-     * Converts a valid postfix expression to an infix expression.
-     *
-     * @param postfix the postfix expression to convert
-     * @return the equivalent infix expression
-     * @throws IllegalArgumentException if the postfix expression is invalid
-     */
+ *
+ * Converts a valid postfix expression to an infix expression.
+ *
+ * @param postfix the postfix expression to convert
+ * @return the equivalent infix expression
+ * @throws IllegalArgumentException if the postfix expression is invalid
+ */
     public static String getPostfixToInfix(String postfix) {
         if (postfix.isEmpty()) {
             return "";

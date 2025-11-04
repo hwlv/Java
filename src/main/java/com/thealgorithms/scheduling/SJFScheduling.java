@@ -8,7 +8,9 @@ import java.util.Iterator;
 import java.util.List;
 
 /**
+ *
  * Shortest Job First (SJF) Scheduling Algorithm:
+ * shortest job first (sjf) scheduling 算法:
  * Executes processes with the shortest burst time first among the ones that have arrived.
  */
 public class SJFScheduling {
@@ -26,8 +28,10 @@ public class SJFScheduling {
     }
 
     /**
-     * Executes the SJF scheduling algorithm and builds the execution order.
-     */
+ *
+ * Executes the SJF scheduling algorithm and builds the execution order.
+ * executes the sjf scheduling 算法 and builds the execution order.
+ */
     public void scheduleProcesses() {
         List<ProcessDetails> ready = new ArrayList<>();
         int size = processes.size();
@@ -66,18 +70,24 @@ public class SJFScheduling {
     }
 
     /**
-     * Finds the process with the shortest job of all the ready processes (based on  a process
-     * @param readyProcesses an array list of ready processes
-     * @return returns the process' with the shortest burst time OR NULL if there are no ready
-     *     processes
-     */
+ *
+ * Finds the process with the shortest job of all the ready processes (based on  a process
+ * @param readyProcesses an array list of ready processes
+ * @param readyprocesses an 数组 列表 of ready processes
+ * @return returns the process' with the shortest burst time OR NULL if there are no ready
+ * @返回 returns the process' with the shortest burst time or 空值的 if there are no ready
+ * processes
+ */
     private ProcessDetails findShortestJob(Collection<ProcessDetails> readyProcesses) {
         return readyProcesses.stream().min(Comparator.comparingInt(ProcessDetails::getBurstTime)).orElse(null);
     }
 
     /**
-     * Returns the computed schedule after calling scheduleProcesses().
-     */
+ *
+ *
+ *
+ * Returns the computed schedule after calling scheduleProcesses().
+ */
     public List<String> getSchedule() {
         return schedule;
     }

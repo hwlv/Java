@@ -1,6 +1,7 @@
 package com.thealgorithms.slidingwindow;
 
 /**
+ *
  * The Longest Subarray with Sum Less Than or Equal to k algorithm finds the length
  * of the longest subarray whose sum is less than or equal to a given value k.
  *
@@ -19,12 +20,13 @@ public final class LongestSubarrayWithSumLessOrEqualToK {
     }
 
     /**
-     * This method finds the length of the longest subarray with a sum less than or equal to k.
-     *
-     * @param arr is the input array
-     * @param k   is the maximum sum allowed
-     * @return the length of the longest subarray with sum less than or equal to k
-     */
+ *
+ * This method finds the length of the longest subarray with a sum less than or equal to k.
+ *
+ * @param arr is the input array
+ * @param k   is the maximum sum allowed
+ * @return the length of the longest subarray with sum less than or equal to k
+ */
     public static int longestSubarrayWithSumLEK(int[] arr, int k) {
         int maxLength = 0; // To store the maximum length found
         int currentSum = 0; // To store the current sum of the window

@@ -6,11 +6,13 @@ import java.util.List;
 import java.util.Map;
 
 /**
+ *
  * GangScheduling groups related tasks (gangs) to run simultaneously on multiple processors.
  * All tasks in a gang are executed together or not at all.
  *
  * Use Case: Parallel computing environments where multiple threads of a program
  * need to run concurrently for optimal performance.
+ * need to run concurrently for 最优的 performance.
  *
  * @author Hardvan
  */

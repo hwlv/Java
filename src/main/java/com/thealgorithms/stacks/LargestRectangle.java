@@ -3,6 +3,7 @@ package com.thealgorithms.stacks;
 import java.util.Stack;
 
 /**
+ *
  * Utility class to calculate the largest rectangle area in a histogram.
  * Each bar's width is assumed to be 1 unit.
  *
@@ -11,9 +12,9 @@ import java.util.Stack;
  *
  * <p>Example usage:
  * <pre>{@code
- *     int[] heights = {2, 1, 5, 6, 2, 3};
- *     String area = LargestRectangle.largestRectangleHistogram(heights);
- *     // area is "10"
+ * int[] heights = {2, 1, 5, 6, 2, 3};
+ * String area = LargestRectangle.largestRectangleHistogram(heights);
+ * // area is "10"
  * }</pre>
  */
 public final class LargestRectangle {
@@ -22,11 +23,12 @@ public final class LargestRectangle {
     }
 
     /**
-     * Calculates the largest rectangle area in the given histogram.
-     *
-     * @param heights an array of non-negative integers representing bar heights
-     * @return the largest rectangle area as a {@link String}
-     */
+ *
+ * Calculates the largest rectangle area in the given histogram.
+ *
+ * @param heights an array of non-negative integers representing bar heights
+ * @return the largest rectangle area as a {@link String}
+ */
     public static String largestRectangleHistogram(int[] heights) {
         int maxArea = 0;
         Stack<int[]> stack = new Stack<>();

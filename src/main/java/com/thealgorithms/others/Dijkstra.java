@@ -5,14 +5,20 @@ import java.util.Map;
 import java.util.NavigableSet;
 import java.util.TreeSet;
 /**
+ *
  * Dijkstra's algorithm,is a graph search algorithm that solves the
+ * dijkstra's 算法,is a 图 搜索 算法 that solves the
  * single-source shortest path problem for a graph with nonnegative edge path
+ * single-source shortest path problem for a 图 with nonnegative 边 path
  * costs, producing a shortest path tree.
+ * costs, producing a shortest path 树.
  *
  * <p>
  * NOTE: The inputs to Dijkstra's algorithm are a directed and weighted graph
+ * note: the inputs to dijkstra's 算法 are a directed and weighted 图
  * consisting of 2 or more nodes, generally represented by an adjacency matrix
  * or list, and a start node.
+ * or 列表, and a start 节点.
  *
  * <p>
  * Original source of code:
@@ -24,9 +30,9 @@ public final class Dijkstra {
     }
 
     private static final Graph.Edge[] GRAPH = {
-        // Distance from node "a" to node "b" is 7.
-        // In the current Graph there is no way to move the other way (e,g, from "b" to "a"),
-        // a new edge would be needed for that
+        // Distance from node "a" to node "b" is 7. / distance from 节点 "a" to 节点 "b" is 7.
+        // In the current Graph there is no way to move the other way (e,g, from "b" to "a"), / in the current 图 there is no way to move the other way (e,g, from "b" to "a"),
+        // a new edge would be needed for that / a new 边 would be needed for that
         new Graph.Edge("a", "b", 7),
         new Graph.Edge("a", "c", 9),
         new Graph.Edge("a", "f", 14),
@@ -41,8 +47,10 @@ public final class Dijkstra {
     private static final String END = "e";
 
     /**
-     * main function Will run the code with "GRAPH" that was defined above.
-     */
+ *
+ * main function Will run the code with "GRAPH" that was defined above.
+ * main 函数 will run the code with "图" that was defined above.
+ */
     public static void main(String[] args) {
         Graph g = new Graph(GRAPH);
         g.dijkstra(START);
@@ -53,13 +61,15 @@ public final class Dijkstra {
 
 class Graph {
 
-    // mapping of vertex names to Vertex objects, built from a set of Edges
+    // mapping of vertex names to Vertex objects, built from a set of Edges / mapping of 顶点 names to 顶点 objects, built from a 设置 of edges
 
     private final Map<String, Vertex> graph;
 
     /**
-     * One edge of the graph (only used by Graph constructor)
-     */
+ *
+ * One edge of the graph (only used by Graph constructor)
+ * one 边 of the 图 (only used by 图 constructor)
+ */
     public static class Edge {
 
         public final String v1;
@@ -74,8 +84,10 @@ class Graph {
     }
 
     /**
-     * One vertex of the graph, complete with mappings to neighbouring vertices
-     */
+ *
+ * One vertex of the graph, complete with mappings to neighbouring vertices
+ * one 顶点 of the 图, complete with mappings to neighbouring vertices
+ */
     public static class Vertex implements Comparable<Vertex> {
 
         public final String name;
@@ -150,12 +162,14 @@ class Graph {
     }
 
     /**
-     * Builds a graph from a set of edges
-     */
+ *
+ * Builds a graph from a set of edges
+ * builds a 图 from a 设置 of edges
+ */
     Graph(Edge[] edges) {
         graph = new HashMap<>(edges.length);
 
-        // one pass to find all vertices
+        // one pass to find all vertices / one pass to 查找 all vertices
         for (Edge e : edges) {
             if (!graph.containsKey(e.v1)) {
                 graph.put(e.v1, new Vertex(e.v1));
@@ -165,17 +179,19 @@ class Graph {
             }
         }
 
-        // another pass to set neighbouring vertices
+        // another pass to set neighbouring vertices / another pass to 设置 neighbouring vertices
         for (Edge e : edges) {
             graph.get(e.v1).neighbours.put(graph.get(e.v2), e.dist);
-            // graph.get(e.v2).neighbours.put(graph.get(e.v1), e.dist); // also do this for an
-            // undirected graph
+            // graph.get(e.v2).neighbours.put(graph.get(e.v1), e.dist); // also do this for an / 图.获取(e.v2).neighbours.put(图.获取(e.v1), e.dist); // also do this for an
+            // undirected graph / undirected 图
         }
     }
 
     /**
-     * Runs dijkstra using a specified source vertex
-     */
+ *
+ * Runs dijkstra using a specified source vertex
+ * runs dijkstra using a specified source 顶点
+ */
     public void dijkstra(String startName) {
         if (!graph.containsKey(startName)) {
             System.err.printf("Graph doesn't contain start vertex \"%s\"%n", startName);
@@ -184,7 +200,7 @@ class Graph {
         final Vertex source = graph.get(startName);
         NavigableSet<Vertex> q = new TreeSet<>();
 
-        // set-up vertices
+        // set-up vertices / 设置-up vertices
         for (Vertex v : graph.values()) {
             v.previous = v == source ? source : null;
             v.dist = v == source ? 0 : Integer.MAX_VALUE;
@@ -195,13 +211,15 @@ class Graph {
     }
 
     /**
-     * Implementation of dijkstra's algorithm using a binary heap.
-     */
+ *
+ * Implementation of dijkstra's algorithm using a binary heap.
+ * implementation of dijkstra's 算法 using a binary 堆.
+ */
     private void dijkstra(final NavigableSet<Vertex> q) {
         Vertex u;
         Vertex v;
         while (!q.isEmpty()) {
-            // vertex with shortest distance (first iteration will return source)
+            // vertex with shortest distance (first iteration will return source) / 顶点 with shortest distance (first 迭代 will 返回 source)
             u = q.pollFirst();
             if (u.dist == Integer.MAX_VALUE) {
                 break; // we can ignore u (and any other remaining vertices) since they are
@@ -209,7 +227,7 @@ class Graph {
             }
             // look at distances to each neighbour
             for (Map.Entry<Vertex, Integer> a : u.neighbours.entrySet()) {
-                v = a.getKey(); // the neighbour in this iteration
+                v = a.getKey(); // the neighbour in this iteration / the neighbour in this 迭代
 
                 final int alternateDist = u.dist + a.getValue();
                 if (alternateDist < v.dist) { // shorter path to neighbour found
@@ -223,8 +241,10 @@ class Graph {
     }
 
     /**
-     * Prints a path from the source to the specified vertex
-     */
+ *
+ * Prints a path from the source to the specified vertex
+ * prints a path from the source to the specified 顶点
+ */
     public void printPath(String endName) {
         if (!graph.containsKey(endName)) {
             System.err.printf("Graph doesn't contain end vertex \"%s\"%n", endName);
@@ -236,9 +256,11 @@ class Graph {
     }
 
     /**
-     * Prints the path from the source to every vertex (output order is not
-     * guaranteed)
-     */
+ *
+ * Prints the path from the source to every vertex (output order is not
+ * prints the path from the source to every 顶点 (output order is not
+ * guaranteed)
+ */
     public void printAllPaths() {
         for (Vertex v : graph.values()) {
             v.printPath();

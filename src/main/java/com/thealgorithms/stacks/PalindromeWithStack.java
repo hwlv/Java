@@ -3,6 +3,7 @@ package com.thealgorithms.stacks;
 import java.util.LinkedList;
 
 /**
+ *
  * A class that implements a palindrome checker using a stack.
  * The stack is used to store the characters of the string,
  * which we will pop one-by-one to create the string in reverse.
@@ -13,21 +14,23 @@ public class PalindromeWithStack {
     private LinkedList<Character> stack;
 
     /**
-     * Constructs an empty stack that stores characters.
-     */
+ *
+ * Constructs an empty stack that stores characters.
+ */
     public PalindromeWithStack() {
         stack = new LinkedList<Character>();
     }
 
     /**
-     * Check if the string is a palindrome or not.
-     * Convert all characters to lowercase and push them into a stack.
-     * At the same time, build a string
-     * Next, pop from the stack and build the reverse string
-     * Finally, compare these two strings
-     *
-     * @param string The string to check if it is palindrome or not.
-     */
+ *
+ * Check if the string is a palindrome or not.
+ * Convert all characters to lowercase and push them into a stack.
+ * At the same time, build a string
+ * Next, pop from the stack and build the reverse string
+ * Finally, compare these two strings
+ *
+ * @param string The string to check if it is palindrome or not.
+ */
     public boolean checkPalindrome(String string) {
         // Create a StringBuilder to build the string from left to right
         StringBuilder stringBuilder = new StringBuilder(string.length());

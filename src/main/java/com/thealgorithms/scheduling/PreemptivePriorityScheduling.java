@@ -8,7 +8,9 @@ import java.util.List;
 import java.util.PriorityQueue;
 
 /**
+ *
  * Preemptive Priority Scheduling Algorithm
+ * preemptive priority scheduling 算法
  *
  * @author [Bama Charan Chhandogi](https://www.github.com/BamaCharanChhandogi)
  */

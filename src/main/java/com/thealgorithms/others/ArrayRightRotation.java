@@ -1,8 +1,11 @@
 package com.thealgorithms.others;
 
 /**
+ *
  * Provides a method to perform a right rotation on an array.
+ * provides a 方法 to perform a right rotation on an 数组.
  * A left rotation operation shifts each element of the array
+ * a left rotation operation shifts each 元素 of the 数组
  * by a specified number of positions to the right.
  *
  * https://en.wikipedia.org/wiki/Right_rotation *
@@ -12,19 +15,24 @@ public final class ArrayRightRotation {
     }
 
     /**
-     * Performs a right rotation on the given array by the specified number of positions.
-     *
-     * @param arr the array to be rotated
-     * @param k the number of positions to rotate the array to the left
-     * @return a new array containing the elements of the input array rotated to the left
-     */
+ *
+ * Performs a right rotation on the given array by the specified number of positions.
+ * performs a right rotation on the given 数组 by the specified number of positions.
+ *
+ * @param arr the array to be rotated
+ * @param arr the 数组 to be rotated
+ * @param k the number of positions to rotate the array to the left
+ * @param k the number of positions to 旋转 the 数组 to the left
+ * @return a new array containing the elements of the input array rotated to the left
+ * @返回 a new 数组 containing the elements of the input 数组 rotated to the left
+ */
     public static int[] rotateRight(int[] arr, int k) {
         if (arr == null || arr.length == 0 || k < 0) {
             throw new IllegalArgumentException("Invalid input");
         }
 
         int n = arr.length;
-        k = k % n; // Handle cases where k is larger than the array length
+        k = k % n; // Handle cases where k is larger than the array length / handle cases where k is larger than the 数组 length
 
         reverseArray(arr, 0, n - 1);
         reverseArray(arr, 0, k - 1);
@@ -34,11 +42,14 @@ public final class ArrayRightRotation {
     }
 
     /**
-     * Performs reversing of a array
-     * @param arr the array to be reversed
-     * @param start starting position
-     * @param end ending position
-     */
+ *
+ * Performs reversing of a array
+ * performs reversing of a 数组
+ * @param arr the array to be reversed
+ * @param arr the 数组 to be reversed
+ * @param start starting position
+ * @param end ending position
+ */
     private static void reverseArray(int[] arr, int start, int end) {
         while (start < end) {
             int temp = arr[start];

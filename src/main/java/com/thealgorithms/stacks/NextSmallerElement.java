@@ -4,6 +4,7 @@ import java.util.Arrays;
 import java.util.Stack;
 
 /**
+ *
  * Utility class to find the next smaller element for each element in a given integer array.
  *
  * <p>The next smaller element for an element x is the first smaller element on the left side of x in the array.
@@ -20,13 +21,14 @@ public final class NextSmallerElement {
     }
 
     /**
-     * Finds the next smaller element for each element in the given array.
-     *
-     * @param array the input array of integers
-     * @return an array where each element is replaced by the next smaller element on the left side in the input array,
-     * or -1 if there is no smaller element.
-     * @throws IllegalArgumentException if the input array is null
-     */
+ *
+ * Finds the next smaller element for each element in the given array.
+ *
+ * @param array the input array of integers
+ * @return an array where each element is replaced by the next smaller element on the left side in the input array,
+ * or -1 if there is no smaller element.
+ * @throws IllegalArgumentException if the input array is null
+ */
     public static int[] findNextSmallerElements(int[] array) {
         if (array == null) {
             throw new IllegalArgumentException("Input array cannot be null");

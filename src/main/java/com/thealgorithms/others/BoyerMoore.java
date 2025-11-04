@@ -2,6 +2,7 @@ package com.thealgorithms.others;
 import java.util.Optional;
 
 /**
+ *
  * Utility class implementing Boyer-Moore's Voting Algorithm to find the majority element
  * in an array. The majority element is defined as the element that appears more than n/2 times
  * in the array, where n is the length of the array.
@@ -14,11 +15,12 @@ public final class BoyerMoore {
     }
 
     /**
-     * Finds the majority element in the given array if it exists.
-     *
-     * @param array the input array
-     * @return an Optional containing the majority element if it exists, otherwise an empty Optional
-     */
+ *
+ * Finds the majority element in the given array if it exists.
+ *
+ * @param array the input array
+ * @return an Optional containing the majority element if it exists, otherwise an empty Optional
+ */
     public static Optional<Integer> findMajorityElement(int[] array) {
         if (array == null || array.length == 0) {
             return Optional.empty();
@@ -34,11 +36,12 @@ public final class BoyerMoore {
     }
 
     /**
-     * Identifies the potential majority candidate using Boyer-Moore's Voting Algorithm.
-     *
-     * @param array the input array
-     * @return the candidate for the majority element
-     */
+ *
+ * Identifies the potential majority candidate using Boyer-Moore's Voting Algorithm.
+ *
+ * @param array the input array
+ * @return the candidate for the majority element
+ */
     private static int findCandidate(final int[] array) {
         int count = 0;
         int candidate = -1;
@@ -52,12 +55,13 @@ public final class BoyerMoore {
     }
 
     /**
-     * Counts the occurrences of the candidate element in the array.
-     *
-     * @param candidate the candidate element
-     * @param array the input array
-     * @return the number of times the candidate appears in the array
-     */
+ *
+ * Counts the occurrences of the candidate element in the array.
+ *
+ * @param candidate the candidate element
+ * @param array the input array
+ * @return the number of times the candidate appears in the array
+ */
     private static int countOccurrences(final int candidate, final int[] array) {
         int count = 0;
         for (int value : array) {
@@ -69,12 +73,13 @@ public final class BoyerMoore {
     }
 
     /**
-     * Determines if the count of the candidate element is more than n/2, where n is the length of the array.
-     *
-     * @param count the number of occurrences of the candidate
-     * @param totalCount the total number of elements in the array
-     * @return true if the candidate is the majority element, false otherwise
-     */
+ *
+ * Determines if the count of the candidate element is more than n/2, where n is the length of the array.
+ *
+ * @param count the number of occurrences of the candidate
+ * @param totalCount the total number of elements in the array
+ * @return true if the candidate is the majority element, false otherwise
+ */
     private static boolean isMajority(int count, int totalCount) {
         return 2 * count > totalCount;
     }

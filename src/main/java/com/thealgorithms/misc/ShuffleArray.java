@@ -3,6 +3,7 @@ package com.thealgorithms.misc;
 import java.util.Random;
 
 /**
+ *
  * The Fisher-Yates (Knuth) Shuffle algorithm randomly permutes an array's
  * elements, ensuring each permutation is equally likely.
  *
@@ -22,11 +23,12 @@ public final class ShuffleArray {
     }
 
     /**
-     * Shuffles the provided array in-place using the Fisher–Yates algorithm.
-     *
-     * @param arr the array to shuffle; must not be {@code null}
-     * @throws IllegalArgumentException if the input array is {@code null}
-     */
+ *
+ * Shuffles the provided array in-place using the Fisher–Yates algorithm.
+ *
+ * @param arr the array to shuffle; must not be {@code null}
+ * @throws IllegalArgumentException if the input array is {@code null}
+ */
     public static void shuffle(int[] arr) {
         if (arr == null) {
             throw new IllegalArgumentException("Input array must not be null");
@@ -40,12 +42,13 @@ public final class ShuffleArray {
     }
 
     /**
-     * Swaps two elements in an array.
-     *
-     * @param arr the array
-     * @param i   index of first element
-     * @param j   index of second element
-     */
+ *
+ * Swaps two elements in an array.
+ *
+ * @param arr the array
+ * @param i   index of first element
+ * @param j   index of second element
+ */
     private static void swap(int[] arr, int i, int j) {
         if (i != j) {
             int temp = arr[i];

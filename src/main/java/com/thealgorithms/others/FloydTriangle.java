@@ -8,11 +8,12 @@ final class FloydTriangle {
     }
 
     /**
-     * Generates a Floyd Triangle with the specified number of rows.
-     *
-     * @param rows The number of rows in the triangle.
-     * @return A List representing the Floyd Triangle.
-     */
+ *
+ * Generates a Floyd Triangle with the specified number of rows.
+ *
+ * @param rows The number of rows in the triangle.
+ * @return A List representing the Floyd Triangle.
+ */
     public static List<List<Integer>> generateFloydTriangle(int rows) {
         List<List<Integer>> triangle = new ArrayList<>();
         int number = 1;

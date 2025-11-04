@@ -1,6 +1,7 @@
 package com.thealgorithms.others;
 
 /**
+ *
  * *
  * A pseudorandom number generator.
  *
@@ -15,29 +16,31 @@ public class LinearCongruentialGenerator {
     private double previousValue;
 
     /**
-     * *
-     * These parameters are saved and used when nextNumber() is called. The
-     * current timestamp in milliseconds is used as the seed.
-     *
-     * @param multiplier
-     * @param increment
-     * @param modulo The maximum number that can be generated (exclusive). A
-     * common value is 2^32.
-     */
+ *
+ * *
+ * These parameters are saved and used when nextNumber() is called. The
+ * current timestamp in milliseconds is used as the seed.
+ *
+ * @param multiplier
+ * @param increment
+ * @param modulo The maximum number that can be generated (exclusive). A
+ * common value is 2^32.
+ */
     public LinearCongruentialGenerator(double multiplier, double increment, double modulo) {
         this(System.currentTimeMillis(), multiplier, increment, modulo);
     }
 
     /**
-     * *
-     * These parameters are saved and used when nextNumber() is called.
-     *
-     * @param seed
-     * @param multiplier
-     * @param increment
-     * @param modulo The maximum number that can be generated (exclusive). A
-     * common value is 2^32.
-     */
+ *
+ * *
+ * These parameters are saved and used when nextNumber() is called.
+ *
+ * @param seed
+ * @param multiplier
+ * @param increment
+ * @param modulo The maximum number that can be generated (exclusive). A
+ * common value is 2^32.
+ */
     public LinearCongruentialGenerator(double seed, double multiplier, double increment, double modulo) {
         this.previousValue = seed;
         this.a = multiplier;
@@ -46,11 +49,12 @@ public class LinearCongruentialGenerator {
     }
 
     /**
-     * The smallest number that can be generated is zero. The largest number
-     * that can be generated is modulo-1. modulo is set in the constructor.
-     *
-     * @return a pseudorandom number.
-     */
+ *
+ * The smallest number that can be generated is zero. The largest number
+ * that can be generated is modulo-1. modulo is set in the constructor.
+ *
+ * @return a pseudorandom number.
+ */
     public double nextNumber() {
         previousValue = (a * previousValue + c) % m;
         return previousValue;

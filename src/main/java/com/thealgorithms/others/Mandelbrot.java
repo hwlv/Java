@@ -7,18 +7,27 @@ import java.io.IOException;
 import javax.imageio.ImageIO;
 
 /**
+ *
  * The Mandelbrot set is the set of complex numbers "c" for which the series
+ * the mandelbrot 设置 is the 设置 of 复杂的 numbers "c" for which the series
  * "z_(n+1) = z_n * z_n + c" does not diverge, i.e. remains bounded. Thus, a
  * complex number "c" is a member of the Mandelbrot set if, when starting with
+ * 复杂的 number "c" is a member of the mandelbrot 设置 if, when starting with
  * "z_0 = 0" and applying the iteration repeatedly, the absolute value of "z_n"
+ * "z_0 = 0" and applying the 迭代 repeatedly, the absolute 值 of "z_n"
  * remains bounded for all "n > 0". Complex numbers can be written as "a + b*i":
+ * remains bounded for all "n > 0". 复杂的 numbers can be written as "a + b*i":
  * "a" is the real component, usually drawn on the x-axis, and "b*i" is the
  * imaginary component, usually drawn on the y-axis. Most visualizations of the
  * Mandelbrot set use a color-coding to indicate after how many steps in the
+ * mandelbrot 设置 use a color-coding to indicate after how many steps in the
  * series the numbers outside the set cross the divergence threshold. Images of
+ * series the numbers outside the 设置 cross the divergence threshold. images of
  * the Mandelbrot set exhibit an elaborate and infinitely complicated boundary
+ * the mandelbrot 设置 exhibit an elaborate and infinitely complicated boundary
  * that reveals progressively ever-finer recursive detail at increasing
  * magnifications, making the boundary of the Mandelbrot set a fractal curve.
+ * magnifications, making the boundary of the mandelbrot 设置 a fractal curve.
  * (description adapted from https://en.wikipedia.org/wiki/Mandelbrot_set ) (see
  * also https://en.wikipedia.org/wiki/Plotting_algorithms_for_the_Mandelbrot_set
  * )
@@ -28,22 +37,22 @@ public final class Mandelbrot {
     }
 
     public static void main(String[] args) {
-        // Test black and white
+        // Test black and white / 测试 black and white
         BufferedImage blackAndWhiteImage = getImage(800, 600, -0.6, 0, 3.2, 50, false);
 
-        // Pixel outside the Mandelbrot set should be white.
+        // Pixel outside the Mandelbrot set should be white. / pixel outside the mandelbrot 设置 should be white.
         assert blackAndWhiteImage.getRGB(0, 0) == new Color(255, 255, 255).getRGB();
 
-        // Pixel inside the Mandelbrot set should be black.
+        // Pixel inside the Mandelbrot set should be black. / pixel inside the mandelbrot 设置 should be black.
         assert blackAndWhiteImage.getRGB(400, 300) == new Color(0, 0, 0).getRGB();
 
-        // Test color-coding
+        // Test color-coding / 测试 color-coding
         BufferedImage coloredImage = getImage(800, 600, -0.6, 0, 3.2, 50, true);
 
-        // Pixel distant to the Mandelbrot set should be red.
+        // Pixel distant to the Mandelbrot set should be red. / pixel distant to the mandelbrot 设置 should be red.
         assert coloredImage.getRGB(0, 0) == new Color(255, 0, 0).getRGB();
 
-        // Pixel inside the Mandelbrot set should be black.
+        // Pixel inside the Mandelbrot set should be black. / pixel inside the mandelbrot 设置 should be black.
         assert coloredImage.getRGB(400, 300) == new Color(0, 0, 0).getRGB();
 
         // Save image
@@ -55,23 +64,31 @@ public final class Mandelbrot {
     }
 
     /**
-     * Method to generate the image of the Mandelbrot set. Two types of
-     * coordinates are used: image-coordinates that refer to the pixels and
-     * figure-coordinates that refer to the complex numbers inside and outside
-     * the Mandelbrot set. The figure-coordinates in the arguments of this
-     * method determine which section of the Mandelbrot set is viewed. The main
-     * area of the Mandelbrot set is roughly between "-1.5 < x < 0.5" and "-1 <
-     * y < 1" in the figure-coordinates.
-     *
-     * @param imageWidth The width of the rendered image.
-     * @param imageHeight The height of the rendered image.
-     * @param figureCenterX The x-coordinate of the center of the figure.
-     * @param figureCenterY The y-coordinate of the center of the figure.
-     * @param figureWidth The width of the figure.
-     * @param maxStep Maximum number of steps to check for divergent behavior.
-     * @param useDistanceColorCoding Render in color or black and white.
-     * @return The image of the rendered Mandelbrot set.
-     */
+ *
+ * Method to generate the image of the Mandelbrot set. Two types of
+ * 方法 to 生成 the image of the mandelbrot 设置. two types of
+ * coordinates are used: image-coordinates that refer to the pixels and
+ * figure-coordinates that refer to the complex numbers inside and outside
+ * figure-coordinates that refer to the 复杂的 numbers inside and outside
+ * the Mandelbrot set. The figure-coordinates in the arguments of this
+ * the mandelbrot 设置. the figure-coordinates in the arguments of this
+ * method determine which section of the Mandelbrot set is viewed. The main
+ * 方法 determine which section of the mandelbrot 设置 is viewed. the main
+ * area of the Mandelbrot set is roughly between "-1.5 < x < 0.5" and "-1 <
+ * area of the mandelbrot 设置 is roughly between "-1.5 < x < 0.5" and "-1 <
+ * y < 1" in the figure-coordinates.
+ *
+ * @param imageWidth The width of the rendered image.
+ * @param imageHeight The height of the rendered image.
+ * @param figureCenterX The x-coordinate of the center of the figure.
+ * @param figureCenterY The y-coordinate of the center of the figure.
+ * @param figureWidth The width of the figure.
+ * @param maxStep Maximum number of steps to check for divergent behavior.
+ * @param maxstep 最大值 number of steps to 检查 for divergent behavior.
+ * @param useDistanceColorCoding Render in color or black and white.
+ * @return The image of the rendered Mandelbrot set.
+ * @返回 the image of the rendered mandelbrot 设置.
+ */
     public static BufferedImage getImage(int imageWidth, int imageHeight, double figureCenterX, double figureCenterY, double figureWidth, int maxStep, boolean useDistanceColorCoding) {
         if (imageWidth <= 0) {
             throw new IllegalArgumentException("imageWidth should be greater than zero");
@@ -97,7 +114,7 @@ public final class Mandelbrot {
 
                 double distance = getDistance(figureX, figureY, maxStep);
 
-                // color the corresponding pixel based on the selected coloring-function
+                // color the corresponding pixel based on the selected coloring-function / color the corresponding pixel based on the selected coloring-函数
                 image.setRGB(imageX, imageY, useDistanceColorCoding ? colorCodedColorMap(distance).getRGB() : blackAndWhiteColorMap(distance).getRGB());
             }
         }
@@ -106,23 +123,29 @@ public final class Mandelbrot {
     }
 
     /**
-     * Black and white color-coding that ignores the relative distance. The
-     * Mandelbrot set is black, everything else is white.
-     *
-     * @param distance Distance until divergence threshold
-     * @return The color corresponding to the distance.
-     */
+ *
+ * Black and white color-coding that ignores the relative distance. The
+ * Mandelbrot set is black, everything else is white.
+ * mandelbrot 设置 is black, everything else is white.
+ *
+ * @param distance Distance until divergence threshold
+ * @return The color corresponding to the distance.
+ * @返回 the color corresponding to the distance.
+ */
     private static Color blackAndWhiteColorMap(double distance) {
         return distance >= 1 ? new Color(0, 0, 0) : new Color(255, 255, 255);
     }
 
     /**
-     * Color-coding taking the relative distance into account. The Mandelbrot
-     * set is black.
-     *
-     * @param distance Distance until divergence threshold.
-     * @return The color corresponding to the distance.
-     */
+ *
+ * Color-coding taking the relative distance into account. The Mandelbrot
+ * set is black.
+ * 设置 is black.
+ *
+ * @param distance Distance until divergence threshold.
+ * @return The color corresponding to the distance.
+ * @返回 the color corresponding to the distance.
+ */
     private static Color colorCodedColorMap(double distance) {
         if (distance >= 1) {
             return new Color(0, 0, 0);
@@ -158,15 +181,21 @@ public final class Mandelbrot {
     }
 
     /**
-     * Return the relative distance (ratio of steps taken to maxStep) after
-     * which the complex number constituted by this x-y-pair diverges. Members
-     * of the Mandelbrot set do not diverge so their distance is 1.
-     *
-     * @param figureX The x-coordinate within the figure.
-     * @param figureX The y-coordinate within the figure.
-     * @param maxStep Maximum number of steps to check for divergent behavior.
-     * @return The relative distance as the ratio of steps taken to maxStep.
-     */
+ *
+ * Return the relative distance (ratio of steps taken to maxStep) after
+ * 返回 the relative distance (ratio of steps taken to maxstep) after
+ * which the complex number constituted by this x-y-pair diverges. Members
+ * which the 复杂的 number constituted by this x-y-键值对 diverges. members
+ * of the Mandelbrot set do not diverge so their distance is 1.
+ * of the mandelbrot 设置 do not diverge so their distance is 1.
+ *
+ * @param figureX The x-coordinate within the figure.
+ * @param figureX The y-coordinate within the figure.
+ * @param maxStep Maximum number of steps to check for divergent behavior.
+ * @param maxstep 最大值 number of steps to 检查 for divergent behavior.
+ * @return The relative distance as the ratio of steps taken to maxStep.
+ * @返回 the relative distance as the ratio of steps taken to maxstep.
+ */
     private static double getDistance(double figureX, double figureY, int maxStep) {
         double a = figureX;
         double b = figureY;
@@ -177,7 +206,7 @@ public final class Mandelbrot {
             b = 2 * a * b + figureY;
             a = aNew;
 
-            // divergence happens for all complex number with an absolute value
+            // divergence happens for all complex number with an absolute value / divergence happens for all 复杂的 number with an absolute 值
             // greater than 4 (= divergence threshold)
             if (a * a + b * b > 4) {
                 break;

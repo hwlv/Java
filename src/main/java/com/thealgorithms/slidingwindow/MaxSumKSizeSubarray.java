@@ -1,6 +1,7 @@
 package com.thealgorithms.slidingwindow;
 
 /**
+ *
  * The Sliding Window algorithm is used to find the maximum sum of a subarray
  * of a fixed size k within a given array.
  *
@@ -19,12 +20,13 @@ public final class MaxSumKSizeSubarray {
     }
 
     /**
-     * This method finds the maximum sum of a subarray of a given size k.
-     *
-     * @param arr is the input array where the maximum sum needs to be found
-     * @param k   is the size of the subarray
-     * @return the maximum sum of the subarray of size k
-     */
+ *
+ * This method finds the maximum sum of a subarray of a given size k.
+ *
+ * @param arr is the input array where the maximum sum needs to be found
+ * @param k   is the size of the subarray
+ * @return the maximum sum of the subarray of size k
+ */
     public static int maxSumKSizeSubarray(int[] arr, int k) {
         if (arr.length < k) {
             return -1; // Edge case: not enough elements

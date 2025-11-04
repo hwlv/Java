@@ -4,6 +4,7 @@ import java.util.Arrays;
 import java.util.LinkedList;
 
 /**
+ *
  * The Sliding Window technique together with 2-stack technique is used to find coprime segment of minimal size in an array.
  * Segment a[i],...,a[i+l] is coprime if gcd(a[i], a[i+1], ..., a[i+l]) = 1
  * <p>
@@ -30,9 +31,10 @@ public final class ShortestCoprimeSegment {
     }
 
     /**
-     * @param arr is the input array
-     * @return shortest segment in the array which has gcd equal to 1. If no such segment exists or array is empty, returns empty array
-     */
+ *
+ * @param arr is the input array
+ * @return shortest segment in the array which has gcd equal to 1. If no such segment exists or array is empty, returns empty array
+ */
     public static long[] shortestCoprimeSegment(long[] arr) {
         if (arr == null || arr.length == 0) {
             return new long[] {};
@@ -78,14 +80,15 @@ public final class ShortestCoprimeSegment {
     }
 
     /**
-     * This solves the problem of removing elements quickly.
-     * Even though the worst case of 'remove' method is O(n), it is a very pessimistic view.
-     * We will need to empty out 'back', only when 'from' is empty.
-     * Consider element x when it is added to stack 'back'.
-     * After some time 'front' becomes empty and x goes to 'front'. Notice that in the for-loop we proceed further and x will  never come back to any stacks 'back' or 'front'.
-     * In other words, every element gets processed by a constant number of operations.
-     * So 'remove' amortized runtime is actually O(n).
-     */
+ *
+ * This solves the problem of removing elements quickly.
+ * Even though the worst case of 'remove' method is O(n), it is a very pessimistic view.
+ * We will need to empty out 'back', only when 'from' is empty.
+ * Consider element x when it is added to stack 'back'.
+ * After some time 'front' becomes empty and x goes to 'front'. Notice that in the for-loop we proceed further and x will  never come back to any stacks 'back' or 'front'.
+ * In other words, every element gets processed by a constant number of operations.
+ * So 'remove' amortized runtime is actually O(n).
+ */
     private static void remove(DoubleStack front, DoubleStack back) {
         if (front.isEmpty()) {
             while (!back.isEmpty()) {
@@ -96,8 +99,9 @@ public final class ShortestCoprimeSegment {
     }
 
     /**
-     * DoubleStack serves as a collection of two stacks. One is a normal stack called 'stack', the other 'values' stores gcd-s up until some index.
-     */
+ *
+ * DoubleStack serves as a collection of two stacks. One is a normal stack called 'stack', the other 'values' stores gcd-s up until some index.
+ */
     private static class DoubleStack {
         LinkedList<Long> stack;
         LinkedList<Long> values;

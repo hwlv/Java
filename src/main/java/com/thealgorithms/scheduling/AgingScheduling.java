@@ -4,7 +4,9 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 /**
+ *
  * AgingScheduling is an algorithm designed to prevent starvation
+ * agingscheduling is an 算法 designed to prevent starvation
  * by gradually increasing the priority of waiting tasks.
  * The longer a process waits, the higher its priority becomes.
  *
@@ -34,21 +36,26 @@ public final class AgingScheduling {
     }
 
     /**
-     * Adds a task to the scheduler with a given priority.
-     *
-     * @param name name of the task
-     * @param priority priority of the task
-     */
+ *
+ *
+ *
+ * Adds a task to the scheduler with a given priority.
+ *
+ * @param name name of the task
+ * @param priority priority of the task
+ */
     public void addTask(String name, int priority) {
         taskQueue.offer(new Task(name, priority));
     }
 
     /**
-     * Schedules the next task based on the priority and wait time.
-     * The priority of a task increases with the time it spends waiting.
-     *
-     * @return name of the next task to be executed
-     */
+ *
+ * Schedules the next task based on the priority and wait time.
+ * The priority of a task increases with the time it spends waiting.
+ *
+ * @return name of the next task to be executed
+ * @返回 name of the next task to be executed
+ */
     public String scheduleNext() {
         if (taskQueue.isEmpty()) {
             return null;

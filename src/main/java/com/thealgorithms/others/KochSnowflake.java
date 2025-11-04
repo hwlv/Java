@@ -11,6 +11,7 @@ import java.util.List;
 import javax.imageio.ImageIO;
 
 /**
+ *
  * The Koch snowflake is a fractal curve and one of the earliest fractals to
  * have been described. The Koch snowflake can be built up iteratively, in a
  * sequence of stages. The first stage is an equilateral triangle, and each
@@ -19,6 +20,7 @@ import javax.imageio.ImageIO;
  * through the following steps for each line: 1. divide the line segment into
  * three segments of equal length. 2. draw an equilateral triangle that has the
  * middle segment from step 1 as its base and points outward. 3. remove the line
+ * middle segment from step 1 as its base and points outward. 3. 移除 the line
  * segment that is the base of the triangle from step 2. (description adapted
  * from https://en.wikipedia.org/wiki/Koch_snowflake ) (for a more detailed
  * explanation and an implementation in the Processing language, see
@@ -30,7 +32,7 @@ public final class KochSnowflake {
     }
 
     public static void main(String[] args) {
-        // Test Iterate-method
+        // Test Iterate-method / 测试 iterate-方法
         ArrayList<Vector2> vectors = new ArrayList<Vector2>();
         vectors.add(new Vector2(0, 0));
         vectors.add(new Vector2(1, 0));
@@ -51,7 +53,7 @@ public final class KochSnowflake {
         assert result.get(4).x == 1;
         assert result.get(4).y == 0;
 
-        // Test GetKochSnowflake-method
+        // Test GetKochSnowflake-method / 测试 getkochsnowflake-方法
         int imageWidth = 600;
         double offsetX = imageWidth / 10.;
         double offsetY = imageWidth / 3.7;
@@ -72,15 +74,20 @@ public final class KochSnowflake {
     }
 
     /**
-     * Go through the number of iterations determined by the argument "steps".
-     * Be careful with high values (above 5) since the time to calculate
-     * increases exponentially.
-     *
-     * @param initialVectors The vectors composing the shape to which the
-     * algorithm is applied.
-     * @param steps The number of iterations.
-     * @return The transformed vectors after the iteration-steps.
-     */
+ *
+ * Go through the number of iterations determined by the argument "steps".
+ * go through the number of iterations determined by the 参数 "steps".
+ * Be careful with high values (above 5) since the time to calculate
+ * be careful with high values (above 5) since the time to 计算
+ * increases exponentially.
+ *
+ * @param initialVectors The vectors composing the shape to which the
+ * algorithm is applied.
+ * 算法 is applied.
+ * @param steps The number of iterations.
+ * @return The transformed vectors after the iteration-steps.
+ * @返回 the transformed vectors after the 迭代-steps.
+ */
     public static ArrayList<Vector2> iterate(ArrayList<Vector2> initialVectors, int steps) {
         ArrayList<Vector2> vectors = initialVectors;
         for (int i = 0; i < steps; i++) {
@@ -91,12 +98,15 @@ public final class KochSnowflake {
     }
 
     /**
-     * Method to render the Koch snowflake to a image.
-     *
-     * @param imageWidth The width of the rendered image.
-     * @param steps The number of iterations.
-     * @return The image of the rendered Koch snowflake.
-     */
+ *
+ * Method to render the Koch snowflake to a image.
+ * 方法 to render the koch snowflake to a image.
+ *
+ * @param imageWidth The width of the rendered image.
+ * @param steps The number of iterations.
+ * @return The image of the rendered Koch snowflake.
+ * @返回 the image of the rendered koch snowflake.
+ */
     public static BufferedImage getKochSnowflake(int imageWidth, int steps) {
         if (imageWidth <= 0) {
             throw new IllegalArgumentException("imageWidth should be greater than zero");
@@ -117,15 +127,19 @@ public final class KochSnowflake {
     }
 
     /**
-     * Loops through each pair of adjacent vectors. Each line between two
-     * adjacent vectors is divided into 4 segments by adding 3 additional
-     * vectors in-between the original two vectors. The vector in the middle is
-     * constructed through a 60 degree rotation so it is bent outwards.
-     *
-     * @param vectors The vectors composing the shape to which the algorithm is
-     * applied.
-     * @return The transformed vectors after the iteration-step.
-     */
+ *
+ * Loops through each pair of adjacent vectors. Each line between two
+ * loops through each 键值对 of adjacent vectors. each line between two
+ * adjacent vectors is divided into 4 segments by adding 3 additional
+ * vectors in-between the original two vectors. The vector in the middle is
+ * constructed through a 60 degree rotation so it is bent outwards.
+ *
+ * @param vectors The vectors composing the shape to which the algorithm is
+ * @param vectors the vectors composing the shape to which the 算法 is
+ * applied.
+ * @return The transformed vectors after the iteration-step.
+ * @返回 the transformed vectors after the 迭代-step.
+ */
     private static ArrayList<Vector2> iterationStep(List<Vector2> vectors) {
         ArrayList<Vector2> newVectors = new ArrayList<Vector2>();
         for (int i = 0; i < vectors.size() - 1; i++) {
@@ -143,18 +157,21 @@ public final class KochSnowflake {
     }
 
     /**
-     * Utility-method to render the Koch snowflake to an image.
-     *
-     * @param vectors The vectors defining the edges to be rendered.
-     * @param imageWidth The width of the rendered image.
-     * @param imageHeight The height of the rendered image.
-     * @return The image of the rendered edges.
-     */
+ *
+ * Utility-method to render the Koch snowflake to an image.
+ * 工具-方法 to render the koch snowflake to an image.
+ *
+ * @param vectors The vectors defining the edges to be rendered.
+ * @param imageWidth The width of the rendered image.
+ * @param imageHeight The height of the rendered image.
+ * @return The image of the rendered edges.
+ * @返回 the image of the rendered edges.
+ */
     private static BufferedImage getImage(ArrayList<Vector2> vectors, int imageWidth, int imageHeight) {
         BufferedImage image = new BufferedImage(imageWidth, imageHeight, BufferedImage.TYPE_INT_RGB);
         Graphics2D g2d = image.createGraphics();
 
-        // Set the background white
+        // Set the background white / 设置 the background white
         g2d.setBackground(Color.WHITE);
         g2d.fillRect(0, 0, imageWidth, imageHeight);
 
@@ -175,8 +192,10 @@ public final class KochSnowflake {
     }
 
     /**
-     * Inner class to handle the vector calculations.
-     */
+ *
+ * Inner class to handle the vector calculations.
+ * inner 类 to handle the vector calculations.
+ */
     private static class Vector2 {
 
         double x;
@@ -193,11 +212,13 @@ public final class KochSnowflake {
         }
 
         /**
-         * Vector addition
-         *
-         * @param vector The vector to be added.
-         * @return The sum-vector.
-         */
+ *
+ * Vector addition
+ *
+ * @param vector The vector to be added.
+ * @return The sum-vector.
+ * @返回 the sum-vector.
+ */
         public Vector2 add(Vector2 vector) {
             double x = this.x + vector.x;
             double y = this.y + vector.y;
@@ -205,11 +226,13 @@ public final class KochSnowflake {
         }
 
         /**
-         * Vector subtraction
-         *
-         * @param vector The vector to be subtracted.
-         * @return The difference-vector.
-         */
+ *
+ * Vector subtraction
+ *
+ * @param vector The vector to be subtracted.
+ * @return The difference-vector.
+ * @返回 the difference-vector.
+ */
         public Vector2 subtract(Vector2 vector) {
             double x = this.x - vector.x;
             double y = this.y - vector.y;
@@ -217,11 +240,13 @@ public final class KochSnowflake {
         }
 
         /**
-         * Vector scalar multiplication
-         *
-         * @param scalar The factor by which to multiply the vector.
-         * @return The scaled vector.
-         */
+ *
+ * Vector scalar multiplication
+ *
+ * @param scalar The factor by which to multiply the vector.
+ * @return The scaled vector.
+ * @返回 the scaled vector.
+ */
         public Vector2 multiply(double scalar) {
             double x = this.x * scalar;
             double y = this.y * scalar;
@@ -229,11 +254,14 @@ public final class KochSnowflake {
         }
 
         /**
-         * Vector rotation (see https://en.wikipedia.org/wiki/Rotation_matrix)
-         *
-         * @param angleInDegrees The angle by which to rotate the vector.
-         * @return The rotated vector.
-         */
+ *
+ * Vector rotation (see https://en.wikipedia.org/wiki/Rotation_matrix)
+ *
+ * @param angleInDegrees The angle by which to rotate the vector.
+ * @param angleindegrees the angle by which to 旋转 the vector.
+ * @return The rotated vector.
+ * @返回 the rotated vector.
+ */
         public Vector2 rotate(double angleInDegrees) {
             double radians = angleInDegrees * Math.PI / 180;
             double ca = Math.cos(radians);

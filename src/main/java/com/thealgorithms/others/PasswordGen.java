@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Random;
 
 /**
+ *
  * Creates a random password from ASCII letters Given password length bounds
  *
  * @author AKS1996
@@ -22,13 +23,14 @@ final class PasswordGen {
     }
 
     /**
-     * Generates a random password with a length between minLength and maxLength.
-     *
-     * @param minLength The minimum length of the password.
-     * @param maxLength The maximum length of the password.
-     * @return A randomly generated password.
-     * @throws IllegalArgumentException if minLength is greater than maxLength or if either is non-positive.
-     */
+ *
+ * Generates a random password with a length between minLength and maxLength.
+ *
+ * @param minLength The minimum length of the password.
+ * @param maxLength The maximum length of the password.
+ * @return A randomly generated password.
+ * @throws IllegalArgumentException if minLength is greater than maxLength or if either is non-positive.
+ */
     public static String generatePassword(int minLength, int maxLength) {
         if (minLength > maxLength || minLength <= 0 || maxLength <= 0) {
             throw new IllegalArgumentException("Incorrect length parameters: minLength must be <= maxLength and both must be > 0");

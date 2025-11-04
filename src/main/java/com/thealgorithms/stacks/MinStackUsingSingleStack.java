@@ -4,6 +4,7 @@ import java.util.EmptyStackException;
 import java.util.Stack;
 
 /**
+ *
  * Min-Stack implementation using a single stack.
  *
  * This stack supports push, pop, and retrieving the minimum element
@@ -16,11 +17,12 @@ public class MinStackUsingSingleStack {
     private final Stack<long[]> stack = new Stack<>();
 
     /**
-     * Pushes a new value onto the stack.
-     * Each entry stores both the value and the minimum value so far.
-     *
-     * @param value The value to be pushed onto the stack.
-     */
+ *
+ * Pushes a new value onto the stack.
+ * Each entry stores both the value and the minimum value so far.
+ *
+ * @param value The value to be pushed onto the stack.
+ */
     public void push(int value) {
         if (stack.isEmpty()) {
             stack.push(new long[] {value, value});
@@ -31,8 +33,9 @@ public class MinStackUsingSingleStack {
     }
 
     /**
-     * Removes the top element from the stack.
-     */
+ *
+ * Removes the top element from the stack.
+ */
     public void pop() {
         if (!stack.isEmpty()) {
             stack.pop();
@@ -40,10 +43,11 @@ public class MinStackUsingSingleStack {
     }
 
     /**
-     * Retrieves the top element from the stack.
-     *
-     * @return The top element of the stack.
-     */
+ *
+ * Retrieves the top element from the stack.
+ *
+ * @return The top element of the stack.
+ */
     public int top() {
         if (!stack.isEmpty()) {
             return (int) stack.peek()[0];
@@ -52,10 +56,11 @@ public class MinStackUsingSingleStack {
     }
 
     /**
-     * Retrieves the minimum element in the stack.
-     *
-     * @return The minimum element so far.
-     */
+ *
+ * Retrieves the minimum element in the stack.
+ *
+ * @return The minimum element so far.
+ */
     public int getMin() {
         if (!stack.isEmpty()) {
             return (int) stack.peek()[1];

@@ -7,9 +7,12 @@ import java.util.List;
 import java.util.Queue;
 
 /**
+ *
  * @author Md Asif Joardar
  * The Round-robin scheduling algorithm is a kind of preemptive First come, First Serve CPU
+ * the round-robin scheduling 算法 is a kind of preemptive first come, first serve cpu
  * Scheduling algorithm. This can be understood here -
+ * scheduling 算法. this can be understood here -
  * https://www.scaler.com/topics/round-robin-scheduling-in-os/
  */
 
@@ -65,8 +68,8 @@ public class RRScheduling {
                 remainingBurstTime[index] = 0;
             }
 
-            // If some process has arrived when this process was executing, insert them into the
-            // queue.
+            // If some process has arrived when this process was executing, insert them into the / if some process has arrived when this process was executing, 插入 them into the
+            // queue. / 队列.
             for (int i = 1; i < processesNumber; i++) {
                 if (remainingBurstTime[i] > 0 && processes.get(i).getArrivalTime() <= currentTime && mark[i] == 0) {
                     mark[i] = 1;
@@ -74,13 +77,13 @@ public class RRScheduling {
                 }
             }
 
-            // If the current process has burst time remaining, push the process into the queue
+            // If the current process has burst time remaining, push the process into the queue / if the current process has burst time remaining, push the process into the 队列
             // again.
             if (remainingBurstTime[index] > 0) {
                 queue.add(index);
             }
 
-            // If the queue is empty, pick the first process from the list that is not completed.
+            // If the queue is empty, pick the first process from the list that is not completed. / if the 队列 is 空的, pick the first process from the 列表 that is not completed.
             if (queue.isEmpty()) {
                 for (int i = 1; i < processesNumber; i++) {
                     if (remainingBurstTime[i] > 0) {

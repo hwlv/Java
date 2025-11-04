@@ -5,6 +5,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
+ *
  * Utility class for converting an infix arithmetic expression
  * into its equivalent prefix notation expression.
  * <p>
@@ -18,22 +19,23 @@ public final class InfixToPrefix {
     }
 
     /**
-     * Converts a given infix expression string to a prefix expression string.
-     * <p>
-     * The method validates that the input expression has balanced brackets using
-     * {@code BalancedBrackets.isBalanced} on the filtered bracket characters.
-     * It throws an {@code IllegalArgumentException} if the brackets are unbalanced,
-     * and a {@code NullPointerException} if the input is null.
-     * </p>
-     * <p>
-     * Supported operators: {@code +, -, *, /, ^} and operands can be letters or digits.
-     * </p>
-     *
-     * @param infixExpression the arithmetic expression in infix notation
-     * @return the equivalent prefix notation expression
-     * @throws IllegalArgumentException if brackets are unbalanced
-     * @throws NullPointerException     if the input expression is null
-     */
+ *
+ * Converts a given infix expression string to a prefix expression string.
+ * <p>
+ * The method validates that the input expression has balanced brackets using
+ * {@code BalancedBrackets.isBalanced} on the filtered bracket characters.
+ * It throws an {@code IllegalArgumentException} if the brackets are unbalanced,
+ * and a {@code NullPointerException} if the input is null.
+ * </p>
+ * <p>
+ * Supported operators: {@code +, -, *, /, ^} and operands can be letters or digits.
+ * </p>
+ *
+ * @param infixExpression the arithmetic expression in infix notation
+ * @return the equivalent prefix notation expression
+ * @throws IllegalArgumentException if brackets are unbalanced
+ * @throws NullPointerException     if the input expression is null
+ */
     public static String infix2Prefix(String infixExpression) {
         if (infixExpression == null) {
             throw new NullPointerException("Input expression cannot be null.");
@@ -86,12 +88,13 @@ public final class InfixToPrefix {
     }
 
     /**
-     * Returns the precedence level of the given operator.
-     *
-     * @param operator the operator character (e.g., '+', '-', '*', '/', '^')
-     * @return the precedence value: higher means higher precedence,
-     *         or -1 if the character is not a recognized operator
-     */
+ *
+ * Returns the precedence level of the given operator.
+ *
+ * @param operator the operator character (e.g., '+', '-', '*', '/', '^')
+ * @return the precedence value: higher means higher precedence,
+ * or -1 if the character is not a recognized operator
+ */
     private static int precedence(char operator) {
         return switch (operator) {
             case '+', '-' -> 0;
@@ -102,12 +105,13 @@ public final class InfixToPrefix {
     }
 
     /**
-     * Extracts only the bracket characters from the input string.
-     * Supports parentheses (), curly braces {}, square brackets [], and angle brackets &lt;&gt;.
-     *
-     * @param input the original expression string
-     * @return a string containing only bracket characters from the input
-     */
+ *
+ * Extracts only the bracket characters from the input string.
+ * Supports parentheses (), curly braces {}, square brackets [], and angle brackets &lt;&gt;.
+ *
+ * @param input the original expression string
+ * @return a string containing only bracket characters from the input
+ */
     private static String filterBrackets(String input) {
         Pattern pattern = Pattern.compile("[^(){}\\[\\]<>]");
         Matcher matcher = pattern.matcher(input);

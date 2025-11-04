@@ -4,6 +4,7 @@ import java.util.Arrays;
 import java.util.Random;
 
 /**
+ *
  * MiniMax is an algorithm used in artificial intelligence and game theory for
  * minimizing the possible loss for the worst case scenario. It is commonly used
  * in two-player turn-based games such as Tic-Tac-Toe, Chess, and Checkers.
@@ -34,32 +35,36 @@ public final class MiniMaxAlgorithm {
     private static final Random RANDOM = new Random();
 
     /**
-     * Game tree represented as an int array containing scores. Each array
-     * element is a leaf node. The array length must be a power of 2.
-     */
+ *
+ * Game tree represented as an int array containing scores. Each array
+ * element is a leaf node. The array length must be a power of 2.
+ */
     private int[] scores;
 
     /**
-     * The height of the game tree, calculated as log2(scores.length).
-     */
+ *
+ * The height of the game tree, calculated as log2(scores.length).
+ */
     private int height;
 
     /**
-     * Initializes the MiniMaxAlgorithm with 8 random leaf nodes (2^3 = 8).
-     * Each score is a random integer between 1 and 99 inclusive.
-     */
+ *
+ * Initializes the MiniMaxAlgorithm with 8 random leaf nodes (2^3 = 8).
+ * Each score is a random integer between 1 and 99 inclusive.
+ */
     public MiniMaxAlgorithm() {
         this(getRandomScores(3, 99));
     }
 
     /**
-     * Initializes the MiniMaxAlgorithm with the provided scores.
-     *
-     * @param scores An array of scores representing leaf nodes. The length must be
-     *               a power of 2.
-     * @throws IllegalArgumentException if the scores array length is not a power of
-     *                                  2
-     */
+ *
+ * Initializes the MiniMaxAlgorithm with the provided scores.
+ *
+ * @param scores An array of scores representing leaf nodes. The length must be
+ * a power of 2.
+ * @throws IllegalArgumentException if the scores array length is not a power of
+ * 2
+ */
     public MiniMaxAlgorithm(int[] scores) {
         if (!isPowerOfTwo(scores.length)) {
             throw new IllegalArgumentException("The number of scores must be a power of 2.");
@@ -69,10 +74,11 @@ public final class MiniMaxAlgorithm {
     }
 
     /**
-     * Demonstrates the MiniMax algorithm with a random game tree.
-     *
-     * @param args Command line arguments (not used)
-     */
+ *
+ * Demonstrates the MiniMax algorithm with a random game tree.
+ *
+ * @param args Command line arguments (not used)
+ */
     public static void main(String[] args) {
         MiniMaxAlgorithm miniMaxAlgorithm = new MiniMaxAlgorithm();
         boolean isMaximizer = true; // Specifies the player that goes first.
@@ -86,19 +92,20 @@ public final class MiniMaxAlgorithm {
     }
 
     /**
-     * Returns the optimal score assuming that both players play their best.
-     *
-     * <p>
-     * This method recursively evaluates the game tree using the minimax algorithm.
-     * At each level, the maximizer tries to maximize the score while the minimizer
-     * tries to minimize it.
-     *
-     * @param depth       The current depth in the game tree (0 at root).
-     * @param isMaximizer True if it is the maximizer's turn; false for minimizer.
-     * @param index       Index of the current node in the game tree.
-     * @param verbose     True to print each player's choice during evaluation.
-     * @return The optimal score for the player that made the first move.
-     */
+ *
+ * Returns the optimal score assuming that both players play their best.
+ *
+ * <p>
+ * This method recursively evaluates the game tree using the minimax algorithm.
+ * At each level, the maximizer tries to maximize the score while the minimizer
+ * tries to minimize it.
+ *
+ * @param depth       The current depth in the game tree (0 at root).
+ * @param isMaximizer True if it is the maximizer's turn; false for minimizer.
+ * @param index       Index of the current node in the game tree.
+ * @param verbose     True to print each player's choice during evaluation.
+ * @return The optimal score for the player that made the first move.
+ */
     public int miniMax(int depth, boolean isMaximizer, int index, boolean verbose) {
         int bestScore;
         int score1;
@@ -132,14 +139,15 @@ public final class MiniMaxAlgorithm {
     }
 
     /**
-     * Returns an array of random numbers whose length is a power of 2.
-     *
-     * @param size     The power of 2 that will determine the length of the array
-     *                 (array length = 2^size).
-     * @param maxScore The maximum possible score (scores will be between 1 and
-     *                 maxScore inclusive).
-     * @return An array of random numbers with length 2^size.
-     */
+ *
+ * Returns an array of random numbers whose length is a power of 2.
+ *
+ * @param size     The power of 2 that will determine the length of the array
+ * (array length = 2^size).
+ * @param maxScore The maximum possible score (scores will be between 1 and
+ * maxScore inclusive).
+ * @return An array of random numbers with length 2^size.
+ */
     public static int[] getRandomScores(int size, int maxScore) {
         int[] randomScores = new int[(int) Math.pow(2, size)];
 
@@ -151,32 +159,35 @@ public final class MiniMaxAlgorithm {
     }
 
     /**
-     * Calculates the logarithm base 2 of a number.
-     *
-     * @param n The number to calculate log2 for (must be a power of 2).
-     * @return The log2 of n.
-     */
+ *
+ * Calculates the logarithm base 2 of a number.
+ *
+ * @param n The number to calculate log2 for (must be a power of 2).
+ * @return The log2 of n.
+ */
     private int log2(int n) {
         return (n == 1) ? 0 : log2(n / 2) + 1;
     }
 
     /**
-     * Checks if a number is a power of 2.
-     *
-     * @param n The number to check.
-     * @return True if n is a power of 2, false otherwise.
-     */
+ *
+ * Checks if a number is a power of 2.
+ *
+ * @param n The number to check.
+ * @return True if n is a power of 2, false otherwise.
+ */
     private boolean isPowerOfTwo(int n) {
         return n > 0 && (n & (n - 1)) == 0;
     }
 
     /**
-     * Sets the scores array for the game tree.
-     *
-     * @param scores The array of scores. Length must be a power of 2.
-     * @throws IllegalArgumentException if the scores array length is not a power of
-     *                                  2
-     */
+ *
+ * Sets the scores array for the game tree.
+ *
+ * @param scores The array of scores. Length must be a power of 2.
+ * @throws IllegalArgumentException if the scores array length is not a power of
+ * 2
+ */
     public void setScores(int[] scores) {
         if (!isPowerOfTwo(scores.length)) {
             throw new IllegalArgumentException("The number of scores must be a power of 2.");
@@ -186,19 +197,21 @@ public final class MiniMaxAlgorithm {
     }
 
     /**
-     * Returns a copy of the scores array.
-     *
-     * @return A copy of the scores array.
-     */
+ *
+ * Returns a copy of the scores array.
+ *
+ * @return A copy of the scores array.
+ */
     public int[] getScores() {
         return Arrays.copyOf(scores, scores.length);
     }
 
     /**
-     * Returns the height of the game tree.
-     *
-     * @return The height of the game tree (log2 of the number of leaf nodes).
-     */
+ *
+ * Returns the height of the game tree.
+ *
+ * @return The height of the game tree (log2 of the number of leaf nodes).
+ */
     public int getHeight() {
         return height;
     }

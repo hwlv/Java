@@ -8,6 +8,7 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 
 /**
+ *
  * MapReduce is a programming model for processing and generating large data sets
  * using a parallel, distributed algorithm on a cluster.
  * It consists of two main phases:
@@ -22,11 +23,12 @@ public final class MapReduce {
     }
 
     /**
-     * Counts the frequency of each word in a given sentence using a simple MapReduce-style approach.
-     *
-     * @param sentence the input sentence
-     * @return a string representing word frequencies in the format "word: count,word: count,..."
-     */
+ *
+ * Counts the frequency of each word in a given sentence using a simple MapReduce-style approach.
+ *
+ * @param sentence the input sentence
+ * @return a string representing word frequencies in the format "word: count,word: count,..."
+ */
     public static String countWordFrequencies(String sentence) {
         // Map phase: split the sentence into words
         List<String> words = Arrays.asList(sentence.trim().split("\\s+"));

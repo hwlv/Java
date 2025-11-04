@@ -3,6 +3,7 @@ package com.thealgorithms.puzzlesandgames;
 import java.util.List;
 
 /**
+ *
  * The {@code TowerOfHanoi} class provides a recursive solution to the Tower of Hanoi puzzle.
  * This puzzle involves moving a set of discs from one pole to another, following specific rules:
  * 1. Only one disc can be moved at a time.
@@ -29,27 +30,28 @@ final class TowerOfHanoi {
     }
 
     /**
-     * Recursively solve the Tower of Hanoi puzzle by moving discs between poles.
-     *
-     * @param n                The number of discs to move.
-     * @param startPole        The name of the start pole from which discs are moved.
-     * @param intermediatePole The name of the intermediate pole used as a temporary holding area.
-     * @param endPole          The name of the end pole to which discs are moved.
-     * @param result           A list to store the steps required to solve the puzzle.
-     *
-     *                         <p>
-     *                         This method is called recursively to move n-1 discs
-     *                         to the intermediate pole,
-     *                         then moves the nth disc to the end pole, and finally
-     *                         moves the n-1 discs from the
-     *                         intermediate pole to the end pole.
-     *                         </p>
-     *
-     *                         <p>
-     *                         Time Complexity: O(2^n) - Exponential time complexity due to the recursive nature of the problem.
-     *                         Space Complexity: O(n) - Linear space complexity due to the recursion stack.
-     *                         </p>
-     */
+ *
+ * Recursively solve the Tower of Hanoi puzzle by moving discs between poles.
+ *
+ * @param n                The number of discs to move.
+ * @param startPole        The name of the start pole from which discs are moved.
+ * @param intermediatePole The name of the intermediate pole used as a temporary holding area.
+ * @param endPole          The name of the end pole to which discs are moved.
+ * @param result           A list to store the steps required to solve the puzzle.
+ *
+ * <p>
+ * This method is called recursively to move n-1 discs
+ * to the intermediate pole,
+ * then moves the nth disc to the end pole, and finally
+ * moves the n-1 discs from the
+ * intermediate pole to the end pole.
+ * </p>
+ *
+ * <p>
+ * Time Complexity: O(2^n) - Exponential time complexity due to the recursive nature of the problem.
+ * Space Complexity: O(n) - Linear space complexity due to the recursion stack.
+ * </p>
+ */
     public static void shift(int n, String startPole, String intermediatePole, String endPole, List<String> result) {
         if (n != 0) {
             // Move n-1 discs from startPole to intermediatePole

@@ -4,28 +4,39 @@ import java.util.Arrays;
 import java.util.Comparator;
 
 /**
+ *
  * Mo's Algorithm (Square Root Decomposition) for offline range queries
+ * mo's 算法 (square root decomposition) for offline range queries
  *
  * Mo's Algorithm is used to answer range queries efficiently when:
+ * mo's 算法 is used to answer range queries efficiently when:
  * 1. Queries can be processed offline (all queries known beforehand)
  * 2. We can efficiently add/remove elements from current range
+ * 2. we can efficiently 添加/移除 elements from current range
  * 3. The problem has optimal substructure for range operations
+ * 3. the problem has 最优的 substructure for range operations
  *
  * Time Complexity: O((N + Q) * sqrt(N)) where N = array size, Q = number of queries
+ * 时间复杂度: o((n + q) * sqrt(n)) where n = 数组 size, q = number of queries
  * Space Complexity: O(N + Q)
+ * 空间复杂度: o(n + q)
  *
- * @see <a href="https://www.geeksforgeeks.org/dsa/mos-algorithm-query-square-root-decomposition-set-1-introduction/">Mo's Algorithm</a>
+ * @see <a href="https:// www.geeksforgeeks.org/dsa/mos-algorithm-query-square-root-decomposition-set-1-introduction/">Mo's Algorithm</a> / www.geeksforgeeks.org/dsa/mos-算法-query-square-root-decomposition-设置-1-introduction/">mo's 算法</a>
+ * @see <a href="https://www.geeksforgeeks.org/dsa/mos-算法-query-square-root-decomposition-设置-1-introduction/">mo's 算法</a>
  * @author BEASTSHRIRAM
  */
 public final class MosAlgorithm {
 
     /**
-     * Query structure to store range queries
-     */
+ *
+ *
+ *
+ * Query structure to store range queries
+ */
     public static class Query {
         public final int left;
         public final int right;
-        public final int index; // Original index of query
+        public final int index; // Original index of query / original 索引 of query
         public int result; // Result of the query
 
         public Query(int left, int right, int index) {
@@ -37,16 +48,21 @@ public final class MosAlgorithm {
     }
 
     private MosAlgorithm() {
-        // Utility class
+        // Utility class / 工具 类
     }
 
     /**
-     * Solves range sum queries using Mo's Algorithm
-     *
-     * @param arr the input array
-     * @param queries array of queries to process
-     * @return array of results corresponding to each query
-     */
+ *
+ * Solves range sum queries using Mo's Algorithm
+ * solves range sum queries using mo's 算法
+ *
+ * @param arr the input array
+ * @param arr the input 数组
+ * @param queries array of queries to process
+ * @param queries 数组 of queries to process
+ * @return array of results corresponding to each query
+ * @返回 数组 of results corresponding to each query
+ */
     public static int[] solveRangeSumQueries(int[] arr, Query[] queries) {
         if (arr == null || queries == null || arr.length == 0) {
             return new int[0];
@@ -55,10 +71,10 @@ public final class MosAlgorithm {
         int n = arr.length;
         int blockSize = (int) Math.sqrt(n);
 
-        // Sort queries using Mo's ordering
+        // Sort queries using Mo's ordering / 排序 queries using mo's ordering
         Arrays.sort(queries, new MoComparator(blockSize));
 
-        // Initialize variables for current range
+        // Initialize variables for current range / 初始化 variables for current range
         int currentLeft = 0;
         int currentRight = -1;
         int currentSum = 0;
@@ -105,14 +121,21 @@ public final class MosAlgorithm {
     }
 
     /**
-     * Solves range frequency queries using Mo's Algorithm
-     * Example: Count occurrences of a specific value in range [L, R]
-     *
-     * @param arr the input array
-     * @param queries array of queries to process
-     * @param targetValue the value to count in each range
-     * @return array of results corresponding to each query
-     */
+ *
+ * Solves range frequency queries using Mo's Algorithm
+ * solves range frequency queries using mo's 算法
+ * Example: Count occurrences of a specific value in range [L, R]
+ * example: count occurrences of a specific 值 in range [l, r]
+ *
+ * @param arr the input array
+ * @param arr the input 数组
+ * @param queries array of queries to process
+ * @param queries 数组 of queries to process
+ * @param targetValue the value to count in each range
+ * @param targetvalue the 值 to count in each range
+ * @return array of results corresponding to each query
+ * @返回 数组 of results corresponding to each query
+ */
     public static int[] solveRangeFrequencyQueries(int[] arr, Query[] queries, int targetValue) {
         if (arr == null || queries == null || arr.length == 0) {
             return new int[0];
@@ -121,10 +144,10 @@ public final class MosAlgorithm {
         int n = arr.length;
         int blockSize = (int) Math.sqrt(n);
 
-        // Sort queries using Mo's ordering
+        // Sort queries using Mo's ordering / 排序 queries using mo's ordering
         Arrays.sort(queries, new MoComparator(blockSize));
 
-        // Initialize variables for current range
+        // Initialize variables for current range / 初始化 variables for current range
         int currentLeft = 0;
         int currentRight = -1;
         int currentCount = 0;
@@ -177,9 +200,12 @@ public final class MosAlgorithm {
     }
 
     /**
-     * Comparator for Mo's Algorithm query ordering
-     * Queries are sorted by block of left endpoint, then by right endpoint
-     */
+ *
+ * Comparator for Mo's Algorithm query ordering
+ * comparator for mo's 算法 query ordering
+ * Queries are sorted by block of left endpoint, then by right endpoint
+ * queries are 已排序的 by block of left endpoint, then by right endpoint
+ */
     private static class MoComparator implements Comparator<Query> {
         private final int blockSize;
 
@@ -196,8 +222,8 @@ public final class MosAlgorithm {
                 return Integer.compare(blockA, blockB);
             }
 
-            // For odd blocks, sort right in ascending order
-            // For even blocks, sort right in descending order (optimization)
+            // For odd blocks, sort right in ascending order / for 奇数的 blocks, 排序 right in 升序的 order
+            // For even blocks, sort right in descending order (optimization) / for 偶数的 blocks, 排序 right in 降序的 order (optimization)
             if ((blockA & 1) == 1) {
                 return Integer.compare(a.right, b.right);
             } else {
@@ -207,19 +233,21 @@ public final class MosAlgorithm {
     }
 
     /**
-     * Demo method showing usage of Mo's Algorithm
-     *
-     * @param args command line arguments
-     */
+ *
+ * Demo method showing usage of Mo's Algorithm
+ * demo 方法 showing usage of mo's 算法
+ *
+ * @param args command line arguments
+ */
     public static void main(String[] args) {
         // Example: Range sum queries
         int[] arr = {1, 3, 5, 2, 7, 6, 3, 1, 4, 8};
 
         Query[] queries = {
-            new Query(0, 2, 0), // Sum of elements from index 0 to 2: 1+3+5 = 9
-            new Query(1, 4, 1), // Sum of elements from index 1 to 4: 3+5+2+7 = 17
-            new Query(2, 6, 2), // Sum of elements from index 2 to 6: 5+2+7+6+3 = 23
-            new Query(3, 8, 3) // Sum of elements from index 3 to 8: 2+7+6+3+1+4 = 23
+            new Query(0, 2, 0), // Sum of elements from index 0 to 2: 1+3+5 = 9 / sum of elements from 索引 0 to 2: 1+3+5 = 9
+            new Query(1, 4, 1), // Sum of elements from index 1 to 4: 3+5+2+7 = 17 / sum of elements from 索引 1 to 4: 3+5+2+7 = 17
+            new Query(2, 6, 2), // Sum of elements from index 2 to 6: 5+2+7+6+3 = 23 / sum of elements from 索引 2 to 6: 5+2+7+6+3 = 23
+            new Query(3, 8, 3) // Sum of elements from index 3 to 8: 2+7+6+3+1+4 = 23 / sum of elements from 索引 3 to 8: 2+7+6+3+1+4 = 23
         };
 
         System.out.println("Array: " + Arrays.toString(arr));

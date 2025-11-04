@@ -4,6 +4,7 @@ import java.util.Collections;
 import java.util.PriorityQueue;
 
 /**
+ *
  * A generic abstract class to compute the median of a dynamically growing stream of numbers.
  *
  * @param <T> the number type, must extend Number and be Comparable
@@ -22,10 +23,11 @@ public abstract class MedianOfRunningArray<T extends Number & Comparable<T>> {
     }
 
     /**
-     * Inserts a new number into the data structure.
-     *
-     * @param element the number to insert
-     */
+ *
+ * Inserts a new number into the data structure.
+ *
+ * @param element the number to insert
+ */
     public final void insert(final T element) {
         if (!minHeap.isEmpty() && element.compareTo(minHeap.peek()) < 0) {
             maxHeap.offer(element);
@@ -37,11 +39,12 @@ public abstract class MedianOfRunningArray<T extends Number & Comparable<T>> {
     }
 
     /**
-     * Returns the median of the current elements.
-     *
-     * @return the median value
-     * @throws IllegalArgumentException if no elements have been inserted
-     */
+ *
+ * Returns the median of the current elements.
+ *
+ * @return the median value
+ * @throws IllegalArgumentException if no elements have been inserted
+ */
     public final T getMedian() {
         if (maxHeap.isEmpty() && minHeap.isEmpty()) {
             throw new IllegalArgumentException("Median is undefined for an empty data set.");
@@ -55,18 +58,20 @@ public abstract class MedianOfRunningArray<T extends Number & Comparable<T>> {
     }
 
     /**
-     * Calculates the average between two values.
-     * Concrete subclasses must define how averaging works (e.g., for Integer, Double, etc.).
-     *
-     * @param a first number
-     * @param b second number
-     * @return the average of a and b
-     */
+ *
+ * Calculates the average between two values.
+ * Concrete subclasses must define how averaging works (e.g., for Integer, Double, etc.).
+ *
+ * @param a first number
+ * @param b second number
+ * @return the average of a and b
+ */
     protected abstract T calculateAverage(T a, T b);
 
     /**
-     * Balances the two heaps so that their sizes differ by at most 1.
-     */
+ *
+ * Balances the two heaps so that their sizes differ by at most 1.
+ */
     private void balanceHeapsIfNeeded() {
         if (maxHeap.size() > minHeap.size() + 1) {
             minHeap.offer(maxHeap.poll());

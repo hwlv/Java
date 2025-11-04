@@ -3,6 +3,7 @@ package com.thealgorithms.stacks;
 import java.util.Stack;
 
 /**
+ *
  * Utility class to find the next greater element for each element in a given integer array.
  *
  * <p>The next greater element for an element x is the first greater element on the right side of x in the array.
@@ -19,13 +20,14 @@ public final class NextGreaterElement {
     }
 
     /**
-     * Finds the next greater element for each element in the given array.
-     *
-     * @param array the input array of integers
-     * @return an array where each element is replaced by the next greater element on the right side in the input array,
-     * or 0 if there is no greater element.
-     * @throws IllegalArgumentException if the input array is null
-     */
+ *
+ * Finds the next greater element for each element in the given array.
+ *
+ * @param array the input array of integers
+ * @return an array where each element is replaced by the next greater element on the right side in the input array,
+ * or 0 if there is no greater element.
+ * @throws IllegalArgumentException if the input array is null
+ */
     public static int[] findNextGreaterElements(int[] array) {
         if (array == null) {
             throw new IllegalArgumentException("Input array cannot be null");

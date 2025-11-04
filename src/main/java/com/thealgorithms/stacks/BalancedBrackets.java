@@ -3,6 +3,7 @@ package com.thealgorithms.stacks;
 import java.util.Stack;
 
 /**
+ *
  * The nested brackets problem is a problem that determines if a sequence of
  * brackets are properly nested. A sequence of brackets s is considered properly
  * nested if any of the following conditions are true: - s is empty - s has the
@@ -21,13 +22,14 @@ final class BalancedBrackets {
     }
 
     /**
-     * Check if {@code leftBracket} and {@code rightBracket} is paired or not
-     *
-     * @param leftBracket left bracket
-     * @param rightBracket right bracket
-     * @return {@code true} if {@code leftBracket} and {@code rightBracket} is
-     * paired, otherwise {@code false}
-     */
+ *
+ * Check if {@code leftBracket} and {@code rightBracket} is paired or not
+ *
+ * @param leftBracket left bracket
+ * @param rightBracket right bracket
+ * @return {@code true} if {@code leftBracket} and {@code rightBracket} is
+ * paired, otherwise {@code false}
+ */
     public static boolean isPaired(char leftBracket, char rightBracket) {
         char[][] pairedBrackets = {
             {'(', ')'},
@@ -44,12 +46,13 @@ final class BalancedBrackets {
     }
 
     /**
-     * Check if {@code brackets} is balanced
-     *
-     * @param brackets the brackets
-     * @return {@code true} if {@code brackets} is balanced, otherwise
-     * {@code false}
-     */
+ *
+ * Check if {@code brackets} is balanced
+ *
+ * @param brackets the brackets
+ * @return {@code true} if {@code brackets} is balanced, otherwise
+ * {@code false}
+ */
     public static boolean isBalanced(String brackets) {
         if (brackets == null) {
             throw new IllegalArgumentException("brackets is null");

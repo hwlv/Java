@@ -4,6 +4,7 @@ import java.util.Arrays;
 import java.util.Stack;
 
 /**
+ *
  * Given an integer array. The task is to find the maximum of the minimum of
  * every window size in the array. Note: Window size varies from 1 to the size
  * of the Array.
@@ -32,13 +33,14 @@ public final class MaximumMinimumWindow {
     }
 
     /**
-     * This function contains the logic of finding maximum of minimum for every
-     * window size using Stack Data Structure.
-     *
-     * @param arr Array containing the numbers
-     * @param n Length of the array
-     * @return result array
-     */
+ *
+ * This function contains the logic of finding maximum of minimum for every
+ * window size using Stack Data Structure.
+ *
+ * @param arr Array containing the numbers
+ * @param n Length of the array
+ * @return result array
+ */
     public static int[] calculateMaxOfMin(int[] arr, int n) {
         Stack<Integer> s = new Stack<>();
         int[] left = new int[n + 1];

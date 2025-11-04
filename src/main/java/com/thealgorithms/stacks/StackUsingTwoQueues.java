@@ -5,6 +5,7 @@ import java.util.NoSuchElementException;
 import java.util.Queue;
 
 /**
+ *
  * A class that implements a stack using two queues.
  * This approach ensures that the stack's LIFO (Last In, First Out) behavior
  * is maintained by utilizing two queues for storage.
@@ -17,19 +18,21 @@ public class StackUsingTwoQueues {
     private Queue<Integer> tempQueue;
 
     /**
-     * Constructs an empty stack using two queues.
-     */
+ *
+ * Constructs an empty stack using two queues.
+ */
     public StackUsingTwoQueues() {
         mainQueue = new LinkedList<>();
         tempQueue = new LinkedList<>();
     }
 
     /**
-     * Pushes an element onto the top of the stack.
-     * The newly pushed element becomes the top of the stack.
-     *
-     * @param item The element to be pushed onto the stack.
-     */
+ *
+ * Pushes an element onto the top of the stack.
+ * The newly pushed element becomes the top of the stack.
+ *
+ * @param item The element to be pushed onto the stack.
+ */
     public void push(int item) {
         tempQueue.add(item);
 
@@ -45,12 +48,13 @@ public class StackUsingTwoQueues {
     }
 
     /**
-     * Removes and returns the element at the top of the stack.
-     * Throws an exception if the stack is empty.
-     *
-     * @return The element at the top of the stack.
-     * @throws NoSuchElementException if the stack is empty.
-     */
+ *
+ * Removes and returns the element at the top of the stack.
+ * Throws an exception if the stack is empty.
+ *
+ * @return The element at the top of the stack.
+ * @throws NoSuchElementException if the stack is empty.
+ */
     public int pop() {
         if (mainQueue.isEmpty()) {
             throw new NoSuchElementException("Stack is empty");
@@ -59,11 +63,12 @@ public class StackUsingTwoQueues {
     }
 
     /**
-     * Returns the element at the top of the stack without removing it.
-     * Returns null if the stack is empty.
-     *
-     * @return The element at the top of the stack, or null if the stack is empty.
-     */
+ *
+ * Returns the element at the top of the stack without removing it.
+ * Returns null if the stack is empty.
+ *
+ * @return The element at the top of the stack, or null if the stack is empty.
+ */
     public Integer peek() {
         if (mainQueue.isEmpty()) {
             return null;
@@ -72,19 +77,21 @@ public class StackUsingTwoQueues {
     }
 
     /**
-     * Returns true if the stack is empty.
-     *
-     * @return true if the stack is empty; false otherwise.
-     */
+ *
+ * Returns true if the stack is empty.
+ *
+ * @return true if the stack is empty; false otherwise.
+ */
     public boolean isEmpty() {
         return mainQueue.isEmpty();
     }
 
     /**
-     * Returns the number of elements in the stack.
-     *
-     * @return The size of the stack.
-     */
+ *
+ * Returns the number of elements in the stack.
+ *
+ * @return The size of the stack.
+ */
     public int size() {
         return mainQueue.size();
     }

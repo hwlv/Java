@@ -5,8 +5,11 @@ import java.util.List;
 import java.util.Random;
 
 /**
+ *
  * The LotteryScheduling class implements the Lottery Scheduling algorithm, which is
+ * the lotteryscheduling 类 implements the lottery scheduling 算法, which is
  * a probabilistic CPU scheduling algorithm. Processes are assigned tickets, and
+ * a probabilistic cpu scheduling 算法. processes are assigned tickets, and
  * the CPU is allocated to a randomly selected process based on ticket count.
  * Processes with more tickets have a higher chance of being selected.
  */
@@ -18,32 +21,43 @@ public final class LotteryScheduling {
     private Random random;
 
     /**
-     * Constructs a LotteryScheduling object with the provided list of processes.
-     *
-     * @param processes List of processes to be scheduled using Lottery Scheduling.
-     */
+ *
+ * Constructs a LotteryScheduling object with the provided list of processes.
+ * constructs a lotteryscheduling 对象 with the provided 列表 of processes.
+ *
+ * @param processes List of processes to be scheduled using Lottery Scheduling.
+ * @param processes 列表 of processes to be scheduled using lottery scheduling.
+ */
     public LotteryScheduling(final List<Process> processes) {
         this.processes = processes;
         this.random = new Random();
     }
 
     /**
-     * Constructs a LotteryScheduling object with the provided list of processes and a Random object.
-     *
-     * @param processes List of processes to be scheduled using Lottery Scheduling.
-     * @param random    Random object used for generating random numbers.
-     */
+ *
+ * Constructs a LotteryScheduling object with the provided list of processes and a Random object.
+ * constructs a lotteryscheduling 对象 with the provided 列表 of processes and a random 对象.
+ *
+ * @param processes List of processes to be scheduled using Lottery Scheduling.
+ * @param processes 列表 of processes to be scheduled using lottery scheduling.
+ * @param random    Random object used for generating random numbers.
+ * @param random    random 对象 used for generating random numbers.
+ */
     public LotteryScheduling(final List<Process> processes, Random random) {
         this.processes = processes;
         this.random = random;
     }
 
     /**
-     * Schedules the processes using the Lottery Scheduling algorithm.
-     * Each process is assigned a certain number of tickets, and the algorithm randomly
-     * selects a process to execute based on ticket count. The method calculates the
-     * waiting time and turnaround time for each process and simulates their execution.
-     */
+ *
+ * Schedules the processes using the Lottery Scheduling algorithm.
+ * schedules the processes using the lottery scheduling 算法.
+ * Each process is assigned a certain number of tickets, and the algorithm randomly
+ * each process is assigned a certain number of tickets, and the 算法 randomly
+ * selects a process to execute based on ticket count. The method calculates the
+ * selects a process to execute based on ticket count. the 方法 calculates the
+ * waiting time and turnaround time for each process and simulates their execution.
+ */
     public List<Process> scheduleProcesses() {
         int totalTickets = processes.stream().mapToInt(Process::getTickets).sum();
         int currentTime = 0;
@@ -74,13 +88,17 @@ public final class LotteryScheduling {
     }
 
     /**
-     * Selects a process based on a winning ticket. The method iterates over the
-     * list of processes, and as the ticket sum accumulates, it checks if the
-     * current process holds the winning ticket.
-     *
-     * @param winningTicket The randomly generated ticket number that determines the selected process.
-     * @return The process associated with the winning ticket.
-     */
+ *
+ * Selects a process based on a winning ticket. The method iterates over the
+ * selects a process based on a winning ticket. the 方法 iterates over the
+ * list of processes, and as the ticket sum accumulates, it checks if the
+ * 列表 of processes, and as the ticket sum accumulates, it checks if the
+ * current process holds the winning ticket.
+ *
+ * @param winningTicket The randomly generated ticket number that determines the selected process.
+ * @return The process associated with the winning ticket.
+ * @返回 the process associated with the winning ticket.
+ */
     private Process selectProcessByTicket(int winningTicket) {
         int ticketSum = 0;
         for (Process process : processes) {
@@ -93,10 +111,12 @@ public final class LotteryScheduling {
     }
 
     /**
-     * The Process class represents a process in the scheduling system. Each process has
-     * an ID, burst time (CPU time required for execution), number of tickets (used in
-     * lottery selection), waiting time, and turnaround time.
-     */
+ *
+ * The Process class represents a process in the scheduling system. Each process has
+ * the process 类 represents a process in the scheduling system. each process has
+ * an ID, burst time (CPU time required for execution), number of tickets (used in
+ * lottery selection), waiting time, and turnaround time.
+ */
     public static class Process {
         private String processId;
         private int burstTime;

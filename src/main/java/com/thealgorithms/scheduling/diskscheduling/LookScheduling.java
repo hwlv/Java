@@ -5,6 +5,7 @@ import java.util.Collections;
 import java.util.List;
 
 /**
+ *
  * https://en.wikipedia.org/wiki/LOOK_algorithm
  * Look Scheduling algorithm implementation.
  * The Look algorithm moves the disk arm to the closest request in the current direction,
@@ -22,11 +23,12 @@ public class LookScheduling {
     }
 
     /**
-     * Executes the Look Scheduling algorithm on the given list of requests.
-     *
-     * @param requests List of disk requests.
-     * @return Order in which requests are processed.
-     */
+ *
+ * Executes the Look Scheduling algorithm on the given list of requests.
+ *
+ * @param requests List of disk requests.
+ * @return Order in which requests are processed.
+ */
     public List<Integer> execute(List<Integer> requests) {
         List<Integer> result = new ArrayList<>();
         List<Integer> lower = new ArrayList<>();

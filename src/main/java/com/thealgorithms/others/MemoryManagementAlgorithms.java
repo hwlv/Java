@@ -2,51 +2,56 @@ package com.thealgorithms.others;
 
 import java.util.ArrayList;
 /**
+ *
  * @author Alexandros Lemonaris
  */
 public abstract class MemoryManagementAlgorithms {
 
     /**
-     * Method to allocate memory to blocks according to CPU algorithms.
-     * Use of inheritance to avoid repeated code.
-     * Abstract method since it is implemented different for each algorithm.
-     * It should return an ArrayList of Integers, where the index is the process
-     * ID (zero-indexed) and the value is the block number (also zero-indexed).
-     * @param sizeOfBlocks an int array that contains the sizes of the memory
-     * blocks available.
-     * @param sizeOfProcesses: an int array that contains the sizes of the
-     * processes we need memory blocks for.
-     * @return the ArrayList filled with Integers repressenting the memory
-     * allocation that took place.
-     */
+ *
+ * Method to allocate memory to blocks according to CPU algorithms.
+ * Use of inheritance to avoid repeated code.
+ * Abstract method since it is implemented different for each algorithm.
+ * It should return an ArrayList of Integers, where the index is the process
+ * ID (zero-indexed) and the value is the block number (also zero-indexed).
+ * @param sizeOfBlocks an int array that contains the sizes of the memory
+ * blocks available.
+ * @param sizeOfProcesses: an int array that contains the sizes of the
+ * processes we need memory blocks for.
+ * @return the ArrayList filled with Integers repressenting the memory
+ * allocation that took place.
+ */
     public abstract ArrayList<Integer> fitProcess(int[] sizeOfBlocks, int[] sizeOfProcesses);
 
     /**
-     * A constant value used to indicate that an allocation has not been made.
-     * This value is used as a sentinel value to represent that no allocation has been made
-     * when allocating space in an array or other data structure.
-     * The value is -255 and is marked as protected and final to ensure that it cannot be modified
-     * from outside the class and that its value remains consistent throughout the program
-     * execution.
-     *
-     * @author: Ishan Makadia (github.com/intrepid-ishan)
-     * @version: April 06, 2023
-     */
+ *
+ * A constant value used to indicate that an allocation has not been made.
+ * This value is used as a sentinel value to represent that no allocation has been made
+ * when allocating space in an array or other data structure.
+ * The value is -255 and is marked as protected and final to ensure that it cannot be modified
+ * from outside the class and that its value remains consistent throughout the program
+ * execution.
+ *
+ * @author: Ishan Makadia (github.com/intrepid-ishan)
+ * @version: April 06, 2023
+ */
     protected static final int NO_ALLOCATION = -255;
 }
 
 /**
+ *
  * @author Dekas Dimitrios
  */
 class BestFitCPU extends MemoryManagementAlgorithms {
 
     /**
-     * Method to find the maximum valued element of an array filled with
-     * positive integers.
-     *
-     * @param array: an array filled with positive integers.
-     * @return the maximum valued element of the array.
-     */
+ *
+ * Method to find the maximum valued element of an array filled with
+ * positive integers.
+ *
+ * @param array: an array filled with positive integers.
+ * @return the maximum valued element of the array.
+ */
     private static int findMaxElement(int[] array) {
         int max = -1;
         for (int value : array) {
@@ -58,14 +63,15 @@ class BestFitCPU extends MemoryManagementAlgorithms {
     }
 
     /**
-     * Method to find the index of the memory block that is going to fit the
-     * given process based on the best fit algorithm.
-     *
-     * @param blocks: the array with the available memory blocks.
-     * @param process: the size of the process.
-     * @return the index of the block that fits, or -255 if no such block
-     * exists.
-     */
+ *
+ * Method to find the index of the memory block that is going to fit the
+ * given process based on the best fit algorithm.
+ *
+ * @param blocks: the array with the available memory blocks.
+ * @param process: the size of the process.
+ * @return the index of the block that fits, or -255 if no such block
+ * exists.
+ */
     private static int findBestFit(int[] blockSizes, int processSize) {
         // Initialize minDiff with an unreachable value by a difference between a blockSize and the
         // processSize.
@@ -83,17 +89,18 @@ class BestFitCPU extends MemoryManagementAlgorithms {
     }
 
     /**
-     * Method to allocate memory to blocks according to the best fit algorithm.
-     * It should return an ArrayList of Integers, where the index is the process
-     * ID (zero-indexed) and the value is the block number (also zero-indexed).
-     *
-     * @param sizeOfBlocks: an int array that contains the sizes of the memory
-     * blocks available.
-     * @param sizeOfProcesses: an int array that contains the sizes of the
-     * processes we need memory blocks for.
-     * @return the ArrayList filled with Integers repressenting the memory
-     * allocation that took place.
-     */
+ *
+ * Method to allocate memory to blocks according to the best fit algorithm.
+ * It should return an ArrayList of Integers, where the index is the process
+ * ID (zero-indexed) and the value is the block number (also zero-indexed).
+ *
+ * @param sizeOfBlocks: an int array that contains the sizes of the memory
+ * blocks available.
+ * @param sizeOfProcesses: an int array that contains the sizes of the
+ * processes we need memory blocks for.
+ * @return the ArrayList filled with Integers repressenting the memory
+ * allocation that took place.
+ */
     public ArrayList<Integer> fitProcess(int[] sizeOfBlocks, int[] sizeOfProcesses) {
         // The array list responsible for saving the memory allocations done by the best-fit
         // algorithm
@@ -111,19 +118,21 @@ class BestFitCPU extends MemoryManagementAlgorithms {
 }
 
 /**
+ *
  * @author Dekas Dimitrios
  */
 class WorstFitCPU extends MemoryManagementAlgorithms {
 
     /**
-     * Method to find the index of the memory block that is going to fit the
-     * given process based on the worst fit algorithm.
-     *
-     * @param blocks: the array with the available memory blocks.
-     * @param process: the size of the process.
-     * @return the index of the block that fits, or -255 if no such block
-     * exists.
-     */
+ *
+ * Method to find the index of the memory block that is going to fit the
+ * given process based on the worst fit algorithm.
+ *
+ * @param blocks: the array with the available memory blocks.
+ * @param process: the size of the process.
+ * @return the index of the block that fits, or -255 if no such block
+ * exists.
+ */
     private static int findWorstFit(int[] blockSizes, int processSize) {
         int max = -1;
         int index = -1;
@@ -141,17 +150,18 @@ class WorstFitCPU extends MemoryManagementAlgorithms {
     }
 
     /**
-     * Method to allocate memory to blocks according to the worst fit algorithm.
-     * It should return an ArrayList of Integers, where the index is the process
-     * ID (zero-indexed) and the value is the block number (also zero-indexed).
-     *
-     * @param sizeOfBlocks: an int array that contains the sizes of the memory
-     * blocks available.
-     * @param sizeOfProcesses: an int array that contains the sizes of the
-     * processes we need memory blocks for.
-     * @return the ArrayList filled with Integers repressenting the memory
-     * allocation that took place.
-     */
+ *
+ * Method to allocate memory to blocks according to the worst fit algorithm.
+ * It should return an ArrayList of Integers, where the index is the process
+ * ID (zero-indexed) and the value is the block number (also zero-indexed).
+ *
+ * @param sizeOfBlocks: an int array that contains the sizes of the memory
+ * blocks available.
+ * @param sizeOfProcesses: an int array that contains the sizes of the
+ * processes we need memory blocks for.
+ * @return the ArrayList filled with Integers repressenting the memory
+ * allocation that took place.
+ */
     public ArrayList<Integer> fitProcess(int[] sizeOfBlocks, int[] sizeOfProcesses) {
         // The array list responsible for saving the memory allocations done by the worst-fit
         // algorithm
@@ -169,19 +179,21 @@ class WorstFitCPU extends MemoryManagementAlgorithms {
 }
 
 /**
+ *
  * @author Dekas Dimitrios
  */
 class FirstFitCPU extends MemoryManagementAlgorithms {
 
     /**
-     * Method to find the index of the memory block that is going to fit the
-     * given process based on the first fit algorithm.
-     *
-     * @param blocks: the array with the available memory blocks.
-     * @param process: the size of the process.
-     * @return the index of the block that fits, or -255 if no such block
-     * exists.
-     */
+ *
+ * Method to find the index of the memory block that is going to fit the
+ * given process based on the first fit algorithm.
+ *
+ * @param blocks: the array with the available memory blocks.
+ * @param process: the size of the process.
+ * @return the index of the block that fits, or -255 if no such block
+ * exists.
+ */
     private static int findFirstFit(int[] blockSizes, int processSize) {
         for (int i = 0; i < blockSizes.length; i++) {
             if (blockSizes[i] >= processSize) {
@@ -193,17 +205,18 @@ class FirstFitCPU extends MemoryManagementAlgorithms {
     }
 
     /**
-     * Method to allocate memory to blocks according to the first fit algorithm.
-     * It should return an ArrayList of Integers, where the index is the process
-     * ID (zero-indexed) and the value is the block number (also zero-indexed).
-     *
-     * @param sizeOfBlocks: an int array that contains the sizes of the memory
-     * blocks available.
-     * @param sizeOfProcesses: an int array that contains the sizes of the
-     * processes we need memory blocks for.
-     * @return the ArrayList filled with Integers repressenting the memory
-     * allocation that took place.
-     */
+ *
+ * Method to allocate memory to blocks according to the first fit algorithm.
+ * It should return an ArrayList of Integers, where the index is the process
+ * ID (zero-indexed) and the value is the block number (also zero-indexed).
+ *
+ * @param sizeOfBlocks: an int array that contains the sizes of the memory
+ * blocks available.
+ * @param sizeOfProcesses: an int array that contains the sizes of the
+ * processes we need memory blocks for.
+ * @return the ArrayList filled with Integers repressenting the memory
+ * allocation that took place.
+ */
     public ArrayList<Integer> fitProcess(int[] sizeOfBlocks, int[] sizeOfProcesses) {
         // The array list responsible for saving the memory allocations done by the first-fit
         // algorithm
@@ -221,6 +234,7 @@ class FirstFitCPU extends MemoryManagementAlgorithms {
 }
 
 /**
+ *
  * @author Alexandros Lemonaris
  */
 class NextFit extends MemoryManagementAlgorithms {
@@ -228,16 +242,17 @@ class NextFit extends MemoryManagementAlgorithms {
     private int counter = 0; // variable that keeps the position of the last registration into the memory
 
     /**
-     * Method to find the index of the memory block that is going to fit the
-     * given process based on the next fit algorithm. In the case of next fit,
-     * if the search is interrupted in between, the new search is carried out from the last
-     * location.
-     *
-     * @param blocks: the array with the available memory blocks.
-     * @param process: the size of the process.
-     * @return the index of the block that fits, or -255 if no such block
-     * exists.
-     */
+ *
+ * Method to find the index of the memory block that is going to fit the
+ * given process based on the next fit algorithm. In the case of next fit,
+ * if the search is interrupted in between, the new search is carried out from the last
+ * location.
+ *
+ * @param blocks: the array with the available memory blocks.
+ * @param process: the size of the process.
+ * @return the index of the block that fits, or -255 if no such block
+ * exists.
+ */
     private int findNextFit(int[] blockSizes, int processSize) {
         for (int i = 0; i < blockSizes.length; i++) {
             if (counter + i >= blockSizes.length) {
@@ -254,17 +269,18 @@ class NextFit extends MemoryManagementAlgorithms {
     }
 
     /**
-     * Method to allocate memory to blocks according to the first fit algorithm.
-     * It should return an ArrayList of Integers, where the index is the process
-     * ID (zero-indexed) and the value is the block number (also zero-indexed).
-     *
-     * @param sizeOfBlocks: an int array that contains the sizes of the memory
-     * blocks available.
-     * @param sizeOfProcesses: an int array that contains the sizes of the
-     * processes we need memory blocks for.
-     * @return the ArrayList filled with Integers repressenting the memory
-     * allocation that took place.
-     */
+ *
+ * Method to allocate memory to blocks according to the first fit algorithm.
+ * It should return an ArrayList of Integers, where the index is the process
+ * ID (zero-indexed) and the value is the block number (also zero-indexed).
+ *
+ * @param sizeOfBlocks: an int array that contains the sizes of the memory
+ * blocks available.
+ * @param sizeOfProcesses: an int array that contains the sizes of the
+ * processes we need memory blocks for.
+ * @return the ArrayList filled with Integers repressenting the memory
+ * allocation that took place.
+ */
     public ArrayList<Integer> fitProcess(int[] sizeOfBlocks, int[] sizeOfProcesses) {
         // The array list responsible for saving the memory allocations done by the first-fit
         // algorithm

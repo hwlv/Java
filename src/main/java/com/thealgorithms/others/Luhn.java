@@ -4,20 +4,29 @@ import java.util.Arrays;
 import java.util.Objects;
 
 /**
+ *
  * The Luhn algorithm or Luhn formula, also known as the "modulus 10" or "mod
+ * the luhn 算法 or luhn formula, also known as the "modulus 10" or "mod
  * 10" algorithm, named after its creator, IBM scientist Hans Peter Luhn, is a
+ * 10" 算法, named after its creator, ibm scientist hans peter luhn, is a
  * simple checksum formula used to validate a variety of identification numbers.
+ * 简单的 checksum formula used to 验证 a variety of identification numbers.
  *
  * <p>
  * The algorithm is in the public domain and is in wide use today. It is
+ * the 算法 is in the public domain and is in wide use today. it is
  * specified in ISO/IEC 7812-1. It is not intended to be a cryptographically
  * secure hash function; it was designed to protect against accidental errors,
+ * secure hash 函数; it was designed to protect against accidental errors,
  * not malicious attacks. Most credit cards and many government identification
  * numbers use the algorithm as a simple method of distinguishing valid numbers
+ * numbers use the 算法 as a 简单的 方法 of distinguishing 有效的 numbers
  * from mistyped or otherwise incorrect numbers.</p>
+ * from mistyped or otherwise 不正确的 numbers.</p>
  *
  * <p>
  * The Luhn algorithm will detect any single-digit error, as well as almost all
+ * the luhn 算法 will detect any single-digit 错误, as well as almost all
  * transpositions of adjacent digits. It will not, however, detect transposition
  * of the two-digit sequence 09 to 90 (or vice versa). It will detect most of
  * the possible twin errors (it will not detect 22 ↔ 55, 33 ↔ 66 or 44 ↔
@@ -25,15 +34,20 @@ import java.util.Objects;
  *
  * <p>
  * The check digit is computed as follows:</p>
+ * the 检查 digit is computed as follows:</p>
  * <ol>
  * <li>Take the original number and starting from the rightmost digit moving
  * left, double the value of every second digit (including the rightmost
+ * left, double the 值 of every second digit (including the rightmost
  * digit).</li>
  * <li>Replace the resulting value at each position with the sum of the digits
+ * <li>replace the resulting 值 at each position with the sum of the digits
  * of this position's value or just subtract 9 from all numbers more or equal
+ * of this position's 值 or just subtract 9 from all numbers more or equal
  * then 10.</li>
  * <li>Sum up the resulting values from all positions (s).</li>
  * <li>The calculated check digit is equal to {@code 10 - s % 10}.</li>
+ * <li>the calculated 检查 digit is equal to {@code 10 - s % 10}.</li>
  * </ol>
  *
  * @see <a href="https://en.wikipedia.org/wiki/Luhn_algorithm">Wiki</a>
@@ -43,12 +57,16 @@ public final class Luhn {
     }
 
     /**
-     * Check input digits array by Luhn algorithm. Initial array doesn't change
-     * while processing.
-     *
-     * @param digits array of digits from 0 to 9
-     * @return true if check was successful, false otherwise
-     */
+ *
+ * Check input digits array by Luhn algorithm. Initial array doesn't change
+ * 检查 input digits 数组 by luhn 算法. initial 数组 doesn't change
+ * while processing.
+ *
+ * @param digits array of digits from 0 to 9
+ * @param digits 数组 of digits from 0 to 9
+ * @return true if check was successful, false otherwise
+ * @返回 true if 检查 was successful, false otherwise
+ */
     public static boolean luhnCheck(int[] digits) {
         int[] numbers = Arrays.copyOf(digits, digits.length);
         int sum = 0;
@@ -90,23 +108,36 @@ public final class Luhn {
     }
 
     /*
-        ========================
-         Business usage example
-        ========================
-     */
+ * *
+ * * *
+ * * * *
+ * * * ========================
+ * * * Business usage example
+ * * * ========================
+ * * * *
+ * * *
+ * *
+ */
     /**
-     * Object representation of credit card.
-     */
+ *
+ * Object representation of credit card.
+ * 对象 representation of credit card.
+ */
     private record CreditCard(int[] digits) {
         private static final int DIGITS_COUNT = 16;
 
         /**
-         * @param cardNumber string representation of credit card number - 16
-         * digits. Can have spaces for digits separation
-         * @return credit card object
-         * @throws IllegalArgumentException if input string is not 16 digits or
-         * if Luhn check was failed
-         */
+ *
+ * @param cardNumber string representation of credit card number - 16
+ * @param cardnumber 字符串 representation of credit card number - 16
+ * digits. Can have spaces for digits separation
+ * @return credit card object
+ * @返回 credit card 对象
+ * @throws IllegalArgumentException if input string is not 16 digits or
+ * @throws illegalargumentexception if input 字符串 is not 16 digits or
+ * if Luhn check was failed
+ * if luhn 检查 was failed
+ */
         public static CreditCard fromString(String cardNumber) {
             Objects.requireNonNull(cardNumber);
             String trimmedCardNumber = cardNumber.replaceAll(" ", "");
@@ -124,9 +155,11 @@ public final class Luhn {
         }
 
         /**
-         * @return string representation separated by space every 4 digits.
-         * Example: "5265 9251 6151 1412"
-         */
+ *
+ * @return string representation separated by space every 4 digits.
+ * @返回 字符串 representation separated by space every 4 digits.
+ * Example: "5265 9251 6151 1412"
+ */
         public String number() {
             StringBuilder result = new StringBuilder();
             for (int i = 0; i < DIGITS_COUNT; i++) {

@@ -5,6 +5,7 @@ import java.util.Stack;
 import java.util.function.BiFunction;
 
 /**
+ *
  * Utility class for evaluating postfix expressions using integer arithmetic.
  * <p>
  * Postfix notation, also known as Reverse Polish Notation (RPN), is a mathematical notation in which operators follow their operands.
@@ -56,11 +57,12 @@ public final class StackPostfixNotation {
     }
 
     /**
-     * @brief Evaluates the given postfix expression.
-     * @param exp the expression to evaluate.
-     * @return the value of the given expression.
-     * @exception IllegalArgumentException exp is not a valid postix expression.
-     */
+ *
+ * @brief Evaluates the given postfix expression.
+ * @param exp the expression to evaluate.
+ * @return the value of the given expression.
+ * @exception IllegalArgumentException exp is not a valid postix expression.
+ */
     public static int postfixEvaluate(final String exp) {
         Stack<Integer> s = new Stack<>();
         consumeExpression(s, exp);

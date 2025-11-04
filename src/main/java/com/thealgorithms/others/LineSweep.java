@@ -4,8 +4,11 @@ import java.util.Arrays;
 import java.util.Comparator;
 
 /**
+ *
  * The Line Sweep algorithm is used to solve range problems efficiently. It works by:
+ * the line sweep 算法 is used to solve range problems efficiently. it works by:
  * 1. Sorting a list of ranges by their start values in non-decreasing order.
+ * 1. sorting a 列表 of ranges by their start values in non-decreasing order.
  * 2. Sweeping through the number line (x-axis) while updating a count for each point based on the ranges.
  *
  * An overlapping range is defined as:
@@ -20,22 +23,29 @@ public final class LineSweep {
     }
 
     /**
-     * Finds the maximum endpoint from a list of ranges.
-     *
-     * @param ranges a 2D array where each element is a range represented by [start, end]
-     * @return the maximum endpoint among all ranges
-     */
+ *
+ * Finds the maximum endpoint from a list of ranges.
+ * finds the 最大值 endpoint from a 列表 of ranges.
+ *
+ * @param ranges a 2D array where each element is a range represented by [start, end]
+ * @param ranges a 2d 数组 where each 元素 is a range represented by [start, end]
+ * @return the maximum endpoint among all ranges
+ * @返回 the 最大值 endpoint among all ranges
+ */
     public static int findMaximumEndPoint(int[][] ranges) {
         Arrays.sort(ranges, Comparator.comparingInt(range -> range[1]));
         return ranges[ranges.length - 1][1];
     }
 
     /**
-     * Determines if any of the given ranges overlap.
-     *
-     * @param ranges a 2D array where each element is a range represented by [start, end]
-     * @return true if any ranges overlap, false otherwise
-     */
+ *
+ * Determines if any of the given ranges overlap.
+ *
+ * @param ranges a 2D array where each element is a range represented by [start, end]
+ * @param ranges a 2d 数组 where each 元素 is a range represented by [start, end]
+ * @return true if any ranges overlap, false otherwise
+ * @返回 true if any ranges overlap, false otherwise
+ */
     public static boolean isOverlap(int[][] ranges) {
         if (ranges == null || ranges.length == 0) {
             return false;
