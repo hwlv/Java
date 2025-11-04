@@ -10,7 +10,9 @@ import org.junit.jupiter.params.provider.MethodSource;
 
 /**
  * The {@code DDALineTest} class contains unit tests for the
+  * The {@code DDALineTest} 类 contains unit tests for the
  * {@code DDALine} class, specifically testing the {@code findLine} method.
+  * {@code DDALine} 类, specifically testing the {@code findLine} 方法.
  */
 class DDALineTest {
 

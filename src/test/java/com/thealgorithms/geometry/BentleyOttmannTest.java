@@ -10,6 +10,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Comprehensive unit tests for {@link BentleyOttmann}.
+  * 翻译：Comprehensive unit tests for {@link BentleyOttmann}.
  *
  * <p>This test suite validates the correctness of the Bentley–Ottmann algorithm
  * implementation by checking intersection points between multiple line segment configurations.</p>
@@ -122,10 +123,10 @@ public class BentleyOttmannTest {
     @Test
     void testMultipleSegmentsAtOnePoint() {
         // Star pattern: 4 segments meeting at (2, 2)
-        List<BentleyOttmann.Segment> segments = List.of(newSegment(0, 2, 4, 2), // horizontal
-            newSegment(2, 0, 2, 4), // vertical
-            newSegment(0, 0, 4, 4), // diagonal /
-            newSegment(0, 4, 4, 0) // diagonal \
+        List<BentleyOttmann.Segment> segments = List.of(newSegment(0, 2, 4, 2), // horizontal // 翻译：horizontal
+            newSegment(2, 0, 2, 4), // vertical // 翻译：vertical
+            newSegment(0, 0, 4, 4), // diagonal / // 翻译：diagonal /
+            newSegment(0, 4, 4, 0) // diagonal \ // 翻译：diagonal \
         );
 
         Set<Point2D.Double> intersections = BentleyOttmann.findIntersections(segments);
@@ -166,9 +167,9 @@ public class BentleyOttmannTest {
     @Test
     void testTriangleIntersections() {
         // Three segments forming a triangle
-        List<BentleyOttmann.Segment> segments = List.of(newSegment(0, 0, 4, 0), // base
-            newSegment(0, 0, 2, 3), // left side
-            newSegment(4, 0, 2, 3) // right side
+        List<BentleyOttmann.Segment> segments = List.of(newSegment(0, 0, 4, 0), // base // 翻译：base
+            newSegment(0, 0, 2, 3), // left side // 翻译：left side
+            newSegment(4, 0, 2, 3) // right side // 翻译：right side
         );
 
         Set<Point2D.Double> intersections = BentleyOttmann.findIntersections(segments);
@@ -213,10 +214,10 @@ public class BentleyOttmannTest {
     @Test
     void testSegmentsAtAngles() {
         // Segments at 45, 90, 135 degrees
-        List<BentleyOttmann.Segment> segments = List.of(newSegment(0, 2, 4, 2), // horizontal
-            newSegment(2, 0, 2, 4), // vertical
-            newSegment(0, 0, 4, 4), // 45 degrees
-            newSegment(0, 4, 4, 0) // 135 degrees
+        List<BentleyOttmann.Segment> segments = List.of(newSegment(0, 2, 4, 2), // horizontal // 翻译：horizontal
+            newSegment(2, 0, 2, 4), // vertical // 翻译：vertical
+            newSegment(0, 0, 4, 4), // 45 degrees // 翻译：45 degrees
+            newSegment(0, 4, 4, 0) // 135 degrees // 翻译：135 degrees
         );
 
         Set<Point2D.Double> intersections = BentleyOttmann.findIntersections(segments);
@@ -226,7 +227,7 @@ public class BentleyOttmannTest {
     @Test
     void testPerformanceWithManySegments() {
         // Generate 100 random segments
-        Random random = new Random(42); // Fixed seed for reproducibility
+        Random random = new Random(42); // Fixed seed for reproducibility // 翻译：Fixed seed for reproducibility
         List<BentleyOttmann.Segment> segments = new ArrayList<>();
 
         for (int i = 0; i < 100; i++) {
@@ -254,9 +255,9 @@ public class BentleyOttmannTest {
     @Test
     void testIssueExample() {
         // Example from the GitHub issue
-        List<BentleyOttmann.Segment> segments = List.of(newSegment(1, 1, 5, 5), // Segment A
-            newSegment(1, 5, 5, 1), // Segment B
-            newSegment(3, 0, 3, 6) // Segment C
+        List<BentleyOttmann.Segment> segments = List.of(newSegment(1, 1, 5, 5), // Segment A // 翻译：Segment A
+            newSegment(1, 5, 5, 1), // Segment B // 翻译：Segment B
+            newSegment(3, 0, 3, 6) // Segment C // 翻译：Segment C
         );
 
         Set<Point2D.Double> intersections = BentleyOttmann.findIntersections(segments);
@@ -269,10 +270,10 @@ public class BentleyOttmannTest {
     @Test
     void testEventTypeOrdering() {
         // Multiple events at the same point with different types
-        List<BentleyOttmann.Segment> segments = List.of(newSegment(2, 2, 6, 2), // ends at (2,2)
-            newSegment(0, 2, 2, 2), // ends at (2,2)
-            newSegment(2, 2, 2, 6), // starts at (2,2)
-            newSegment(2, 0, 2, 2) // ends at (2,2)
+        List<BentleyOttmann.Segment> segments = List.of(newSegment(2, 2, 6, 2), // ends at (2,2) // 翻译：ends at (2,2)
+            newSegment(0, 2, 2, 2), // ends at (2,2) // 翻译：ends at (2,2)
+            newSegment(2, 2, 2, 6), // starts at (2,2) // 翻译：starts at (2,2)
+            newSegment(2, 0, 2, 2) // ends at (2,2) // 翻译：ends at (2,2)
         );
 
         Set<Point2D.Double> intersections = BentleyOttmann.findIntersections(segments);

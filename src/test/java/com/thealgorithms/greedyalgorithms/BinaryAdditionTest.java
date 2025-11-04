@@ -82,7 +82,7 @@ public class BinaryAdditionTest {
     public void testEmptyStrings() {
         String a = "";
         String b = "";
-        String expected = ""; // Adding two empty strings should return 0
+        String expected = ""; // Adding two empty strings should return 0 // Adding two empty 字符串s should 返回 0
         assertEquals(expected, binaryAddition.addBinary(a, b));
     }
 

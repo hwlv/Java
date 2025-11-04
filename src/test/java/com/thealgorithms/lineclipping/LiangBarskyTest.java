@@ -36,7 +36,7 @@ class LiangBarskyTest {
     @Test
     void testLinePartiallyInside() {
         Line line = new Line(new Point(5.0, 5.0), new Point(12.0, 12.0));
-        Line expectedClippedLine = new Line(new Point(5.0, 5.0), new Point(10.0, 10.0)); // Clipped at (10, 10)
+        Line expectedClippedLine = new Line(new Point(5.0, 5.0), new Point(10.0, 10.0)); // Clipped at (10, 10) // 翻译：Clipped at (10, 10)
         Line clippedLine = lb.liangBarskyClip(line);
 
         assertNotNull(clippedLine, "Line should not be null.");
@@ -46,7 +46,7 @@ class LiangBarskyTest {
     @Test
     void testDiagonalLineThroughClippingWindow() {
         Line line = new Line(new Point(0.0, 0.0), new Point(12.0, 12.0));
-        Line expectedClippedLine = new Line(new Point(1.0, 1.0), new Point(10.0, 10.0)); // Clipped at both boundaries
+        Line expectedClippedLine = new Line(new Point(1.0, 1.0), new Point(10.0, 10.0)); // Clipped at both boundaries // 翻译：Clipped at both boundaries
         Line clippedLine = lb.liangBarskyClip(line);
 
         assertNotNull(clippedLine, "Line should not be null.");
@@ -56,7 +56,7 @@ class LiangBarskyTest {
     @Test
     void testVerticalLineClipping() {
         Line line = new Line(new Point(5.0, 0.0), new Point(5.0, 12.0));
-        Line expectedClippedLine = new Line(new Point(5.0, 1.0), new Point(5.0, 10.0)); // Clipped at yMin and yMax
+        Line expectedClippedLine = new Line(new Point(5.0, 1.0), new Point(5.0, 10.0)); // Clipped at yMin and yMax // 翻译：Clipped at yMin and yMax
         Line clippedLine = lb.liangBarskyClip(line);
 
         assertNotNull(clippedLine, "Line should not be null.");

@@ -10,8 +10,11 @@ import org.junit.jupiter.params.provider.MethodSource;
 
 /**
  * Unit tests for the Haversine formula implementation.
+  * 单元测试，用于 the Haversine formula implementation.
  * This class uses parameterized tests to verify the distance calculation
+  * This 类 uses 参数eterized tests to verify the distance calculation
  * between various geographical coordinates.
+  * between various geo图ical coordinates.
  */
 final class HaversineTest {
 
@@ -21,7 +24,9 @@ final class HaversineTest {
 
     /**
      * Provides test cases for the haversine distance calculation.
+      * 翻译：Provides test cases for the haversine distance calculation.
      * Each argument contains: lat1, lon1, lat2, lon2, and the expected distance in kilometers.
+      * 翻译：Each argument contains: lat1, lon1, lat2, lon2, and the expected distance in kilometers.
      *
      * @return a stream of arguments for the parameterized test.
      */
@@ -43,6 +48,7 @@ final class HaversineTest {
 
     /**
      * Tests the haversine method with various sets of coordinates.
+      * Tests the haversine 方法 with various sets of coordinates.
      *
      * @param lat1             Latitude of the first point.
      * @param lon1             Longitude of the first point.

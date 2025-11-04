@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the {@link WusLine} class.
+  * 单元测试，用于 the {@link WusLine} 类.
  */
 class WusLineTest {
 

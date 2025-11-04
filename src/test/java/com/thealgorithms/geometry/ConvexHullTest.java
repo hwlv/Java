@@ -64,7 +64,7 @@ public class ConvexHullTest {
         assertTrue(isCounterClockwise(result), "Square points should be in CCW order");
 
         // Test 5: Pentagon with interior point
-        points = Arrays.asList(new Point(0, 0), new Point(4, 0), new Point(5, 3), new Point(2, 5), new Point(-1, 3), new Point(2, 2) // (2,2) is interior
+        points = Arrays.asList(new Point(0, 0), new Point(4, 0), new Point(5, 3), new Point(2, 5), new Point(-1, 3), new Point(2, 2) // (2,2) is interior // 翻译：(2,2) is interior
         );
         result = ConvexHull.convexHullRecursive(points);
         // CCW from (0,0): (0,0) -> (4,0) -> (5,3) -> (2,5) -> (-1,3)
@@ -82,11 +82,13 @@ public class ConvexHullTest {
 
     /**
      * Helper method to verify if points are in counter-clockwise order.
+      * Helper 方法 to verify if points are in counter-clockwise order.
      * Uses the signed area method: positive area means CCW.
+      * Uses the signed area 方法: positive area means CCW.
      */
     private boolean isCounterClockwise(List<Point> points) {
         if (points.size() < 3) {
-            return true; // Less than 3 points, trivially true
+            return true; // Less than 3 points, trivially true // 翻译：Less than 3 points, trivially true
         }
 
         long signedArea = 0;
@@ -96,7 +98,7 @@ public class ConvexHullTest {
             signedArea += (long) p1.x() * p2.y() - (long) p2.x() * p1.y();
         }
 
-        return signedArea > 0; // Positive signed area means counter-clockwise
+        return signedArea > 0; // Positive signed area means counter-clockwise // 翻译：Positive signed area means counter-clockwise
     }
 
     @Test
@@ -118,7 +120,7 @@ public class ConvexHullTest {
         // Test Case: 2 points
         List<Point> pointsTwo = Arrays.asList(new Point(10, 1), new Point(0, 0));
         List<Point> resultTwo = ConvexHull.convexHullRecursive(new ArrayList<>(pointsTwo));
-        List<Point> expectedTwo = Arrays.asList(new Point(0, 0), new Point(10, 1)); // Should return the two points, sorted.
+        List<Point> expectedTwo = Arrays.asList(new Point(0, 0), new Point(10, 1)); // Should return the two points, sorted. // Should 返回 the two points, sorted.
         assertEquals(expectedTwo, resultTwo, "Should return the two sorted points for a two-point input");
 
         // 2. Test the logic for handling collinear points in the sortCounterClockwise method.

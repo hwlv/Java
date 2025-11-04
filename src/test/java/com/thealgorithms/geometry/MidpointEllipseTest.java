@@ -12,8 +12,11 @@ import org.junit.jupiter.params.provider.MethodSource;
 
 /**
  * The {@code MidpointEllipseTest} class contains unit tests for the
+  * The {@code MidpointEllipseTest} 类 contains unit tests for the
  * {@code MidpointEllipse} class, specifically testing the
+  * {@code MidpointEllipse} 类, specifically testing the
  * {@code drawEllipse} method.
+  * {@code drawEllipse} 方法.
  *
  * <p>This class uses parameterized tests to validate the output of
  * Midpoint Ellipse algorithm for various input points.</p>
@@ -22,7 +25,9 @@ class MidpointEllipseTest {
 
     /**
      * Provides test cases for the drawEllipse method.
+      * Provides test cases for the drawEllipse 方法.
      * Each argument contains: centerX, centerY, a, b, and expected points.
+      * 翻译：Each argument contains: centerX, centerY, a, b, and expected points.
      *
      * @return a stream of arguments for parameterized testing
      */
@@ -31,15 +36,15 @@ class MidpointEllipseTest {
             Arguments.of(0, 0, 5, 3, new int[][] {{0, 3}, {0, 3}, {0, -3}, {0, -3}, {1, 3}, {-1, 3}, {1, -3}, {-1, -3}, {2, 3}, {-2, 3}, {2, -3}, {-2, -3}, {3, 2}, {-3, 2}, {3, -2}, {-3, -2}, {4, 2}, {-4, 2}, {4, -2}, {-4, -2}, {5, 1}, {-5, 1}, {5, -1}, {-5, -1}, {5, 0}, {-5, 0}, {5, 0}, {-5, 0}}),
             Arguments.of(0, 0, 0, 5,
                 new int[][] {
-                    {0, -5}, {0, -4}, {0, -3}, {0, -2}, {0, -1}, {0, 0}, {0, 1}, {0, 2}, {0, 3}, {0, 4}, {0, 5} // Only vertical line points and center
+                    {0, -5}, {0, -4}, {0, -3}, {0, -2}, {0, -1}, {0, 0}, {0, 1}, {0, 2}, {0, 3}, {0, 4}, {0, 5} // Only vertical line points and center // 翻译：Only vertical line points and center
                 }),
             Arguments.of(0, 0, 5, 0,
                 new int[][] {
-                    {-5, 0}, {-4, 0}, {-3, 0}, {-2, 0}, {-1, 0}, {0, 0}, {1, 0}, {2, 0}, {3, 0}, {4, 0}, {5, 0} // Only horizontal line points and center
+                    {-5, 0}, {-4, 0}, {-3, 0}, {-2, 0}, {-1, 0}, {0, 0}, {1, 0}, {2, 0}, {3, 0}, {4, 0}, {5, 0} // Only horizontal line points and center // 翻译：Only horizontal line points and center
                 }),
             Arguments.of(0, 0, 0, 0,
                 new int[][] {
-                    {0, 0} // Only center point
+                    {0, 0} // Only center point // 翻译：Only center point
                 }),
             Arguments.of(0, 0, 4, 4,
                 new int[][] {
@@ -76,6 +81,7 @@ class MidpointEllipseTest {
 
     /**
      * Tests the drawEllipse method with various parameters.
+      * Tests the drawEllipse 方法 with various 参数eters.
      *
      * @param centerX       the x-coordinate of the center of the ellipse
      * @param centerY       the y-coordinate of the center of the ellipse

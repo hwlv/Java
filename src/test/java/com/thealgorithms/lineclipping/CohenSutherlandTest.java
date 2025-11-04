@@ -40,7 +40,7 @@ class CohenSutherlandTest {
     void testLinePartiallyInside() {
         // Line partially inside the clipping window
         Line line = new Line(new Point(5.0, 5.0), new Point(12.0, 12.0));
-        Line expectedClippedLine = new Line(new Point(5.0, 5.0), new Point(10.0, 10.0)); // Clipped at (10, 10)
+        Line expectedClippedLine = new Line(new Point(5.0, 5.0), new Point(10.0, 10.0)); // Clipped at (10, 10) // 翻译：Clipped at (10, 10)
         Line clippedLine = cs.cohenSutherlandClip(line);
 
         assertNotNull(clippedLine, "Line should not be null.");
@@ -61,7 +61,7 @@ class CohenSutherlandTest {
     void testDiagonalLineThroughClippingWindow() {
         // Diagonal line crossing from outside to outside through the window
         Line line = new Line(new Point(0.0, 0.0), new Point(12.0, 12.0));
-        Line expectedClippedLine = new Line(new Point(1.0, 1.0), new Point(10.0, 10.0)); // Clipped at both boundaries
+        Line expectedClippedLine = new Line(new Point(1.0, 1.0), new Point(10.0, 10.0)); // Clipped at both boundaries // 翻译：Clipped at both boundaries
         Line clippedLine = cs.cohenSutherlandClip(line);
 
         assertNotNull(clippedLine, "Line should not be null.");
@@ -72,7 +72,7 @@ class CohenSutherlandTest {
     void testVerticalLineClipping() {
         // Vertical line crossing the top and bottom of the clipping window
         Line line = new Line(new Point(5.0, 0.0), new Point(5.0, 12.0));
-        Line expectedClippedLine = new Line(new Point(5.0, 1.0), new Point(5.0, 10.0)); // Clipped at yMin and yMax
+        Line expectedClippedLine = new Line(new Point(5.0, 1.0), new Point(5.0, 10.0)); // Clipped at yMin and yMax // 翻译：Clipped at yMin and yMax
         Line clippedLine = cs.cohenSutherlandClip(line);
 
         assertNotNull(clippedLine, "Line should not be null.");

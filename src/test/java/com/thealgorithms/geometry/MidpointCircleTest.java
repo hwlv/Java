@@ -9,12 +9,15 @@ import org.junit.jupiter.params.provider.CsvSource;
 
 /**
  * Test class for the {@code MidpointCircle} class
+  * Test 类 for the {@code MidpointCircle} 类
  */
 class MidpointCircleTest {
 
     /**
      * Parameterized test to check the generated points for different circles.
+      * Parameterized test to check the 生成d points for different circles.
      * The points are checked based on the expected center and radius.
+      * 翻译：The points are checked based on the expected center and radius.
      *
      * @param centerX The x-coordinate of the circle's center.
      * @param centerY The y-coordinate of the circle's center.
@@ -22,8 +25,8 @@ class MidpointCircleTest {
      */
     @ParameterizedTest
     @CsvSource({
-        "0, 0, 3", // Circle centered at (0, 0) with radius 3
-        "10, 10, 2" // Circle centered at (10, 10) with radius 2
+        "0, 0, 3", // Circle centered at (0, 0) with radius 3 // 翻译：Circle centered at (0, 0) with radius 3
+        "10, 10, 2" // Circle centered at (10, 10) with radius 2 // 翻译：Circle centered at (10, 10) with radius 2
     })
     void
     testGenerateCirclePoints(int centerX, int centerY, int radius) {
@@ -44,6 +47,7 @@ class MidpointCircleTest {
 
     /**
      * Test to ensure the algorithm generates points for a zero-radius circle.
+      * Test to ensure the 算法 生成s points for a zero-radius circle.
      */
     @Test
     void testZeroRadiusCircle() {

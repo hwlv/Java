@@ -24,7 +24,7 @@ class BufferedReaderTest {
         // position: H[e]llo!\nWorld!
         // reader.read() will be == 'e'
         assertEquals(reader.peek(1), 'l');
-        assertEquals(reader.peek(2), 'l'); // second l
+        assertEquals(reader.peek(2), 'l'); // second l // 翻译：second l
         assertEquals(reader.peek(3), 'o');
     }
 
@@ -38,21 +38,21 @@ class BufferedReaderTest {
         BufferedReader reader = new BufferedReader(input);
 
         // read the first letter
-        assertEquals(reader.read(), 'H'); // first letter
+        assertEquals(reader.read(), 'H'); // first letter // 翻译：first letter
         len--;
 
-        assertEquals(reader.peek(1), 'l'); // third later (second letter after 'H')
-        assertEquals(reader.read(), 'e'); // second letter
+        assertEquals(reader.peek(1), 'l'); // third later (second letter after 'H') // 翻译：third later (second letter after 'H')
+        assertEquals(reader.read(), 'e'); // second letter // 翻译：second letter
         len--;
         assertEquals(reader.available(), len);
 
         // position: H[e]llo!\nWorld!
-        assertEquals(reader.peek(2), 'o'); // second l
+        assertEquals(reader.peek(2), 'o'); // second l // 翻译：second l
         assertEquals(reader.peek(3), '!');
         assertEquals(reader.peek(4), '\n');
 
-        assertEquals(reader.read(), 'l'); // third letter
-        assertEquals(reader.peek(1), 'o'); // fourth letter
+        assertEquals(reader.read(), 'l'); // third letter // 翻译：third letter
+        assertEquals(reader.peek(1), 'o'); // fourth letter // 翻译：fourth letter
 
         for (int i = 0; i < 6; i++) {
             reader.read();
@@ -75,7 +75,7 @@ class BufferedReaderTest {
         BufferedReader reader = new BufferedReader(input);
 
         assertEquals(reader.peek(), 'H');
-        assertEquals(reader.read(), '!'); // read the first letter
+        assertEquals(reader.read(), '!'); // read the first letter // 翻译：read the first letter
         len--;
 
         // this only reads the next 5 bytes (Hello) because
