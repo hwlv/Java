@@ -6,17 +6,19 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the LongestSubarrayWithSumLessOrEqualToK algorithm.
+  * 单元测试，用于 the LongestSub数组WithSumLessOrEqualToK 算法.
  */
 public class LongestSubarrayWithSumLessOrEqualToKTest {
 
     /**
      * Tests for the longest subarray with a sum less than or equal to k.
+      * Tests for the longest sub数组 with a sum less than or equal to k.
      */
     @Test
     public void testLongestSubarrayWithSumLEK() {
-        assertEquals(3, LongestSubarrayWithSumLessOrEqualToK.longestSubarrayWithSumLEK(new int[] {1, 2, 3, 4}, 6)); // {1, 2, 3}
-        assertEquals(4, LongestSubarrayWithSumLessOrEqualToK.longestSubarrayWithSumLEK(new int[] {1, 2, 3, 4}, 10)); // {1, 2, 3, 4}
-        assertEquals(2, LongestSubarrayWithSumLessOrEqualToK.longestSubarrayWithSumLEK(new int[] {5, 1, 2, 3}, 5)); // {5}
-        assertEquals(0, LongestSubarrayWithSumLessOrEqualToK.longestSubarrayWithSumLEK(new int[] {1, 2, 3}, 0)); // No valid subarray
+        assertEquals(3, LongestSubarrayWithSumLessOrEqualToK.longestSubarrayWithSumLEK(new int[] {1, 2, 3, 4}, 6)); // {1, 2, 3} // 翻译：{1, 2, 3}
+        assertEquals(4, LongestSubarrayWithSumLessOrEqualToK.longestSubarrayWithSumLEK(new int[] {1, 2, 3, 4}, 10)); // {1, 2, 3, 4} // 翻译：{1, 2, 3, 4}
+        assertEquals(2, LongestSubarrayWithSumLessOrEqualToK.longestSubarrayWithSumLEK(new int[] {5, 1, 2, 3}, 5)); // {5} // 翻译：{5}
+        assertEquals(0, LongestSubarrayWithSumLessOrEqualToK.longestSubarrayWithSumLEK(new int[] {1, 2, 3}, 0)); // No valid subarray // No valid sub数组
     }
 }

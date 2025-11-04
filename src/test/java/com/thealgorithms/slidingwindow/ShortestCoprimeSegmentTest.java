@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for ShortestCoprimeSegment algorithm
+  * 单元测试，用于 ShortestCoprimeSegment 算法
  *
  * @author DomTr (<a href="https://github.com/DomTr">...</a>)
  */

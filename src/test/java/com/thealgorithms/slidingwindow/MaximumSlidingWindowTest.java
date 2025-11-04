@@ -13,7 +13,7 @@ class MaximumSlidingWindowTest {
 
     @BeforeEach
     void setUp() {
-        msw = new MaximumSlidingWindow(); // Initialize the MaximumSlidingWindow object
+        msw = new MaximumSlidingWindow(); // Initialize the MaximumSlidingWindow object // 翻译：Initialize the MaximumSlidingWindow object
     }
 
     // Test for a simple sliding window case
@@ -39,7 +39,7 @@ class MaximumSlidingWindowTest {
     void testMaxSlidingWindowWindowSizeEqualsArrayLength() {
         nums = new int[] {4, 2, 12, 11, -5};
         k = nums.length;
-        int[] expected = {12}; // Maximum of the entire array
+        int[] expected = {12}; // Maximum of the entire array // Maximum of the entire 数组
         assertArrayEquals(expected, msw.maxSlidingWindow(nums, k));
     }
 
@@ -57,7 +57,7 @@ class MaximumSlidingWindowTest {
     void testMaxSlidingWindowWindowSizeLargerThanArray() {
         nums = new int[] {1, 2, 3};
         k = 5;
-        int[] expected = {}; // Window size is too large, so no result
+        int[] expected = {}; // Window size is too large, so no result // 翻译：Window size is too large, so no result
         assertArrayEquals(expected, msw.maxSlidingWindow(nums, k));
     }
 }

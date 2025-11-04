@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Unit tests for the LongestSubstringWithoutRepeatingCharacters class.
+  * 单元测试，用于 the LongestSub字符串WithoutRepeatingCharacters 类.
  *
  * @author  (https://github.com/Chiefpatwal)
  */

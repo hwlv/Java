@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Finds the minimum window substring in {@code s} that contains all characters of {@code t}.
+  * Finds the minimum window sub字符串 in {@code s} that contains all characters of {@code t}.
  *
  * @param s The input string to search within
  * @param t The string with required characters
@@ -16,6 +17,7 @@ public class MinimumWindowSubstringTest {
 
     /**
      * Tests for MinimumWindowSubstring.minWindow.
+      * Tests for MinimumWindowSub字符串.minWindow.
      */
     @Test
     public void testMinimumWindowSubstring() {
