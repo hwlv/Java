@@ -2,7 +2,9 @@ package com.thealgorithms.others;
 
 /**
  * The two-pointer technique is a useful tool to utilize when searching for
+  * 翻译：The two-pointer technique is a useful tool to utilize when searching for
  * pairs in a sorted array.
+  * pairs in a sorted 数组.
  *
  * <p>
  * Link: https://www.geeksforgeeks.org/two-pointers-technique/
@@ -14,6 +16,7 @@ public final class TwoPointers {
 
     /**
      * Checks whether there exists a pair of elements in a sorted array whose sum equals the specified key.
+      * Checks whether there exists a pair of elements in a sorted 数组 whose sum equals the specified key.
      *
      * @param arr a sorted array of integers in ascending order (must not be null)
      * @param key the target sum to find

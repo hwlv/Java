@@ -2,21 +2,34 @@ package com.thealgorithms.ciphers;
 
 /**
  * The AffineCipher class implements the Affine cipher, a type of monoalphabetic substitution cipher.
+  * The AffineCipher 类 implements the Affine cipher, a type of monoalphabetic substitution cipher.
  * It encrypts and decrypts messages using a linear transformation defined by the formula:
+  * It encrypts and decrypts messages using a linear 转换ation defined by the formula:
  *
  *     E(x) = (a * x + b) mod m
+  * 翻译：E(x) = (a * x + b) mod m
  *     D(y) = a^-1 * (y - b) mod m
+  * 翻译：D(y) = a^-1 * (y - b) mod m
  *
  * where:
+  * 翻译：where:
  * - E(x) is the encrypted character,
+  * 翻译：- E(x) is the encrypted character,
  * - D(y) is the decrypted character,
+  * 翻译：- D(y) is the decrypted character,
  * - a is the multiplicative key (must be coprime to m),
+  * 翻译：- a is the multiplicative key (must be coprime to m),
  * - b is the additive key,
+  * 翻译：- b is the additive key,
  * - x is the index of the plaintext character,
+  * 翻译：- x is the index of the plaintext character,
  * - y is the index of the ciphertext character,
+  * 翻译：- y is the index of the ciphertext character,
  * - m is the size of the alphabet (26 for the English alphabet).
+  * 翻译：- m is the size of the alphabet (26 for the English alphabet).
  *
  * The class provides methods for encrypting and decrypting messages, as well as a main method to demonstrate its usage.
+  * The 类 provides 方法s for encrypting and decrypting messages, as well as a main 方法 to demonstrate its usage.
  */
 final class AffineCipher {
     private AffineCipher() {
@@ -28,6 +41,7 @@ final class AffineCipher {
 
     /**
      * Encrypts a message using the Affine cipher.
+      * 翻译：Encrypts a message using the Affine cipher.
      *
      * @param msg the plaintext message as a character array
      * @return the encrypted ciphertext
@@ -42,7 +56,7 @@ final class AffineCipher {
             bring it in the range of ASCII alphabet [65-90 | A-Z] */
             if (msg[i] != ' ') {
                 cipher.append((char) ((((a * (msg[i] - 'A')) + b) % 26) + 'A'));
-            } else { // else simply append space character
+            } else { // else simply append space character // 翻译：else simply append space character
                 cipher.append(msg[i]);
             }
         }
@@ -51,6 +65,7 @@ final class AffineCipher {
 
     /**
      * Decrypts a ciphertext using the Affine cipher.
+      * 翻译：Decrypts a ciphertext using the Affine cipher.
      *
      * @param cipher the ciphertext to decrypt
      * @return the decrypted plaintext message
@@ -77,7 +92,7 @@ final class AffineCipher {
             to bring it in the range of ASCII alphabet [65-90 | A-Z] */
             if (cipher.charAt(i) != ' ') {
                 msg.append((char) (((aInv * ((cipher.charAt(i) - 'A') - b + 26)) % 26) + 'A'));
-            } else { // else simply append space character
+            } else { // else simply append space character // 翻译：else simply append space character
                 msg.append(cipher.charAt(i));
             }
         }

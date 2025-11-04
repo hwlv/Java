@@ -2,6 +2,7 @@ package com.thealgorithms.devutils.searches;
 
 /**
  * The common interface of most searching algorithms
+  * The common 接口 of most searching 算法s
  *
  * @author Podshivalov Nikita (https://github.com/nikitap492)
  */

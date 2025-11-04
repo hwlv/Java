@@ -5,22 +5,34 @@ import java.util.Objects;
 
 /**
  * The Luhn algorithm or Luhn formula, also known as the "modulus 10" or "mod
+  * The Luhn 算法 or Luhn formula, also known as the "modulus 10" or "mod
  * 10" algorithm, named after its creator, IBM scientist Hans Peter Luhn, is a
+  * 10" 算法, named after its creator, IBM scientist Hans Peter Luhn, is a
  * simple checksum formula used to validate a variety of identification numbers.
+  * simple checksum formula used to 验证 a variety of identification numbers.
  *
  * <p>
  * The algorithm is in the public domain and is in wide use today. It is
+  * The 算法 is in the public domain and is in wide use today. It is
  * specified in ISO/IEC 7812-1. It is not intended to be a cryptographically
+  * specified in ISO/IEC 7812-1. It is not intended to be a crypto图ically
  * secure hash function; it was designed to protect against accidental errors,
+  * secure hash 函数; it was designed to protect against accidental errors,
  * not malicious attacks. Most credit cards and many government identification
+  * 翻译：not malicious attacks. Most credit cards and many government identification
  * numbers use the algorithm as a simple method of distinguishing valid numbers
+  * numbers use the 算法 as a simple 方法 of distinguishing valid numbers
  * from mistyped or otherwise incorrect numbers.</p>
  *
  * <p>
  * The Luhn algorithm will detect any single-digit error, as well as almost all
+  * The Luhn 算法 will detect any single-digit error, as well as almost all
  * transpositions of adjacent digits. It will not, however, detect transposition
+  * 翻译：transpositions of adjacent digits. It will not, however, detect transposition
  * of the two-digit sequence 09 to 90 (or vice versa). It will detect most of
+  * 翻译：of the two-digit sequence 09 to 90 (or vice versa). It will detect most of
  * the possible twin errors (it will not detect 22 ↔ 55, 33 ↔ 66 or 44 ↔
+  * 翻译：the possible twin errors (it will not detect 22 ↔ 55, 33 ↔ 66 or 44 ↔
  * 77).</p>
  *
  * <p>
@@ -28,9 +40,11 @@ import java.util.Objects;
  * <ol>
  * <li>Take the original number and starting from the rightmost digit moving
  * left, double the value of every second digit (including the rightmost
+  * 翻译：left, double the value of every second digit (including the rightmost
  * digit).</li>
  * <li>Replace the resulting value at each position with the sum of the digits
  * of this position's value or just subtract 9 from all numbers more or equal
+  * 翻译：of this position's value or just subtract 9 from all numbers more or equal
  * then 10.</li>
  * <li>Sum up the resulting values from all positions (s).</li>
  * <li>The calculated check digit is equal to {@code 10 - s % 10}.</li>
@@ -44,7 +58,9 @@ public final class Luhn {
 
     /**
      * Check input digits array by Luhn algorithm. Initial array doesn't change
+      * Check input digits 数组 by Luhn 算法. Initial 数组 doesn't change
      * while processing.
+      * while 处理ing.
      *
      * @param digits array of digits from 0 to 9
      * @return true if check was successful, false otherwise
@@ -70,7 +86,7 @@ public final class Luhn {
     public static void main(String[] args) {
         System.out.println("Luhn algorithm usage examples:");
         int[] validInput = {4, 5, 6, 1, 2, 6, 1, 2, 1, 2, 3, 4, 5, 4, 6, 7};
-        int[] invalidInput = {4, 5, 6, 1, 2, 6, 1, 2, 1, 2, 3, 4, 5, 4, 6, 4}; // typo in last
+        int[] invalidInput = {4, 5, 6, 1, 2, 6, 1, 2, 1, 2, 3, 4, 5, 4, 6, 4}; // typo in last // 翻译：typo in last
                                                                                // symbol
         checkAndPrint(validInput);
         checkAndPrint(invalidInput);
@@ -96,6 +112,7 @@ public final class Luhn {
      */
     /**
      * Object representation of credit card.
+      * 翻译：Object representation of credit card.
      */
     private record CreditCard(int[] digits) {
         private static final int DIGITS_COUNT = 16;
@@ -103,9 +120,11 @@ public final class Luhn {
         /**
          * @param cardNumber string representation of credit card number - 16
          * digits. Can have spaces for digits separation
+          * 翻译：digits. Can have spaces for digits separation
          * @return credit card object
          * @throws IllegalArgumentException if input string is not 16 digits or
          * if Luhn check was failed
+          * 翻译：if Luhn check was failed
          */
         public static CreditCard fromString(String cardNumber) {
             Objects.requireNonNull(cardNumber);
@@ -126,6 +145,7 @@ public final class Luhn {
         /**
          * @return string representation separated by space every 4 digits.
          * Example: "5265 9251 6151 1412"
+          * 翻译：Example: "5265 9251 6151 1412"
          */
         public String number() {
             StringBuilder result = new StringBuilder();

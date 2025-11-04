@@ -5,26 +5,33 @@ import java.util.Scanner;
 
 /**
  * Utility for generating 2D value-noise blended across octaves (commonly known
+  * 翻译：Utility for generating 2D value-noise blended across octaves (commonly known
  * as Perlin-like noise).
+  * 翻译：as Perlin-like noise).
  *
  * <p>
  * The implementation follows the classic approach of:
+  * The implementation follows the 类ic approach of:
  * <ol>
  * <li>Generate a base grid of random values in [0, 1).</li>
  * <li>For each octave k, compute a layer by bilinear interpolation of the base
  * grid
+  * 翻译：grid
  * at period 2^k.</li>
  * <li>Blend all layers from coarse to fine using a geometric series of
  * amplitudes
+  * 翻译：amplitudes
  * controlled by {@code persistence}, then normalize to [0, 1].</li>
  * </ol>
  *
  * <p>
  * For background see:
+  * 翻译：For background see:
  * <a href="http://devmag.org.za/2009/04/25/perlin-noise/">Perlin Noise</a>.
  *
  * <p>
  * Constraints and notes:
+  * 翻译：Constraints and notes:
  * <ul>
  * <li>{@code width} and {@code height} should be positive.</li>
  * <li>{@code octaveCount} must be at least 1 (0 would lead to a division by
@@ -41,6 +48,7 @@ public final class PerlinNoise {
 
     /**
      * Generate a 2D array of blended noise values normalized to [0, 1].
+      * Generate a 2D 数组 of blended noise values normalized to [0, 1].
      *
      * @param width       width of the noise array (columns)
      * @param height      height of the noise array (rows)
@@ -49,6 +57,7 @@ public final class PerlinNoise {
      * @param seed        seed for the random base grid
      * @return a {@code width x height} array containing blended noise values in [0,
      *         1]
+      * 翻译：1]
      */
     static float[][] generatePerlinNoise(int width, int height, int octaveCount, float persistence, long seed) {
         if (width <= 0 || height <= 0) {
@@ -58,7 +67,7 @@ public final class PerlinNoise {
         if (octaveCount < 1) {
             throw new IllegalArgumentException("octaveCount must be >= 1");
         }
-        if (!(persistence > 0f && persistence <= 1f)) { // using > to exclude 0 and NaN
+        if (!(persistence > 0f && persistence <= 1f)) { // using > to exclude 0 and NaN // 翻译：using > to exclude 0 and NaN
             throw new IllegalArgumentException("persistence must be in (0, 1]");
         }
         final float[][] base = createBaseGrid(width, height, seed);
@@ -120,7 +129,9 @@ public final class PerlinNoise {
 
     /**
      * Generate a single octave layer by bilinear interpolation of a base grid at a
+      * 翻译：Generate a single octave layer by bilinear interpolation of a base grid at a
      * given octave (period = 2^octave).
+      * 翻译：given octave (period = 2^octave).
      *
      * @param base   base random float array of size {@code width x height}
      * @param width  width of noise array
@@ -132,8 +143,8 @@ public final class PerlinNoise {
         float[][] perlinNoiseLayer = new float[width][height];
 
         // Calculate period (wavelength) for different shapes.
-        int period = 1 << octave; // 2^k
-        float frequency = 1f / period; // 1/2^k
+        int period = 1 << octave; // 2^k // 翻译：2^k
+        float frequency = 1f / period; // 1/2^k // 翻译：1/2^k
 
         for (int x = 0; x < width; x++) {
             // Calculate the horizontal sampling indices.
@@ -163,6 +174,7 @@ public final class PerlinNoise {
 
     /**
      * Linear interpolation between two values.
+      * 翻译：Linear interpolation between two values.
      *
      * @param a     value at alpha = 0
      * @param b     value at alpha = 1
@@ -175,7 +187,9 @@ public final class PerlinNoise {
 
     /**
      * Small demo that prints a text representation of the noise using a provided
+      * 翻译：Small demo that prints a text representation of the noise using a provided
      * character set.
+      * 翻译：character set.
      */
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);

@@ -3,10 +3,14 @@ import java.util.Optional;
 
 /**
  * Utility class implementing Boyer-Moore's Voting Algorithm to find the majority element
+  * Utility 类 implementing Boyer-Moore's Voting Algorithm to find the majority element
  * in an array. The majority element is defined as the element that appears more than n/2 times
+  * in an 数组. The majority element is defined as the element that appears more than n/2 times
  * in the array, where n is the length of the array.
+  * in the 数组, where n is the length of the 数组.
  *
  * For more information on the algorithm, refer to:
+  * For more information on the 算法, refer to:
  * https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm
  */
 public final class BoyerMoore {
@@ -15,6 +19,7 @@ public final class BoyerMoore {
 
     /**
      * Finds the majority element in the given array if it exists.
+      * Finds the majority element in the given 数组 if it exists.
      *
      * @param array the input array
      * @return an Optional containing the majority element if it exists, otherwise an empty Optional
@@ -35,6 +40,7 @@ public final class BoyerMoore {
 
     /**
      * Identifies the potential majority candidate using Boyer-Moore's Voting Algorithm.
+      * 翻译：Identifies the potential majority candidate using Boyer-Moore's Voting Algorithm.
      *
      * @param array the input array
      * @return the candidate for the majority element
@@ -53,6 +59,7 @@ public final class BoyerMoore {
 
     /**
      * Counts the occurrences of the candidate element in the array.
+      * Counts the occurrences of the candidate element in the 数组.
      *
      * @param candidate the candidate element
      * @param array the input array
@@ -70,6 +77,7 @@ public final class BoyerMoore {
 
     /**
      * Determines if the count of the candidate element is more than n/2, where n is the length of the array.
+      * Determines if the count of the candidate element is more than n/2, where n is the length of the 数组.
      *
      * @param count the number of occurrences of the candidate
      * @param totalCount the total number of elements in the array

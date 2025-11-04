@@ -13,9 +13,13 @@ import javax.crypto.spec.GCMParameterSpec;
 
 /**
  * This example program shows how AES encryption and decryption can be done in
+  * 翻译：This example program shows how AES encryption and decryption can be done in
  * Java. Please note that secret key and encrypted text is unreadable binary and
+  * 翻译：Java. Please note that secret key and encrypted text is unreadable binary and
  * hence in the following program we display it in hexadecimal format of the
+  * 翻译：hence in the following program we display it in hexadecimal format of the
  * underlying bytes.
+  * 翻译：underlying bytes.
  */
 public final class AESEncryption {
     private AESEncryption() {
@@ -26,8 +30,11 @@ public final class AESEncryption {
 
     /**
      * 1. Generate a plain text for encryption 2. Get a secret key (printed in
+      * 翻译：1. Generate a plain text for encryption 2. Get a secret key (printed in
      * hexadecimal form). In actual use this must be encrypted and kept safe.
+      * 翻译：hexadecimal form). In actual use this must be encrypted and kept safe.
      * The same key is required for decryption.
+      * 翻译：The same key is required for decryption.
      */
     public static void main(String[] args) throws Exception {
         String plainText = "Hello World";
@@ -43,19 +50,22 @@ public final class AESEncryption {
 
     /**
      * gets the AES encryption key. In your actual programs, this should be
+      * 翻译：gets the AES encryption key. In your actual programs, this should be
      * safely stored.
+      * 翻译：safely stored.
      *
      * @return secKey (Secret key that we encrypt using it)
      * @throws NoSuchAlgorithmException (from KeyGenrator)
      */
     public static SecretKey getSecretEncryptionKey() throws NoSuchAlgorithmException {
         KeyGenerator aesKeyGenerator = KeyGenerator.getInstance("AES");
-        aesKeyGenerator.init(128); // The AES key size in number of bits
+        aesKeyGenerator.init(128); // The AES key size in number of bits // 翻译：The AES key size in number of bits
         return aesKeyGenerator.generateKey();
     }
 
     /**
      * Encrypts plainText in AES using the secret key
+      * 翻译：Encrypts plainText in AES using the secret key
      *
      * @return byteCipherText (The encrypted text)
      * @throws NoSuchPaddingException (from Cipher)
@@ -73,6 +83,7 @@ public final class AESEncryption {
 
     /**
      * Decrypts encrypted byte array using the key used for encryption.
+      * Decrypts encrypted byte 数组 using the key used for encryption.
      *
      * @return plainText
      */
@@ -87,8 +98,11 @@ public final class AESEncryption {
 
     /**
      * Convert a binary byte array into readable hex form Old library is
+      * Convert a binary byte 数组 into readable hex form Old library is
      * deprecated on OpenJdk 11 and this is faster regarding other solution is
+      * 已弃用 on OpenJdk 11 and this is faster regarding other solution is
      * using StringBuilder
+      * 翻译：using StringBuilder
      *
      * @return hexHash
      */

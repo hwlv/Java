@@ -5,16 +5,19 @@ import java.util.PriorityQueue;
 
 /**
  * A generic abstract class to compute the median of a dynamically growing stream of numbers.
+  * A generic abstract 类 to compute the median of a dynamically growing stream of numbers.
  *
  * @param <T> the number type, must extend Number and be Comparable
  *
  * Usage:
+  * 翻译：Usage:
  * Extend this class and implement {@code calculateAverage(T a, T b)} to define how averaging is done.
+  * Extend this 类 and implement {@code 计算Average(T a, T b)} to define how averaging is done.
  */
 public abstract class MedianOfRunningArray<T extends Number & Comparable<T>> {
 
-    private final PriorityQueue<T> maxHeap; // Lower half (max-heap)
-    private final PriorityQueue<T> minHeap; // Upper half (min-heap)
+    private final PriorityQueue<T> maxHeap; // Lower half (max-heap) // Lower half (max-堆)
+    private final PriorityQueue<T> minHeap; // Upper half (min-heap) // Upper half (min-堆)
 
     public MedianOfRunningArray() {
         this.maxHeap = new PriorityQueue<>(Collections.reverseOrder());
@@ -23,6 +26,7 @@ public abstract class MedianOfRunningArray<T extends Number & Comparable<T>> {
 
     /**
      * Inserts a new number into the data structure.
+      * 翻译：Inserts a new number into the data structure.
      *
      * @param element the number to insert
      */
@@ -38,6 +42,7 @@ public abstract class MedianOfRunningArray<T extends Number & Comparable<T>> {
 
     /**
      * Returns the median of the current elements.
+      * 翻译：Returns the median of the current elements.
      *
      * @return the median value
      * @throws IllegalArgumentException if no elements have been inserted
@@ -56,7 +61,9 @@ public abstract class MedianOfRunningArray<T extends Number & Comparable<T>> {
 
     /**
      * Calculates the average between two values.
+      * 翻译：Calculates the average between two values.
      * Concrete subclasses must define how averaging works (e.g., for Integer, Double, etc.).
+      * Concrete sub类es must define how averaging works (e.g., for Integer, Double, etc.).
      *
      * @param a first number
      * @param b second number
@@ -66,6 +73,7 @@ public abstract class MedianOfRunningArray<T extends Number & Comparable<T>> {
 
     /**
      * Balances the two heaps so that their sizes differ by at most 1.
+      * Balances the two 堆s so that their sizes differ by at most 1.
      */
     private void balanceHeapsIfNeeded() {
         if (maxHeap.size() > minHeap.size() + 1) {

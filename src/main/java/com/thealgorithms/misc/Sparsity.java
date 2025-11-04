@@ -2,13 +2,19 @@ package com.thealgorithms.misc;
 
 /**
  * Utility class for calculating the sparsity of a matrix.
+  * Utility 类 for calculating the sparsity of a matrix.
  * A matrix is considered sparse if a large proportion of its elements are zero.
+  * 翻译：A matrix is considered sparse if a large proportion of its elements are zero.
  * Typically, if more than 2/3 of the elements are zero, the matrix is considered sparse.
+  * 翻译：Typically, if more than 2/3 of the elements are zero, the matrix is considered sparse.
  *
  * Sparsity is defined as:
+  * 翻译：Sparsity is defined as:
  * sparsity = (number of zero elements) / (total number of elements)
+  * 翻译：sparsity = (number of zero elements) / (total number of elements)
  *
  * This can lead to significant computational optimizations.
+  * 翻译：This can lead to significant computational optimizations.
  */
 public final class Sparsity {
 
@@ -17,6 +23,7 @@ public final class Sparsity {
 
     /**
      * Calculates the sparsity of a given 2D matrix.
+      * 翻译：Calculates the sparsity of a given 2D matrix.
      *
      * @param matrix the input matrix
      * @return the sparsity value between 0 and 1

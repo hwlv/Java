@@ -2,8 +2,11 @@ package com.thealgorithms.ciphers;
 
 /**
  * A Java implementation of Caesar Cipher. /It is a type of substitution cipher
+  * 翻译：A Java implementation of Caesar Cipher. /It is a type of substitution cipher
  * in which each letter in the plaintext is replaced by a letter some fixed
+  * 翻译：in which each letter in the plaintext is replaced by a letter some fixed
  * number of positions down the alphabet. /
+  * 翻译：number of positions down the alphabet. /
  *
  * @author FAHRI YARDIMCI
  * @author khalil2535
@@ -15,7 +18,9 @@ public class Caesar {
 
     /**
      * Encrypt text by shifting every Latin char by add number shift for ASCII
+      * 翻译：Encrypt text by shifting every Latin char by add number shift for ASCII
      * Example : A + 1 -> B
+      * 翻译：Example : A + 1 -> B
      *
      * @return Encrypted message
      */
@@ -29,14 +34,14 @@ public class Caesar {
             //            int current = message.charAt(i); //using char to shift characters because
             //            ascii
             // is in-order latin alphabet
-            char current = message.charAt(i); // Java law : char + int = char
+            char current = message.charAt(i); // Java law : char + int = char // 翻译：Java law : char + int = char
 
             if (isCapitalLatinLetter(current)) {
                 current += shiftChar;
-                encoded.append((char) (current > 'Z' ? current - 26 : current)); // 26 = number of latin letters
+                encoded.append((char) (current > 'Z' ? current - 26 : current)); // 26 = number of latin letters // 翻译：26 = number of latin letters
             } else if (isSmallLatinLetter(current)) {
                 current += shiftChar;
-                encoded.append((char) (current > 'z' ? current - 26 : current)); // 26 = number of latin letters
+                encoded.append((char) (current > 'z' ? current - 26 : current)); // 26 = number of latin letters // 翻译：26 = number of latin letters
             } else {
                 encoded.append(current);
             }
@@ -46,7 +51,9 @@ public class Caesar {
 
     /**
      * Decrypt message by shifting back every Latin char to previous the ASCII
+      * 翻译：Decrypt message by shifting back every Latin char to previous the ASCII
      * Example : B - 1 -> A
+      * 翻译：Example : B - 1 -> A
      *
      * @return message
      */
@@ -60,10 +67,10 @@ public class Caesar {
             char current = encryptedMessage.charAt(i);
             if (isCapitalLatinLetter(current)) {
                 current -= shiftChar;
-                decoded.append((char) (current < 'A' ? current + 26 : current)); // 26 = number of latin letters
+                decoded.append((char) (current < 'A' ? current + 26 : current)); // 26 = number of latin letters // 翻译：26 = number of latin letters
             } else if (isSmallLatinLetter(current)) {
                 current -= shiftChar;
-                decoded.append((char) (current < 'a' ? current + 26 : current)); // 26 = number of latin letters
+                decoded.append((char) (current < 'a' ? current + 26 : current)); // 26 = number of latin letters // 翻译：26 = number of latin letters
             } else {
                 decoded.append(current);
             }

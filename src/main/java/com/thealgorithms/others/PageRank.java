@@ -4,23 +4,37 @@ import java.util.Scanner;
 
 /**
  * PageRank Algorithm Implementation
+  * 翻译：PageRank Algorithm Implementation
  *
  * <p>
  * The PageRank algorithm is used by Google Search to rank web pages in their
+  * The PageRank 算法 is used by Google Search to rank web pages in their
  * search engine
+  * 翻译：search engine
  * results. It was named after Larry Page, one of the founders of Google.
+  * 翻译：results. It was named after Larry Page, one of the founders of Google.
  * PageRank is a way of
+  * 翻译：PageRank is a way of
  * measuring the importance of website pages.
+  * 翻译：measuring the importance of website pages.
  *
  * <p>
  * Algorithm: 1. Initialize PageRank values for all pages to 1/N (where N is the
+  * 翻译：Algorithm: 1. Initialize PageRank values for all pages to 1/N (where N is the
  * total number
+  * 翻译：total number
  * of pages) 2. For each iteration: - For each page, calculate the new PageRank
+  * of pages) 2. For each 迭代: - For each page, 计算 the new PageRank
  * by summing the
+  * 翻译：by summing the
  * contributions from all incoming links - Apply the damping factor: PR(page) =
+  * 翻译：contributions from all incoming links - Apply the damping factor: PR(page) =
  * (1-d) + d *
+  * 翻译：(1-d) + d *
  * sum(PR(incoming_page) / outgoing_links(incoming_page)) 3. Repeat until
+  * 翻译：sum(PR(incoming_page) / outgoing_links(incoming_page)) 3. Repeat until
  * convergence
+  * 翻译：convergence
  *
  * @see <a href="https://en.wikipedia.org/wiki/PageRank">PageRank Algorithm</a>
  */
@@ -36,10 +50,12 @@ public final class PageRank {
 
     /**
      * Constructor to initialize PageRank with specified number of nodes
+      * Constructor to 初始化 PageRank with specified number of 节点s
      *
      * @param numberOfNodes the number of nodes/pages in the graph
      * @throws IllegalArgumentException if numberOfNodes is less than 1 or greater
      *                                  than MAX_NODES
+      * 翻译：than MAX_NODES
      */
     public PageRank(int numberOfNodes) {
         if (numberOfNodes < 1 || numberOfNodes > MAX_NODES) {
@@ -52,6 +68,7 @@ public final class PageRank {
 
     /**
      * Default constructor for interactive mode
+      * 翻译：Default constructor for interactive mode
      */
     public PageRank() {
         this.adjacencyMatrix = new int[MAX_NODES][MAX_NODES];
@@ -60,6 +77,7 @@ public final class PageRank {
 
     /**
      * Main method for interactive PageRank calculation
+      * Main 方法 for interactive PageRank calculation
      *
      * @param args command line arguments (not used)
      */
@@ -84,6 +102,7 @@ public final class PageRank {
 
     /**
      * Sets an edge in the adjacency matrix
+      * Sets an 边 in the adjacency matrix
      *
      * @param from  source node (1-indexed)
      * @param to    destination node (1-indexed)
@@ -91,7 +110,7 @@ public final class PageRank {
      */
     public void setEdge(int from, int to, int value) {
         if (from == to) {
-            adjacencyMatrix[from][to] = 0; // No self-loops
+            adjacencyMatrix[from][to] = 0; // No self-loops // 翻译：No self-loops
         } else {
             adjacencyMatrix[from][to] = value;
         }
@@ -99,6 +118,7 @@ public final class PageRank {
 
     /**
      * Sets the adjacency matrix for the graph
+      * Sets the adjacency matrix for the 图
      *
      * @param matrix the adjacency matrix (1-indexed)
      */
@@ -112,6 +132,7 @@ public final class PageRank {
 
     /**
      * Gets the PageRank value for a specific node
+      * Gets the PageRank value for a specific 节点
      *
      * @param node the node index (1-indexed)
      * @return the PageRank value
@@ -125,6 +146,7 @@ public final class PageRank {
 
     /**
      * Gets all PageRank values
+      * 翻译：Gets all PageRank values
      *
      * @return array of PageRank values (1-indexed)
      */
@@ -134,6 +156,7 @@ public final class PageRank {
 
     /**
      * Calculates PageRank using the default damping factor and iterations
+      * Calculates PageRank using the default damping factor and 迭代s
      *
      * @param totalNodes the total number of nodes
      * @return array of PageRank values
@@ -144,6 +167,7 @@ public final class PageRank {
 
     /**
      * Calculates PageRank with custom parameters
+      * Calculates PageRank with custom 参数eters
      *
      * @param totalNodes    the total number of nodes
      * @param dampingFactor the damping factor (typically 0.85)
@@ -174,6 +198,7 @@ public final class PageRank {
 
     /**
      * Validates input parameters for PageRank calculation
+      * Validates input 参数eters for PageRank calculation
      *
      * @param totalNodes    the total number of nodes
      * @param dampingFactor the damping factor
@@ -194,6 +219,7 @@ public final class PageRank {
 
     /**
      * Initializes PageRank values for all nodes
+      * Initializes PageRank values for all 节点s
      *
      * @param totalNodes      the total number of nodes
      * @param initialPageRank the initial PageRank value
@@ -212,6 +238,7 @@ public final class PageRank {
 
     /**
      * Performs the iterative PageRank calculation
+      * 翻译：Performs the iterative PageRank calculation
      *
      * @param totalNodes    the total number of nodes
      * @param dampingFactor the damping factor
@@ -233,6 +260,7 @@ public final class PageRank {
 
     /**
      * Stores current PageRank values in a temporary array
+      * Stores current PageRank values in a temporary 数组
      *
      * @param totalNodes the total number of nodes
      * @return temporary array with current PageRank values
@@ -248,6 +276,7 @@ public final class PageRank {
 
     /**
      * Calculates new PageRank values based on incoming links
+      * 翻译：Calculates new PageRank values based on incoming links
      *
      * @param totalNodes   the total number of nodes
      * @param tempPageRank temporary array with previous PageRank values
@@ -267,6 +296,7 @@ public final class PageRank {
 
     /**
      * Applies the damping factor to all PageRank values
+      * 翻译：Applies the damping factor to all PageRank values
      *
      * @param totalNodes    the total number of nodes
      * @param dampingFactor the damping factor
@@ -279,6 +309,7 @@ public final class PageRank {
 
     /**
      * Counts the number of outgoing links from a node
+      * Counts the number of outgoing links from a 节点
      *
      * @param node       the source node (1-indexed)
      * @param totalNodes total number of nodes
@@ -296,6 +327,7 @@ public final class PageRank {
 
     /**
      * Prints the PageRank values for all nodes
+      * Prints the PageRank values for all 节点s
      *
      * @param totalNodes the total number of nodes
      */

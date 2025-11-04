@@ -4,7 +4,9 @@ import java.util.Arrays;
 
 /**
  * The rail fence cipher (also called a zigzag cipher) is a classical type of transposition cipher.
+  * The rail fence cipher (also called a zigzag cipher) is a 类ical type of transposition cipher.
  * It derives its name from the manner in which encryption is performed, in analogy to a fence built with horizontal rails.
+  * 翻译：It derives its name from the manner in which encryption is performed, in analogy to a fence built with horizontal rails.
  * https://en.wikipedia.org/wiki/Rail_fence_cipher
  * @author https://github.com/Krounosity
  */
@@ -29,8 +31,8 @@ public class RailFenceCipher {
             Arrays.fill(strRail[i], '\n');
         }
 
-        int row = 0; // Start at the first row
-        int col = 0; // Start at the first column
+        int row = 0; // Start at the first row // 翻译：Start at the first row
+        int col = 0; // Start at the first column // 翻译：Start at the first column
 
         int i = 0;
 
@@ -47,7 +49,7 @@ public class RailFenceCipher {
 
             // Place the character in the current position of the rail matrix.
             strRail[row][col] = str.charAt(i);
-            col++; // Move to the next column.
+            col++; // Move to the next column. // 翻译：Move to the next column.
             // Move to the next row based on the direction.
             if (down) {
                 row++;
@@ -82,8 +84,8 @@ public class RailFenceCipher {
         // Create a 2D array to represent the rails (rows) and the length of the string (columns).
         char[][] strRail = new char[rails][str.length()];
 
-        int row = 0; // Start at the first row
-        int col = 0; // Start at the first column
+        int row = 0; // Start at the first row // 翻译：Start at the first row
+        int col = 0; // Start at the first column // 翻译：Start at the first column
 
         // Mark the pattern on the rail matrix using '*'.
         while (col < str.length()) {
@@ -98,7 +100,7 @@ public class RailFenceCipher {
 
             // Mark the current position in the rail matrix.
             strRail[row][col] = '*';
-            col++; // Move to the next column.
+            col++; // Move to the next column. // 翻译：Move to the next column.
             // Move to the next row based on the direction.
             if (down) {
                 row++;
@@ -107,7 +109,7 @@ public class RailFenceCipher {
             }
         }
 
-        int index = 0; // Index to track characters from the input string.
+        int index = 0; // Index to track characters from the input string. // Index to track characters from the input 字符串.
         // Fill the rail matrix with characters from the input string based on the marked pattern.
         for (int i = 0; i < rails; i++) {
             for (int j = 0; j < str.length(); j++) {
@@ -119,8 +121,8 @@ public class RailFenceCipher {
 
         // Construct the decrypted string by following the zigzag pattern.
         StringBuilder decryptedString = new StringBuilder();
-        row = 0; // Reset to the first row
-        col = 0; // Reset to the first column
+        row = 0; // Reset to the first row // 翻译：Reset to the first row
+        col = 0; // Reset to the first column // 翻译：Reset to the first column
 
         while (col < str.length()) {
             // Change direction to down when at the first row.
@@ -133,7 +135,7 @@ public class RailFenceCipher {
             }
             // Append the character from the rail matrix to the decrypted string.
             decryptedString.append(strRail[row][col]);
-            col++; // Move to the next column.
+            col++; // Move to the next column. // 翻译：Move to the next column.
             // Move to the next row based on the direction.
             if (down) {
                 row++;

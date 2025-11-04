@@ -4,19 +4,29 @@ import java.util.Scanner;
 
 /**
  * This file contains an implementation of BANKER'S ALGORITM Wikipedia:
+  * 翻译：This file contains an implementation of BANKER'S ALGORITM Wikipedia:
  * https://en.wikipedia.org/wiki/Banker%27s_algorithm
  *
  * The algorithm for finding out whether or not a system is in a safe state can
+  * The 算法 for finding out whether or not a system is in a safe state can
  * be described as follows: 1. Let Work and Finish be vectors of length ‘m’ and
+  * 翻译：be described as follows: 1. Let Work and Finish be vectors of length ‘m’ and
  * ‘n’ respectively. Initialize: Work= Available Finish [i]=false; for
+  * 翻译：‘n’ respectively. Initialize: Work= Available Finish [i]=false; for
  * i=1,2,……,n 2. Find an i such that both a) Finish [i]=false b) Need_i<=work
+  * 翻译：i=1,2,……,n 2. Find an i such that both a) Finish [i]=false b) Need_i<=work
  *
  * if no such i exists goto step (4) 3. Work=Work + Allocation_i Finish[i]= true
+  * 翻译：if no such i exists goto step (4) 3. Work=Work + Allocation_i Finish[i]= true
  * goto step(2) 4. If Finish[i]=true for all i, then the system is in safe
+  * 翻译：goto step(2) 4. If Finish[i]=true for all i, then the system is in safe
  * state.
+  * 翻译：state.
  *
  * Time Complexity: O(n*n*m) Space Complexity: O(n*m) where n = number of
+  * 翻译：Time Complexity: O(n*n*m) Space Complexity: O(n*m) where n = number of
  * processes and m = number of resources.
+  * 处理es and m = number of resources.
  *
  * @author AMRITESH ANAND (https://github.com/amritesh19)
  */
@@ -26,6 +36,7 @@ public final class BankersAlgorithm {
 
     /**
      * This method finds the need of each process
+      * 此方法 finds the need of each 处理
      */
     static void calculateNeed(int[][] needArray, int[][] maxArray, int[][] allocationArray, int totalProcess, int totalResources) {
         for (int i = 0; i < totalProcess; i++) {
@@ -37,14 +48,18 @@ public final class BankersAlgorithm {
 
     /**
      * This method find the system is in safe state or not
+      * 此方法 find the system is in safe state or not
      *
      * @param processes[] int array of processes (0...n-1), size = n
      * @param availableArray[] int array of number of instances of each
      * resource, size = m
+      * 翻译：resource, size = m
      * @param maxArray[][] int matrix(2-D array) of maximum demand of each
      * process in a system, size = n*m
+      * 处理 in a system, size = n*m
      * @param allocationArray[][] int matrix(2-D array) of the number of
      * resources of each type currently allocated to each process, size = n*m
+      * resources of each type currently allocated to each 处理, size = n*m
      * @param totalProcess number of total processes, n
      * @param totalResources number of total resources, m
      *
@@ -108,6 +123,7 @@ public final class BankersAlgorithm {
 
     /**
      * This is main method of Banker's Algorithm
+      * This is main 方法 of Banker's Algorithm
      */
     public static void main(String[] args) {
         int numberOfProcesses;

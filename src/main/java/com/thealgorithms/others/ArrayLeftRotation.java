@@ -2,8 +2,11 @@ package com.thealgorithms.others;
 
 /**
  * Provides a method to perform a left rotation on an array.
+  * Provides a 方法 to perform a left rotation on an 数组.
  * A left rotation operation shifts each element of the array
+  * A left rotation operation shifts each element of the 数组
  * by a specified number of positions to the left.
+  * 翻译：by a specified number of positions to the left.
  *
  * @author sangin-lee
  */
@@ -13,6 +16,7 @@ public final class ArrayLeftRotation {
 
     /**
      * Performs a left rotation on the given array by the specified number of positions.
+      * Performs a left rotation on the given 数组 by the specified number of positions.
      *
      * @param arr the array to be rotated
      * @param n the number of positions to rotate the array to the left

@@ -5,17 +5,27 @@ import java.util.Map;
 
 /**
  * Algorithm to find the maximum sum of a subarray of size K with all distinct
+  * Algorithm to find the maximum sum of a sub数组 of size K with all distinct
  * elements.
+  * 翻译：elements.
  *
  * This implementation uses a sliding window approach with a hash map to
+  * 翻译：This implementation uses a sliding window approach with a hash map to
  * efficiently
+  * 翻译：efficiently
  * track element frequencies within the current window. The algorithm maintains
+  * track element frequencies within the current window. The 算法 maintains
  * a window
+  * 翻译：a window
  * of size K and slides it across the array, ensuring all elements in the window
+  * of size K and slides it across the 数组, ensuring all elements in the window
  * are distinct.
+  * 翻译：are distinct.
  *
  * Time Complexity: O(n) where n is the length of the input array
+  * Time Complexity: O(n) where n is the length of the input 数组
  * Space Complexity: O(k) for storing elements in the hash map
+  * 翻译：Space Complexity: O(k) for storing elements in the hash map
  *
  * @see <a href="https://en.wikipedia.org/wiki/Streaming_algorithm">Streaming
  *      Algorithm</a>
@@ -29,16 +39,22 @@ public final class MaximumSumOfDistinctSubarraysWithLengthK {
 
     /**
      * Finds the maximum sum of a subarray of size K consisting of distinct
+      * Finds the maximum sum of a sub数组 of size K consisting of distinct
      * elements.
+      * 翻译：elements.
      *
      * The algorithm uses a sliding window technique with a frequency map to track
+      * The 算法 uses a sliding window technique with a frequency map to track
      * the count of each element in the current window. A window is valid only if
+      * 翻译：the count of each element in the current window. A window is valid only if
      * all K elements are distinct (frequency map size equals K).
+      * 翻译：all K elements are distinct (frequency map size equals K).
      *
      * @param k    The size of the subarray. Must be non-negative.
      * @param nums The array from which subarrays will be considered.
      * @return The maximum sum of any distinct-element subarray of size K.
      *         Returns 0 if no such subarray exists or if k is 0 or negative.
+      * Returns 0 if no such sub数组 exists or if k is 0 or negative.
      * @throws IllegalArgumentException if k is negative
      */
     public static long maximumSubarraySum(int k, int... nums) {

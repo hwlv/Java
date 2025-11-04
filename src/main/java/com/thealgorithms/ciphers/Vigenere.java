@@ -2,25 +2,40 @@ package com.thealgorithms.ciphers;
 
 /**
  * A Java implementation of the Vigenère Cipher.
+  * 翻译：A Java implementation of the Vigenère Cipher.
  *
  * The Vigenère Cipher is a polyalphabetic substitution cipher that uses a
+  * 翻译：The Vigenère Cipher is a polyalphabetic substitution cipher that uses a
  * keyword to shift letters in the plaintext by different amounts, depending
+  * 翻译：keyword to shift letters in the plaintext by different amounts, depending
  * on the corresponding character in the keyword. It wraps around the alphabet,
+  * 翻译：on the corresponding character in the keyword. It wraps around the alphabet,
  * ensuring the shifts are within 'A'-'Z' or 'a'-'z'.
+  * 翻译：ensuring the shifts are within 'A'-'Z' or 'a'-'z'.
  *
  * Non-alphabetic characters (like spaces, punctuation) are kept unchanged.
+  * 翻译：Non-alphabetic characters (like spaces, punctuation) are kept unchanged.
  *
  * Encryption Example:
+  * 翻译：Encryption Example:
  * - Plaintext: "Hello World!"
+  * 翻译：- Plaintext: "Hello World!"
  * - Key: "suchsecret"
+  * 翻译：- Key: "suchsecret"
  * - Encrypted Text: "Zynsg Yfvev!"
+  * 翻译：- Encrypted Text: "Zynsg Yfvev!"
  *
  * Decryption Example:
+  * 翻译：Decryption Example:
  * - Ciphertext: "Zynsg Yfvev!"
+  * 翻译：- Ciphertext: "Zynsg Yfvev!"
  * - Key: "suchsecret"
+  * 翻译：- Key: "suchsecret"
  * - Decrypted Text: "Hello World!"
+  * 翻译：- Decrypted Text: "Hello World!"
  *
  * Wikipedia Reference:
+  * 翻译：Wikipedia Reference:
  * <a href="https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher">Vigenère Cipher - Wikipedia</a>
  *
  * @author straiffix
@@ -30,13 +45,21 @@ public class Vigenere {
 
     /**
      * Encrypts a given message using the Vigenère Cipher with the specified key.
+      * 翻译：Encrypts a given message using the Vigenère Cipher with the specified key.
      * Steps:
+      * 翻译：Steps:
      * 1. Iterate over each character in the message.
+      * 翻译：1. Iterate over each character in the message.
      * 2. If the character is a letter, shift it by the corresponding character in the key.
+      * 翻译：2. If the character is a letter, shift it by the corresponding character in the key.
      * 3. Preserve the case of the letter.
+      * 翻译：3. Preserve the case of the letter.
      * 4. Preserve non-alphabetic characters.
+      * 翻译：4. Preserve non-alphabetic characters.
      * 5. Move to the next character in the key (cyclic).
+      * 翻译：5. Move to the next character in the key (cyclic).
      * 6. Return the encrypted message.
+      * 翻译：6. Return the encrypted message.
      *
      * @param message The plaintext message to encrypt.
      * @param key The keyword used for encryption.
@@ -68,13 +91,21 @@ public class Vigenere {
 
     /**
      * Decrypts a given message encrypted with the Vigenère Cipher using the specified key.
+      * 翻译：Decrypts a given message encrypted with the Vigenère Cipher using the specified key.
      * Steps:
+      * 翻译：Steps:
      * 1. Iterate over each character in the message.
+      * 翻译：1. Iterate over each character in the message.
      * 2. If the character is a letter, shift it back by the corresponding character in the key.
+      * 翻译：2. If the character is a letter, shift it back by the corresponding character in the key.
      * 3. Preserve the case of the letter.
+      * 翻译：3. Preserve the case of the letter.
      * 4. Preserve non-alphabetic characters.
+      * 翻译：4. Preserve non-alphabetic characters.
      * 5. Move to the next character in the key (cyclic).
+      * 翻译：5. Move to the next character in the key (cyclic).
      * 6. Return the decrypted message.
+      * 翻译：6. Return the decrypted message.
      *
      * @param message The encrypted message to decrypt.
      * @param key The keyword used for decryption.

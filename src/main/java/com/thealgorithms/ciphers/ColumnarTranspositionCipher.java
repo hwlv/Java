@@ -4,6 +4,7 @@ import java.util.Objects;
 
 /**
  * Columnar Transposition Cipher Encryption and Decryption.
+  * 翻译：Columnar Transposition Cipher Encryption and Decryption.
  *
  * @author <a href="https://github.com/freitzzz">freitzzz</a>
  */
@@ -21,11 +22,13 @@ public final class ColumnarTranspositionCipher {
 
     /**
      * Encrypts a certain String with the Columnar Transposition Cipher Rule
+      * 翻译：Encrypts a certain String with the Columnar Transposition Cipher Rule
      *
      * @param word Word being encrypted
      * @param keyword String with keyword being used
      * @return a String with the word encrypted by the Columnar Transposition
      * Cipher Rule
+      * 翻译：Cipher Rule
      */
     public static String encrypt(final String word, final String keyword) {
         ColumnarTranspositionCipher.keyword = keyword;
@@ -43,13 +46,16 @@ public final class ColumnarTranspositionCipher {
 
     /**
      * Encrypts a certain String with the Columnar Transposition Cipher Rule
+      * 翻译：Encrypts a certain String with the Columnar Transposition Cipher Rule
      *
      * @param word Word being encrypted
      * @param keyword String with keyword being used
      * @param abecedarium String with the abecedarium being used. null for
      * default one
+      * 翻译：default one
      * @return a String with the word encrypted by the Columnar Transposition
      * Cipher Rule
+      * 翻译：Cipher Rule
      */
     public static String encrypt(String word, String keyword, String abecedarium) {
         ColumnarTranspositionCipher.keyword = keyword;
@@ -68,10 +74,13 @@ public final class ColumnarTranspositionCipher {
 
     /**
      * Decrypts a certain encrypted String with the Columnar Transposition
+      * 翻译：Decrypts a certain encrypted String with the Columnar Transposition
      * Cipher Rule
+      * 翻译：Cipher Rule
      *
      * @return a String decrypted with the word encrypted by the Columnar
      * Transposition Cipher Rule
+      * 翻译：Transposition Cipher Rule
      */
     public static String decrypt() {
         StringBuilder wordDecrypted = new StringBuilder();
@@ -85,10 +94,13 @@ public final class ColumnarTranspositionCipher {
 
     /**
      * Builds a table with the word to be encrypted in rows by the Columnar
+      * 翻译：Builds a table with the word to be encrypted in rows by the Columnar
      * Transposition Cipher Rule
+      * 翻译：Transposition Cipher Rule
      *
      * @return An Object[][] with the word to be encrypted filled in rows and
      * columns
+      * 翻译：columns
      */
     private static Object[][] tableBuilder(String word) {
         Object[][] table = new Object[numberOfRows(word) + 1][keyword.length()];
@@ -111,10 +123,13 @@ public final class ColumnarTranspositionCipher {
 
     /**
      * Determines the number of rows the table should have regarding the
+      * 翻译：Determines the number of rows the table should have regarding the
      * Columnar Transposition Cipher Rule
+      * 翻译：Columnar Transposition Cipher Rule
      *
      * @return an int with the number of rows that the table should have in
      * order to respect the Columnar Transposition Cipher Rule.
+      * 翻译：order to respect the Columnar Transposition Cipher Rule.
      */
     private static int numberOfRows(String word) {
         if (word.length() % keyword.length() != 0) {
@@ -175,6 +190,7 @@ public final class ColumnarTranspositionCipher {
 
     /**
      * Creates an abecedarium with all available ascii values.
+      * 翻译：Creates an abecedarium with all available ascii values.
      */
     private static void abecedariumBuilder() {
         StringBuilder t = new StringBuilder();

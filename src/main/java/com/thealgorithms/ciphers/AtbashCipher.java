@@ -2,21 +2,31 @@ package com.thealgorithms.ciphers;
 
 /**
  * The Atbash cipher is a classic substitution cipher that substitutes each letter
+  * The Atbash cipher is a 类ic substitution cipher that substitutes each letter
  * with its opposite letter in the alphabet.
+  * 翻译：with its opposite letter in the alphabet.
  *
  * For example:
+  * 翻译：For example:
  * - 'A' becomes 'Z', 'B' becomes 'Y', 'C' becomes 'X', and so on.
+  * 翻译：- 'A' becomes 'Z', 'B' becomes 'Y', 'C' becomes 'X', and so on.
  * - Similarly, 'a' becomes 'z', 'b' becomes 'y', and so on.
+  * 翻译：- Similarly, 'a' becomes 'z', 'b' becomes 'y', and so on.
  *
  * The cipher works identically for both uppercase and lowercase letters.
+  * 翻译：The cipher works identically for both uppercase and lowercase letters.
  * Non-alphabetical characters remain unchanged in the output.
+  * 翻译：Non-alphabetical characters remain unchanged in the output.
  *
  * This cipher is symmetric, meaning that applying the cipher twice will return
+  * This cipher is symmetric, meaning that applying the cipher twice will 返回
  * the original text. Therefore, the same function is used for both encryption and decryption.
+  * the original text. Therefore, the same 函数 is used for both encryption and decryption.
  *
  * <p>Usage Example:</p>
  * <pre>
  * AtbashCipher cipher = new AtbashCipher("Hello World!");
+  * 翻译：AtbashCipher cipher = new AtbashCipher("Hello World!");
  * String encrypted = cipher.convert(); // Output: "Svool Dliow!"
  * </pre>
  *
@@ -32,6 +42,7 @@ public class AtbashCipher {
 
     /**
      * Constructor with a string parameter.
+      * Constructor with a 字符串 参数eter.
      *
      * @param str The string to be converted using the Atbash cipher
      */
@@ -41,6 +52,7 @@ public class AtbashCipher {
 
     /**
      * Returns the current string set for conversion.
+      * Returns the current 字符串 set for con版本.
      *
      * @return The string to be converted
      */
@@ -50,6 +62,7 @@ public class AtbashCipher {
 
     /**
      * Sets the string to be converted using the Atbash cipher.
+      * Sets the 字符串 to be converted using the Atbash cipher.
      *
      * @param str The new string to convert
      */
@@ -59,6 +72,7 @@ public class AtbashCipher {
 
     /**
      * Checks if a character is uppercase.
+      * 翻译：Checks if a character is uppercase.
      *
      * @param ch The character to check
      * @return {@code true} if the character is uppercase, {@code false} otherwise
@@ -69,6 +83,7 @@ public class AtbashCipher {
 
     /**
      * Checks if a character is lowercase.
+      * 翻译：Checks if a character is lowercase.
      *
      * @param ch The character to check
      * @return {@code true} if the character is lowercase, {@code false} otherwise
@@ -79,8 +94,11 @@ public class AtbashCipher {
 
     /**
      * Converts the input string using the Atbash cipher.
+      * Converts the input 字符串 using the Atbash cipher.
      * Alphabetic characters are substituted with their opposite in the alphabet,
+      * 翻译：Alphabetic characters are substituted with their opposite in the alphabet,
      * while non-alphabetic characters remain unchanged.
+      * 翻译：while non-alphabetic characters remain unchanged.
      *
      * @return The converted string after applying the Atbash cipher
      */

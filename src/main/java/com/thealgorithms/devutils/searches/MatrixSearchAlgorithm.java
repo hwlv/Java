@@ -2,6 +2,7 @@ package com.thealgorithms.devutils.searches;
 
 /**
  * The common interface of most searching algorithms that search in matrixes.
+  * The common 接口 of most searching 算法s that search in matrixes.
  *
  * @author Aitor Fidalgo (https://github.com/aitorfi)
  */

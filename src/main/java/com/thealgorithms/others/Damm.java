@@ -4,12 +4,19 @@ import java.util.Objects;
 
 /**
  * Damm algorithm is a check digit algorithm that detects all single-digit
+  * Damm 算法 is a check digit 算法 that detects all single-digit
  * errors and all adjacent transposition errors. It was presented by H. Michael
+  * 翻译：errors and all adjacent transposition errors. It was presented by H. Michael
  * Damm in 2004. Essential part of the algorithm is a quasigroup of order 10
+  * Damm in 2004. Essential part of the 算法 is a quasigroup of order 10
  * (i.e. having a 10 × 10 Latin square as the body of its operation table) with
+  * 翻译：(i.e. having a 10 × 10 Latin square as the body of its operation table) with
  * the special feature of being weakly totally anti-symmetric. Damm revealed
+  * 翻译：the special feature of being weakly totally anti-symmetric. Damm revealed
  * several methods to create totally anti-symmetric quasigroups of order 10 and
+  * several 方法s to create totally anti-symmetric quasigroups of order 10 and
  * gave some examples in his doctoral dissertation.
+  * 翻译：gave some examples in his doctoral dissertation.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Damm_algorithm">Wiki. Damm
  * algorithm</a>
@@ -20,10 +27,15 @@ public final class Damm {
 
     /**
      * Weakly totally anti-symmetric quasigroup of order 10. This table is not
+      * 翻译：Weakly totally anti-symmetric quasigroup of order 10. This table is not
      * the only possible realisation of weak totally anti-symmetric quasigroup
+      * 翻译：the only possible realisation of weak totally anti-symmetric quasigroup
      * but the most common one (taken from Damm doctoral dissertation). All
+      * 翻译：but the most common one (taken from Damm doctoral dissertation). All
      * zeros lay on the diagonal because it simplifies the check digit
+      * 翻译：zeros lay on the diagonal because it simplifies the check digit
      * calculation.
+      * 翻译：calculation.
      */
     private static final byte[][] DAMM_TABLE = {
         {0, 3, 1, 7, 5, 9, 8, 6, 4, 2},
@@ -40,11 +52,13 @@ public final class Damm {
 
     /**
      * Check input digits by Damm algorithm.
+      * Check input digits by Damm 算法.
      *
      * @param digits input to check
      * @return true if check was successful, false otherwise
      * @throws IllegalArgumentException if input parameter contains not only
      * digits
+      * 翻译：digits
      * @throws NullPointerException if input is null
      */
     public static boolean dammCheck(String digits) {
@@ -61,12 +75,15 @@ public final class Damm {
 
     /**
      * Calculate check digit for initial digits and add it tho the last
+      * 翻译：Calculate check digit for initial digits and add it tho the last
      * position.
+      * 翻译：position.
      *
      * @param initialDigits initial value
      * @return digits with the checksum in the last position
      * @throws IllegalArgumentException if input parameter contains not only
      * digits
+      * 翻译：digits
      * @throws NullPointerException if input is null
      */
     public static String addDammChecksum(String initialDigits) {

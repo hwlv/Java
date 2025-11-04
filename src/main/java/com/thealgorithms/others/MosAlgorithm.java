@@ -5,14 +5,21 @@ import java.util.Comparator;
 
 /**
  * Mo's Algorithm (Square Root Decomposition) for offline range queries
+  * 翻译：Mo's Algorithm (Square Root Decomposition) for offline range queries
  *
  * Mo's Algorithm is used to answer range queries efficiently when:
+  * 翻译：Mo's Algorithm is used to answer range queries efficiently when:
  * 1. Queries can be processed offline (all queries known beforehand)
+  * 1. Queries can be 处理ed offline (all queries known beforehand)
  * 2. We can efficiently add/remove elements from current range
+  * 翻译：2. We can efficiently add/remove elements from current range
  * 3. The problem has optimal substructure for range operations
+  * 翻译：3. The problem has optimal substructure for range operations
  *
  * Time Complexity: O((N + Q) * sqrt(N)) where N = array size, Q = number of queries
+  * Time Complexity: O((N + Q) * sqrt(N)) where N = 数组 size, Q = number of queries
  * Space Complexity: O(N + Q)
+  * 翻译：Space Complexity: O(N + Q)
  *
  * @see <a href="https://www.geeksforgeeks.org/dsa/mos-algorithm-query-square-root-decomposition-set-1-introduction/">Mo's Algorithm</a>
  * @author BEASTSHRIRAM
@@ -21,12 +28,13 @@ public final class MosAlgorithm {
 
     /**
      * Query structure to store range queries
+      * 翻译：Query structure to store range queries
      */
     public static class Query {
         public final int left;
         public final int right;
-        public final int index; // Original index of query
-        public int result; // Result of the query
+        public final int index; // Original index of query // 翻译：Original index of query
+        public int result; // Result of the query // 翻译：Result of the query
 
         public Query(int left, int right, int index) {
             this.left = left;
@@ -42,6 +50,7 @@ public final class MosAlgorithm {
 
     /**
      * Solves range sum queries using Mo's Algorithm
+      * 翻译：Solves range sum queries using Mo's Algorithm
      *
      * @param arr the input array
      * @param queries array of queries to process
@@ -106,7 +115,9 @@ public final class MosAlgorithm {
 
     /**
      * Solves range frequency queries using Mo's Algorithm
+      * 翻译：Solves range frequency queries using Mo's Algorithm
      * Example: Count occurrences of a specific value in range [L, R]
+      * 翻译：Example: Count occurrences of a specific value in range [L, R]
      *
      * @param arr the input array
      * @param queries array of queries to process
@@ -178,7 +189,9 @@ public final class MosAlgorithm {
 
     /**
      * Comparator for Mo's Algorithm query ordering
+      * 翻译：Comparator for Mo's Algorithm query ordering
      * Queries are sorted by block of left endpoint, then by right endpoint
+      * 翻译：Queries are sorted by block of left endpoint, then by right endpoint
      */
     private static class MoComparator implements Comparator<Query> {
         private final int blockSize;
@@ -208,6 +221,7 @@ public final class MosAlgorithm {
 
     /**
      * Demo method showing usage of Mo's Algorithm
+      * Demo 方法 showing usage of Mo's Algorithm
      *
      * @param args command line arguments
      */
@@ -216,10 +230,10 @@ public final class MosAlgorithm {
         int[] arr = {1, 3, 5, 2, 7, 6, 3, 1, 4, 8};
 
         Query[] queries = {
-            new Query(0, 2, 0), // Sum of elements from index 0 to 2: 1+3+5 = 9
-            new Query(1, 4, 1), // Sum of elements from index 1 to 4: 3+5+2+7 = 17
-            new Query(2, 6, 2), // Sum of elements from index 2 to 6: 5+2+7+6+3 = 23
-            new Query(3, 8, 3) // Sum of elements from index 3 to 8: 2+7+6+3+1+4 = 23
+            new Query(0, 2, 0), // Sum of elements from index 0 to 2: 1+3+5 = 9 // 翻译：Sum of elements from index 0 to 2: 1+3+5 = 9
+            new Query(1, 4, 1), // Sum of elements from index 1 to 4: 3+5+2+7 = 17 // 翻译：Sum of elements from index 1 to 4: 3+5+2+7 = 17
+            new Query(2, 6, 2), // Sum of elements from index 2 to 6: 5+2+7+6+3 = 23 // 翻译：Sum of elements from index 2 to 6: 5+2+7+6+3 = 23
+            new Query(3, 8, 3) // Sum of elements from index 3 to 8: 2+7+6+3+1+4 = 23 // 翻译：Sum of elements from index 3 to 8: 2+7+6+3+1+4 = 23
         };
 
         System.out.println("Array: " + Arrays.toString(arr));
@@ -240,9 +254,9 @@ public final class MosAlgorithm {
         // Example: Range frequency queries
         System.out.println("\nRange Frequency Queries (count of value 3):");
         Query[] freqQueries = {
-            new Query(0, 5, 0), // Count of 3 in range [0, 5]: 1 occurrence
-            new Query(2, 8, 1), // Count of 3 in range [2, 8]: 2 occurrences
-            new Query(6, 9, 2) // Count of 3 in range [6, 9]: 1 occurrence
+            new Query(0, 5, 0), // Count of 3 in range [0, 5]: 1 occurrence // 翻译：Count of 3 in range [0, 5]: 1 occurrence
+            new Query(2, 8, 1), // Count of 3 in range [2, 8]: 2 occurrences // 翻译：Count of 3 in range [2, 8]: 2 occurrences
+            new Query(6, 9, 2) // Count of 3 in range [6, 9]: 1 occurrence // 翻译：Count of 3 in range [6, 9]: 1 occurrence
         };
 
         // Store original frequency queries for display

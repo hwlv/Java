@@ -2,7 +2,9 @@ package com.thealgorithms.others;
 
 /**
  * *
+  * 翻译：*
  * A pseudorandom number generator.
+  * 翻译：A pseudorandom number generator.
  *
  * @author Tobias Carryer
  * @date October 10, 2017
@@ -16,13 +18,17 @@ public class LinearCongruentialGenerator {
 
     /**
      * *
+      * 翻译：*
      * These parameters are saved and used when nextNumber() is called. The
+      * These 参数eters are saved and used when nextNumber() is called. The
      * current timestamp in milliseconds is used as the seed.
+      * 翻译：current timestamp in milliseconds is used as the seed.
      *
      * @param multiplier
      * @param increment
      * @param modulo The maximum number that can be generated (exclusive). A
      * common value is 2^32.
+      * 翻译：common value is 2^32.
      */
     public LinearCongruentialGenerator(double multiplier, double increment, double modulo) {
         this(System.currentTimeMillis(), multiplier, increment, modulo);
@@ -30,13 +36,16 @@ public class LinearCongruentialGenerator {
 
     /**
      * *
+      * 翻译：*
      * These parameters are saved and used when nextNumber() is called.
+      * These 参数eters are saved and used when nextNumber() is called.
      *
      * @param seed
      * @param multiplier
      * @param increment
      * @param modulo The maximum number that can be generated (exclusive). A
      * common value is 2^32.
+      * 翻译：common value is 2^32.
      */
     public LinearCongruentialGenerator(double seed, double multiplier, double increment, double modulo) {
         this.previousValue = seed;
@@ -47,7 +56,9 @@ public class LinearCongruentialGenerator {
 
     /**
      * The smallest number that can be generated is zero. The largest number
+      * The smallest number that can be 生成d is zero. The largest number
      * that can be generated is modulo-1. modulo is set in the constructor.
+      * that can be 生成d is modulo-1. modulo is set in the constructor.
      *
      * @return a pseudorandom number.
      */

@@ -2,6 +2,7 @@ package com.thealgorithms.ciphers;
 
 /*
  * Java program for Blowfish Algorithm
+  * 翻译：Java program for Blowfish Algorithm
  * Wikipedia: https://en.wikipedia.org/wiki/Blowfish_(cipher)
  *
  * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
@@ -1073,6 +1074,7 @@ public class Blowfish {
 
     /**
      * This method returns binary representation of the hexadecimal number passed as parameter
+      * 此方法 返回s binary representation of the hexadecimal number passed as 参数eter
      *
      * @param hex Number for which binary representation is required
      * @return String object which is a binary representation of the hex number passed as parameter
@@ -1096,10 +1098,12 @@ public class Blowfish {
 
     /**
      * This method returns hexadecimal representation of the binary number passed as parameter
+      * 此方法 返回s hexadecimal representation of the binary number passed as 参数eter
      *
      * @param binary Number for which hexadecimal representation is required
      * @return String object which is a hexadecimal representation of the binary number passed as
      *     parameter
+      * 参数eter
      */
     private String binToHex(String binary) {
         long num = Long.parseUnsignedLong(binary, 2);
@@ -1113,7 +1117,9 @@ public class Blowfish {
 
     /**
      * This method returns a string obtained by XOR-ing two strings of same length passed a method
+      * 此方法 返回s a 字符串 obtained by XOR-ing two 字符串s of same length passed a 方法
      * parameters
+      * 参数eters
      *
      * @param String a and b are string objects which will be XORed and are to be of same length
      * @return String object obtained by XOR operation on String a and String b
@@ -1131,11 +1137,14 @@ public class Blowfish {
 
     /**
      * This method returns addition of two hexadecimal numbers passed as parameters and moded with
+      * 此方法 返回s addition of two hexadecimal numbers passed as 参数eters and moded with
      * 2^32
+      * 翻译：2^32
      *
      * @param String a and b are hexadecimal numbers
      * @return String object which is a is addition that is then moded with 2^32 of hex numbers
      *     passed as parameters
+      * passed as 参数eters
      */
     private String addBin(String a, String b) {
         String ans = "";
@@ -1196,7 +1205,9 @@ public class Blowfish {
 
     /**
      * This method returns cipher text for the plaintext passed as the first parameter generated
+      * 此方法 返回s cipher text for the plaintext passed as the first 参数eter 生成d
      * using the key passed as the second parameter
+      * using the key passed as the second 参数eter
      *
      * @param String plainText is the text which is to be encrypted
      * @param String key is the key which is to be used for generating cipher text
@@ -1220,7 +1231,9 @@ public class Blowfish {
 
     /**
      * This method returns plaintext for the ciphertext passed as the first parameter decoded
+      * 此方法 返回s plaintext for the ciphertext passed as the first 参数eter decoded
      * using the key passed as the second parameter
+      * using the key passed as the second 参数eter
      *
      * @param String ciphertext is the text which is to be decrypted
      * @param String key is the key which is to be used for generating cipher text

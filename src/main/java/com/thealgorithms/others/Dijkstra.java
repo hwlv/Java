@@ -6,18 +6,26 @@ import java.util.NavigableSet;
 import java.util.TreeSet;
 /**
  * Dijkstra's algorithm,is a graph search algorithm that solves the
+  * Dijkstra's 算法,is a 图 search 算法 that solves the
  * single-source shortest path problem for a graph with nonnegative edge path
+  * single-source shortest path problem for a 图 with nonnegative 边 path
  * costs, producing a shortest path tree.
+  * costs, producing a shortest path 树.
  *
  * <p>
  * NOTE: The inputs to Dijkstra's algorithm are a directed and weighted graph
+  * NOTE: The inputs to Dijkstra's 算法 are a directed and weighted 图
  * consisting of 2 or more nodes, generally represented by an adjacency matrix
+  * consisting of 2 or more 节点s, generally represented by an adjacency matrix
  * or list, and a start node.
+  * or 列表, and a start 节点.
  *
  * <p>
  * Original source of code:
+  * 翻译：Original source of code:
  * https://rosettacode.org/wiki/Dijkstra%27s_algorithm#Java Also most of the
  * comments are from RosettaCode.
+  * 翻译：comments are from RosettaCode.
  */
 public final class Dijkstra {
     private Dijkstra() {
@@ -42,6 +50,7 @@ public final class Dijkstra {
 
     /**
      * main function Will run the code with "GRAPH" that was defined above.
+      * main 函数 Will run the code with "GRAPH" that was defined above.
      */
     public static void main(String[] args) {
         Graph g = new Graph(GRAPH);
@@ -59,6 +68,7 @@ class Graph {
 
     /**
      * One edge of the graph (only used by Graph constructor)
+      * One 边 of the 图 (only used by Graph constructor)
      */
     public static class Edge {
 
@@ -75,6 +85,7 @@ class Graph {
 
     /**
      * One vertex of the graph, complete with mappings to neighbouring vertices
+      * One 顶点 of the 图, complete with mappings to neighbouring vertices
      */
     public static class Vertex implements Comparable<Vertex> {
 
@@ -151,6 +162,7 @@ class Graph {
 
     /**
      * Builds a graph from a set of edges
+      * Builds a 图 from a set of 边s
      */
     Graph(Edge[] edges) {
         graph = new HashMap<>(edges.length);
@@ -175,6 +187,7 @@ class Graph {
 
     /**
      * Runs dijkstra using a specified source vertex
+      * Runs dijkstra using a specified source 顶点
      */
     public void dijkstra(String startName) {
         if (!graph.containsKey(startName)) {
@@ -196,6 +209,7 @@ class Graph {
 
     /**
      * Implementation of dijkstra's algorithm using a binary heap.
+      * Implementation of dijkstra's 算法 using a binary 堆.
      */
     private void dijkstra(final NavigableSet<Vertex> q) {
         Vertex u;
@@ -204,15 +218,15 @@ class Graph {
             // vertex with shortest distance (first iteration will return source)
             u = q.pollFirst();
             if (u.dist == Integer.MAX_VALUE) {
-                break; // we can ignore u (and any other remaining vertices) since they are
+                break; // we can ignore u (and any other remaining vertices) since they are // we can ignore u (and any other remaining vertices) 起始版本 they are
                        // unreachable
             }
             // look at distances to each neighbour
             for (Map.Entry<Vertex, Integer> a : u.neighbours.entrySet()) {
-                v = a.getKey(); // the neighbour in this iteration
+                v = a.getKey(); // the neighbour in this iteration // the neighbour in this 迭代
 
                 final int alternateDist = u.dist + a.getValue();
-                if (alternateDist < v.dist) { // shorter path to neighbour found
+                if (alternateDist < v.dist) { // shorter path to neighbour found // 翻译：shorter path to neighbour found
                     q.remove(v);
                     v.dist = alternateDist;
                     v.previous = u;
@@ -224,6 +238,7 @@ class Graph {
 
     /**
      * Prints a path from the source to the specified vertex
+      * Prints a path from the source to the specified 顶点
      */
     public void printPath(String endName) {
         if (!graph.containsKey(endName)) {
@@ -237,7 +252,9 @@ class Graph {
 
     /**
      * Prints the path from the source to every vertex (output order is not
+      * Prints the path from the source to every 顶点 (output order is not
      * guaranteed)
+      * 翻译：guaranteed)
      */
     public void printAllPaths() {
         for (Vertex v : graph.values()) {

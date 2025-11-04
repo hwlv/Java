@@ -4,9 +4,13 @@ import java.util.ArrayList;
 
 /**
  * The {@code SkylineProblem} class is used to solve the skyline problem using a
+  * The {@code SkylineProblem} 类 is used to solve the skyline problem using a
  * divide-and-conquer approach.
+  * 翻译：divide-and-conquer approach.
  * It reads input for building data, processes it to find the skyline, and
+  * It reads input for building data, 处理es it to find the skyline, and
  * prints the skyline.
+  * 翻译：prints the skyline.
  */
 public class SkylineProblem {
 
@@ -15,7 +19,9 @@ public class SkylineProblem {
 
     /**
      * Adds a building with the given left, height, and right values to the
+      * 翻译：Adds a building with the given left, height, and right values to the
      * buildings list.
+      * buildings 列表.
      *
      * @param left   The left x-coordinate of the building.
      * @param height The height of the building.
@@ -27,7 +33,9 @@ public class SkylineProblem {
 
     /**
      * Computes the skyline for a range of buildings using the divide-and-conquer
+      * 翻译：Computes the skyline for a range of buildings using the divide-and-conquer
      * strategy.
+      * 翻译：strategy.
      *
      * @param start The starting index of the buildings to process.
      * @param end   The ending index of the buildings to process.
@@ -38,19 +46,20 @@ public class SkylineProblem {
         if (start == end) {
             ArrayList<Skyline> list = new ArrayList<>();
             list.add(new Skyline(building[start].left, building[start].height));
-            list.add(new Skyline(building[end].right, 0)); // Add the end of the building
+            list.add(new Skyline(building[end].right, 0)); // Add the end of the building // 翻译：Add the end of the building
             return list;
         }
 
         int mid = (start + end) / 2;
 
-        ArrayList<Skyline> sky1 = this.findSkyline(start, mid); // Find the skyline of the left half
-        ArrayList<Skyline> sky2 = this.findSkyline(mid + 1, end); // Find the skyline of the right half
-        return this.mergeSkyline(sky1, sky2); // Merge the two skylines
+        ArrayList<Skyline> sky1 = this.findSkyline(start, mid); // Find the skyline of the left half // 翻译：Find the skyline of the left half
+        ArrayList<Skyline> sky2 = this.findSkyline(mid + 1, end); // Find the skyline of the right half // 翻译：Find the skyline of the right half
+        return this.mergeSkyline(sky1, sky2); // Merge the two skylines // 翻译：Merge the two skylines
     }
 
     /**
      * Merges two skylines (sky1 and sky2) into one combined skyline.
+      * 翻译：Merges two skylines (sky1 and sky2) into one combined skyline.
      *
      * @param sky1 The first skyline list.
      * @param sky2 The second skyline list.
@@ -111,6 +120,7 @@ public class SkylineProblem {
 
     /**
      * A class representing a point in the skyline with its x-coordinate and height.
+      * A 类 representing a point in the skyline with its x-coordinate and height.
      */
     public class Skyline {
         public int coordinates;
@@ -118,6 +128,7 @@ public class SkylineProblem {
 
         /**
          * Constructor for the {@code Skyline} class.
+          * Constructor for the {@code Skyline} 类.
          *
          * @param coordinates The x-coordinate of the skyline point.
          * @param height      The height of the skyline at the given coordinate.
@@ -130,7 +141,9 @@ public class SkylineProblem {
 
     /**
      * A class representing a building with its left, height, and right
+      * A 类 representing a building with its left, height, and right
      * x-coordinates.
+      * 翻译：x-coordinates.
      */
     public class Building {
         public int left;
@@ -139,6 +152,7 @@ public class SkylineProblem {
 
         /**
          * Constructor for the {@code Building} class.
+          * Constructor for the {@code Building} 类.
          *
          * @param left   The left x-coordinate of the building.
          * @param height The height of the building.

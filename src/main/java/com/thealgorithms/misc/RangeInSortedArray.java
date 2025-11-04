@@ -2,7 +2,9 @@ package com.thealgorithms.misc;
 
 /**
  * Utility class for operations to find the range of occurrences of a key
+  * Utility 类 for operations to find the range of occurrences of a key
  * in a sorted (non-decreasing) array, and to count elements less than or equal to a given key.
+  * in a sorted (non-decreasing) 数组, and to count elements less than or equal to a given key.
  */
 public final class RangeInSortedArray {
 
@@ -11,23 +13,28 @@ public final class RangeInSortedArray {
 
     /**
      * Finds the first and last occurrence indices of the key in a sorted array.
+      * Finds the first and last occurrence indices of the key in a sorted 数组.
      *
      * @param nums sorted array of integers (non-decreasing order)
      * @param key the target value to search for
      * @return int array of size two where
      *         - index 0 is the first occurrence of key,
+      * 翻译：- index 0 is the first occurrence of key,
      *         - index 1 is the last occurrence of key,
+      * 翻译：- index 1 is the last occurrence of key,
      *         or [-1, -1] if the key does not exist in the array.
+      * or [-1, -1] if the key does not exist in the 数组.
      */
     public static int[] sortedRange(int[] nums, int key) {
         int[] range = new int[] {-1, -1};
-        alteredBinSearchIter(nums, key, 0, nums.length - 1, range, true); // find left boundary
-        alteredBinSearchIter(nums, key, 0, nums.length - 1, range, false); // find right boundary
+        alteredBinSearchIter(nums, key, 0, nums.length - 1, range, true); // find left boundary // 翻译：find left boundary
+        alteredBinSearchIter(nums, key, 0, nums.length - 1, range, false); // find right boundary // 翻译：find right boundary
         return range;
     }
 
     /**
      * Recursive altered binary search to find either the leftmost or rightmost occurrence of a key.
+      * 翻译：Recursive altered binary search to find either the leftmost or rightmost occurrence of a key.
      *
      * @param nums the sorted array
      * @param key the target to find
@@ -64,6 +71,7 @@ public final class RangeInSortedArray {
 
     /**
      * Iterative altered binary search to find either the leftmost or rightmost occurrence of a key.
+      * 翻译：Iterative altered binary search to find either the leftmost or rightmost occurrence of a key.
      *
      * @param nums the sorted array
      * @param key the target to find
@@ -99,6 +107,7 @@ public final class RangeInSortedArray {
 
     /**
      * Counts the number of elements strictly less than the given key.
+      * 翻译：Counts the number of elements strictly less than the given key.
      *
      * @param nums sorted array
      * @param key the key to compare
@@ -110,6 +119,7 @@ public final class RangeInSortedArray {
 
     /**
      * Helper method using binary search to count elements less than or equal to the key.
+      * Helper 方法 using binary search to count elements less than or equal to the key.
      *
      * @param nums sorted array
      * @param key the key to compare
@@ -125,7 +135,7 @@ public final class RangeInSortedArray {
                 right = mid - 1;
             } else {
                 // nums[mid] <= key
-                count = mid + 1; // all elements from 0 to mid inclusive are <= key
+                count = mid + 1; // all elements from 0 to mid inclusive are <= key // 翻译：all elements from 0 to mid inclusive are <= key
                 left = mid + 1;
             }
         }

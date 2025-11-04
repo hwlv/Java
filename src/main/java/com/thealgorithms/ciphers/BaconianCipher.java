@@ -5,8 +5,11 @@ import java.util.Map;
 
 /**
  * The Baconian Cipher is a substitution cipher where each letter is represented
+  * 翻译：The Baconian Cipher is a substitution cipher where each letter is represented
  * by a group of five binary digits (A's and B's). It can also be used to hide
+  * 翻译：by a group of five binary digits (A's and B's). It can also be used to hide
  * messages within other texts, making it a simple form of steganography.
+  * messages within other texts, making it a simple form of stegano图y.
  * https://en.wikipedia.org/wiki/Bacon%27s_cipher
  *
  * @author Bennybebo
@@ -33,13 +36,14 @@ public class BaconianCipher {
 
     /**
      * Encrypts the given plaintext using the Baconian cipher.
+      * 翻译：Encrypts the given plaintext using the Baconian cipher.
      *
      * @param plaintext The plaintext message to encrypt.
      * @return The ciphertext as a binary (A/B) sequence.
      */
     public String encrypt(String plaintext) {
         StringBuilder ciphertext = new StringBuilder();
-        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z]", ""); // Remove non-letter characters
+        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z]", ""); // Remove non-letter characters // 翻译：Remove non-letter characters
 
         for (char letter : plaintext.toCharArray()) {
             ciphertext.append(BACONIAN_MAP.get(letter));
@@ -50,6 +54,7 @@ public class BaconianCipher {
 
     /**
      * Decrypts the given ciphertext encoded in binary (A/B) format using the Baconian cipher.
+      * 翻译：Decrypts the given ciphertext encoded in binary (A/B) format using the Baconian cipher.
      *
      * @param ciphertext The ciphertext to decrypt.
      * @return The decrypted plaintext message.

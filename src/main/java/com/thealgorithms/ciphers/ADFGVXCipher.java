@@ -6,20 +6,30 @@ import java.util.Map;
 
 /**
  * The ADFGVX cipher is a fractionating transposition cipher that was used by
+  * 翻译：The ADFGVX cipher is a fractionating transposition cipher that was used by
  * the German Army during World War I. It combines a **Polybius square substitution**
+  * 翻译：the German Army during World War I. It combines a **Polybius square substitution**
  * with a **columnar transposition** to enhance encryption strength.
+  * 翻译：with a **columnar transposition** to enhance encryption strength.
  * <p>
  * The name "ADFGVX" refers to the six letters (A, D, F, G, V, X) used as row and
+  * 翻译：The name "ADFGVX" refers to the six letters (A, D, F, G, V, X) used as row and
  * column labels in the Polybius square. This cipher was designed to secure
+  * 翻译：column labels in the Polybius square. This cipher was designed to secure
  * communication and create complex, hard-to-break ciphertexts.
+  * 翻译：communication and create complex, hard-to-break ciphertexts.
  * <p>
  * Learn more: <a href="https://en.wikipedia.org/wiki/ADFGVX_cipher">ADFGVX Cipher - Wikipedia</a>.
  * <p>
  * Example usage:
+  * 翻译：Example usage:
  * <pre>
  * ADFGVXCipher cipher = new ADFGVXCipher();
+  * 翻译：ADFGVXCipher cipher = new ADFGVXCipher();
  * String encrypted = cipher.encrypt("attack at 1200am", "PRIVACY");
+  * 翻译：String encrypted = cipher.encrypt("attack at 1200am", "PRIVACY");
  * String decrypted = cipher.decrypt(encrypted, "PRIVACY");
+  * 翻译：String decrypted = cipher.decrypt(encrypted, "PRIVACY");
  * </pre>
  *
  * @author bennybebo
@@ -47,16 +57,20 @@ public class ADFGVXCipher {
 
     /**
      * Encrypts a given plaintext using the ADFGVX cipher with the provided keyword.
+      * 翻译：Encrypts a given plaintext using the ADFGVX cipher with the provided keyword.
      * Steps:
+      * 翻译：Steps:
      * 1. Substitute each letter in the plaintext with a pair of ADFGVX letters.
+      * 翻译：1. Substitute each letter in the plaintext with a pair of ADFGVX letters.
      * 2. Perform a columnar transposition on the fractionated text using the keyword.
+      * 翻译：2. Perform a columnar transposition on the fractionated text using the keyword.
      *
      * @param plaintext The message to be encrypted (can contain letters and digits).
      * @param key       The keyword for columnar transposition.
      * @return The encrypted message as ciphertext.
      */
     public String encrypt(String plaintext, String key) {
-        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z0-9]", ""); // Sanitize input
+        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z0-9]", ""); // Sanitize input // 翻译：Sanitize input
         StringBuilder fractionatedText = new StringBuilder();
 
         for (char c : plaintext.toCharArray()) {
@@ -68,10 +82,15 @@ public class ADFGVXCipher {
 
     /**
      * Decrypts a given ciphertext using the ADFGVX cipher with the provided keyword.
+      * 翻译：Decrypts a given ciphertext using the ADFGVX cipher with the provided keyword.
      * Steps:
+      * 翻译：Steps:
      * 1. Reverse the columnar transposition performed during encryption.
+      * 翻译：1. Reverse the columnar transposition performed during encryption.
      * 2. Substitute each pair of ADFGVX letters with the corresponding plaintext letter.
+      * 翻译：2. Substitute each pair of ADFGVX letters with the corresponding plaintext letter.
      * The resulting text is the decrypted message.
+      * 翻译：The resulting text is the decrypted message.
      *
      * @param ciphertext The encrypted message.
      * @param key        The keyword used during encryption.
@@ -91,6 +110,7 @@ public class ADFGVXCipher {
 
     /**
      * Helper method: Performs columnar transposition during encryption
+      * Helper 方法: Performs columnar transposition during encryption
      *
      * @param text The fractionated text to be transposed
      * @param key  The keyword for columnar transposition
@@ -99,7 +119,7 @@ public class ADFGVXCipher {
     private String columnarTransposition(String text, String key) {
         int numRows = (int) Math.ceil((double) text.length() / key.length());
         char[][] table = new char[numRows][key.length()];
-        for (char[] row : table) { // Fill empty cells with underscores
+        for (char[] row : table) { // Fill empty cells with underscores // 翻译：Fill empty cells with underscores
             Arrays.fill(row, '_');
         }
 
@@ -127,6 +147,7 @@ public class ADFGVXCipher {
 
     /**
      * Helper method: Reverses the columnar transposition during decryption
+      * Helper 方法: Reverses the columnar transposition during decryption
      *
      * @param ciphertext The transposed text to be reversed
      * @param key        The keyword used during encryption

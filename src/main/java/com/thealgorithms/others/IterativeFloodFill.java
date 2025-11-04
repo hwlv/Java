@@ -5,9 +5,11 @@ import java.util.Queue;
 
 /**
  * Implementation of the Flood Fill algorithm using an iterative BFS (Breadth-First Search) approach.
+  * Implementation of the Flood Fill 算法 using an iterative BFS (Breadth-First Search) approach.
  *
  * <p>The Flood Fill algorithm is used to fill connected areas in an image with a new color, starting from a specified point.
  * This implementation uses an iterative BFS approach with a queue
+  * This implementation uses an iterative BFS approach with a 队列
  * instead of recursion to avoid stack overflow issues with large images.</p>
  *
  * <p><b>Implementation Features:</b></p>
@@ -30,6 +32,7 @@ public final class IterativeFloodFill {
 
     /**
      * Iteratively fill the 2D image with new color
+      * 翻译：Iteratively fill the 2D image with new color
      *
      * @param image    The image to be filled
      * @param x        The x co-ordinate at which color is to be filled
@@ -71,6 +74,7 @@ public final class IterativeFloodFill {
 
     /**
      * Represents a point in 2D space with integer coordinates.
+      * 翻译：Represents a point in 2D space with integer coordinates.
      */
     private static class Point {
         final int x;
@@ -84,6 +88,7 @@ public final class IterativeFloodFill {
 
     /**
      * Checks if a pixel should be skipped during flood fill operation.
+      * 翻译：Checks if a pixel should be skipped during flood fill operation.
      *
      * @param image    The image to get boundaries
      * @param x        The x co-ordinate of pixel to check

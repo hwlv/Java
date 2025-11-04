@@ -9,6 +9,7 @@ final class FloydTriangle {
 
     /**
      * Generates a Floyd Triangle with the specified number of rows.
+      * 翻译：Generates a Floyd Triangle with the specified number of rows.
      *
      * @param rows The number of rows in the triangle.
      * @return A List representing the Floyd Triangle.

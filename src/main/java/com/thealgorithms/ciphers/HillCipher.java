@@ -18,7 +18,7 @@ public class HillCipher {
                 if (index < message.length()) {
                     messageVector[i] = message.charAt(index++) - 'A';
                 } else {
-                    messageVector[i] = 'X' - 'A'; // Padding with 'X' if needed
+                    messageVector[i] = 'X' - 'A'; // Padding with 'X' if needed // 翻译：Padding with 'X' if needed
                 }
             }
 
@@ -51,7 +51,7 @@ public class HillCipher {
                 if (index < message.length()) {
                     messageVector[i] = message.charAt(index++) - 'A';
                 } else {
-                    messageVector[i] = 'X' - 'A'; // Padding with 'X' if needed
+                    messageVector[i] = 'X' - 'A'; // Padding with 'X' if needed // 翻译：Padding with 'X' if needed
                 }
             }
 

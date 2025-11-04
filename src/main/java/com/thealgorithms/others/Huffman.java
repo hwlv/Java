@@ -7,8 +7,11 @@ import java.util.PriorityQueue;
 
 /**
  * Node class representing a node in the Huffman tree.
+  * Node 类 representing a 节点 in the Huffman 树.
  * Each node contains a character, its frequency, and references to left and
+  * Each 节点 contains a character, its frequency, and references to left and
  * right children.
+  * 翻译：right children.
  */
 class HuffmanNode {
     int data;
@@ -18,6 +21,7 @@ class HuffmanNode {
 
     /**
      * Constructor for HuffmanNode.
+      * 翻译：Constructor for HuffmanNode.
      *
      * @param c    the character stored in this node
      * @param data the frequency of the character
@@ -31,6 +35,7 @@ class HuffmanNode {
 
     /**
      * Default constructor for HuffmanNode.
+      * 翻译：Default constructor for HuffmanNode.
      */
     HuffmanNode() {
         this.left = null;
@@ -40,8 +45,11 @@ class HuffmanNode {
 
 /**
  * Comparator class for comparing HuffmanNode objects based on their frequency
+  * Comparator 类 for comparing HuffmanNode objects based on their frequency
  * data.
+  * 翻译：data.
  * Used to maintain min-heap property in the priority queue.
+  * Used to maintain min-堆 property in the priority 队列.
  */
 class HuffmanComparator implements Comparator<HuffmanNode> {
     @Override
@@ -52,14 +60,21 @@ class HuffmanComparator implements Comparator<HuffmanNode> {
 
 /**
  * Implementation of Huffman Coding algorithm for data compression.
+  * Implementation of Huffman Coding 算法 for data compression.
  * Huffman Coding is a greedy algorithm that assigns variable-length codes to
+  * Huffman Coding is a greedy 算法 that assigns variable-length codes to
  * characters
+  * 翻译：characters
  * based on their frequency of occurrence. Characters with higher frequency get
+  * 翻译：based on their frequency of occurrence. Characters with higher frequency get
  * shorter codes.
+  * 翻译：shorter codes.
  *
  * <p>
  * Time Complexity: O(n log n) where n is the number of unique characters
+  * 翻译：Time Complexity: O(n log n) where n is the number of unique characters
  * Space Complexity: O(n)
+  * 翻译：Space Complexity: O(n)
  *
  * @see <a href="https://en.wikipedia.org/wiki/Huffman_coding">Huffman
  *      Coding</a>
@@ -70,12 +85,14 @@ public final class Huffman {
 
     /**
      * Builds a Huffman tree from the given character array and their frequencies.
+      * Builds a Huffman 树 from the given character 数组 and their frequencies.
      *
      * @param charArray array of characters
      * @param charFreq  array of frequencies corresponding to the characters
      * @return root node of the Huffman tree
      * @throws IllegalArgumentException if arrays are null, empty, or have different
      *                                  lengths
+      * 翻译：lengths
      */
     public static HuffmanNode buildHuffmanTree(char[] charArray, int[] charFreq) {
         if (charArray == null || charFreq == null) {
@@ -119,6 +136,7 @@ public final class Huffman {
 
     /**
      * Generates Huffman codes for all characters in the tree.
+      * Generates Huffman codes for all characters in the 树.
      *
      * @param root root node of the Huffman tree
      * @return map of characters to their Huffman codes
@@ -133,6 +151,7 @@ public final class Huffman {
 
     /**
      * Helper method to recursively generate Huffman codes by traversing the tree.
+      * Helper 方法 to recursively 生成 Huffman codes by traversing the 树.
      *
      * @param node         current node in the tree
      * @param code         current code being built
@@ -160,7 +179,9 @@ public final class Huffman {
 
     /**
      * Prints Huffman codes for all characters in the tree.
+      * Prints Huffman codes for all characters in the 树.
      * This method is kept for backward compatibility and demonstration purposes.
+      * 此方法 is kept for backward compatibility and demonstration purposes.
      *
      * @param root root node of the Huffman tree
      * @param code current code being built (initially empty string)
@@ -187,6 +208,7 @@ public final class Huffman {
 
     /**
      * Demonstrates the Huffman coding algorithm with sample data.
+      * Demonstrates the Huffman coding 算法 with sample data.
      *
      * @param args command line arguments (not used)
      */

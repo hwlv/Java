@@ -8,20 +8,33 @@ import javax.imageio.ImageIO;
 
 /**
  * The Mandelbrot set is the set of complex numbers "c" for which the series
+  * 翻译：The Mandelbrot set is the set of complex numbers "c" for which the series
  * "z_(n+1) = z_n * z_n + c" does not diverge, i.e. remains bounded. Thus, a
+  * 翻译："z_(n+1) = z_n * z_n + c" does not diverge, i.e. remains bounded. Thus, a
  * complex number "c" is a member of the Mandelbrot set if, when starting with
+  * 翻译：complex number "c" is a member of the Mandelbrot set if, when starting with
  * "z_0 = 0" and applying the iteration repeatedly, the absolute value of "z_n"
+  * "z_0 = 0" and applying the 迭代 repeatedly, the absolute value of "z_n"
  * remains bounded for all "n > 0". Complex numbers can be written as "a + b*i":
+  * 翻译：remains bounded for all "n > 0". Complex numbers can be written as "a + b*i":
  * "a" is the real component, usually drawn on the x-axis, and "b*i" is the
+  * 翻译："a" is the real component, usually drawn on the x-axis, and "b*i" is the
  * imaginary component, usually drawn on the y-axis. Most visualizations of the
+  * 翻译：imaginary component, usually drawn on the y-axis. Most visualizations of the
  * Mandelbrot set use a color-coding to indicate after how many steps in the
+  * 翻译：Mandelbrot set use a color-coding to indicate after how many steps in the
  * series the numbers outside the set cross the divergence threshold. Images of
+  * 翻译：series the numbers outside the set cross the divergence threshold. Images of
  * the Mandelbrot set exhibit an elaborate and infinitely complicated boundary
+  * 翻译：the Mandelbrot set exhibit an elaborate and infinitely complicated boundary
  * that reveals progressively ever-finer recursive detail at increasing
+  * 翻译：that reveals progressively ever-finer recursive detail at increasing
  * magnifications, making the boundary of the Mandelbrot set a fractal curve.
+  * 翻译：magnifications, making the boundary of the Mandelbrot set a fractal curve.
  * (description adapted from https://en.wikipedia.org/wiki/Mandelbrot_set ) (see
  * also https://en.wikipedia.org/wiki/Plotting_algorithms_for_the_Mandelbrot_set
  * )
+  * 翻译：)
  */
 public final class Mandelbrot {
     private Mandelbrot() {
@@ -56,12 +69,19 @@ public final class Mandelbrot {
 
     /**
      * Method to generate the image of the Mandelbrot set. Two types of
+      * Method to 生成 the image of the Mandelbrot set. Two types of
      * coordinates are used: image-coordinates that refer to the pixels and
+      * 翻译：coordinates are used: image-coordinates that refer to the pixels and
      * figure-coordinates that refer to the complex numbers inside and outside
+      * 翻译：figure-coordinates that refer to the complex numbers inside and outside
      * the Mandelbrot set. The figure-coordinates in the arguments of this
+      * 翻译：the Mandelbrot set. The figure-coordinates in the arguments of this
      * method determine which section of the Mandelbrot set is viewed. The main
+      * 方法 determine which section of the Mandelbrot set is viewed. The main
      * area of the Mandelbrot set is roughly between "-1.5 < x < 0.5" and "-1 <
+      * 翻译：area of the Mandelbrot set is roughly between "-1.5 < x < 0.5" and "-1 <
      * y < 1" in the figure-coordinates.
+      * 翻译：y < 1" in the figure-coordinates.
      *
      * @param imageWidth The width of the rendered image.
      * @param imageHeight The height of the rendered image.
@@ -107,7 +127,9 @@ public final class Mandelbrot {
 
     /**
      * Black and white color-coding that ignores the relative distance. The
+      * 翻译：Black and white color-coding that ignores the relative distance. The
      * Mandelbrot set is black, everything else is white.
+      * 翻译：Mandelbrot set is black, everything else is white.
      *
      * @param distance Distance until divergence threshold
      * @return The color corresponding to the distance.
@@ -118,7 +140,9 @@ public final class Mandelbrot {
 
     /**
      * Color-coding taking the relative distance into account. The Mandelbrot
+      * 翻译：Color-coding taking the relative distance into account. The Mandelbrot
      * set is black.
+      * 翻译：set is black.
      *
      * @param distance Distance until divergence threshold.
      * @return The color corresponding to the distance.
@@ -159,8 +183,11 @@ public final class Mandelbrot {
 
     /**
      * Return the relative distance (ratio of steps taken to maxStep) after
+      * 翻译：Return the relative distance (ratio of steps taken to maxStep) after
      * which the complex number constituted by this x-y-pair diverges. Members
+      * 翻译：which the complex number constituted by this x-y-pair diverges. Members
      * of the Mandelbrot set do not diverge so their distance is 1.
+      * 翻译：of the Mandelbrot set do not diverge so their distance is 1.
      *
      * @param figureX The x-coordinate within the figure.
      * @param figureX The y-coordinate within the figure.

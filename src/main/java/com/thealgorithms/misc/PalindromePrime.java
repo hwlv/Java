@@ -9,13 +9,13 @@ public final class PalindromePrime {
 
     public static boolean prime(int num) {
         if (num < 2) {
-            return false; // Handle edge case for numbers < 2
+            return false; // Handle edge case for numbers < 2 // Handle 边 case for numbers < 2
         }
         if (num == 2) {
-            return true; // 2 is prime
+            return true; // 2 is prime // 翻译：2 is prime
         }
         if (num % 2 == 0) {
-            return false; // Even numbers > 2 are not prime
+            return false; // Even numbers > 2 are not prime // 翻译：Even numbers > 2 are not prime
         }
 
         for (int divisor = 3; divisor <= Math.sqrt(num); divisor += 2) {
@@ -38,10 +38,10 @@ public final class PalindromePrime {
     public static List<Integer> generatePalindromePrimes(int n) {
         List<Integer> palindromicPrimes = new ArrayList<>();
         if (n <= 0) {
-            return palindromicPrimes; // Handle case for 0 or negative input
+            return palindromicPrimes; // Handle case for 0 or negative input // 翻译：Handle case for 0 or negative input
         }
 
-        palindromicPrimes.add(2); // 2 is the first palindromic prime
+        palindromicPrimes.add(2); // 2 is the first palindromic prime // 翻译：2 is the first palindromic prime
         int count = 1;
         int num = 3;
 
@@ -50,7 +50,7 @@ public final class PalindromePrime {
                 palindromicPrimes.add(num);
                 count++;
             }
-            num += 2; // Skip even numbers
+            num += 2; // Skip even numbers // 翻译：Skip even numbers
         }
         return palindromicPrimes;
     }

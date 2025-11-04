@@ -7,6 +7,7 @@ import java.util.Random;
 
 /**
  * Creates a random password from ASCII letters Given password length bounds
+  * 翻译：Creates a random password from ASCII letters Given password length bounds
  *
  * @author AKS1996
  * @date 2017.10.25
@@ -23,6 +24,7 @@ final class PasswordGen {
 
     /**
      * Generates a random password with a length between minLength and maxLength.
+      * 翻译：Generates a random password with a length between minLength and maxLength.
      *
      * @param minLength The minimum length of the password.
      * @param maxLength The maximum length of the password.

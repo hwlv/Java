@@ -5,7 +5,9 @@ import java.util.Scanner;
 
 /**
  * This class is build to demonstrate the application of the AES-algorithm on a
+  * This 类 is build to demonstrate the application of the AES-算法 on a
  * single 128-Bit block of data.
+  * 翻译：single 128-Bit block of data.
  */
 public final class AES {
     private AES() {
@@ -13,7 +15,9 @@ public final class AES {
 
     /**
      * Precalculated values for x to the power of 2 in Rijndaels galois field.
+      * Pre计算d values for x to the power of 2 in Rijndaels galois field.
      * Used as 'RCON' during the key expansion.
+      * 翻译：Used as 'RCON' during the key expansion.
      */
     private static final int[] RCON = {
         0x8d,
@@ -276,7 +280,9 @@ public final class AES {
 
     /**
      * Rijndael S-box Substitution table used for encryption in the subBytes
+      * 翻译：Rijndael S-box Substitution table used for encryption in the subBytes
      * step, as well as the key expansion.
+      * 翻译：step, as well as the key expansion.
      */
     private static final int[] SBOX = {
         0x63,
@@ -539,7 +545,9 @@ public final class AES {
 
     /**
      * Inverse Rijndael S-box Substitution table used for decryption in the
+      * 翻译：Inverse Rijndael S-box Substitution table used for decryption in the
      * subBytesDec step.
+      * 翻译：subBytesDec step.
      */
     private static final int[] INVERSE_SBOX = {
         0x52,
@@ -802,7 +810,9 @@ public final class AES {
 
     /**
      * Precalculated lookup table for galois field multiplication by 2 used in
+      * Pre计算d lookup table for galois field multiplication by 2 used in
      * the MixColums step during encryption.
+      * 翻译：the MixColums step during encryption.
      */
     private static final int[] MULT2 = {
         0x00,
@@ -1065,7 +1075,9 @@ public final class AES {
 
     /**
      * Precalculated lookup table for galois field multiplication by 3 used in
+      * Pre计算d lookup table for galois field multiplication by 3 used in
      * the MixColums step during encryption.
+      * 翻译：the MixColums step during encryption.
      */
     private static final int[] MULT3 = {
         0x00,
@@ -1328,7 +1340,9 @@ public final class AES {
 
     /**
      * Precalculated lookup table for galois field multiplication by 9 used in
+      * Pre计算d lookup table for galois field multiplication by 9 used in
      * the MixColums step during decryption.
+      * 翻译：the MixColums step during decryption.
      */
     private static final int[] MULT9 = {
         0x00,
@@ -1591,7 +1605,9 @@ public final class AES {
 
     /**
      * Precalculated lookup table for galois field multiplication by 11 used in
+      * Pre计算d lookup table for galois field multiplication by 11 used in
      * the MixColums step during decryption.
+      * 翻译：the MixColums step during decryption.
      */
     private static final int[] MULT11 = {
         0x00,
@@ -1854,7 +1870,9 @@ public final class AES {
 
     /**
      * Precalculated lookup table for galois field multiplication by 13 used in
+      * Pre计算d lookup table for galois field multiplication by 13 used in
      * the MixColums step during decryption.
+      * 翻译：the MixColums step during decryption.
      */
     private static final int[] MULT13 = {
         0x00,
@@ -2117,7 +2135,9 @@ public final class AES {
 
     /**
      * Precalculated lookup table for galois field multiplication by 14 used in
+      * Pre计算d lookup table for galois field multiplication by 14 used in
      * the MixColums step during decryption.
+      * 翻译：the MixColums step during decryption.
      */
     private static final int[] MULT14 = {
         0x00,
@@ -2380,6 +2400,7 @@ public final class AES {
 
     /**
      * Subroutine of the Rijndael key expansion.
+      * 翻译：Subroutine of the Rijndael key expansion.
      */
     public static BigInteger scheduleCore(BigInteger t, int rconCounter) {
         StringBuilder rBytes = new StringBuilder(t.toString(16));
@@ -2423,7 +2444,9 @@ public final class AES {
 
     /**
      * Returns an array of 10 + 1 round keys that are calculated by using
+      * Returns an 数组 of 10 + 1 round keys that are 计算d by using
      * Rijndael key schedule
+      * 翻译：Rijndael key schedule
      *
      * @return array of 10 + 1 round keys
      */
@@ -2478,6 +2501,7 @@ public final class AES {
 
     /**
      * representation of the input 128-bit block as an array of 8-bit integers.
+      * representation of the input 128-bit block as an 数组 of 8-bit integers.
      *
      * @param block of 128-bit integers
      * @return array of 8-bit integers
@@ -2502,7 +2526,9 @@ public final class AES {
 
     /**
      * Returns the 128-bit BigInteger representation of the input of an array of
+      * Returns the 128-bit BigInteger representation of the input of an 数组 of
      * 8-bit integers.
+      * 翻译：8-bit integers.
      *
      * @param cells that we need to merge
      * @return block of merged cells
@@ -2532,7 +2558,9 @@ public final class AES {
 
     /**
      * substitutes 8-Bit long substrings of the input using the S-Box and
+      * substitutes 8-Bit long sub字符串s of the input using the S-Box and
      * returns the result.
+      * 返回s the result.
      *
      * @return subtraction Output
      */
@@ -2548,7 +2576,9 @@ public final class AES {
 
     /**
      * substitutes 8-Bit long substrings of the input using the inverse S-Box
+      * substitutes 8-Bit long sub字符串s of the input using the inverse S-Box
      * for decryption and returns the result.
+      * for decryption and 返回s the result.
      *
      * @return subtraction Output
      */
@@ -2564,7 +2594,9 @@ public final class AES {
 
     /**
      * Cell permutation step. Shifts cells within the rows of the input and
+      * 翻译：Cell permutation step. Shifts cells within the rows of the input and
      * returns the result.
+      * 返回s the result.
      */
     public static BigInteger shiftRows(BigInteger ciphertext) {
         int[] cells = splitBlockIntoCells(ciphertext);
@@ -2599,7 +2631,9 @@ public final class AES {
 
     /**
      * Cell permutation step for decryption . Shifts cells within the rows of
+      * 翻译：Cell permutation step for decryption . Shifts cells within the rows of
      * the input and returns the result.
+      * the input and 返回s the result.
      */
     public static BigInteger shiftRowsDec(BigInteger ciphertext) {
         int[] cells = splitBlockIntoCells(ciphertext);
@@ -2634,6 +2668,7 @@ public final class AES {
 
     /**
      * Applies the Rijndael MixColumns to the input and returns the result.
+      * Applies the Rijndael MixColumns to the input and 返回s the result.
      */
     public static BigInteger mixColumns(BigInteger ciphertext) {
         int[] cells = splitBlockIntoCells(ciphertext);
@@ -2657,7 +2692,9 @@ public final class AES {
 
     /**
      * Applies the inverse Rijndael MixColumns for decryption to the input and
+      * 翻译：Applies the inverse Rijndael MixColumns for decryption to the input and
      * returns the result.
+      * 返回s the result.
      */
     public static BigInteger mixColumnsDec(BigInteger ciphertext) {
         int[] cells = splitBlockIntoCells(ciphertext);
@@ -2681,6 +2718,7 @@ public final class AES {
 
     /**
      * Encrypts the plaintext with the key and returns the result
+      * Encrypts the plaintext with the key and 返回s the result
      *
      * @param plainText which we want to encrypt
      * @param key the key for encrypt
@@ -2710,6 +2748,7 @@ public final class AES {
 
     /**
      * Decrypts the ciphertext with the key and returns the result
+      * Decrypts the ciphertext with the key and 返回s the result
      *
      * @param cipherText The Encrypted text which we want to decrypt
      * @return decryptedText

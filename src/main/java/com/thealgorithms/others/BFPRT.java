@@ -2,9 +2,13 @@ package com.thealgorithms.others;
 
 /**
  * The BFPRT (Median of Medians) algorithm implementation.
+  * The BFPRT (Median of Medians) 算法 implementation.
  * It provides a way to find the k-th smallest element in an unsorted array
+  * It provides a way to find the k-th smallest element in an unsorted 数组
  * with an optimal worst-case time complexity of O(n).
+  * with an optimal worst-case 时间复杂度 of O(n).
  * This algorithm is used to find the k smallest numbers in an array.
+  * This 算法 is used to find the k smallest numbers in an 数组.
  */
 public final class BFPRT {
     private BFPRT() {
@@ -12,6 +16,7 @@ public final class BFPRT {
 
     /**
      * Returns the k smallest elements from the array using the BFPRT algorithm.
+      * Returns the k smallest elements from the 数组 using the BFPRT 算法.
      *
      * @param arr the input array
      * @param k the number of smallest elements to return
@@ -37,6 +42,7 @@ public final class BFPRT {
 
     /**
      * Returns the k-th smallest element from the array using the BFPRT algorithm.
+      * Returns the k-th smallest element from the 数组 using the BFPRT 算法.
      *
      * @param arr the input array
      * @param k the rank of the smallest element to find
@@ -49,6 +55,7 @@ public final class BFPRT {
 
     /**
      * Creates a copy of the input array.
+      * Creates a copy of the input 数组.
      *
      * @param arr the input array
      * @return a copy of the array
@@ -61,6 +68,7 @@ public final class BFPRT {
 
     /**
      * BFPRT recursive method to find the k-th smallest element.
+      * BFPRT recursive 方法 to find the k-th smallest element.
      *
      * @param arr the input array
      * @param begin the starting index
@@ -85,6 +93,7 @@ public final class BFPRT {
 
     /**
      * Finds the median of medians as the pivot element.
+      * 翻译：Finds the median of medians as the pivot element.
      *
      * @param arr the input array
      * @param begin the starting index
@@ -103,6 +112,7 @@ public final class BFPRT {
 
     /**
      * Partitions the array around a pivot.
+      * Partitions the 数组 around a pivot.
      *
      * @param arr the input array
      * @param begin the starting index
@@ -128,6 +138,7 @@ public final class BFPRT {
 
     /**
      * Finds the median of the elements between the specified range.
+      * 翻译：Finds the median of the elements between the specified range.
      *
      * @param arr the input array
      * @param begin the starting index
@@ -143,6 +154,7 @@ public final class BFPRT {
 
     /**
      * Sorts a portion of the array using insertion sort.
+      * Sorts a portion of the 数组 using 插入ion sort.
      *
      * @param arr the input array
      * @param begin the starting index
@@ -165,6 +177,7 @@ public final class BFPRT {
 
     /**
      * Swaps two elements in an array.
+      * Swaps two elements in an 数组.
      *
      * @param arr the input array
      * @param i the index of the first element

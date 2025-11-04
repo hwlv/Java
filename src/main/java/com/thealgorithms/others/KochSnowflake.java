@@ -12,18 +12,29 @@ import javax.imageio.ImageIO;
 
 /**
  * The Koch snowflake is a fractal curve and one of the earliest fractals to
+  * 翻译：The Koch snowflake is a fractal curve and one of the earliest fractals to
  * have been described. The Koch snowflake can be built up iteratively, in a
+  * 翻译：have been described. The Koch snowflake can be built up iteratively, in a
  * sequence of stages. The first stage is an equilateral triangle, and each
+  * 翻译：sequence of stages. The first stage is an equilateral triangle, and each
  * successive stage is formed by adding outward bends to each side of the
+  * 翻译：successive stage is formed by adding outward bends to each side of the
  * previous stage, making smaller equilateral triangles. This can be achieved
+  * 翻译：previous stage, making smaller equilateral triangles. This can be achieved
  * through the following steps for each line: 1. divide the line segment into
+  * 翻译：through the following steps for each line: 1. divide the line segment into
  * three segments of equal length. 2. draw an equilateral triangle that has the
+  * 翻译：three segments of equal length. 2. draw an equilateral triangle that has the
  * middle segment from step 1 as its base and points outward. 3. remove the line
+  * 翻译：middle segment from step 1 as its base and points outward. 3. remove the line
  * segment that is the base of the triangle from step 2. (description adapted
+  * 翻译：segment that is the base of the triangle from step 2. (description adapted
  * from https://en.wikipedia.org/wiki/Koch_snowflake ) (for a more detailed
  * explanation and an implementation in the Processing language, see
+  * 翻译：explanation and an implementation in the Processing language, see
  * https://natureofcode.com/book/chapter-8-fractals/
  * #84-the-koch-curve-and-the-arraylist-technique ).
+  * #84-the-koch-curve-and-the-数组列表-technique ).
  */
 public final class KochSnowflake {
     private KochSnowflake() {
@@ -73,11 +84,15 @@ public final class KochSnowflake {
 
     /**
      * Go through the number of iterations determined by the argument "steps".
+      * Go through the number of 迭代s determined by the argument "steps".
      * Be careful with high values (above 5) since the time to calculate
+      * Be careful with high values (above 5) 起始版本 the time to 计算
      * increases exponentially.
+      * 翻译：increases exponentially.
      *
      * @param initialVectors The vectors composing the shape to which the
      * algorithm is applied.
+      * 算法 is applied.
      * @param steps The number of iterations.
      * @return The transformed vectors after the iteration-steps.
      */
@@ -92,6 +107,7 @@ public final class KochSnowflake {
 
     /**
      * Method to render the Koch snowflake to a image.
+      * 翻译：Method to render the Koch snowflake to a image.
      *
      * @param imageWidth The width of the rendered image.
      * @param steps The number of iterations.
@@ -118,12 +134,17 @@ public final class KochSnowflake {
 
     /**
      * Loops through each pair of adjacent vectors. Each line between two
+      * 翻译：Loops through each pair of adjacent vectors. Each line between two
      * adjacent vectors is divided into 4 segments by adding 3 additional
+      * 翻译：adjacent vectors is divided into 4 segments by adding 3 additional
      * vectors in-between the original two vectors. The vector in the middle is
+      * 翻译：vectors in-between the original two vectors. The vector in the middle is
      * constructed through a 60 degree rotation so it is bent outwards.
+      * 翻译：constructed through a 60 degree rotation so it is bent outwards.
      *
      * @param vectors The vectors composing the shape to which the algorithm is
      * applied.
+      * 翻译：applied.
      * @return The transformed vectors after the iteration-step.
      */
     private static ArrayList<Vector2> iterationStep(List<Vector2> vectors) {
@@ -144,6 +165,7 @@ public final class KochSnowflake {
 
     /**
      * Utility-method to render the Koch snowflake to an image.
+      * Utility-方法 to render the Koch snowflake to an image.
      *
      * @param vectors The vectors defining the edges to be rendered.
      * @param imageWidth The width of the rendered image.
@@ -176,6 +198,7 @@ public final class KochSnowflake {
 
     /**
      * Inner class to handle the vector calculations.
+      * Inner 类 to handle the vector calculations.
      */
     private static class Vector2 {
 
@@ -194,6 +217,7 @@ public final class KochSnowflake {
 
         /**
          * Vector addition
+          * 翻译：Vector addition
          *
          * @param vector The vector to be added.
          * @return The sum-vector.
@@ -206,6 +230,7 @@ public final class KochSnowflake {
 
         /**
          * Vector subtraction
+          * 翻译：Vector subtraction
          *
          * @param vector The vector to be subtracted.
          * @return The difference-vector.
@@ -218,6 +243,7 @@ public final class KochSnowflake {
 
         /**
          * Vector scalar multiplication
+          * 翻译：Vector scalar multiplication
          *
          * @param scalar The factor by which to multiply the vector.
          * @return The scaled vector.

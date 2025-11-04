@@ -32,10 +32,13 @@ public class CRCAlgorithm {
 
     /**
      * The algorithm's main constructor. The most significant variables, used in
+      * The 算法's main constructor. The most significant variables, used in
      * the algorithm, are set in their initial values.
+      * the 算法, are set in their initial values.
      *
      * @param str The binary number P, in a string form, which is used by the
      * CRC algorithm
+      * CRC 算法
      * @param size The size of every transmitted message
      * @param ber The Bit Error Rate
      */
@@ -57,6 +60,7 @@ public class CRCAlgorithm {
 
     /**
      * Returns the counter wrongMess
+      * 翻译：Returns the counter wrongMess
      *
      * @return wrongMess, the number of Wrong Messages
      */
@@ -66,9 +70,11 @@ public class CRCAlgorithm {
 
     /**
      * Returns the counter wrongMessCaught
+      * 翻译：Returns the counter wrongMessCaught
      *
      * @return wrongMessCaught, the number of wrong messages, which are caught
      * by the CRC algoriithm
+      * 翻译：by the CRC algoriithm
      */
     public int getWrongMessCaught() {
         return wrongMessCaught;
@@ -76,9 +82,11 @@ public class CRCAlgorithm {
 
     /**
      * Returns the counter wrongMessNotCaught
+      * 翻译：Returns the counter wrongMessNotCaught
      *
      * @return wrongMessNotCaught, the number of wrong messages, which are not
      * caught by the CRC algorithm
+      * caught by the CRC 算法
      */
     public int getWrongMessNotCaught() {
         return wrongMessNotCaught;
@@ -86,6 +94,7 @@ public class CRCAlgorithm {
 
     /**
      * Returns the counter correctMess
+      * 翻译：Returns the counter correctMess
      *
      * @return correctMess, the number of the Correct Messages
      */
@@ -95,8 +104,11 @@ public class CRCAlgorithm {
 
     /**
      * Resets some of the object's values, used on the main function, so that it
+      * Resets some of the object's values, used on the main 函数, so that it
      * can be re-used, in order not to waste too much memory and time, by
+      * 翻译：can be re-used, in order not to waste too much memory and time, by
      * creating new objects.
+      * 翻译：creating new objects.
      */
     public void refactor() {
         messageChanged = false;
@@ -105,7 +117,9 @@ public class CRCAlgorithm {
 
     /**
      * Random messages, consisted of 0's and 1's, are generated, so that they
+      * Random messages, consisted of 0's and 1's, are 生成d, so that they
      * can later be transmitted
+      * 翻译：can later be transmitted
      */
     public void generateRandomMess() {
         for (int i = 0; i < messSize; i++) {
@@ -116,16 +130,24 @@ public class CRCAlgorithm {
 
     /**
      * The most significant part of the CRC algorithm. The message is divided by
+      * The most significant part of the CRC 算法. The message is divided by
      * P, so the dividedMessage ArrayList<Integer> is created. If check == true,
+      * 翻译：P, so the dividedMessage ArrayList<Integer> is created. If check == true,
      * the dividedMessaage is examined, in order to see if it contains any 1's.
+      * 翻译：the dividedMessaage is examined, in order to see if it contains any 1's.
      * If it does, the message is considered to be wrong by the receiver,so the
+      * 翻译：If it does, the message is considered to be wrong by the receiver,so the
      * variable wrongMessCaught changes. If it does not, it is accepted, so one
+      * 翻译：variable wrongMessCaught changes. If it does not, it is accepted, so one
      * of the variables correctMess, wrongMessNotCaught, changes. If check ==
+      * 翻译：of the variables correctMess, wrongMessNotCaught, changes. If check ==
      * false, the diviided Message is added at the end of the ArrayList<integer>
      * message.
+      * 翻译：message.
      *
      * @param check the variable used to determine, if the message is going to
      * be checked from the receiver if true, it is checked otherwise, it is not
+      * 翻译：be checked from the receiver if true, it is checked otherwise, it is not
      */
     public void divideMessageWithP(boolean check) {
         ArrayList<Integer> x = new ArrayList<>();
@@ -169,12 +191,19 @@ public class CRCAlgorithm {
 
     /**
      * Once the message is transmitted, some of it's elements, is possible to
+      * 翻译：Once the message is transmitted, some of it's elements, is possible to
      * change from 1 to 0, or from 0 to 1, because of the Bit Error Rate (ber).
+      * 翻译：change from 1 to 0, or from 0 to 1, because of the Bit Error Rate (ber).
      * For every element of the message, a random double number is created. If
+      * 翻译：For every element of the message, a random double number is created. If
      * that number is smaller than ber, then the spesific element changes. On
+      * 翻译：that number is smaller than ber, then the spesific element changes. On
      * the other hand, if it's bigger than ber, it does not. Based on these
+      * 翻译：the other hand, if it's bigger than ber, it does not. Based on these
      * changes. the boolean variable messageChanged, gets the value: true, or
+      * 翻译：changes. the boolean variable messageChanged, gets the value: true, or
      * false.
+      * 翻译：false.
      */
     public void changeMess() {
         for (int y : message) {

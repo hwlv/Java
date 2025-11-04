@@ -2,9 +2,13 @@ package com.thealgorithms.ciphers;
 
 /**
  * The Autokey Cipher is an interesting and historically significant encryption method,
+  * The Autokey Cipher is an interesting and historically significant encryption 方法,
  * as it improves upon the classic Vigenère Cipher by using the plaintext itself to
+  * as it improves upon the 类ic Vigenère Cipher by using the plaintext itself to
  * extend the key. This makes it harder to break using frequency analysis, as it
+  * 翻译：extend the key. This makes it harder to break using frequency analysis, as it
  * doesn’t rely solely on a repeated key.
+  * 翻译：doesn’t rely solely on a repeated key.
  * https://en.wikipedia.org/wiki/Autokey_cipher
  *
  * @author bennybebo
@@ -13,11 +17,11 @@ public class Autokey {
 
     // Encrypts the plaintext using the Autokey cipher
     public String encrypt(String plaintext, String keyword) {
-        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z]", ""); // Sanitize input
+        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z]", ""); // Sanitize input // 翻译：Sanitize input
         keyword = keyword.toUpperCase();
 
         StringBuilder extendedKey = new StringBuilder(keyword);
-        extendedKey.append(plaintext); // Extend key with plaintext
+        extendedKey.append(plaintext); // Extend key with plaintext // 翻译：Extend key with plaintext
 
         StringBuilder ciphertext = new StringBuilder();
 
@@ -34,7 +38,7 @@ public class Autokey {
 
     // Decrypts the ciphertext using the Autokey cipher
     public String decrypt(String ciphertext, String keyword) {
-        ciphertext = ciphertext.toUpperCase().replaceAll("[^A-Z]", ""); // Sanitize input
+        ciphertext = ciphertext.toUpperCase().replaceAll("[^A-Z]", ""); // Sanitize input // 翻译：Sanitize input
         keyword = keyword.toUpperCase();
 
         StringBuilder plaintext = new StringBuilder();
@@ -47,7 +51,7 @@ public class Autokey {
             int decryptedChar = (cipherChar - 'A' - (keyChar - 'A') + 26) % 26 + 'A';
             plaintext.append((char) decryptedChar);
 
-            extendedKey.append((char) decryptedChar); // Extend key with each decrypted char
+            extendedKey.append((char) decryptedChar); // Extend key with each decrypted char // 翻译：Extend key with each decrypted char
         }
 
         return plaintext.toString();

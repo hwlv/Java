@@ -9,10 +9,15 @@ import java.util.stream.Collectors;
 
 /**
  * MapReduce is a programming model for processing and generating large data sets
+  * MapReduce is a programming model for 处理ing and generating large data sets
  * using a parallel, distributed algorithm on a cluster.
+  * using a parallel, distributed 算法 on a cluster.
  * It consists of two main phases:
+  * 翻译：It consists of two main phases:
  * - Map: the input data is split into smaller chunks and processed in parallel.
+  * - Map: the input data is split into smaller chunks and 处理ed in parallel.
  * - Reduce: the results from the Map phase are aggregated to produce the final output.
+  * 翻译：- Reduce: the results from the Map phase are aggregated to produce the final output.
  *
  * See also: https://en.wikipedia.org/wiki/MapReduce
  */
@@ -23,6 +28,7 @@ public final class MapReduce {
 
     /**
      * Counts the frequency of each word in a given sentence using a simple MapReduce-style approach.
+      * 翻译：Counts the frequency of each word in a given sentence using a simple MapReduce-style approach.
      *
      * @param sentence the input sentence
      * @return a string representing word frequencies in the format "word: count,word: count,..."

@@ -6,24 +6,40 @@ import java.util.HexFormat;
 
 /**
  * A simple implementation of the XOR cipher that allows both encryption and decryption
+  * 翻译：A simple implementation of the XOR cipher that allows both encryption and decryption
  * using a given key. This cipher works by applying the XOR bitwise operation between
+  * 翻译：using a given key. This cipher works by applying the XOR bitwise operation between
  * the bytes of the input text and the corresponding bytes of the key (repeating the key
+  * 翻译：the bytes of the input text and the corresponding bytes of the key (repeating the key
  * if necessary).
+  * 翻译：if necessary).
  *
  * Usage:
+  * 翻译：Usage:
  * - Encryption: Converts plaintext into a hexadecimal-encoded ciphertext.
+  * 翻译：- Encryption: Converts plaintext into a hexadecimal-encoded ciphertext.
  * - Decryption: Converts the hexadecimal ciphertext back into plaintext.
+  * 翻译：- Decryption: Converts the hexadecimal ciphertext back into plaintext.
  *
  * Characteristics:
+  * 翻译：Characteristics:
  * - Symmetric: The same key is used for both encryption and decryption.
+  * 翻译：- Symmetric: The same key is used for both encryption and decryption.
  * - Simple but vulnerable: XOR encryption is insecure for real-world cryptography,
+  * - Simple but vulnerable: XOR encryption is insecure for real-world crypto图y,
  *   especially when the same key is reused.
+  * 翻译：especially when the same key is reused.
  *
  * Example:
+  * 翻译：Example:
  * Plaintext: "Hello!"
+  * 翻译：Plaintext: "Hello!"
  * Key: "key"
+  * 翻译：Key: "key"
  * Encrypted: "27090c03120b"
+  * 翻译：Encrypted: "27090c03120b"
  * Decrypted: "Hello!"
+  * 翻译：Decrypted: "Hello!"
  *
  * Reference: <a href="https://en.wikipedia.org/wiki/XOR_cipher">XOR Cipher - Wikipedia</a>
  *
@@ -39,7 +55,9 @@ public final class XORCipher {
 
     /**
      * Applies the XOR operation between the input bytes and the key bytes.
+      * 翻译：Applies the XOR operation between the input bytes and the key bytes.
      * If the key is shorter than the input, it wraps around (cyclically).
+      * 翻译：If the key is shorter than the input, it wraps around (cyclically).
      *
      * @param inputBytes The input byte array (plaintext or ciphertext).
      * @param keyBytes The key byte array used for XOR operation.
@@ -55,7 +73,9 @@ public final class XORCipher {
 
     /**
      * Encrypts the given plaintext using the XOR cipher with the specified key.
+      * 翻译：Encrypts the given plaintext using the XOR cipher with the specified key.
      * The result is a hexadecimal-encoded string representing the ciphertext.
+      * The result is a hexadecimal-encoded 字符串 representing the ciphertext.
      *
      * @param plainText The input plaintext to encrypt.
      * @param key The encryption key.
@@ -75,7 +95,9 @@ public final class XORCipher {
 
     /**
      * Decrypts the given ciphertext (in hexadecimal format) using the XOR cipher
+      * 翻译：Decrypts the given ciphertext (in hexadecimal format) using the XOR cipher
      * with the specified key. The result is the original plaintext.
+      * 翻译：with the specified key. The result is the original plaintext.
      *
      * @param cipherText The hexadecimal string representing the encrypted text.
      * @param key The decryption key (must be the same as the encryption key).

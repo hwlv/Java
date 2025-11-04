@@ -5,12 +5,18 @@ import java.util.Set;
 
 /**
  * A Java implementation of Permutation Cipher.
+  * 翻译：A Java implementation of Permutation Cipher.
  * It is a type of transposition cipher in which the plaintext is divided into blocks
+  * 翻译：It is a type of transposition cipher in which the plaintext is divided into blocks
  * and the characters within each block are rearranged according to a fixed permutation key.
+  * 翻译：and the characters within each block are rearranged according to a fixed permutation key.
  *
  * For example, with key {3, 1, 2} and plaintext "HELLO", the text is divided into blocks
+  * 翻译：For example, with key {3, 1, 2} and plaintext "HELLO", the text is divided into blocks
  * of 3 characters: "HEL" and "LO" (with padding). The characters are then rearranged
+  * 翻译：of 3 characters: "HEL" and "LO" (with padding). The characters are then rearranged
  * according to the key positions.
+  * 翻译：according to the key positions.
  *
  * @author GitHub Copilot
  */
@@ -20,6 +26,7 @@ public class PermutationCipher {
 
     /**
      * Encrypts the given plaintext using the permutation cipher with the specified key.
+      * 翻译：Encrypts the given plaintext using the permutation cipher with the specified key.
      *
      * @param plaintext the text to encrypt
      * @param key the permutation key (array of integers representing positions)
@@ -52,6 +59,7 @@ public class PermutationCipher {
 
     /**
      * Decrypts the given ciphertext using the permutation cipher with the specified key.
+      * 翻译：Decrypts the given ciphertext using the permutation cipher with the specified key.
      *
      * @param ciphertext the text to decrypt
      * @param key the permutation key (array of integers representing positions)
@@ -81,7 +89,9 @@ public class PermutationCipher {
     }
     /**
      * Validates that the permutation key is valid.
+      * 翻译：Validates that the permutation key is valid.
      * A valid key must contain all integers from 1 to n exactly once, where n is the key length.
+      * 翻译：A valid key must contain all integers from 1 to n exactly once, where n is the key length.
      *
      * @param key the permutation key to validate
      * @throws IllegalArgumentException if the key is invalid
@@ -104,6 +114,7 @@ public class PermutationCipher {
 
     /**
      * Pads the text with padding characters to make its length divisible by the block size.
+      * 翻译：Pads the text with padding characters to make its length divisible by the block size.
      *
      * @param text the text to pad
      * @param blockSize the size of each block
@@ -125,6 +136,7 @@ public class PermutationCipher {
     }
     /**
      * Applies the permutation to a single block of text.
+      * 翻译：Applies the permutation to a single block of text.
      *
      * @param block the block to permute
      * @param key the permutation key
@@ -149,6 +161,7 @@ public class PermutationCipher {
 
     /**
      * Creates the inverse permutation key for decryption.
+      * 翻译：Creates the inverse permutation key for decryption.
      *
      * @param key the original permutation key
      * @return the inverse key
@@ -166,6 +179,7 @@ public class PermutationCipher {
 
     /**
      * Removes padding characters from the end of the decrypted text.
+      * 翻译：Removes padding characters from the end of the decrypted text.
      *
      * @param text the text to remove padding from
      * @return the text without padding
@@ -185,6 +199,7 @@ public class PermutationCipher {
 
     /**
      * Gets the padding character used by this cipher.
+      * 翻译：Gets the padding character used by this cipher.
      *
      * @return the padding character
      */

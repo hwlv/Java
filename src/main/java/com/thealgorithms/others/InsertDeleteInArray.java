@@ -5,11 +5,16 @@ import java.util.Scanner;
 
 /**
  * Utility class for performing insert and delete operations on arrays.
+  * Utility 类 for performing 插入 and 删除 operations on 数组s.
  * <p>
  * This class demonstrates how to insert an element at a specific position and
+  * This 类 demonstrates how to 插入 an element at a specific position and
  * delete an element from a specific position in an integer array. Since arrays
+  * 删除 an element from a specific position in an integer 数组. Since 数组s
  * in Java have fixed size, insertion creates a new array with increased size,
+  * in Java have fixed size, 插入ion creates a new 数组 with increased size,
  * and deletion shifts elements to fill the gap.
+  * 翻译：and deletion shifts elements to fill the gap.
  * </p>
  *
  * <p>
@@ -38,10 +43,14 @@ public final class InsertDeleteInArray {
 
     /**
      * Inserts an element at the specified position in the array.
+      * Inserts an element at the specified position in the 数组.
      * <p>
      * Creates a new array with size = original array size + 1.
+      * Creates a new 数组 with size = original 数组 size + 1.
      * Elements at positions &lt;= insertPos retain their positions,
+      * Elements at positions &lt;= 插入Pos retain their positions,
      * while elements at positions &gt; insertPos are shifted right by one position.
+      * while elements at positions &gt; 插入Pos are shifted right by one position.
      * </p>
      *
      * @param array    the original array
@@ -50,6 +59,7 @@ public final class InsertDeleteInArray {
      * @return a new array with the element inserted at the specified position
      * @throws IllegalArgumentException if position is negative or greater than
      *                                  array length
+      * 数组 length
      * @throws IllegalArgumentException if array is null
      */
     public static int[] insertElement(int[] array, int element, int position) {
@@ -76,9 +86,12 @@ public final class InsertDeleteInArray {
 
     /**
      * Deletes an element at the specified position from the array.
+      * Deletes an element at the specified position from the 数组.
      * <p>
      * Creates a new array with size = original array size - 1.
+      * Creates a new 数组 with size = original 数组 size - 1.
      * Elements after the deletion position are shifted left by one position.
+      * 翻译：Elements after the deletion position are shifted left by one position.
      * </p>
      *
      * @param array    the original array
@@ -86,6 +99,7 @@ public final class InsertDeleteInArray {
      * @return a new array with the element at the specified position removed
      * @throws IllegalArgumentException if position is negative or greater than or
      *                                  equal to array length
+      * equal to 数组 length
      * @throws IllegalArgumentException if array is null or empty
      */
     public static int[] deleteElement(int[] array, int position) {
@@ -112,8 +126,10 @@ public final class InsertDeleteInArray {
 
     /**
      * Main method demonstrating insert and delete operations on an array.
+      * Main 方法 demonstrating 插入 and 删除 operations on an 数组.
      * <p>
      * This method interactively:
+      * 此方法 interactively:
      * <ol>
      * <li>Takes array size and elements as input</li>
      * <li>Inserts a new element at a specified position</li>

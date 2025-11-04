@@ -2,6 +2,7 @@ package com.thealgorithms.others;
 
 /**
  * Generates a crc16 checksum for a given string
+  * Generates a crc16 checksum for a given 字符串
  */
 public final class CRC16 {
     private CRC16() {
@@ -12,8 +13,8 @@ public final class CRC16 {
     }
 
     public static String crc16(String message) {
-        int crc = 0xFFFF; // initial value
-        int polynomial = 0x1021; // 0001 0000 0010 0001 (0, 5, 12)
+        int crc = 0xFFFF; // initial value // 翻译：initial value
+        int polynomial = 0x1021; // 0001 0000 0010 0001 (0, 5, 12) // 翻译：0001 0000 0010 0001 (0, 5, 12)
         byte[] bytes = message.getBytes();
 
         for (byte b : bytes) {

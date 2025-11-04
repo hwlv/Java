@@ -5,7 +5,9 @@ import java.awt.Color;
 /**
  * @brief A Java implementation of the official W3 documented procedure to
  * calculate contrast ratio between colors on the web. This is used to calculate
+  * 计算 contrast ratio between colors on the web. This is used to 计算
  * the readability of a foreground color on top of a background color.
+  * 翻译：the readability of a foreground color on top of a background color.
  * @since 2020-10-15
  * @see <a href="https://www.w3.org/TR/WCAG20-TECHS/G17.html#G17-procedure">Color Contrast Ratio</a>
  * @author [Seth Falco](https://github.com/SethFalco)
