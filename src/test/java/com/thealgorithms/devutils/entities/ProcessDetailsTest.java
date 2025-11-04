@@ -8,7 +8,9 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Test class for ProcessDetails
+  * Test 类 for ProcessDetails
  * Tests the ProcessDetails entity used in scheduling algorithms
+  * Tests the ProcessDetails entity used in scheduling 算法s
  *
  * @author Sourav Saha (yashsaha555)
  */
@@ -33,8 +35,8 @@ class ProcessDetailsTest {
         assertEquals(1, process.getArrivalTime());
         assertEquals(15, process.getBurstTime());
         assertEquals(3, process.getPriority());
-        assertEquals(0, process.getWaitingTime()); // Default value
-        assertEquals(0, process.getTurnAroundTimeTime()); // Default value
+        assertEquals(0, process.getWaitingTime()); // Default value // 翻译：Default value
+        assertEquals(0, process.getTurnAroundTimeTime()); // Default value // 翻译：Default value
     }
 
     @Test
@@ -45,9 +47,9 @@ class ProcessDetailsTest {
         assertEquals("P4", process.getProcessId());
         assertEquals(3, process.getArrivalTime());
         assertEquals(12, process.getBurstTime());
-        assertEquals(0, process.getPriority()); // Default value
-        assertEquals(0, process.getWaitingTime()); // Default value
-        assertEquals(0, process.getTurnAroundTimeTime()); // Default value
+        assertEquals(0, process.getPriority()); // Default value // 翻译：Default value
+        assertEquals(0, process.getWaitingTime()); // Default value // 翻译：Default value
+        assertEquals(0, process.getTurnAroundTimeTime()); // Default value // 翻译：Default value
     }
 
     @Test
@@ -85,7 +87,7 @@ class ProcessDetailsTest {
     @Test
     void testGetPriority() {
         assertEquals(5, processWithPriority.getPriority());
-        assertEquals(0, processWithoutPriority.getPriority()); // Default for constructor without priority
+        assertEquals(0, processWithoutPriority.getPriority()); // Default for constructor without priority // 翻译：Default for constructor without priority
     }
 
     @Test
@@ -164,8 +166,8 @@ class ProcessDetailsTest {
         ProcessDetails process = new ProcessDetails("P5", 0, 10, 2);
 
         // Simulate process execution
-        process.setWaitingTime(5); // Process waited 5 time units
-        process.setTurnAroundTimeTime(15); // Total time from arrival to completion
+        process.setWaitingTime(5); // Process waited 5 time units // 翻译：Process waited 5 time units
+        process.setTurnAroundTimeTime(15); // Total time from arrival to completion // 翻译：Total time from arrival to completion
 
         assertEquals("P5", process.getProcessId());
         assertEquals(0, process.getArrivalTime());
@@ -215,7 +217,7 @@ class ProcessDetailsTest {
         assertEquals(20, process.getBurstTime());
         assertEquals(8, process.getWaitingTime());
         assertEquals(28, process.getTurnAroundTimeTime());
-        assertEquals(3, process.getPriority()); // Priority has no setter, should remain unchanged
+        assertEquals(3, process.getPriority()); // Priority has no setter, should remain unchanged // 翻译：Priority has no setter, should remain unchanged
     }
 
     @Test
@@ -273,16 +275,16 @@ class ProcessDetailsTest {
         }
 
         // Verify calculations
-        assertEquals(0, processes[0].getWaitingTime()); // P1: arrives at 0, starts immediately
-        assertEquals(8, processes[0].getTurnAroundTimeTime()); // P1: 0 + 8
+        assertEquals(0, processes[0].getWaitingTime()); // P1: arrives at 0, starts immediately // 翻译：P1: arrives at 0, starts immediately
+        assertEquals(8, processes[0].getTurnAroundTimeTime()); // P1: 0 + 8 // 翻译：P1: 0 + 8
 
-        assertEquals(7, processes[1].getWaitingTime()); // P2: arrives at 1, starts at 8
-        assertEquals(11, processes[1].getTurnAroundTimeTime()); // P2: 7 + 4
+        assertEquals(7, processes[1].getWaitingTime()); // P2: arrives at 1, starts at 8 // 翻译：P2: arrives at 1, starts at 8
+        assertEquals(11, processes[1].getTurnAroundTimeTime()); // P2: 7 + 4 // 翻译：P2: 7 + 4
 
-        assertEquals(10, processes[2].getWaitingTime()); // P3: arrives at 2, starts at 12
-        assertEquals(19, processes[2].getTurnAroundTimeTime()); // P3: 10 + 9
+        assertEquals(10, processes[2].getWaitingTime()); // P3: arrives at 2, starts at 12 // 翻译：P3: arrives at 2, starts at 12
+        assertEquals(19, processes[2].getTurnAroundTimeTime()); // P3: 10 + 9 // 翻译：P3: 10 + 9
 
-        assertEquals(18, processes[3].getWaitingTime()); // P4: arrives at 3, starts at 21
-        assertEquals(23, processes[3].getTurnAroundTimeTime()); // P4: 18 + 5
+        assertEquals(18, processes[3].getWaitingTime()); // P4: arrives at 3, starts at 21 // 翻译：P4: arrives at 3, starts at 21
+        assertEquals(23, processes[3].getTurnAroundTimeTime()); // P4: 18 + 5 // 翻译：P4: 18 + 5
     }
 }

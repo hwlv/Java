@@ -27,7 +27,7 @@ public class IIRFilterTest {
         IIRFilter filter = new IIRFilter(2);
 
         // Invalid 'aCoeffs' length
-        double[] aCoeffs = {1.0}; // too short
+        double[] aCoeffs = {1.0}; // too short // 翻译：too short
         double[] bCoeffs = {1.0, 0.5};
         assertThrows(IllegalArgumentException.class, () -> { filter.setCoeffs(aCoeffs, bCoeffs); }, "aCoeffs must be of size 2");
     }
@@ -38,7 +38,7 @@ public class IIRFilterTest {
 
         // Invalid 'bCoeffs' length
         double[] aCoeffs = {1.0, 0.5};
-        double[] bCoeffs = {1.0}; // too short
+        double[] bCoeffs = {1.0}; // too short // 翻译：too short
         assertThrows(IllegalArgumentException.class, () -> { filter.setCoeffs(aCoeffs, bCoeffs); }, "bCoeffs must be of size 2");
     }
 
@@ -47,7 +47,7 @@ public class IIRFilterTest {
         IIRFilter filter = new IIRFilter(2);
 
         // Invalid 'aCoeffs' where aCoeffs[0] == 0.0
-        double[] aCoeffs = {0.0, 0.5}; // aCoeffs[0] must not be zero
+        double[] aCoeffs = {0.0, 0.5}; // aCoeffs[0] must not be zero // 翻译：aCoeffs[0] must not be zero
         double[] bCoeffs = {1.0, 0.5};
         assertThrows(IllegalArgumentException.class, () -> { filter.setCoeffs(aCoeffs, bCoeffs); }, "aCoeffs[0] must not be zero");
     }
