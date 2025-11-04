@@ -5,16 +5,18 @@ import java.util.TreeMap;
 public class SimpsonIntegration {
 
     /*
-     * Calculate definite integrals by using Composite Simpson's rule.
-     * Wiki: https://en.wikipedia.org/wiki/Simpson%27s_rule#Composite_Simpson's_rule
-     * Given f a function and an even number N of intervals that divide the integration interval
-     * e.g. [a, b], we calculate the step h = (b-a)/N and create a table that contains all the x
-     * points of the real axis xi = x0 + i*h and the value f(xi) that corresponds to these xi.
-     *
-     * To evaluate the integral i use the formula below:
-     * I = h/3 * {f(x0) + 4*f(x1) + 2*f(x2) + 4*f(x3) + ... + 2*f(xN-2) + 4*f(xN-1) + f(xN)}
-     *
-     */
+ * *
+ * * Calculate definite integrals by using Composite Simpson's rule.
+ * * Wiki: https://en.wikipedia.org/wiki/Simpson%27s_rule#Composite_Simpson's_rule
+ * * Given f a function and an even number N of intervals that divide the integration interval
+ * * e.g. [a, b], we calculate the step h = (b-a)/N and create a table that contains all the x
+ * * points of the real axis xi = x0 + i*h and the value f(xi) that corresponds to these xi.
+ * *
+ * * To evaluate the integral i use the formula below:
+ * * I = h/3 * {f(x0) + 4*f(x1) + 2*f(x2) + 4*f(x3) + ... + 2*f(xN-2) + 4*f(xN-1) + f(xN)}
+ * *
+ * *
+ */
     public static void main(String[] args) {
         SimpsonIntegration integration = new SimpsonIntegration();
 
@@ -36,15 +38,17 @@ public class SimpsonIntegration {
     }
 
     /*
-     * @param N: Number of intervals (must be even number N=2*k)
-     * @param h: Step h = (b-a)/N
-     * @param a: Starting point of the interval
-     * @param b: Ending point of the interval
-     *
-     * The interpolation points xi = x0 + i*h are stored the treeMap data
-     *
-     * @return result of the integral evaluation
-     */
+ * *
+ * * @param N: Number of intervals (must be even number N=2*k)
+ * * @param h: Step h = (b-a)/N
+ * * @param a: Starting point of the interval
+ * * @param b: Ending point of the interval
+ * *
+ * * The interpolation points xi = x0 + i*h are stored the treeMap data
+ * *
+ * * @return result of the integral evaluation
+ * *
+ */
     public double simpsonsMethod(int n, double h, double a) {
         TreeMap<Integer, Double> data = new TreeMap<>(); // Key: i, Value: f(xi)
         double temp;

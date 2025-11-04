@@ -4,6 +4,7 @@ import com.thealgorithms.matrix.utils.MatrixUtil;
 import java.math.BigDecimal;
 
 /**
+ *
  * @author Anirudh Buvanesh (https://github.com/anirudhb11) For more information
  * see https://www.geeksforgeeks.org/matrix-exponentiation/
  *
@@ -20,12 +21,13 @@ public final class Fibonacci {
     private static final BigDecimal[][] IDENTITY_MATRIX = {{ONE, ZERO}, {ZERO, ONE}};
 
     /**
-     * Calculates the fibonacci number using matrix exponentiaition technique
-     *
-     * @param n The input n for which we have to determine the fibonacci number
-     * Outputs the nth * fibonacci number
-     * @return a 2 X 1 array as { {F_n+1}, {F_n} }
-     */
+ *
+ * Calculates the fibonacci number using matrix exponentiaition technique
+ *
+ * @param n The input n for which we have to determine the fibonacci number
+ * Outputs the nth * fibonacci number
+ * @return a 2 X 1 array as { {F_n+1}, {F_n} }
+ */
     public static BigDecimal[][] fib(int n) {
         if (n == 0) {
             return IDENTITY_MATRIX;

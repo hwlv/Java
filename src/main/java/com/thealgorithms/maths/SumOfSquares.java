@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * Implementation of Lagrange's Four Square Theorem
  * Find minimum number of perfect squares that sum to given number
  *
@@ -14,11 +15,12 @@ public final class SumOfSquares {
     }
 
     /**
-     * Find minimum number of perfect squares that sum to n
-     *
-     * @param n the target number
-     * @return minimum number of squares needed
-     */
+ *
+ * Find minimum number of perfect squares that sum to n
+ *
+ * @param n the target number
+ * @return minimum number of squares needed
+ */
     public static int minSquares(int n) {
         if (isPerfectSquare(n)) {
             return 1;

@@ -2,6 +2,7 @@ package com.thealgorithms.maths;
 
 import java.math.BigInteger;
 /**
+ *
  * <a href="https://en.wikipedia.org/wiki/Automorphic_number">Automorphic Number</a>
  * A number is said to be an Automorphic, if it is present in the last digit(s)
  * of its square. Example- Let the number be 25, its square is 625. Since,
@@ -13,12 +14,13 @@ public final class AutomorphicNumber {
     }
 
     /**
-     * A function to check if a number is Automorphic number or not
-     *
-     * @param n The number to be checked
-     * @return {@code true} if {@code a} is Automorphic number, otherwise
-     *         {@code false}
-     */
+ *
+ * A function to check if a number is Automorphic number or not
+ *
+ * @param n The number to be checked
+ * @return {@code true} if {@code a} is Automorphic number, otherwise
+ * {@code false}
+ */
     public static boolean isAutomorphic(long n) {
         if (n < 0) {
             return false;
@@ -35,12 +37,13 @@ public final class AutomorphicNumber {
     }
 
     /**
-     * A function to check if a number is Automorphic number or not by using String functions
-     *
-     * @param n The number to be checked
-     * @return {@code true} if {@code a} is Automorphic number, otherwise
-     *         {@code false}
-     */
+ *
+ * A function to check if a number is Automorphic number or not by using String functions
+ *
+ * @param n The number to be checked
+ * @return {@code true} if {@code a} is Automorphic number, otherwise
+ * {@code false}
+ */
     public static boolean isAutomorphic2(long n) {
         if (n < 0) {
             return false;
@@ -50,12 +53,13 @@ public final class AutomorphicNumber {
     }
 
     /**
-     * A function to check if a number is Automorphic number or not by using BigInteger
-     *
-     * @param s The number in String to be checked
-     * @return {@code true} if {@code a} is Automorphic number, otherwise
-     *         {@code false}
-     */
+ *
+ * A function to check if a number is Automorphic number or not by using BigInteger
+ *
+ * @param s The number in String to be checked
+ * @return {@code true} if {@code a} is Automorphic number, otherwise
+ * {@code false}
+ */
     public static boolean isAutomorphic3(String s) {
         BigInteger n = new BigInteger(s);
         if (n.signum() == -1) {

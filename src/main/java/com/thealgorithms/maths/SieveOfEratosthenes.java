@@ -3,6 +3,7 @@ package com.thealgorithms.maths;
 import java.util.Arrays;
 
 /**
+ *
  * @brief utility class implementing <a href="https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes">Sieve of Eratosthenes</a>
  */
 public final class SieveOfEratosthenes {
@@ -50,11 +51,12 @@ public final class SieveOfEratosthenes {
     }
 
     /**
-     * @brief finds all of the prime numbers up to the given upper (inclusive) limit
-     * @param n upper (inclusive) limit
-     * @exception IllegalArgumentException n is non-positive
-     * @return the array of all primes up to the given number (inclusive)
-     */
+ *
+ * @brief finds all of the prime numbers up to the given upper (inclusive) limit
+ * @param n upper (inclusive) limit
+ * @exception IllegalArgumentException n is non-positive
+ * @return the array of all primes up to the given number (inclusive)
+ */
     public static int[] findPrimesTill(int n) {
         return extractPrimes(sievePrimesTill(n));
     }

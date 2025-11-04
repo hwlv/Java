@@ -4,25 +4,32 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * The simple substitution cipher is a cipher that has been in use for many
+ * the 简单的 substitution cipher is a cipher that has been in use for many
  * hundreds of years (an excellent history is given in Simon Singhs 'the Code
  * Book'). It basically consists of substituting every plaintext character for a
+ * book'). it basically consists of substituting every plaintext 字符 for a
  * different ciphertext character. It differs from the Caesar cipher in that the
+ * different ciphertext 字符. it differs from the caesar cipher in that the
  * cipher alphabet is not simply the alphabet shifted, it is completely jumbled.
  */
 public class SimpleSubCipher {
 
     /**
-     * Encrypt text by replacing each element with its opposite character.
-     *
-     * @param message
-     * @param cipherSmall
-     * @return Encrypted message
-     */
+ *
+ * Encrypt text by replacing each element with its opposite character.
+ * encrypt text by replacing each 元素 with its opposite 字符.
+ *
+ * @param message
+ * @param cipherSmall
+ * @return Encrypted message
+ * @返回 encrypted message
+ */
     public String encode(String message, String cipherSmall) {
         StringBuilder encoded = new StringBuilder();
 
-        // This map is used to encode
+        // This map is used to encode / this 映射 is used to encode
         Map<Character, Character> cipherMap = new HashMap<>();
 
         char beginSmallLetter = 'a';
@@ -49,13 +56,16 @@ public class SimpleSubCipher {
     }
 
     /**
-     * Decrypt message by replacing each element with its opposite character in
-     * cipher.
-     *
-     * @param encryptedMessage
-     * @param cipherSmall
-     * @return message
-     */
+ *
+ * Decrypt message by replacing each element with its opposite character in
+ * decrypt message by replacing each 元素 with its opposite 字符 in
+ * cipher.
+ *
+ * @param encryptedMessage
+ * @param cipherSmall
+ * @return message
+ * @返回 message
+ */
     public String decode(String encryptedMessage, String cipherSmall) {
         StringBuilder decoded = new StringBuilder();
 

@@ -5,9 +5,13 @@ import java.nio.charset.StandardCharsets;
 import java.util.HexFormat;
 
 /**
+ *
  * A simple implementation of the XOR cipher that allows both encryption and decryption
+ * a 简单的 implementation of the xor cipher that allows both encryption and decryption
  * using a given key. This cipher works by applying the XOR bitwise operation between
+ * using a given 键. this cipher works by applying the xor bitwise operation between
  * the bytes of the input text and the corresponding bytes of the key (repeating the key
+ * the bytes of the input text and the corresponding bytes of the 键 (repeating the 键
  * if necessary).
  *
  * Usage:
@@ -16,12 +20,16 @@ import java.util.HexFormat;
  *
  * Characteristics:
  * - Symmetric: The same key is used for both encryption and decryption.
+ * - symmetric: the same 键 is used for both encryption and decryption.
  * - Simple but vulnerable: XOR encryption is insecure for real-world cryptography,
- *   especially when the same key is reused.
+ * - 简单的 but vulnerable: xor encryption is insecure for real-world cryptography,
+ * especially when the same key is reused.
+ * especially when the same 键 is reused.
  *
  * Example:
  * Plaintext: "Hello!"
  * Key: "key"
+ * 键: "键"
  * Encrypted: "27090c03120b"
  * Decrypted: "Hello!"
  *
@@ -31,20 +39,26 @@ import java.util.HexFormat;
  */
 public final class XORCipher {
 
-    // Default character encoding for string conversion
+    // Default character encoding for string conversion / default 字符 encoding for 字符串 conversion
     private static final Charset CS_DEFAULT = StandardCharsets.UTF_8;
 
     private XORCipher() {
     }
 
     /**
-     * Applies the XOR operation between the input bytes and the key bytes.
-     * If the key is shorter than the input, it wraps around (cyclically).
-     *
-     * @param inputBytes The input byte array (plaintext or ciphertext).
-     * @param keyBytes The key byte array used for XOR operation.
-     * @return A new byte array containing the XOR result.
-     */
+ *
+ * Applies the XOR operation between the input bytes and the key bytes.
+ * applies the xor operation between the input bytes and the 键 bytes.
+ * If the key is shorter than the input, it wraps around (cyclically).
+ * if the 键 is shorter than the input, it wraps around (cyclically).
+ *
+ * @param inputBytes The input byte array (plaintext or ciphertext).
+ * @param inputbytes the input byte 数组 (plaintext or ciphertext).
+ * @param keyBytes The key byte array used for XOR operation.
+ * @param keybytes the 键 byte 数组 used for xor operation.
+ * @return A new byte array containing the XOR result.
+ * @返回 a new byte 数组 containing the xor result.
+ */
     public static byte[] xor(final byte[] inputBytes, final byte[] keyBytes) {
         byte[] outputBytes = new byte[inputBytes.length];
         for (int i = 0; i < inputBytes.length; ++i) {
@@ -54,14 +68,20 @@ public final class XORCipher {
     }
 
     /**
-     * Encrypts the given plaintext using the XOR cipher with the specified key.
-     * The result is a hexadecimal-encoded string representing the ciphertext.
-     *
-     * @param plainText The input plaintext to encrypt.
-     * @param key The encryption key.
-     * @throws IllegalArgumentException if the key is empty.
-     * @return A hexadecimal string representing the encrypted text.
-     */
+ *
+ * Encrypts the given plaintext using the XOR cipher with the specified key.
+ * encrypts the given plaintext using the xor cipher with the specified 键.
+ * The result is a hexadecimal-encoded string representing the ciphertext.
+ * the result is a hexadecimal-encoded 字符串 representing the ciphertext.
+ *
+ * @param plainText The input plaintext to encrypt.
+ * @param key The encryption key.
+ * @param 键 the encryption 键.
+ * @throws IllegalArgumentException if the key is empty.
+ * @throws illegalargumentexception if the 键 is 空的.
+ * @return A hexadecimal string representing the encrypted text.
+ * @返回 a hexadecimal 字符串 representing the encrypted text.
+ */
     public static String encrypt(final String plainText, final String key) {
         if (key.isEmpty()) {
             throw new IllegalArgumentException("Key must not be empty");
@@ -74,14 +94,20 @@ public final class XORCipher {
     }
 
     /**
-     * Decrypts the given ciphertext (in hexadecimal format) using the XOR cipher
-     * with the specified key. The result is the original plaintext.
-     *
-     * @param cipherText The hexadecimal string representing the encrypted text.
-     * @param key The decryption key (must be the same as the encryption key).
-     * @throws IllegalArgumentException if the key is empty.
-     * @return The decrypted plaintext.
-     */
+ *
+ * Decrypts the given ciphertext (in hexadecimal format) using the XOR cipher
+ * with the specified key. The result is the original plaintext.
+ * with the specified 键. the result is the original plaintext.
+ *
+ * @param cipherText The hexadecimal string representing the encrypted text.
+ * @param ciphertext the hexadecimal 字符串 representing the encrypted text.
+ * @param key The decryption key (must be the same as the encryption key).
+ * @param 键 the decryption 键 (must be the same as the encryption 键).
+ * @throws IllegalArgumentException if the key is empty.
+ * @throws illegalargumentexception if the 键 is 空的.
+ * @return The decrypted plaintext.
+ * @返回 the decrypted plaintext.
+ */
     public static String decrypt(final String cipherText, final String key) {
         if (key.isEmpty()) {
             throw new IllegalArgumentException("Key must not be empty");

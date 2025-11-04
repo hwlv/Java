@@ -3,6 +3,7 @@ package com.thealgorithms.maths;
 import java.math.BigInteger;
 
 /**
+ *
  * This class provides an implementation of the Karatsuba multiplication algorithm.
  *
  * <p>
@@ -40,23 +41,25 @@ import java.math.BigInteger;
 public final class KaratsubaMultiplication {
 
     /**
-     * Private constructor to hide the implicit public constructor
-     */
+ *
+ * Private constructor to hide the implicit public constructor
+ */
     private KaratsubaMultiplication() {
     }
 
     /**
-     * Multiplies two large numbers using the Karatsuba algorithm.
-     *
-     * <p>
-     * This method recursively splits the numbers into smaller parts until they are
-     * small enough to be multiplied directly using the traditional method.
-     * </p>
-     *
-     * @param x The first large number to be multiplied (BigInteger).
-     * @param y The second large number to be multiplied (BigInteger).
-     * @return The product of the two numbers (BigInteger).
-     */
+ *
+ * Multiplies two large numbers using the Karatsuba algorithm.
+ *
+ * <p>
+ * This method recursively splits the numbers into smaller parts until they are
+ * small enough to be multiplied directly using the traditional method.
+ * </p>
+ *
+ * @param x The first large number to be multiplied (BigInteger).
+ * @param y The second large number to be multiplied (BigInteger).
+ * @return The product of the two numbers (BigInteger).
+ */
     public static BigInteger karatsuba(BigInteger x, BigInteger y) {
         // Base case: when numbers are small enough, use direct multiplication
         // If the number is 4 bits or smaller, switch to the classical method

@@ -4,26 +4,32 @@ import java.math.BigInteger;
 import java.security.SecureRandom;
 
 /**
+ *
  * ECC - Elliptic Curve Cryptography
  * Elliptic Curve Cryptography is a public-key cryptography method that uses the algebraic structure of
+ * elliptic curve cryptography is a public-键 cryptography 方法 that uses the algebraic structure of
  * elliptic curves over finite fields. ECC provides a higher level of security with smaller key sizes compared
+ * elliptic curves over finite fields. ecc provides a higher level of security with smaller 键 sizes compared
  * to other public-key methods like RSA, making it particularly suitable for environments where computational
+ * to other public-键 methods like rsa, making it particularly suitable for environments where computational
  * resources are limited, such as mobile devices and embedded systems.
  *
  * This class implements elliptic curve cryptography, providing encryption and decryption
+ * this 类 implements elliptic curve cryptography, providing encryption and decryption
  * functionalities based on public and private key pairs.
+ * functionalities based on public and private 键 pairs.
  *
  * @author xuyang
  */
 public class ECC {
 
-    private BigInteger privateKey; // Private key used for decryption
-    private ECPoint publicKey; // Public key used for encryption
+    private BigInteger privateKey; // Private key used for decryption / private 键 used for decryption
+    private ECPoint publicKey; // Public key used for encryption / public 键 used for encryption
     private EllipticCurve curve; // Elliptic curve used in cryptography
     private ECPoint basePoint; // Base point G on the elliptic curve
 
     public ECC(int bits) {
-        generateKeys(bits); // Generates public-private key pair
+        generateKeys(bits); // Generates public-private key pair / generates public-private 键 键值对
     }
 
     public EllipticCurve getCurve() {
@@ -34,7 +40,7 @@ public class ECC {
         this.curve = curve;
     }
 
-    // Getter and Setter for private key
+    // Getter and Setter for private key / getter and setter for private 键
     public BigInteger getPrivateKey() {
         return privateKey;
     }
@@ -44,33 +50,41 @@ public class ECC {
     }
 
     /**
-     * Encrypts the message using the public key.
-     * The message is transformed into an ECPoint and encrypted with elliptic curve operations.
-     *
-     * @param message The plain message to be encrypted
-     * @return The encrypted message as an array of ECPoints (R, S)
-     */
+ *
+ * Encrypts the message using the public key.
+ * encrypts the message using the public 键.
+ * The message is transformed into an ECPoint and encrypted with elliptic curve operations.
+ *
+ * @param message The plain message to be encrypted
+ * @return The encrypted message as an array of ECPoints (R, S)
+ * @返回 the encrypted message as an 数组 of ecpoints (r, s)
+ */
     public ECPoint[] encrypt(String message) {
         BigInteger m = new BigInteger(message.getBytes()); // Convert message to BigInteger
-        SecureRandom r = new SecureRandom(); // Generate random value for k
-        BigInteger k = new BigInteger(curve.getFieldSize(), r); // Generate random scalar k
+        SecureRandom r = new SecureRandom(); // Generate random value for k / 生成 random 值 for k
+        BigInteger k = new BigInteger(curve.getFieldSize(), r); // Generate random scalar k / 生成 random scalar k
 
-        // Calculate point r = k * G, where G is the base point
+        // Calculate point r = k * G, where G is the base point / 计算 point r = k * g, where g is the base point
         ECPoint rPoint = basePoint.multiply(k, curve.getP(), curve.getA());
 
-        // Calculate point s = k * publicKey + encodedMessage
+        // Calculate point s = k * publicKey + encodedMessage / 计算 point s = k * publickey + encodedmessage
         ECPoint sPoint = publicKey.multiply(k, curve.getP(), curve.getA()).add(curve.encodeMessage(m), curve.getP(), curve.getA());
 
-        return new ECPoint[] {rPoint, sPoint}; // Return encrypted message as two ECPoints
+        return new ECPoint[] {rPoint, sPoint}; // Return encrypted message as two ECPoints / 返回 encrypted message as two ecpoints
     }
 
     /**
-     * Decrypts the encrypted message using the private key.
-     * The decryption process is the reverse of encryption, recovering the original message.
-     *
-     * @param encryptedMessage The encrypted message as an array of ECPoints (R, S)
-     * @return The decrypted plain message as a String
-     */
+ *
+ * Decrypts the encrypted message using the private key.
+ * decrypts the encrypted message using the private 键.
+ * The decryption process is the reverse of encryption, recovering the original message.
+ * the decryption process is the 反转 of encryption, recovering the original message.
+ *
+ * @param encryptedMessage The encrypted message as an array of ECPoints (R, S)
+ * @param encryptedmessage the encrypted message as an 数组 of ecpoints (r, s)
+ * @return The decrypted plain message as a String
+ * @返回 the decrypted plain message as a 字符串
+ */
     public String decrypt(ECPoint[] encryptedMessage) {
         ECPoint rPoint = encryptedMessage[0]; // First part of ciphertext
         ECPoint sPoint = encryptedMessage[1]; // Second part of ciphertext
@@ -80,33 +94,38 @@ public class ECC {
 
         BigInteger m = curve.decodeMessage(decodedMessage); // Decode the message from ECPoint
 
-        return new String(m.toByteArray()); // Convert BigInteger back to String
+        return new String(m.toByteArray()); // Convert BigInteger back to String / convert biginteger back to 字符串
     }
 
     /**
-     * Generates a new public-private key pair for encryption and decryption.
-     *
-     * @param bits The size (in bits) of the keys to generate
-     */
+ *
+ * Generates a new public-private key pair for encryption and decryption.
+ * generates a new public-private 键 键值对 for encryption and decryption.
+ *
+ * @param bits The size (in bits) of the keys to generate
+ * @param bits the size (in bits) of the keys to 生成
+ */
     public final void generateKeys(int bits) {
         SecureRandom r = new SecureRandom();
-        curve = new EllipticCurve(bits); // Initialize a new elliptic curve
-        basePoint = curve.getBasePoint(); // Set the base point G
+        curve = new EllipticCurve(bits); // Initialize a new elliptic curve / 初始化 a new elliptic curve
+        basePoint = curve.getBasePoint(); // Set the base point G / 设置 the base point g
 
-        // Generate private key as a random BigInteger
+        // Generate private key as a random BigInteger / 生成 private 键 as a random biginteger
         privateKey = new BigInteger(bits, r);
 
-        // Generate public key as the point publicKey = privateKey * G
+        // Generate public key as the point publicKey = privateKey * G / 生成 public 键 as the point publickey = privatekey * g
         publicKey = basePoint.multiply(privateKey, curve.getP(), curve.getA());
     }
 
     /**
-     * Class representing an elliptic curve with the form y^2 = x^3 + ax + b.
-     */
+ *
+ * Class representing an elliptic curve with the form y^2 = x^3 + ax + b.
+ * 类 representing an elliptic curve with the form y^2 = x^3 + ax + b.
+ */
     public static class EllipticCurve {
         private final BigInteger a; // Coefficient a in the curve equation
         private final BigInteger b; // Coefficient b in the curve equation
-        private final BigInteger p; // Prime number p, defining the finite field
+        private final BigInteger p; // Prime number p, defining the finite field / 质数 p, defining the finite 字段
         private final ECPoint basePoint; // Base point G on the curve
 
         // Constructor with explicit parameters for a, b, p, and base point
@@ -147,7 +166,7 @@ public class ECC {
         }
 
         public ECPoint encodeMessage(BigInteger message) {
-            // Simple encoding of a message as an ECPoint (this is a simplified example)
+            // Simple encoding of a message as an ECPoint (this is a simplified example) / 简单的 encoding of a message as an ecpoint (this is a simplified example)
             return new ECPoint(message, message);
         }
 
@@ -157,8 +176,10 @@ public class ECC {
     }
 
     /**
-     * Class representing a point on the elliptic curve.
-     */
+ *
+ * Class representing a point on the elliptic curve.
+ * 类 representing a point on the elliptic curve.
+ */
     public static class ECPoint {
         private final BigInteger x; // X-coordinate of the point
         private final BigInteger y; // Y-coordinate of the point
@@ -182,14 +203,16 @@ public class ECC {
         }
 
         /**
-         * Add two points on the elliptic curve.
-         */
+ *
+ * Add two points on the elliptic curve.
+ * 添加 two points on the elliptic curve.
+ */
         public ECPoint add(ECPoint other, BigInteger p, BigInteger a) {
             if (this.x.equals(BigInteger.ZERO) && this.y.equals(BigInteger.ZERO)) {
-                return other; // If this point is the identity, return the other point
+                return other; // If this point is the identity, return the other point / if this point is the identity, 返回 the other point
             }
             if (other.x.equals(BigInteger.ZERO) && other.y.equals(BigInteger.ZERO)) {
-                return this; // If the other point is the identity, return this point
+                return this; // If the other point is the identity, return this point / if the other point is the identity, 返回 this point
             }
 
             BigInteger lambda;
@@ -208,23 +231,29 @@ public class ECC {
         }
 
         /**
-         * Subtract two points on the elliptic curve.
-         */
+ *
+ *
+ *
+ * Subtract two points on the elliptic curve.
+ */
         public ECPoint subtract(ECPoint other, BigInteger p, BigInteger a) {
             ECPoint negOther = new ECPoint(other.x, p.subtract(other.y)); // Negate the Y coordinate
-            return this.add(negOther, p, a); // Add the negated point
+            return this.add(negOther, p, a); // Add the negated point / 添加 the negated point
         }
 
         /**
-         * Multiply a point by a scalar (repeated addition).
-         */
+ *
+ *
+ *
+ * Multiply a point by a scalar (repeated addition).
+ */
         public ECPoint multiply(BigInteger k, BigInteger p, BigInteger a) {
             ECPoint result = new ECPoint(BigInteger.ZERO, BigInteger.ZERO); // Identity point
             ECPoint addend = this;
 
             while (k.signum() > 0) {
                 if (k.testBit(0)) {
-                    result = result.add(addend, p, a); // Add the current point
+                    result = result.add(addend, p, a); // Add the current point / 添加 the current point
                 }
                 addend = addend.add(addend, p, a); // Double the point
                 k = k.shiftRight(1); // Divide k by 2

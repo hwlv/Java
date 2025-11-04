@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * The trinomial triangle is a variation of Pascal’s triangle. The difference
  * between the two is that an entry in the trinomial triangle is the sum of the
  * three (rather than the two in Pasacal’s triangle) entries above it

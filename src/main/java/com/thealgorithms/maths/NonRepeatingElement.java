@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * Find the 2 elements which are non-repeating in an array
  * Reason to use bitwise operator: It makes our program faster as we are operating on bits and not
  * on actual numbers.
@@ -24,12 +25,13 @@ public final class NonRepeatingElement {
     }
 
     /**
-     * Finds the two non-repeating elements in the array.
-     *
-     * @param arr The input array containing exactly two non-repeating elements and all other elements repeating.
-     * @return An array containing the two non-repeating elements.
-     * @throws IllegalArgumentException if the input array length is odd.
-     */
+ *
+ * Finds the two non-repeating elements in the array.
+ *
+ * @param arr The input array containing exactly two non-repeating elements and all other elements repeating.
+ * @return An array containing the two non-repeating elements.
+ * @throws IllegalArgumentException if the input array length is odd.
+ */
     public static int[] findNonRepeatingElements(int[] arr) {
         if (arr.length % 2 != 0) {
             throw new IllegalArgumentException("Array should contain an even number of elements");

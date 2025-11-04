@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * Utility class for identifying and working with Kaprekar Numbers.
  * <p>
  * A Kaprekar number is a positive integer with the following property:
@@ -24,7 +25,7 @@ import java.util.List;
  * Note: The right part can have leading zeros, but must not be all zeros.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Kaprekar_number">Kaprekar Number
- *      - Wikipedia</a>
+ * - Wikipedia</a>
  * @author TheAlgorithms (https://github.com/TheAlgorithms)
  */
 public final class KaprekarNumbers {
@@ -32,14 +33,15 @@ public final class KaprekarNumbers {
     }
 
     /**
-     * Finds all Kaprekar numbers within a given range (inclusive).
-     *
-     * @param start the starting number of the range (inclusive)
-     * @param end   the ending number of the range (inclusive)
-     * @return a list of all Kaprekar numbers in the specified range
-     * @throws IllegalArgumentException if start is greater than end or if start is
-     *                                  negative
-     */
+ *
+ * Finds all Kaprekar numbers within a given range (inclusive).
+ *
+ * @param start the starting number of the range (inclusive)
+ * @param end   the ending number of the range (inclusive)
+ * @return a list of all Kaprekar numbers in the specified range
+ * @throws IllegalArgumentException if start is greater than end or if start is
+ * negative
+ */
     public static List<Long> kaprekarNumberInRange(long start, long end) {
         if (start > end) {
             throw new IllegalArgumentException("Start must be less than or equal to end. Given start: " + start + ", end: " + end);
@@ -59,23 +61,24 @@ public final class KaprekarNumbers {
     }
 
     /**
-     * Checks whether a given number is a Kaprekar number.
-     * <p>
-     * The algorithm works as follows:
-     * <ol>
-     * <li>Square the number</li>
-     * <li>Split the squared number into two parts: left and right</li>
-     * <li>The right part has the same number of digits as the original number</li>
-     * <li>Add the left and right parts</li>
-     * <li>If the sum equals the original number, it's a Kaprekar number</li>
-     * </ol>
-     * <p>
-     * Special handling is required for numbers whose squares contain zeros.
-     *
-     * @param num the number to check
-     * @return true if the number is a Kaprekar number, false otherwise
-     * @throws IllegalArgumentException if num is negative
-     */
+ *
+ * Checks whether a given number is a Kaprekar number.
+ * <p>
+ * The algorithm works as follows:
+ * <ol>
+ * <li>Square the number</li>
+ * <li>Split the squared number into two parts: left and right</li>
+ * <li>The right part has the same number of digits as the original number</li>
+ * <li>Add the left and right parts</li>
+ * <li>If the sum equals the original number, it's a Kaprekar number</li>
+ * </ol>
+ * <p>
+ * Special handling is required for numbers whose squares contain zeros.
+ *
+ * @param num the number to check
+ * @return true if the number is a Kaprekar number, false otherwise
+ * @throws IllegalArgumentException if num is negative
+ */
     public static boolean isKaprekarNumber(long num) {
         if (num < 0) {
             throw new IllegalArgumentException("Number must be non-negative. Given: " + num);

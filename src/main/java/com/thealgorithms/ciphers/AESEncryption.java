@@ -12,8 +12,10 @@ import javax.crypto.SecretKey;
 import javax.crypto.spec.GCMParameterSpec;
 
 /**
+ *
  * This example program shows how AES encryption and decryption can be done in
  * Java. Please note that secret key and encrypted text is unreadable binary and
+ * java. please note that secret 键 and encrypted text is unreadable binary and
  * hence in the following program we display it in hexadecimal format of the
  * underlying bytes.
  */
@@ -25,10 +27,13 @@ public final class AESEncryption {
     private static Cipher aesCipher;
 
     /**
-     * 1. Generate a plain text for encryption 2. Get a secret key (printed in
-     * hexadecimal form). In actual use this must be encrypted and kept safe.
-     * The same key is required for decryption.
-     */
+ *
+ * 1. Generate a plain text for encryption 2. Get a secret key (printed in
+ * 1. 生成 a plain text for encryption 2. 获取 a secret 键 (printed in
+ * hexadecimal form). In actual use this must be encrypted and kept safe.
+ * The same key is required for decryption.
+ * the same 键 is required for decryption.
+ */
     public static void main(String[] args) throws Exception {
         String plainText = "Hello World";
         SecretKey secKey = getSecretEncryptionKey();
@@ -42,28 +47,34 @@ public final class AESEncryption {
     }
 
     /**
-     * gets the AES encryption key. In your actual programs, this should be
-     * safely stored.
-     *
-     * @return secKey (Secret key that we encrypt using it)
-     * @throws NoSuchAlgorithmException (from KeyGenrator)
-     */
+ *
+ * gets the AES encryption key. In your actual programs, this should be
+ * gets the aes encryption 键. in your actual programs, this should be
+ * safely stored.
+ *
+ * @return secKey (Secret key that we encrypt using it)
+ * @返回 seckey (secret 键 that we encrypt using it)
+ * @throws NoSuchAlgorithmException (from KeyGenrator)
+ */
     public static SecretKey getSecretEncryptionKey() throws NoSuchAlgorithmException {
         KeyGenerator aesKeyGenerator = KeyGenerator.getInstance("AES");
-        aesKeyGenerator.init(128); // The AES key size in number of bits
+        aesKeyGenerator.init(128); // The AES key size in number of bits / the aes 键 size in number of bits
         return aesKeyGenerator.generateKey();
     }
 
     /**
-     * Encrypts plainText in AES using the secret key
-     *
-     * @return byteCipherText (The encrypted text)
-     * @throws NoSuchPaddingException (from Cipher)
-     * @throws NoSuchAlgorithmException (from Cipher)
-     * @throws InvalidKeyException (from Cipher)
-     * @throws BadPaddingException (from Cipher)
-     * @throws IllegalBlockSizeException (from Cipher)
-     */
+ *
+ * Encrypts plainText in AES using the secret key
+ * encrypts plaintext in aes using the secret 键
+ *
+ * @return byteCipherText (The encrypted text)
+ * @返回 byteciphertext (the encrypted text)
+ * @throws NoSuchPaddingException (from Cipher)
+ * @throws NoSuchAlgorithmException (from Cipher)
+ * @throws InvalidKeyException (from Cipher)
+ * @throws BadPaddingException (from Cipher)
+ * @throws IllegalBlockSizeException (from Cipher)
+ */
     public static byte[] encryptText(String plainText, SecretKey secKey) throws NoSuchAlgorithmException, NoSuchPaddingException, InvalidKeyException, IllegalBlockSizeException, BadPaddingException {
         // AES defaults to AES/ECB/PKCS5Padding in Java 7
         aesCipher = Cipher.getInstance("AES/GCM/NoPadding");
@@ -72,10 +83,13 @@ public final class AESEncryption {
     }
 
     /**
-     * Decrypts encrypted byte array using the key used for encryption.
-     *
-     * @return plainText
-     */
+ *
+ * Decrypts encrypted byte array using the key used for encryption.
+ * decrypts encrypted byte 数组 using the 键 used for encryption.
+ *
+ * @return plainText
+ * @返回 plaintext
+ */
     public static String decryptText(byte[] byteCipherText, SecretKey secKey) throws NoSuchAlgorithmException, NoSuchPaddingException, InvalidKeyException, IllegalBlockSizeException, BadPaddingException, InvalidAlgorithmParameterException {
         // AES defaults to AES/ECB/PKCS5Padding in Java 7
         Cipher decryptionCipher = Cipher.getInstance("AES/GCM/NoPadding");
@@ -86,12 +100,15 @@ public final class AESEncryption {
     }
 
     /**
-     * Convert a binary byte array into readable hex form Old library is
-     * deprecated on OpenJdk 11 and this is faster regarding other solution is
-     * using StringBuilder
-     *
-     * @return hexHash
-     */
+ *
+ * Convert a binary byte array into readable hex form Old library is
+ * convert a binary byte 数组 into readable hex form old 库 is
+ * deprecated on OpenJdk 11 and this is faster regarding other solution is
+ * using StringBuilder
+ *
+ * @return hexHash
+ * @返回 hexhash
+ */
     public static String bytesToHex(byte[] bytes) {
         char[] hexChars = new char[bytes.length * 2];
         for (int j = 0; j < bytes.length; j++) {

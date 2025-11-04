@@ -5,13 +5,14 @@ public final class BinaryPow {
     }
 
     /**
-     * Calculate a^p using binary exponentiation
-     * [Binary-Exponentiation](https://cp-algorithms.com/algebra/binary-exp.html)
-     *
-     * @param a the base for exponentiation
-     * @param p the exponent - must be greater than 0
-     * @return a^p
-     */
+ *
+ * Calculate a^p using binary exponentiation
+ * [Binary-Exponentiation](https://cp-algorithms.com/algebra/binary-exp.html)
+ *
+ * @param a the base for exponentiation
+ * @param p the exponent - must be greater than 0
+ * @return a^p
+ */
     public static int binPow(int a, int p) {
         int res = 1;
         while (p > 0) {

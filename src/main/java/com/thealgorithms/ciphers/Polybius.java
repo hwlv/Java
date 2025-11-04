@@ -1,8 +1,10 @@
 package com.thealgorithms.ciphers;
 
 /**
+ *
  * A Java implementation of Polybius Cipher
  * Polybius is a substitution cipher method
+ * polybius is a substitution cipher 方法
  * It was invented by a greek philosopher that name is Polybius
  * Letters in alphabet takes place to two dimension table.
  * Encrypted text is created according to row and column in two dimension table
@@ -19,11 +21,41 @@ public final class Polybius {
 
     private static final char[][] KEY = {
         //         0    1    2    3    4
-        /* 0 */ {'A', 'B', 'C', 'D', 'E'},
-        /* 1 */ {'F', 'G', 'H', 'I', 'J'},
-        /* 2 */ {'K', 'L', 'M', 'N', 'O'},
-        /* 3 */ {'P', 'Q', 'R', 'S', 'T'},
-        /* 4 */ {'V', 'W', 'X', 'Y', 'Z'},
+        /*
+ * *
+ * * *
+ * * * * 0 *
+ * * *
+ * *
+ */ {'A', 'B', 'C', 'D', 'E'},
+        /*
+ * *
+ * * *
+ * * * * 1 *
+ * * *
+ * *
+ */ {'F', 'G', 'H', 'I', 'J'},
+        /*
+ * *
+ * * *
+ * * * * 2 *
+ * * *
+ * *
+ */ {'K', 'L', 'M', 'N', 'O'},
+        /*
+ * *
+ * * *
+ * * * * 3 *
+ * * *
+ * *
+ */ {'P', 'Q', 'R', 'S', 'T'},
+        /*
+ * *
+ * * *
+ * * * * 4 *
+ * * *
+ * *
+ */ {'V', 'W', 'X', 'Y', 'Z'},
     };
 
     private static String findLocationByCharacter(final char character) {

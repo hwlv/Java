@@ -5,6 +5,7 @@ import java.util.Collections;
 import java.util.Scanner;
 
 /**
+ *
  * A Keith number is an n-digit positive integer where the sequence formed by
  * starting with its digits and repeatedly adding the previous n terms,
  * eventually reaches the number itself.
@@ -19,30 +20,31 @@ import java.util.Scanner;
  * </ul>
  *
  * @see <a href="https://en.wikipedia.org/wiki/Keith_number">Keith Number -
- *      Wikipedia</a>
+ * Wikipedia</a>
  * @see <a href="https://mathworld.wolfram.com/KeithNumber.html">Keith Number -
- *      MathWorld</a>
+ * MathWorld</a>
  */
 public final class KeithNumber {
     private KeithNumber() {
     }
 
     /**
-     * Checks if a given number is a Keith number.
-     *
-     * <p>
-     * The algorithm works as follows:
-     * <ol>
-     * <li>Extract all digits of the number and store them in a list</li>
-     * <li>Generate subsequent terms by summing the last n digits</li>
-     * <li>Continue until a term equals or exceeds the original number</li>
-     * <li>If a term equals the number, it is a Keith number</li>
-     * </ol>
-     *
-     * @param number the number to check (must be positive)
-     * @return {@code true} if the number is a Keith number, {@code false} otherwise
-     * @throws IllegalArgumentException if the number is not positive
-     */
+ *
+ * Checks if a given number is a Keith number.
+ *
+ * <p>
+ * The algorithm works as follows:
+ * <ol>
+ * <li>Extract all digits of the number and store them in a list</li>
+ * <li>Generate subsequent terms by summing the last n digits</li>
+ * <li>Continue until a term equals or exceeds the original number</li>
+ * <li>If a term equals the number, it is a Keith number</li>
+ * </ol>
+ *
+ * @param number the number to check (must be positive)
+ * @return {@code true} if the number is a Keith number, {@code false} otherwise
+ * @throws IllegalArgumentException if the number is not positive
+ */
     public static boolean isKeith(int number) {
         if (number <= 0) {
             throw new IllegalArgumentException("Number must be positive");
@@ -81,11 +83,12 @@ public final class KeithNumber {
     }
 
     /**
-     * Main method for demonstrating Keith number detection.
-     * Reads a number from standard input and checks if it is a Keith number.
-     *
-     * @param args command line arguments (not used)
-     */
+ *
+ * Main method for demonstrating Keith number detection.
+ * Reads a number from standard input and checks if it is a Keith number.
+ *
+ * @param args command line arguments (not used)
+ */
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter a positive integer: ");

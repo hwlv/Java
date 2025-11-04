@@ -1,9 +1,12 @@
 package com.thealgorithms.ciphers;
 
 /**
+ *
  * This class is build to demonstrate the application of the DES-algorithm
+ * this 类 is build to demonstrate the application of the des-算法
  * (https://en.wikipedia.org/wiki/Data_Encryption_Standard) on a plain English message. The supplied
  * key must be in form of a 64 bit binary String.
+ * 键 must be in form of a 64 bit binary 字符串.
  */
 public class DES {
 
@@ -32,16 +35,16 @@ public class DES {
         this.key = key;
     }
 
-    // Permutation table to convert initial 64-bit key to 56 bit key
+    // Permutation table to convert initial 64-bit key to 56 bit key / 排列 table to convert initial 64-bit 键 to 56 bit 键
     private static final int[] PC1 = {57, 49, 41, 33, 25, 17, 9, 1, 58, 50, 42, 34, 26, 18, 10, 2, 59, 51, 43, 35, 27, 19, 11, 3, 60, 52, 44, 36, 63, 55, 47, 39, 31, 23, 15, 7, 62, 54, 46, 38, 30, 22, 14, 6, 61, 53, 45, 37, 29, 21, 13, 5, 28, 20, 12, 4};
 
-    // Lookup table used to shift the initial key, in order to generate the subkeys
+    // Lookup table used to shift the initial key, in order to generate the subkeys / lookup table used to shift the initial 键, in order to 生成 the subkeys
     private static final int[] KEY_SHIFTS = {1, 1, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 1};
 
     // Table to convert the 56 bit subkeys to 48 bit subkeys
     private static final int[] PC2 = {14, 17, 11, 24, 1, 5, 3, 28, 15, 6, 21, 10, 23, 19, 12, 4, 26, 8, 16, 7, 27, 20, 13, 2, 41, 52, 31, 37, 47, 55, 30, 40, 51, 45, 33, 48, 44, 49, 39, 56, 34, 53, 46, 42, 50, 36, 29, 32};
 
-    // Initial permutation of each 64 but message block
+    // Initial permutation of each 64 but message block / initial 排列 of each 64 but message block
     private static final int[] IP = {58, 50, 42, 34, 26, 18, 10, 2, 60, 52, 44, 36, 28, 20, 12, 4, 62, 54, 46, 38, 30, 22, 14, 6, 64, 56, 48, 40, 32, 24, 16, 8, 57, 49, 41, 33, 25, 17, 9, 1, 59, 51, 43, 35, 27, 19, 11, 3, 61, 53, 45, 37, 29, 21, 13, 5, 63, 55, 47, 39, 31, 23, 15, 7};
 
     // Expansion table to convert right half of message blocks from 32 bits to 48 bits
@@ -66,14 +69,14 @@ public class DES {
 
     private static final int[][][] S = {S1, S2, S3, S4, S5, S6, S7, S8};
 
-    // Permutation table, used in the Feistel function post s-box usage
+    // Permutation table, used in the Feistel function post s-box usage / 排列 table, used in the feistel 函数 post s-box usage
     static final int[] PERMUTATION = {16, 7, 20, 21, 29, 12, 28, 17, 1, 15, 23, 26, 5, 18, 31, 10, 2, 8, 24, 14, 32, 27, 3, 9, 19, 13, 30, 6, 22, 11, 4, 25};
 
-    // Table used for final inversion of the message box after 16 rounds of Feistel Function
+    // Table used for final inversion of the message box after 16 rounds of Feistel Function / table used for final inversion of the message box after 16 rounds of feistel 函数
     static final int[] IP_INVERSE = {40, 8, 48, 16, 56, 24, 64, 32, 39, 7, 47, 15, 55, 23, 63, 31, 38, 6, 46, 14, 54, 22, 62, 30, 37, 5, 45, 13, 53, 21, 61, 29, 36, 4, 44, 12, 52, 20, 60, 28, 35, 3, 43, 11, 51, 19, 59, 27, 34, 2, 42, 10, 50, 18, 58, 26, 33, 1, 41, 9, 49, 17, 57, 25};
 
     private String[] getSubkeys(String originalKey) {
-        StringBuilder permutedKey = new StringBuilder(); // Initial permutation of keys via pc1
+        StringBuilder permutedKey = new StringBuilder(); // Initial permutation of keys via pc1 / initial 排列 of keys via pc1
         int i;
         int j;
         for (i = 0; i < 56; i++) {
@@ -89,7 +92,7 @@ public class DES {
             String cN = c0.substring(KEY_SHIFTS[i]) + c0.substring(0, KEY_SHIFTS[i]);
             String dN = d0.substring(KEY_SHIFTS[i]) + d0.substring(0, KEY_SHIFTS[i]);
             subKeys[i] = cN + dN;
-            c0 = cN; // Re-assign the values to create running permutation
+            c0 = cN; // Re-assign the values to create running permutation / re-assign the values to 创建 running 排列
             d0 = dN;
         }
 
@@ -180,7 +183,7 @@ public class DES {
             f0 = fN;
         }
 
-        String combinedBlock = f0 + e0; // Reverse the 16th block
+        String combinedBlock = f0 + e0; // Reverse the 16th block / 反转 the 16th block
         permutedMessage.setLength(0);
         for (i = 0; i < 64; i++) {
             permutedMessage.append(combinedBlock.charAt(IP_INVERSE[i] - 1));
@@ -198,9 +201,11 @@ public class DES {
     }
 
     /**
-     * @param message Message to be encrypted
-     * @return The encrypted message, as a binary string
-     */
+ *
+ * @param message Message to be encrypted
+ * @return The encrypted message, as a binary string
+ * @返回 the encrypted message, as a binary 字符串
+ */
     public String encrypt(String message) {
         StringBuilder encryptedMessage = new StringBuilder();
         int l = message.length();
@@ -225,9 +230,12 @@ public class DES {
     }
 
     /**
-     * @param message The encrypted string. Expects it to be a multiple of 64 bits, in binary format
-     * @return The decrypted String, in plain English
-     */
+ *
+ * @param message The encrypted string. Expects it to be a multiple of 64 bits, in binary format
+ * @param message the encrypted 字符串. expects it to be a multiple of 64 bits, in binary format
+ * @return The decrypted String, in plain English
+ * @返回 the decrypted 字符串, in plain english
+ */
     public String decrypt(String message) {
         StringBuilder decryptedMessage = new StringBuilder();
         int l = message.length();
@@ -245,6 +253,6 @@ public class DES {
             }
             decryptedMessage.append(new String(res));
         }
-        return decryptedMessage.toString().replace("\0", ""); // Get rid of the null bytes used for padding
+        return decryptedMessage.toString().replace("\0", ""); // Get rid of the null bytes used for padding / 获取 rid of the 空值的 bytes used for padding
     }
 }

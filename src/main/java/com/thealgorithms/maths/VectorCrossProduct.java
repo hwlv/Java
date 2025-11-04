@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * @file
  *
  * @brief Calculates the [Cross
@@ -53,12 +54,13 @@ public class VectorCrossProduct {
     }
 
     /**
-     * constructor, initialises Vector with given Direction Ratios
-     *
-     * @param vectorX set to x
-     * @param vectorY set to y
-     * @param vectorZ set to z
-     */
+ *
+ * constructor, initialises Vector with given Direction Ratios
+ *
+ * @param vectorX set to x
+ * @param vectorY set to y
+ * @param vectorZ set to z
+ */
     VectorCrossProduct(int vectorX, int vectorY, int vectorZ) {
         x = vectorX;
         y = vectorY;
@@ -66,30 +68,33 @@ public class VectorCrossProduct {
     }
 
     /**
-     * Returns the magnitude of the vector
-     *
-     * @return double
-     */
+ *
+ * Returns the magnitude of the vector
+ *
+ * @return double
+ */
     double magnitude() {
         return Math.sqrt(x * x + y * y + z * z);
     }
 
     /**
-     * Returns the dot product of the current vector with a given vector
-     *
-     * @param b: the second vector
-     * @return int: the dot product
-     */
+ *
+ * Returns the dot product of the current vector with a given vector
+ *
+ * @param b: the second vector
+ * @return int: the dot product
+ */
     int dotProduct(VectorCrossProduct b) {
         return x * b.x + y * b.y + z * b.z;
     }
 
     /**
-     * Returns the cross product of the current vector with a given vector
-     *
-     * @param b: the second vector
-     * @return vectorCrossProduct: the cross product
-     */
+ *
+ * Returns the cross product of the current vector with a given vector
+ *
+ * @param b: the second vector
+ * @return vectorCrossProduct: the cross product
+ */
     VectorCrossProduct crossProduct(VectorCrossProduct b) {
         VectorCrossProduct product = new VectorCrossProduct();
         product.x = (y * b.z) - (z * b.y);
@@ -99,8 +104,9 @@ public class VectorCrossProduct {
     }
 
     /**
-     * Display the Vector
-     */
+ *
+ * Display the Vector
+ */
     void displayVector() {
         System.out.println("x : " + x + "\ty : " + y + "\tz : " + z);
     }

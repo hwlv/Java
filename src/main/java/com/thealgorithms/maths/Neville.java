@@ -4,6 +4,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 /**
+ *
  * In numerical analysis, Neville's algorithm is an algorithm used for
  * polynomial interpolation. Given n+1 points, there is a unique polynomial of
  * degree at most n that passes through all the points. Neville's algorithm
@@ -20,16 +21,17 @@ public final class Neville {
     }
 
     /**
-     * Evaluates the polynomial that passes through the given points at a
-     * specific x-coordinate.
-     *
-     * @param x The x-coordinates of the points. Must be the same length as y.
-     * @param y The y-coordinates of the points. Must be the same length as x.
-     * @param target The x-coordinate at which to evaluate the polynomial.
-     * @return The interpolated y-value at the target x-coordinate.
-     * @throws IllegalArgumentException if the lengths of x and y arrays are
-     * different, if the arrays are empty, or if x-coordinates are not unique.
-     */
+ *
+ * Evaluates the polynomial that passes through the given points at a
+ * specific x-coordinate.
+ *
+ * @param x The x-coordinates of the points. Must be the same length as y.
+ * @param y The y-coordinates of the points. Must be the same length as x.
+ * @param target The x-coordinate at which to evaluate the polynomial.
+ * @return The interpolated y-value at the target x-coordinate.
+ * @throws IllegalArgumentException if the lengths of x and y arrays are
+ * different, if the arrays are empty, or if x-coordinates are not unique.
+ */
     public static double interpolate(double[] x, double[] y, double target) {
         if (x.length != y.length) {
             throw new IllegalArgumentException("x and y arrays must have the same length.");

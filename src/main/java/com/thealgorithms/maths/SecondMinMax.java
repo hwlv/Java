@@ -5,11 +5,12 @@ import java.util.function.BiPredicate;
 public final class SecondMinMax {
 
     /**
-     * Utility class for finding second maximum or minimum based on BiPredicate
-     * @exception IllegalArgumentException => if input array is of length less than 2 also if all elements are same
-     * @return the second minimum / maximum value from the input array
-     * @author Bharath Sanjeevi ( https://github.com/BharathSanjeeviT )
-     */
+ *
+ * Utility class for finding second maximum or minimum based on BiPredicate
+ * @exception IllegalArgumentException => if input array is of length less than 2 also if all elements are same
+ * @return the second minimum / maximum value from the input array
+ * @author Bharath Sanjeevi ( https://github.com/BharathSanjeeviT )
+ */
 
     private SecondMinMax() {
     }
@@ -31,12 +32,13 @@ public final class SecondMinMax {
     }
 
     /**
-     * @brief Finds the Second minimum / maximum value from the array
-     * @param arr the input array
-     * @exception IllegalArgumentException => if input array is of length less than 2 also if all elements are same
-     * @return the second minimum / maximum value from the input array
-     * @author Bharath Sanjeevi ( https://github.com/BharathSanjeeviT )
-     */
+ *
+ * @brief Finds the Second minimum / maximum value from the array
+ * @param arr the input array
+ * @exception IllegalArgumentException => if input array is of length less than 2 also if all elements are same
+ * @return the second minimum / maximum value from the input array
+ * @author Bharath Sanjeevi ( https://github.com/BharathSanjeeviT )
+ */
 
     public static int findSecondMin(final int[] arr) {
         return secondBest(arr, Integer.MAX_VALUE, (a, b) -> a < b);

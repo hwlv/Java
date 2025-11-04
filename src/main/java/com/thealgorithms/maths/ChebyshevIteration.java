@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * In numerical analysis, Chebyshev iteration is an iterative method for solving
  * systems of linear equations Ax = b. It is designed for systems where the
  * matrix A is symmetric positive-definite (SPD).
@@ -24,25 +25,26 @@ public final class ChebyshevIteration {
     }
 
     /**
-     * Solves the linear system Ax = b using the Chebyshev iteration method.
-     *
-     * <p>
-     * NOTE: The matrix A *must* be symmetric positive-definite (SPD) for this
-     * algorithm to converge.
-     *
-     * @param a The matrix A (must be square, SPD).
-     * @param b The vector b.
-     * @param x0 The initial guess vector.
-     * @param minEigenvalue The smallest eigenvalue of A (m(A)).
-     * @param maxEigenvalue The largest eigenvalue of A (M(A)).
-     * @param maxIterations The maximum number of iterations to perform.
-     * @param tolerance The desired tolerance for the residual norm.
-     * @return The solution vector x.
-     * @throws IllegalArgumentException if matrix/vector dimensions are
-     * incompatible,
-     * if maxIterations <= 0, or if eigenvalues are invalid (e.g., minEigenvalue
-     * <= 0, maxEigenvalue <= minEigenvalue).
-     */
+ *
+ * Solves the linear system Ax = b using the Chebyshev iteration method.
+ *
+ * <p>
+ * NOTE: The matrix A *must* be symmetric positive-definite (SPD) for this
+ * algorithm to converge.
+ *
+ * @param a The matrix A (must be square, SPD).
+ * @param b The vector b.
+ * @param x0 The initial guess vector.
+ * @param minEigenvalue The smallest eigenvalue of A (m(A)).
+ * @param maxEigenvalue The largest eigenvalue of A (M(A)).
+ * @param maxIterations The maximum number of iterations to perform.
+ * @param tolerance The desired tolerance for the residual norm.
+ * @return The solution vector x.
+ * @throws IllegalArgumentException if matrix/vector dimensions are
+ * incompatible,
+ * if maxIterations <= 0, or if eigenvalues are invalid (e.g., minEigenvalue
+ * <= 0, maxEigenvalue <= minEigenvalue).
+ */
     public static double[] solve(double[][] a, double[] b, double[] x0, double minEigenvalue, double maxEigenvalue, int maxIterations, double tolerance) {
         validateInputs(a, b, x0, minEigenvalue, maxEigenvalue, maxIterations, tolerance);
 
@@ -85,8 +87,9 @@ public final class ChebyshevIteration {
     }
 
     /**
-     * Validates the inputs for the Chebyshev solver.
-     */
+ *
+ * Validates the inputs for the Chebyshev solver.
+ */
     private static void validateInputs(double[][] a, double[] b, double[] x0, double minEigenvalue, double maxEigenvalue, int maxIterations, double tolerance) {
         int n = a.length;
         if (n == 0) {
@@ -117,8 +120,9 @@ public final class ChebyshevIteration {
 
     // --- Vector/Matrix Helper Methods ---
     /**
-     * Computes the product of a matrix A and a vector v (Av).
-     */
+ *
+ * Computes the product of a matrix A and a vector v (Av).
+ */
     private static double[] matrixVectorMultiply(double[][] a, double[] v) {
         int n = a.length;
         double[] result = new double[n];
@@ -133,8 +137,9 @@ public final class ChebyshevIteration {
     }
 
     /**
-     * Computes the subtraction of two vectors (v1 - v2).
-     */
+ *
+ * Computes the subtraction of two vectors (v1 - v2).
+ */
     private static double[] vectorSubtract(double[] v1, double[] v2) {
         int n = v1.length;
         double[] result = new double[n];
@@ -145,8 +150,9 @@ public final class ChebyshevIteration {
     }
 
     /**
-     * Computes the addition of two vectors (v1 + v2).
-     */
+ *
+ * Computes the addition of two vectors (v1 + v2).
+ */
     private static double[] vectorAdd(double[] v1, double[] v2) {
         int n = v1.length;
         double[] result = new double[n];
@@ -157,8 +163,9 @@ public final class ChebyshevIteration {
     }
 
     /**
-     * Computes the product of a scalar and a vector (s * v).
-     */
+ *
+ * Computes the product of a scalar and a vector (s * v).
+ */
     private static double[] scalarMultiply(double scalar, double[] v) {
         int n = v.length;
         double[] result = new double[n];
@@ -169,8 +176,9 @@ public final class ChebyshevIteration {
     }
 
     /**
-     * Computes the L2 norm (Euclidean norm) of a vector.
-     */
+ *
+ * Computes the L2 norm (Euclidean norm) of a vector.
+ */
     private static double vectorNorm(double[] v) {
         double sumOfSquares = 0;
         for (double val : v) {

@@ -1,7 +1,9 @@
 package com.thealgorithms.ciphers;
 
 /**
+ *
  * A Java implementation of Caesar Cipher. /It is a type of substitution cipher
+ * a java implementation of caesar cipher. /it is a 类型 of substitution cipher
  * in which each letter in the plaintext is replaced by a letter some fixed
  * number of positions down the alphabet. /
  *
@@ -14,11 +16,14 @@ public class Caesar {
     }
 
     /**
-     * Encrypt text by shifting every Latin char by add number shift for ASCII
-     * Example : A + 1 -> B
-     *
-     * @return Encrypted message
-     */
+ *
+ * Encrypt text by shifting every Latin char by add number shift for ASCII
+ * encrypt text by shifting every latin char by 添加 number shift for ascii
+ * Example : A + 1 -> B
+ *
+ * @return Encrypted message
+ * @返回 encrypted message
+ */
     public String encode(String message, int shift) {
         StringBuilder encoded = new StringBuilder();
 
@@ -45,11 +50,13 @@ public class Caesar {
     }
 
     /**
-     * Decrypt message by shifting back every Latin char to previous the ASCII
-     * Example : B - 1 -> A
-     *
-     * @return message
-     */
+ *
+ * Decrypt message by shifting back every Latin char to previous the ASCII
+ * Example : B - 1 -> A
+ *
+ * @return message
+ * @返回 message
+ */
     public String decode(String encryptedMessage, int shift) {
         StringBuilder decoded = new StringBuilder();
 
@@ -72,22 +79,28 @@ public class Caesar {
     }
 
     /**
-     * @return true if character is capital Latin letter or false for others
-     */
+ *
+ * @return true if character is capital Latin letter or false for others
+ * @返回 true if 字符 is capital latin letter or false for others
+ */
     private static boolean isCapitalLatinLetter(char c) {
         return c >= 'A' && c <= 'Z';
     }
 
     /**
-     * @return true if character is small Latin letter or false for others
-     */
+ *
+ * @return true if character is small Latin letter or false for others
+ * @返回 true if 字符 is small latin letter or false for others
+ */
     private static boolean isSmallLatinLetter(char c) {
         return c >= 'a' && c <= 'z';
     }
 
     /**
-     *  @return string array which contains all the possible decoded combination.
-     */
+ *
+ * @return string array which contains all the possible decoded combination.
+ * @返回 字符串 数组 which contains all the possible decoded 组合.
+ */
     public String[] bruteforce(String encryptedMessage) {
         String[] listOfAllTheAnswers = new String[27];
         for (int i = 0; i <= 26; i++) {

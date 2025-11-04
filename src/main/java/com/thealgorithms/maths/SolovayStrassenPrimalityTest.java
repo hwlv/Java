@@ -3,6 +3,7 @@ package com.thealgorithms.maths;
 import java.util.Random;
 
 /**
+ *
  * This class implements the Solovay-Strassen primality test,
  * which is a probabilistic algorithm to determine whether a number is prime.
  * The algorithm is based on properties of the Jacobi symbol and modular exponentiation.
@@ -14,32 +15,35 @@ final class SolovayStrassenPrimalityTest {
     private final Random random;
 
     /**
-     * Constructs a SolovayStrassenPrimalityTest instance with a specified seed for randomness.
-     *
-     * @param seed the seed for generating random numbers
-     */
+ *
+ * Constructs a SolovayStrassenPrimalityTest instance with a specified seed for randomness.
+ *
+ * @param seed the seed for generating random numbers
+ */
     private SolovayStrassenPrimalityTest(int seed) {
         random = new Random(seed);
     }
 
     /**
-     * Factory method to create an instance of SolovayStrassenPrimalityTest.
-     *
-     * @param seed the seed for generating random numbers
-     * @return a new instance of SolovayStrassenPrimalityTest
-     */
+ *
+ * Factory method to create an instance of SolovayStrassenPrimalityTest.
+ *
+ * @param seed the seed for generating random numbers
+ * @return a new instance of SolovayStrassenPrimalityTest
+ */
     public static SolovayStrassenPrimalityTest getSolovayStrassenPrimalityTest(int seed) {
         return new SolovayStrassenPrimalityTest(seed);
     }
 
     /**
-     * Calculates modular exponentiation using the method of exponentiation by squaring.
-     *
-     * @param base the base number
-     * @param exponent the exponent
-     * @param mod the modulus
-     * @return (base^exponent) mod mod
-     */
+ *
+ * Calculates modular exponentiation using the method of exponentiation by squaring.
+ *
+ * @param base the base number
+ * @param exponent the exponent
+ * @param mod the modulus
+ * @return (base^exponent) mod mod
+ */
     private static long calculateModularExponentiation(long base, long exponent, long mod) {
         long x = 1; // This will hold the result of (base^exponent) % mod
         long y = base; // This holds the current base value being squared
@@ -58,12 +62,13 @@ final class SolovayStrassenPrimalityTest {
     }
 
     /**
-     * Computes the Jacobi symbol (a/n), which is a generalization of the Legendre symbol.
-     *
-     * @param a the numerator
-     * @param num the denominator (must be an odd positive integer)
-     * @return the Jacobi symbol value: 1, -1, or 0
-     */
+ *
+ * Computes the Jacobi symbol (a/n), which is a generalization of the Legendre symbol.
+ *
+ * @param a the numerator
+ * @param num the denominator (must be an odd positive integer)
+ * @return the Jacobi symbol value: 1, -1, or 0
+ */
     public int calculateJacobi(long a, long num) {
         // Check if num is non-positive or even; Jacobi symbol is not defined in these cases
         if (num <= 0 || num % 2 == 0) {
@@ -99,12 +104,13 @@ final class SolovayStrassenPrimalityTest {
     }
 
     /**
-     * Performs the Solovay-Strassen primality test on a given number.
-     *
-     * @param num the number to be tested for primality
-     * @param iterations the number of iterations to run for accuracy
-     * @return true if num is likely prime, false if it is composite
-     */
+ *
+ * Performs the Solovay-Strassen primality test on a given number.
+ *
+ * @param num the number to be tested for primality
+ * @param iterations the number of iterations to run for accuracy
+ * @return true if num is likely prime, false if it is composite
+ */
     public boolean solovayStrassen(long num, int iterations) {
         if (num <= 1) {
             return false; // Numbers <=1 are not prime by definition.

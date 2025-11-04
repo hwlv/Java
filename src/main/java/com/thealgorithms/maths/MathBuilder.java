@@ -6,6 +6,7 @@ import java.util.function.BiFunction;
 import java.util.function.Function;
 
 /**
+ *
  * Author: Sadiul Hakim : https://github.com/sadiul-hakim
  * Profession: Backend Engineer
  * Date: Oct 20, 2024

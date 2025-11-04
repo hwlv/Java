@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * Utility class for calculating Lucas numbers.
  * The Lucas sequence is similar to the Fibonacci sequence but starts with 2 and
  * 1.
@@ -16,14 +17,15 @@ public final class LucasSeries {
     }
 
     /**
-     * Calculate the nth Lucas number using recursion.
-     * Time Complexity: O(2^n) - exponential due to recursive calls
-     * Space Complexity: O(n) - recursion depth
-     *
-     * @param n the position in the Lucas sequence (1-indexed, must be positive)
-     * @return the nth Lucas number
-     * @throws IllegalArgumentException if n is less than 1
-     */
+ *
+ * Calculate the nth Lucas number using recursion.
+ * Time Complexity: O(2^n) - exponential due to recursive calls
+ * Space Complexity: O(n) - recursion depth
+ *
+ * @param n the position in the Lucas sequence (1-indexed, must be positive)
+ * @return the nth Lucas number
+ * @throws IllegalArgumentException if n is less than 1
+ */
     public static int lucasSeries(int n) {
         if (n < 1) {
             throw new IllegalArgumentException("Input must be a positive integer. Provided: " + n);
@@ -38,14 +40,15 @@ public final class LucasSeries {
     }
 
     /**
-     * Calculate the nth Lucas number using iteration.
-     * Time Complexity: O(n) - single loop through n iterations
-     * Space Complexity: O(1) - constant space usage
-     *
-     * @param n the position in the Lucas sequence (1-indexed, must be positive)
-     * @return the nth Lucas number
-     * @throws IllegalArgumentException if n is less than 1
-     */
+ *
+ * Calculate the nth Lucas number using iteration.
+ * Time Complexity: O(n) - single loop through n iterations
+ * Space Complexity: O(1) - constant space usage
+ *
+ * @param n the position in the Lucas sequence (1-indexed, must be positive)
+ * @return the nth Lucas number
+ * @throws IllegalArgumentException if n is less than 1
+ */
     public static int lucasSeriesIteration(int n) {
         if (n < 1) {
             throw new IllegalArgumentException("Input must be a positive integer. Provided: " + n);

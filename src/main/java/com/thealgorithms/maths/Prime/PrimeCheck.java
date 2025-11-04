@@ -26,12 +26,13 @@ public final class PrimeCheck {
     }
 
     /**
-     * *
-     * Checks if a number is prime or not
-     *
-     * @param n the number
-     * @return {@code true} if {@code n} is prime
-     */
+ *
+ * *
+ * Checks if a number is prime or not
+ *
+ * @param n the number
+ * @return {@code true} if {@code n} is prime
+ */
     public static boolean isPrime(int n) {
         if (n == 2) {
             return true;
@@ -48,12 +49,13 @@ public final class PrimeCheck {
     }
 
     /**
-     * *
-     * Checks if a number is prime or not
-     *
-     * @param n the number
-     * @return {@code true} if {@code n} is prime
-     */
+ *
+ * *
+ * Checks if a number is prime or not
+ *
+ * @param n the number
+ * @return {@code true} if {@code n} is prime
+ */
     public static boolean fermatPrimeChecking(int n, int iteration) {
         long a;
         int up = n - 2;
@@ -68,12 +70,13 @@ public final class PrimeCheck {
     }
 
     /**
-     * *
-     * @param a basis
-     * @param b exponent
-     * @param c modulo
-     * @return (a^b) mod c
-     */
+ *
+ * *
+ * @param a basis
+ * @param b exponent
+ * @param c modulo
+ * @return (a^b) mod c
+ */
     private static long modPow(long a, long b, long c) {
         long res = 1;
         for (int i = 0; i < b; i++) {

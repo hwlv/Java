@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * This class represents a complex number which has real and imaginary part
  */
 class ComplexNumber {
@@ -19,6 +20,7 @@ class ComplexNumber {
 }
 
 /**
+ *
  * Quadratic Equation Formula is used to find
  * the roots of a quadratic equation of the form ax^2 + bx + c = 0
  *
@@ -26,13 +28,14 @@ class ComplexNumber {
  */
 public class QuadraticEquationSolver {
     /**
-     * Function takes in the coefficients of the quadratic equation
-     *
-     * @param a is the coefficient of x^2
-     * @param b is the coefficient of x
-     * @param c is the constant
-     * @return roots of the equation which are ComplexNumber type
-     */
+ *
+ * Function takes in the coefficients of the quadratic equation
+ *
+ * @param a is the coefficient of x^2
+ * @param b is the coefficient of x
+ * @param c is the constant
+ * @return roots of the equation which are ComplexNumber type
+ */
     public ComplexNumber[] solveEquation(double a, double b, double c) {
         double discriminant = b * b - 4 * a * c;
 

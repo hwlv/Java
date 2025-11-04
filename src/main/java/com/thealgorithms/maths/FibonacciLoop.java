@@ -3,6 +3,7 @@ package com.thealgorithms.maths;
 import java.math.BigInteger;
 
 /**
+ *
  * This class provides methods for calculating Fibonacci numbers using BigInteger for large values of 'n'.
  */
 public final class FibonacciLoop {
@@ -12,12 +13,13 @@ public final class FibonacciLoop {
     }
 
     /**
-     * Calculates the nth Fibonacci number.
-     *
-     * @param n The index of the Fibonacci number to calculate.
-     * @return The nth Fibonacci number as a BigInteger.
-     * @throws IllegalArgumentException if the input 'n' is a negative integer.
-     */
+ *
+ * Calculates the nth Fibonacci number.
+ *
+ * @param n The index of the Fibonacci number to calculate.
+ * @return The nth Fibonacci number as a BigInteger.
+ * @throws IllegalArgumentException if the input 'n' is a negative integer.
+ */
     public static BigInteger compute(final int n) {
         if (n < 0) {
             throw new IllegalArgumentException("Input 'n' must be a non-negative integer.");

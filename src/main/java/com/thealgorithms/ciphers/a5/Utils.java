@@ -14,7 +14,9 @@ public final class Utils {
     public static boolean increment(BitSet bits, int size) {
         int i = size - 1;
         while (i >= 0 && bits.get(i)) {
-            bits.set(i--, false); /*from w w w  . j a  v a  2s  .c o  m*/
+            bits.set(i--, false); /*
+ * *from w w w  . j a  v a  2s  .c o  m*
+ */
         }
         if (i < 0) {
             return false;

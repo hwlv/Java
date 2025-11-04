@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
+ *
  * Utility class to calculate the mode(s) of an array of integers.
  * <p>
  * The mode of an array is the integer value(s) that occur most frequently.
@@ -18,15 +19,16 @@ public final class Mode {
     }
 
     /**
-     * Computes the mode(s) of the specified array of integers.
-     * <p>
-     * If the input array is empty, this method returns {@code null}.
-     * If multiple numbers share the highest frequency, all are returned in the result array.
-     * </p>
-     *
-     * @param numbers an array of integers to analyze
-     * @return an array containing the mode(s) of the input array, or {@code null} if the input is empty
-     */
+ *
+ * Computes the mode(s) of the specified array of integers.
+ * <p>
+ * If the input array is empty, this method returns {@code null}.
+ * If multiple numbers share the highest frequency, all are returned in the result array.
+ * </p>
+ *
+ * @param numbers an array of integers to analyze
+ * @return an array containing the mode(s) of the input array, or {@code null} if the input is empty
+ */
     public static int[] mode(final int[] numbers) {
         if (numbers.length == 0) {
             return null;

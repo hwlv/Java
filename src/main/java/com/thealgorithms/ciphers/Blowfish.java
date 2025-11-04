@@ -1,12 +1,15 @@
 package com.thealgorithms.ciphers;
 
 /*
- * Java program for Blowfish Algorithm
- * Wikipedia: https://en.wikipedia.org/wiki/Blowfish_(cipher)
- *
- * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
- *
- * */
+ * *
+ * * Java program for Blowfish Algorithm
+ * * java program for blowfish 算法
+ * * Wikipedia: https://en.wikipedia.org/wiki/Blowfish_(cipher)
+ * *
+ * * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
+ * *
+ * * *
+ */
 
 public class Blowfish {
 
@@ -1072,11 +1075,14 @@ public class Blowfish {
     long modVal = 4294967296L;
 
     /**
-     * This method returns binary representation of the hexadecimal number passed as parameter
-     *
-     * @param hex Number for which binary representation is required
-     * @return String object which is a binary representation of the hex number passed as parameter
-     */
+ *
+ * This method returns binary representation of the hexadecimal number passed as parameter
+ * this 方法 returns binary representation of the hexadecimal number passed as 参数
+ *
+ * @param hex Number for which binary representation is required
+ * @return String object which is a binary representation of the hex number passed as parameter
+ * @返回 字符串 对象 which is a binary representation of the hex number passed as 参数
+ */
     private String hexToBin(String hex) {
         StringBuilder binary = new StringBuilder();
         long num;
@@ -1095,12 +1101,16 @@ public class Blowfish {
     }
 
     /**
-     * This method returns hexadecimal representation of the binary number passed as parameter
-     *
-     * @param binary Number for which hexadecimal representation is required
-     * @return String object which is a hexadecimal representation of the binary number passed as
-     *     parameter
-     */
+ *
+ * This method returns hexadecimal representation of the binary number passed as parameter
+ * this 方法 returns hexadecimal representation of the binary number passed as 参数
+ *
+ * @param binary Number for which hexadecimal representation is required
+ * @return String object which is a hexadecimal representation of the binary number passed as
+ * @返回 字符串 对象 which is a hexadecimal representation of the binary number passed as
+ * parameter
+ * 参数
+ */
     private String binToHex(String binary) {
         long num = Long.parseUnsignedLong(binary, 2);
         StringBuilder hex = new StringBuilder(Long.toHexString(num));
@@ -1112,12 +1122,17 @@ public class Blowfish {
     }
 
     /**
-     * This method returns a string obtained by XOR-ing two strings of same length passed a method
-     * parameters
-     *
-     * @param String a and b are string objects which will be XORed and are to be of same length
-     * @return String object obtained by XOR operation on String a and String b
-     * */
+ *
+ * This method returns a string obtained by XOR-ing two strings of same length passed a method
+ * this 方法 returns a 字符串 obtained by xor-ing two strings of same length passed a 方法
+ * parameters
+ *
+ * @param String a and b are string objects which will be XORed and are to be of same length
+ * @param 字符串 a and b are 字符串 objects which will be xored and are to be of same length
+ * @return String object obtained by XOR operation on String a and String b
+ * @返回 字符串 对象 obtained by xor operation on 字符串 a and 字符串 b
+ *
+ */
     private String xor(String a, String b) {
         a = hexToBin(a);
         b = hexToBin(b);
@@ -1130,13 +1145,17 @@ public class Blowfish {
     }
 
     /**
-     * This method returns addition of two hexadecimal numbers passed as parameters and moded with
-     * 2^32
-     *
-     * @param String a and b are hexadecimal numbers
-     * @return String object which is a is addition that is then moded with 2^32 of hex numbers
-     *     passed as parameters
-     */
+ *
+ * This method returns addition of two hexadecimal numbers passed as parameters and moded with
+ * this 方法 returns addition of two hexadecimal numbers passed as parameters and moded with
+ * 2^32
+ *
+ * @param String a and b are hexadecimal numbers
+ * @param 字符串 a and b are hexadecimal numbers
+ * @return String object which is a is addition that is then moded with 2^32 of hex numbers
+ * @返回 字符串 对象 which is a is addition that is then moded with 2^32 of hex numbers
+ * passed as parameters
+ */
     private String addBin(String a, String b) {
         String ans = "";
         long n1 = Long.parseUnsignedLong(a, 16);
@@ -1147,16 +1166,19 @@ public class Blowfish {
         return ans.substring(ans.length() - 8);
     }
 
-    /*F-function splits the 32-bit input into four 8-bit quarters
-         and uses the quarters as input to the S-boxes.
-         The S-boxes accept 8-bit input and produce 32-bit output.
-         The outputs are added modulo 232 and XORed to produce the final 32-bit output
-        */
+    /*
+ * *F-function splits the 32-bit input into four 8-bit quarters
+ * *f-函数 splits the 32-bit input into four 8-bit quarters
+ * and uses the quarters as input to the S-boxes.
+ * The S-boxes accept 8-bit input and produce 32-bit output.
+ * The outputs are added modulo 232 and XORed to produce the final 32-bit output
+ * *
+ */
     private String f(String plainText) {
         String[] a = new String[4];
         String ans = "";
         for (int i = 0; i < 8; i += 2) {
-            // column number for S-box is a 8-bit value
+            // column number for S-box is a 8-bit value / column number for s-box is a 8-bit 值
             long col = Long.parseUnsignedLong(hexToBin(plainText.substring(i, i + 2)), 2);
             a[i / 2] = sBox[i / 2][(int) col];
         }
@@ -1166,18 +1188,18 @@ public class Blowfish {
         return ans;
     }
 
-    // generate subkeys
+    // generate subkeys / 生成 subkeys
     private void keyGenerate(String key) {
         int j = 0;
         for (int i = 0; i < subKeys.length; i++) {
-            // XOR-ing 32-bit parts of the key with initial subkeys
+            // XOR-ing 32-bit parts of the key with initial subkeys / xor-ing 32-bit parts of the 键 with initial subkeys
             subKeys[i] = xor(subKeys[i], key.substring(j, j + 8));
 
             j = (j + 8) % key.length();
         }
     }
 
-    // round function
+    // round function / round 函数
     private String round(int time, String plainText) {
         String left;
         String right;
@@ -1185,25 +1207,31 @@ public class Blowfish {
         right = plainText.substring(8, 16);
         left = xor(left, subKeys[time]);
 
-        // output from F function
+        // output from F function / output from f 函数
         String fOut = f(left);
 
         right = xor(fOut, right);
 
-        // swap left and right
+        // swap left and right / 交换 left and right
         return right + left;
     }
 
     /**
-     * This method returns cipher text for the plaintext passed as the first parameter generated
-     * using the key passed as the second parameter
-     *
-     * @param String plainText is the text which is to be encrypted
-     * @param String key is the key which is to be used for generating cipher text
-     * @return String cipherText is the encrypted value
-     */
+ *
+ * This method returns cipher text for the plaintext passed as the first parameter generated
+ * this 方法 returns cipher text for the plaintext passed as the first 参数 generated
+ * using the key passed as the second parameter
+ * using the 键 passed as the second 参数
+ *
+ * @param String plainText is the text which is to be encrypted
+ * @param 字符串 plaintext is the text which is to be encrypted
+ * @param String key is the key which is to be used for generating cipher text
+ * @param 字符串 键 is the 键 which is to be used for generating cipher text
+ * @return String cipherText is the encrypted value
+ * @返回 字符串 ciphertext is the encrypted 值
+ */
     String encrypt(String plainText, String key) {
-        // generating key
+        // generating key / generating 键
         keyGenerate(key);
 
         for (int i = 0; i < 16; i++) {
@@ -1219,15 +1247,21 @@ public class Blowfish {
     }
 
     /**
-     * This method returns plaintext for the ciphertext passed as the first parameter decoded
-     * using the key passed as the second parameter
-     *
-     * @param String ciphertext is the text which is to be decrypted
-     * @param String key is the key which is to be used for generating cipher text
-     * @return String plainText is the decrypted text
-     */
+ *
+ * This method returns plaintext for the ciphertext passed as the first parameter decoded
+ * this 方法 returns plaintext for the ciphertext passed as the first 参数 decoded
+ * using the key passed as the second parameter
+ * using the 键 passed as the second 参数
+ *
+ * @param String ciphertext is the text which is to be decrypted
+ * @param 字符串 ciphertext is the text which is to be decrypted
+ * @param String key is the key which is to be used for generating cipher text
+ * @param 字符串 键 is the 键 which is to be used for generating cipher text
+ * @return String plainText is the decrypted text
+ * @返回 字符串 plaintext is the decrypted text
+ */
     String decrypt(String cipherText, String key) {
-        // generating key
+        // generating key / generating 键
         keyGenerate(key);
 
         for (int i = 17; i > 1; i--) {

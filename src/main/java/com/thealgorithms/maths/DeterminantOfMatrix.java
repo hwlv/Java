@@ -1,20 +1,23 @@
 package com.thealgorithms.maths;
 
 /*
- * @author Ojasva Jain
- * Determinant of a Matrix Wikipedia link: https://en.wikipedia.org/wiki/Determinant
+ * *
+ * * @author Ojasva Jain
+ * * Determinant of a Matrix Wikipedia link: https://en.wikipedia.org/wiki/Determinant
+ * *
  */
 public final class DeterminantOfMatrix {
     private DeterminantOfMatrix() {
     }
 
     /**
-     * Calculates the determinant of a given matrix.
-     *
-     * @param a the input matrix
-     * @param n the size of the matrix
-     * @return the determinant of the matrix
-     */
+ *
+ * Calculates the determinant of a given matrix.
+ *
+ * @param a the input matrix
+ * @param n the size of the matrix
+ * @return the determinant of the matrix
+ */
     static int determinant(int[][] a, int n) {
         int det = 0;
         int sign = 1;

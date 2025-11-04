@@ -6,12 +6,13 @@ public final class Floor {
     }
 
     /**
-     * Returns the largest (closest to positive infinity)
-     *
-     * @param number the number
-     * @return the largest (closest to positive infinity) of given
-     * {@code number}
-     */
+ *
+ * Returns the largest (closest to positive infinity)
+ *
+ * @param number the number
+ * @return the largest (closest to positive infinity) of given
+ * {@code number}
+ */
     public static double floor(double number) {
         if (number - (int) number == 0) {
             return number;

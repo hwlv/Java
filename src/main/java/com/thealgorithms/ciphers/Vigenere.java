@@ -1,11 +1,13 @@
 package com.thealgorithms.ciphers;
 
 /**
+ *
  * A Java implementation of the Vigenère Cipher.
  *
  * The Vigenère Cipher is a polyalphabetic substitution cipher that uses a
  * keyword to shift letters in the plaintext by different amounts, depending
  * on the corresponding character in the keyword. It wraps around the alphabet,
+ * on the corresponding 字符 in the keyword. it wraps around the alphabet,
  * ensuring the shifts are within 'A'-'Z' or 'a'-'z'.
  *
  * Non-alphabetic characters (like spaces, punctuation) are kept unchanged.
@@ -13,11 +15,13 @@ package com.thealgorithms.ciphers;
  * Encryption Example:
  * - Plaintext: "Hello World!"
  * - Key: "suchsecret"
+ * - 键: "suchsecret"
  * - Encrypted Text: "Zynsg Yfvev!"
  *
  * Decryption Example:
  * - Ciphertext: "Zynsg Yfvev!"
  * - Key: "suchsecret"
+ * - 键: "suchsecret"
  * - Decrypted Text: "Hello World!"
  *
  * Wikipedia Reference:
@@ -29,20 +33,29 @@ package com.thealgorithms.ciphers;
 public class Vigenere {
 
     /**
-     * Encrypts a given message using the Vigenère Cipher with the specified key.
-     * Steps:
-     * 1. Iterate over each character in the message.
-     * 2. If the character is a letter, shift it by the corresponding character in the key.
-     * 3. Preserve the case of the letter.
-     * 4. Preserve non-alphabetic characters.
-     * 5. Move to the next character in the key (cyclic).
-     * 6. Return the encrypted message.
-     *
-     * @param message The plaintext message to encrypt.
-     * @param key The keyword used for encryption.
-     * @throws IllegalArgumentException if the key is empty.
-     * @return The encrypted message.
-     */
+ *
+ * Encrypts a given message using the Vigenère Cipher with the specified key.
+ * encrypts a given message using the vigenère cipher with the specified 键.
+ * Steps:
+ * 1. Iterate over each character in the message.
+ * 1. iterate over each 字符 in the message.
+ * 2. If the character is a letter, shift it by the corresponding character in the key.
+ * 2. if the 字符 is a letter, shift it by the corresponding 字符 in the 键.
+ * 3. Preserve the case of the letter.
+ * 4. Preserve non-alphabetic characters.
+ * 5. Move to the next character in the key (cyclic).
+ * 5. move to the next 字符 in the 键 (cyclic).
+ * 6. Return the encrypted message.
+ * 6. 返回 the encrypted message.
+ *
+ * @param message The plaintext message to encrypt.
+ * @param key The keyword used for encryption.
+ * @param 键 the keyword used for encryption.
+ * @throws IllegalArgumentException if the key is empty.
+ * @throws illegalargumentexception if the 键 is 空的.
+ * @return The encrypted message.
+ * @返回 the encrypted message.
+ */
     public String encrypt(final String message, final String key) {
         if (key.isEmpty()) {
             throw new IllegalArgumentException("Key cannot be empty.");
@@ -67,20 +80,29 @@ public class Vigenere {
     }
 
     /**
-     * Decrypts a given message encrypted with the Vigenère Cipher using the specified key.
-     * Steps:
-     * 1. Iterate over each character in the message.
-     * 2. If the character is a letter, shift it back by the corresponding character in the key.
-     * 3. Preserve the case of the letter.
-     * 4. Preserve non-alphabetic characters.
-     * 5. Move to the next character in the key (cyclic).
-     * 6. Return the decrypted message.
-     *
-     * @param message The encrypted message to decrypt.
-     * @param key The keyword used for decryption.
-     * @throws IllegalArgumentException if the key is empty.
-     * @return The decrypted plaintext message.
-     */
+ *
+ * Decrypts a given message encrypted with the Vigenère Cipher using the specified key.
+ * decrypts a given message encrypted with the vigenère cipher using the specified 键.
+ * Steps:
+ * 1. Iterate over each character in the message.
+ * 1. iterate over each 字符 in the message.
+ * 2. If the character is a letter, shift it back by the corresponding character in the key.
+ * 2. if the 字符 is a letter, shift it back by the corresponding 字符 in the 键.
+ * 3. Preserve the case of the letter.
+ * 4. Preserve non-alphabetic characters.
+ * 5. Move to the next character in the key (cyclic).
+ * 5. move to the next 字符 in the 键 (cyclic).
+ * 6. Return the decrypted message.
+ * 6. 返回 the decrypted message.
+ *
+ * @param message The encrypted message to decrypt.
+ * @param key The keyword used for decryption.
+ * @param 键 the keyword used for decryption.
+ * @throws IllegalArgumentException if the key is empty.
+ * @throws illegalargumentexception if the 键 is 空的.
+ * @return The decrypted plaintext message.
+ * @返回 the decrypted plaintext message.
+ */
     public String decrypt(final String message, final String key) {
         if (key.isEmpty()) {
             throw new IllegalArgumentException("Key cannot be empty.");

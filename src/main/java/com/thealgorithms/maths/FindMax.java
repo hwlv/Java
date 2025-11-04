@@ -5,12 +5,13 @@ public final class FindMax {
     }
 
     /**
-     * @brief finds the maximum value stored in the input array
-     *
-     * @param array the input array
-     * @exception IllegalArgumentException input array is empty
-     * @return the maximum value stored in the input array
-     */
+ *
+ * @brief finds the maximum value stored in the input array
+ *
+ * @param array the input array
+ * @exception IllegalArgumentException input array is empty
+ * @return the maximum value stored in the input array
+ */
     public static int findMax(final int[] array) {
         int n = array.length;
         if (n == 0) {

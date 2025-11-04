@@ -4,22 +4,25 @@ import java.util.ArrayList;
 import java.util.List;
 
 /*
- * Java program for printing juggler sequence
- * Wikipedia: https://en.wikipedia.org/wiki/Juggler_sequence
- *
- * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
- *
- * */
+ * *
+ * * Java program for printing juggler sequence
+ * * Wikipedia: https://en.wikipedia.org/wiki/Juggler_sequence
+ * *
+ * * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
+ * *
+ * * *
+ */
 
 public final class JugglerSequence {
     private JugglerSequence() {
     }
 
     /**
-     * This method prints juggler sequence starting with the number in the parameter
-     *
-     * @param inputNumber Number from which juggler sequence is to be started
-     */
+ *
+ * This method prints juggler sequence starting with the number in the parameter
+ *
+ * @param inputNumber Number from which juggler sequence is to be started
+ */
     public static void jugglerSequence(int inputNumber) {
         // Copy method argument to a local variable
         int n = inputNumber;

@@ -5,11 +5,12 @@ public final class SumOfDigits {
     }
 
     /**
-     * Calculate the sum of digits of a number
-     *
-     * @param number the number contains digits
-     * @return sum of digits of given {@code number}
-     */
+ *
+ * Calculate the sum of digits of a number
+ *
+ * @param number the number contains digits
+ * @return sum of digits of given {@code number}
+ */
     public static int sumOfDigits(int number) {
         final int base = 10;
         number = Math.abs(number);
@@ -22,11 +23,12 @@ public final class SumOfDigits {
     }
 
     /**
-     * Calculate the sum of digits of a number using recursion
-     *
-     * @param number the number contains digits
-     * @return sum of digits of given {@code number}
-     */
+ *
+ * Calculate the sum of digits of a number using recursion
+ *
+ * @param number the number contains digits
+ * @return sum of digits of given {@code number}
+ */
     public static int sumOfDigitsRecursion(int number) {
         final int base = 10;
         number = Math.abs(number);
@@ -34,11 +36,12 @@ public final class SumOfDigits {
     }
 
     /**
-     * Calculate the sum of digits of a number using char array
-     *
-     * @param number the number contains digits
-     * @return sum of digits of given {@code number}
-     */
+ *
+ * Calculate the sum of digits of a number using char array
+ *
+ * @param number the number contains digits
+ * @return sum of digits of given {@code number}
+ */
     public static int sumOfDigitsFast(final int number) {
         return String.valueOf(Math.abs(number)).chars().map(c -> c - '0').reduce(0, Integer::sum);
     }

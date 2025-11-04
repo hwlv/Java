@@ -5,12 +5,13 @@ public final class FindMin {
     }
 
     /**
-     * @brief finds the minimum value stored in the input array
-     *
-     * @param array the input array
-     * @exception IllegalArgumentException input array is empty
-     * @return the mimum value stored in the input array
-     */
+ *
+ * @brief finds the minimum value stored in the input array
+ *
+ * @param array the input array
+ * @exception IllegalArgumentException input array is empty
+ * @return the mimum value stored in the input array
+ */
     public static int findMin(final int[] array) {
         if (array.length == 0) {
             throw new IllegalArgumentException("Array must be non-empty.");

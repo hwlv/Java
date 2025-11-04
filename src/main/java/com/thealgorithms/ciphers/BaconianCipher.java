@@ -4,9 +4,11 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * The Baconian Cipher is a substitution cipher where each letter is represented
  * by a group of five binary digits (A's and B's). It can also be used to hide
  * messages within other texts, making it a simple form of steganography.
+ * messages within other texts, making it a 简单的 form of steganography.
  * https://en.wikipedia.org/wiki/Bacon%27s_cipher
  *
  * @author Bennybebo
@@ -17,7 +19,7 @@ public class BaconianCipher {
     private static final Map<String, Character> REVERSE_BACONIAN_MAP = new HashMap<>();
 
     static {
-        // Initialize the Baconian cipher mappings
+        // Initialize the Baconian cipher mappings / 初始化 the baconian cipher mappings
         String[] baconianAlphabet = {"AAAAA", "AAAAB", "AAABA", "AAABB", "AABAA", "AABAB", "AABBA", "AABBB", "ABAAA", "ABAAB", "ABABA", "ABABB", "ABBAA", "ABBAB", "ABBBA", "ABBBB", "BAAAA", "BAAAB", "BAABA", "BAABB", "BABAA", "BABAB", "BABBA", "BABBB", "BBAAA", "BBAAB"};
         char letter = 'A';
         for (String code : baconianAlphabet) {
@@ -32,14 +34,16 @@ public class BaconianCipher {
     }
 
     /**
-     * Encrypts the given plaintext using the Baconian cipher.
-     *
-     * @param plaintext The plaintext message to encrypt.
-     * @return The ciphertext as a binary (A/B) sequence.
-     */
+ *
+ * Encrypts the given plaintext using the Baconian cipher.
+ *
+ * @param plaintext The plaintext message to encrypt.
+ * @return The ciphertext as a binary (A/B) sequence.
+ * @返回 the ciphertext as a binary (a/b) sequence.
+ */
     public String encrypt(String plaintext) {
         StringBuilder ciphertext = new StringBuilder();
-        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z]", ""); // Remove non-letter characters
+        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z]", ""); // Remove non-letter characters / 移除 non-letter characters
 
         for (char letter : plaintext.toCharArray()) {
             ciphertext.append(BACONIAN_MAP.get(letter));
@@ -49,11 +53,13 @@ public class BaconianCipher {
     }
 
     /**
-     * Decrypts the given ciphertext encoded in binary (A/B) format using the Baconian cipher.
-     *
-     * @param ciphertext The ciphertext to decrypt.
-     * @return The decrypted plaintext message.
-     */
+ *
+ * Decrypts the given ciphertext encoded in binary (A/B) format using the Baconian cipher.
+ *
+ * @param ciphertext The ciphertext to decrypt.
+ * @return The decrypted plaintext message.
+ * @返回 the decrypted plaintext message.
+ */
     public String decrypt(String ciphertext) {
         StringBuilder plaintext = new StringBuilder();
 

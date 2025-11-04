@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.function.BiFunction;
 
 /**
+ *
  * In mathematics and computational science, the Euler method (also called
  * forward Euler method) is a first-order numerical procedure for solving
  * ordinary differential equations (ODEs) with a given initial value. It is the
@@ -20,9 +21,10 @@ public final class EulerMethod {
     }
 
     /**
-     * Illustrates how the algorithm is used in 3 examples and prints the
-     * results to the console.
-     */
+ *
+ * Illustrates how the algorithm is used in 3 examples and prints the
+ * results to the console.
+ */
     public static void main(String[] args) {
         System.out.println("example 1:");
         BiFunction<Double, Double, Double> exampleEquation1 = (x, y) -> x;
@@ -46,15 +48,16 @@ public final class EulerMethod {
     }
 
     /**
-     * calculates the next y-value based on the current value of x, y and the
-     * stepSize the console.
-     *
-     * @param xCurrent Current x-value.
-     * @param stepSize Step-size on the x-axis.
-     * @param yCurrent Current y-value.
-     * @param differentialEquation The differential equation to be solved.
-     * @return The next y-value.
-     */
+ *
+ * calculates the next y-value based on the current value of x, y and the
+ * stepSize the console.
+ *
+ * @param xCurrent Current x-value.
+ * @param stepSize Step-size on the x-axis.
+ * @param yCurrent Current y-value.
+ * @param differentialEquation The differential equation to be solved.
+ * @return The next y-value.
+ */
     public static double eulerStep(double xCurrent, double stepSize, double yCurrent, BiFunction<Double, Double, Double> differentialEquation) {
         if (stepSize <= 0) {
             throw new IllegalArgumentException("stepSize should be greater than zero");
@@ -63,17 +66,18 @@ public final class EulerMethod {
     }
 
     /**
-     * Loops through all the steps until xEnd is reached, adds a point for each
-     * step and then returns all the points
-     *
-     * @param xStart First x-value.
-     * @param xEnd Last x-value.
-     * @param stepSize Step-size on the x-axis.
-     * @param yStart First y-value.
-     * @param differentialEquation The differential equation to be solved.
-     * @return The points constituting the solution of the differential
-     * equation.
-     */
+ *
+ * Loops through all the steps until xEnd is reached, adds a point for each
+ * step and then returns all the points
+ *
+ * @param xStart First x-value.
+ * @param xEnd Last x-value.
+ * @param stepSize Step-size on the x-axis.
+ * @param yStart First y-value.
+ * @param differentialEquation The differential equation to be solved.
+ * @return The points constituting the solution of the differential
+ * equation.
+ */
     public static ArrayList<double[]> eulerFull(double xStart, double xEnd, double stepSize, double yStart, BiFunction<Double, Double, Double> differentialEquation) {
         if (xStart >= xEnd) {
             throw new IllegalArgumentException("xEnd should be greater than xStart");

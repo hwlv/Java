@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * @brief utility class reversing numbers
  */
 public final class ReverseNumber {
@@ -8,11 +9,12 @@ public final class ReverseNumber {
     }
 
     /**
-     * @brief reverses the input number
-     * @param number the input number
-     * @exception IllegalArgumentException number is negative
-     * @return the number created by reversing the order of digits of the input number
-     */
+ *
+ * @brief reverses the input number
+ * @param number the input number
+ * @exception IllegalArgumentException number is negative
+ * @return the number created by reversing the order of digits of the input number
+ */
     public static int reverseNumber(int number) {
         if (number < 0) {
             throw new IllegalArgumentException("number must be nonnegative.");

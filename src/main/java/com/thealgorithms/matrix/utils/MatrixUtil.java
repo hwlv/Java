@@ -6,6 +6,7 @@ import java.util.function.BiFunction;
 import java.util.stream.IntStream;
 
 /**
+ *
  * @author: caos321
  * @date: 31 October 2021 (Sunday)
  */
@@ -51,12 +52,13 @@ public final class MatrixUtil {
     }
 
     /**
-     * @brief Checks if the input matrix is a jagged matrix.
-     * Jagged matrix is a matrix where the number of columns in each row is not the same.
-     *
-     * @param matrix The input matrix
-     * @return True if the input matrix is a jagged matrix, false otherwise
-     */
+ *
+ * @brief Checks if the input matrix is a jagged matrix.
+ * Jagged matrix is a matrix where the number of columns in each row is not the same.
+ *
+ * @param matrix The input matrix
+ * @return True if the input matrix is a jagged matrix, false otherwise
+ */
     private static boolean isJaggedMatrix(double[][] matrix) {
         int numColumns = matrix[0].length;
         for (double[] row : matrix) {

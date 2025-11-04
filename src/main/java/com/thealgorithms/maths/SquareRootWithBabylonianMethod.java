@@ -5,11 +5,12 @@ public final class SquareRootWithBabylonianMethod {
     }
 
     /**
-     * get the value, return the square root
-     *
-     * @param num contains elements
-     * @return the square root of num
-     */
+ *
+ * get the value, return the square root
+ *
+ * @param num contains elements
+ * @return the square root of num
+ */
     public static float squareRoot(float num) {
         float a = num;
         float b = 1;

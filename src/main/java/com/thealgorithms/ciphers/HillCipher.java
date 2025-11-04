@@ -2,7 +2,7 @@ package com.thealgorithms.ciphers;
 
 public class HillCipher {
 
-    // Encrypts the message using the key matrix
+    // Encrypts the message using the key matrix / encrypts the message using the 键 matrix
     public String encrypt(String message, int[][] keyMatrix) {
         message = message.toUpperCase().replaceAll("[^A-Z]", "");
         int matrixSize = keyMatrix.length;
@@ -35,7 +35,7 @@ public class HillCipher {
         return cipherText.toString();
     }
 
-    // Decrypts the message using the inverse key matrix
+    // Decrypts the message using the inverse key matrix / decrypts the message using the inverse 键 matrix
     public String decrypt(String message, int[][] inverseKeyMatrix) {
         message = message.toUpperCase().replaceAll("[^A-Z]", "");
         int matrixSize = inverseKeyMatrix.length;
@@ -68,7 +68,7 @@ public class HillCipher {
         return plainText.toString();
     }
 
-    // Validates that the determinant of the key matrix is not zero modulo 26
+    // Validates that the determinant of the key matrix is not zero modulo 26 / validates that the determinant of the 键 matrix is not zero modulo 26
     private void validateDeterminant(int[][] keyMatrix, int n) {
         int det = determinant(keyMatrix, n) % 26;
         if (det == 0) {

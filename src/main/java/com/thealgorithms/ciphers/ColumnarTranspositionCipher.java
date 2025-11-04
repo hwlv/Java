@@ -3,6 +3,9 @@ package com.thealgorithms.ciphers;
 import java.util.Objects;
 
 /**
+ *
+ *
+ *
  * Columnar Transposition Cipher Encryption and Decryption.
  *
  * @author <a href="https://github.com/freitzzz">freitzzz</a>
@@ -20,13 +23,17 @@ public final class ColumnarTranspositionCipher {
     private static final char ENCRYPTION_FIELD_CHAR = '≈';
 
     /**
-     * Encrypts a certain String with the Columnar Transposition Cipher Rule
-     *
-     * @param word Word being encrypted
-     * @param keyword String with keyword being used
-     * @return a String with the word encrypted by the Columnar Transposition
-     * Cipher Rule
-     */
+ *
+ * Encrypts a certain String with the Columnar Transposition Cipher Rule
+ * encrypts a certain 字符串 with the columnar transposition cipher rule
+ *
+ * @param word Word being encrypted
+ * @param keyword String with keyword being used
+ * @param keyword 字符串 with keyword being used
+ * @return a String with the word encrypted by the Columnar Transposition
+ * @返回 a 字符串 with the word encrypted by the columnar transposition
+ * Cipher Rule
+ */
     public static String encrypt(final String word, final String keyword) {
         ColumnarTranspositionCipher.keyword = keyword;
         abecedariumBuilder();
@@ -42,15 +49,20 @@ public final class ColumnarTranspositionCipher {
     }
 
     /**
-     * Encrypts a certain String with the Columnar Transposition Cipher Rule
-     *
-     * @param word Word being encrypted
-     * @param keyword String with keyword being used
-     * @param abecedarium String with the abecedarium being used. null for
-     * default one
-     * @return a String with the word encrypted by the Columnar Transposition
-     * Cipher Rule
-     */
+ *
+ * Encrypts a certain String with the Columnar Transposition Cipher Rule
+ * encrypts a certain 字符串 with the columnar transposition cipher rule
+ *
+ * @param word Word being encrypted
+ * @param keyword String with keyword being used
+ * @param keyword 字符串 with keyword being used
+ * @param abecedarium String with the abecedarium being used. null for
+ * @param abecedarium 字符串 with the abecedarium being used. 空值的 for
+ * default one
+ * @return a String with the word encrypted by the Columnar Transposition
+ * @返回 a 字符串 with the word encrypted by the columnar transposition
+ * Cipher Rule
+ */
     public static String encrypt(String word, String keyword, String abecedarium) {
         ColumnarTranspositionCipher.keyword = keyword;
         ColumnarTranspositionCipher.abecedarium = Objects.requireNonNullElse(abecedarium, ABECEDARIUM);
@@ -67,12 +79,15 @@ public final class ColumnarTranspositionCipher {
     }
 
     /**
-     * Decrypts a certain encrypted String with the Columnar Transposition
-     * Cipher Rule
-     *
-     * @return a String decrypted with the word encrypted by the Columnar
-     * Transposition Cipher Rule
-     */
+ *
+ * Decrypts a certain encrypted String with the Columnar Transposition
+ * decrypts a certain encrypted 字符串 with the columnar transposition
+ * Cipher Rule
+ *
+ * @return a String decrypted with the word encrypted by the Columnar
+ * @返回 a 字符串 decrypted with the word encrypted by the columnar
+ * Transposition Cipher Rule
+ */
     public static String decrypt() {
         StringBuilder wordDecrypted = new StringBuilder();
         for (int i = 1; i < table.length; i++) {
@@ -84,12 +99,14 @@ public final class ColumnarTranspositionCipher {
     }
 
     /**
-     * Builds a table with the word to be encrypted in rows by the Columnar
-     * Transposition Cipher Rule
-     *
-     * @return An Object[][] with the word to be encrypted filled in rows and
-     * columns
-     */
+ *
+ * Builds a table with the word to be encrypted in rows by the Columnar
+ * Transposition Cipher Rule
+ *
+ * @return An Object[][] with the word to be encrypted filled in rows and
+ * @返回 an 对象[][] with the word to be encrypted filled in rows and
+ * columns
+ */
     private static Object[][] tableBuilder(String word) {
         Object[][] table = new Object[numberOfRows(word) + 1][keyword.length()];
         char[] wordInChars = word.toCharArray();
@@ -110,12 +127,14 @@ public final class ColumnarTranspositionCipher {
     }
 
     /**
-     * Determines the number of rows the table should have regarding the
-     * Columnar Transposition Cipher Rule
-     *
-     * @return an int with the number of rows that the table should have in
-     * order to respect the Columnar Transposition Cipher Rule.
-     */
+ *
+ * Determines the number of rows the table should have regarding the
+ * Columnar Transposition Cipher Rule
+ *
+ * @return an int with the number of rows that the table should have in
+ * @返回 an int with the number of rows that the table should have in
+ * order to respect the Columnar Transposition Cipher Rule.
+ */
     private static int numberOfRows(String word) {
         if (word.length() % keyword.length() != 0) {
             return (word.length() / keyword.length()) + 1;
@@ -125,8 +144,10 @@ public final class ColumnarTranspositionCipher {
     }
 
     /**
-     * @return charValues
-     */
+ *
+ * @return charValues
+ * @返回 charvalues
+ */
     private static Object[] findElements() {
         Object[] charValues = new Object[keyword.length()];
         for (int i = 0; i < charValues.length; i++) {
@@ -137,8 +158,10 @@ public final class ColumnarTranspositionCipher {
     }
 
     /**
-     * @return tableSorted
-     */
+ *
+ * @return tableSorted
+ * @返回 tablesorted
+ */
     private static Object[][] sortTable(Object[][] table) {
         Object[][] tableSorted = new Object[table.length][table[0].length];
         for (int i = 0; i < tableSorted.length; i++) {
@@ -156,8 +179,10 @@ public final class ColumnarTranspositionCipher {
     }
 
     /**
-     * @return columnArray
-     */
+ *
+ * @return columnArray
+ * @返回 columnarray
+ */
     private static Object[] getColumn(Object[][] table, int rows, int column) {
         Object[] columnArray = new Object[rows];
         for (int i = 0; i < rows; i++) {
@@ -174,8 +199,11 @@ public final class ColumnarTranspositionCipher {
     }
 
     /**
-     * Creates an abecedarium with all available ascii values.
-     */
+ *
+ *
+ *
+ * Creates an abecedarium with all available ascii values.
+ */
     private static void abecedariumBuilder() {
         StringBuilder t = new StringBuilder();
         for (int i = 0; i < 256; i++) {

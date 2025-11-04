@@ -3,6 +3,7 @@ package com.thealgorithms.maths;
 import java.util.ArrayList;
 
 /**
+ *
  * In number theory, a vampire number (or true vampire number) is a composite
  * natural number with an even number of digits, that can be factored into two
  * natural numbers each with half as many digits as the original number and not

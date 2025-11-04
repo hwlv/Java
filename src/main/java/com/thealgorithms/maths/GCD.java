@@ -1,7 +1,8 @@
 package com.thealgorithms.maths;
 
 /**
- *  This class provides methods to compute the Greatest Common Divisor (GCD) of two or more integers.
+ *
+ * This class provides methods to compute the Greatest Common Divisor (GCD) of two or more integers.
  *
  * The Greatest Common Divisor (GCD) of two or more integers is the largest positive integer that divides each of the integers without leaving a remainder.
  *
@@ -25,12 +26,13 @@ public final class GCD {
     }
 
     /**
-     * get the greatest common divisor
-     *
-     * @param num1 the first number
-     * @param num2 the second number
-     * @return gcd
-     */
+ *
+ * get the greatest common divisor
+ *
+ * @param num1 the first number
+ * @param num2 the second number
+ * @return gcd
+ */
     public static int gcd(int num1, int num2) {
         if (num1 < 0 || num2 < 0) {
             throw new ArithmeticException();
@@ -49,11 +51,12 @@ public final class GCD {
     }
 
     /**
-     * @brief computes gcd of an array of numbers
-     *
-     * @param numbers the input array
-     * @return gcd of all of the numbers in the input array
-     */
+ *
+ * @brief computes gcd of an array of numbers
+ *
+ * @param numbers the input array
+ * @return gcd of all of the numbers in the input array
+ */
     public static int gcd(int... numbers) {
         int result = 0;
         for (final var number : numbers) {

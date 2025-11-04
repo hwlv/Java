@@ -1,10 +1,14 @@
 package com.thealgorithms.ciphers;
 
 /**
+ *
  * The Autokey Cipher is an interesting and historically significant encryption method,
+ * the autokey cipher is an interesting and historically significant encryption 方法,
  * as it improves upon the classic Vigenère Cipher by using the plaintext itself to
  * extend the key. This makes it harder to break using frequency analysis, as it
+ * extend the 键. this makes it harder to break using frequency analysis, as it
  * doesn’t rely solely on a repeated key.
+ * doesn’t rely solely on a repeated 键.
  * https://en.wikipedia.org/wiki/Autokey_cipher
  *
  * @author bennybebo
@@ -17,7 +21,7 @@ public class Autokey {
         keyword = keyword.toUpperCase();
 
         StringBuilder extendedKey = new StringBuilder(keyword);
-        extendedKey.append(plaintext); // Extend key with plaintext
+        extendedKey.append(plaintext); // Extend key with plaintext / extend 键 with plaintext
 
         StringBuilder ciphertext = new StringBuilder();
 
@@ -47,7 +51,7 @@ public class Autokey {
             int decryptedChar = (cipherChar - 'A' - (keyChar - 'A') + 26) % 26 + 'A';
             plaintext.append((char) decryptedChar);
 
-            extendedKey.append((char) decryptedChar); // Extend key with each decrypted char
+            extendedKey.append((char) decryptedChar); // Extend key with each decrypted char / extend 键 with each decrypted char
         }
 
         return plaintext.toString();

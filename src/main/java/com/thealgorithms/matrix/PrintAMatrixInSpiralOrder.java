@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * Utility class to print a matrix in spiral order.
  * <p>
  * Given a 2D array (matrix), this class provides a method to return the
@@ -17,26 +18,27 @@ import java.util.List;
 public class PrintAMatrixInSpiralOrder {
 
     /**
-     * Returns the elements of the given matrix in spiral order.
-     *
-     * @param matrix the 2D array to traverse in spiral order
-     * @param row    the number of rows in the matrix
-     * @param col    the number of columns in the matrix
-     * @return a list containing the elements of the matrix in spiral order
-     *
-     *         <p>
-     *         Example:
-     *
-     *         <pre>
-     * int[][] matrix = {
-     *   {1, 2, 3},
-     *   {4, 5, 6},
-     *   {7, 8, 9}
-     * };
-     * print(matrix, 3, 3) returns [1, 2, 3, 6, 9, 8, 7, 4, 5]
-     *         </pre>
-     *         </p>
-     */
+ *
+ * Returns the elements of the given matrix in spiral order.
+ *
+ * @param matrix the 2D array to traverse in spiral order
+ * @param row    the number of rows in the matrix
+ * @param col    the number of columns in the matrix
+ * @return a list containing the elements of the matrix in spiral order
+ *
+ * <p>
+ * Example:
+ *
+ * <pre>
+ * int[][] matrix = {
+ * {1, 2, 3},
+ * {4, 5, 6},
+ * {7, 8, 9}
+ * };
+ * print(matrix, 3, 3) returns [1, 2, 3, 6, 9, 8, 7, 4, 5]
+ * </pre>
+ * </p>
+ */
     public List<Integer> print(int[][] matrix, int row, int col) {
         // r traverses matrix row wise from first
         int r = 0;

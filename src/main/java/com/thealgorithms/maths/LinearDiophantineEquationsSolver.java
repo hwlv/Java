@@ -3,6 +3,7 @@ package com.thealgorithms.maths;
 import java.util.Objects;
 
 /**
+ *
  * A solver for linear Diophantine equations of the form ax + by = c.
  * <p>
  * A linear Diophantine equation is an equation in which only integer solutions
@@ -17,20 +18,21 @@ import java.util.Objects;
  * </p>
  *
  * @see <a href="https://en.wikipedia.org/wiki/Diophantine_equation">Diophantine
- *      Equation</a>
+ * Equation</a>
  * @see <a href=
- *      "https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm">Extended
- *      Euclidean Algorithm</a>
+ * "https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm">Extended
+ * Euclidean Algorithm</a>
  */
 public final class LinearDiophantineEquationsSolver {
     private LinearDiophantineEquationsSolver() {
     }
 
     /**
-     * Demonstrates the solver with a sample equation: 3x + 4y = 7.
-     *
-     * @param args command line arguments (not used)
-     */
+ *
+ * Demonstrates the solver with a sample equation: 3x + 4y = 7.
+ *
+ * @param args command line arguments (not used)
+ */
     public static void main(String[] args) {
         // 3x + 4y = 7
         final var toSolve = new Equation(3, 4, 7);
@@ -38,20 +40,21 @@ public final class LinearDiophantineEquationsSolver {
     }
 
     /**
-     * Finds any integer solution to the linear Diophantine equation ax + by = c.
-     * <p>
-     * The method returns one of three types of solutions:
-     * <ul>
-     * <li>A specific solution (x, y) if solutions exist</li>
-     * <li>{@link Solution#NO_SOLUTION} if no integer solutions exist</li>
-     * <li>{@link Solution#INFINITE_SOLUTIONS} if the equation is 0x + 0y = 0</li>
-     * </ul>
-     * </p>
-     *
-     * @param equation the linear Diophantine equation to solve
-     * @return a Solution object containing the result
-     * @throws NullPointerException if equation is null
-     */
+ *
+ * Finds any integer solution to the linear Diophantine equation ax + by = c.
+ * <p>
+ * The method returns one of three types of solutions:
+ * <ul>
+ * <li>A specific solution (x, y) if solutions exist</li>
+ * <li>{@link Solution#NO_SOLUTION} if no integer solutions exist</li>
+ * <li>{@link Solution#INFINITE_SOLUTIONS} if the equation is 0x + 0y = 0</li>
+ * </ul>
+ * </p>
+ *
+ * @param equation the linear Diophantine equation to solve
+ * @return a Solution object containing the result
+ * @throws NullPointerException if equation is null
+ */
     public static Solution findAnySolution(final Equation equation) {
         if (equation.a() == 0 && equation.b() == 0 && equation.c() == 0) {
             return Solution.INFINITE_SOLUTIONS;
@@ -87,17 +90,18 @@ public final class LinearDiophantineEquationsSolver {
     }
 
     /**
-     * Computes the GCD of two integers using the Extended Euclidean Algorithm.
-     * <p>
-     * This method also finds coefficients x and y such that ax + by = gcd(a, b).
-     * The coefficients are stored in the 'previous' wrapper object.
-     * </p>
-     *
-     * @param a        the first integer
-     * @param b        the second integer
-     * @param previous a wrapper to store the solution coefficients
-     * @return a GcdSolutionWrapper containing the GCD and coefficients
-     */
+ *
+ * Computes the GCD of two integers using the Extended Euclidean Algorithm.
+ * <p>
+ * This method also finds coefficients x and y such that ax + by = gcd(a, b).
+ * The coefficients are stored in the 'previous' wrapper object.
+ * </p>
+ *
+ * @param a        the first integer
+ * @param b        the second integer
+ * @param previous a wrapper to store the solution coefficients
+ * @return a GcdSolutionWrapper containing the GCD and coefficients
+ */
     private static GcdSolutionWrapper gcd(final int a, final int b, final GcdSolutionWrapper previous) {
         if (b == 0) {
             return new GcdSolutionWrapper(a, new Solution(1, 0));
@@ -112,74 +116,82 @@ public final class LinearDiophantineEquationsSolver {
     }
 
     /**
-     * Represents a solution (x, y) to a linear Diophantine equation.
-     * <p>
-     * Special instances:
-     * <ul>
-     * <li>{@link #NO_SOLUTION} - indicates no integer solutions exist</li>
-     * <li>{@link #INFINITE_SOLUTIONS} - indicates infinitely many solutions
-     * exist</li>
-     * </ul>
-     * </p>
-     */
+ *
+ * Represents a solution (x, y) to a linear Diophantine equation.
+ * <p>
+ * Special instances:
+ * <ul>
+ * <li>{@link #NO_SOLUTION} - indicates no integer solutions exist</li>
+ * <li>{@link #INFINITE_SOLUTIONS} - indicates infinitely many solutions
+ * exist</li>
+ * </ul>
+ * </p>
+ */
     public static final class Solution {
 
         /**
-         * Singleton instance representing the case where no solution exists.
-         */
+ *
+ * Singleton instance representing the case where no solution exists.
+ */
         public static final Solution NO_SOLUTION = new Solution(Integer.MAX_VALUE, Integer.MAX_VALUE);
 
         /**
-         * Singleton instance representing the case where infinite solutions exist.
-         */
+ *
+ * Singleton instance representing the case where infinite solutions exist.
+ */
         public static final Solution INFINITE_SOLUTIONS = new Solution(Integer.MIN_VALUE, Integer.MIN_VALUE);
 
         private int x;
         private int y;
 
         /**
-         * Constructs a solution with the given x and y values.
-         *
-         * @param x the x coordinate of the solution
-         * @param y the y coordinate of the solution
-         */
+ *
+ * Constructs a solution with the given x and y values.
+ *
+ * @param x the x coordinate of the solution
+ * @param y the y coordinate of the solution
+ */
         public Solution(int x, int y) {
             this.x = x;
             this.y = y;
         }
 
         /**
-         * Gets the x value of this solution.
-         *
-         * @return the x value
-         */
+ *
+ * Gets the x value of this solution.
+ *
+ * @return the x value
+ */
         public int getX() {
             return x;
         }
 
         /**
-         * Gets the y value of this solution.
-         *
-         * @return the y value
-         */
+ *
+ * Gets the y value of this solution.
+ *
+ * @return the y value
+ */
         public int getY() {
             return y;
         }
 
         /**
-         * Sets the x value of this solution.
-         *
-         * @param x the new x value
-         */
+ *
+ * Sets the x value of this solution.
+ *
+ * @param x the new x value
+ */
         public void setX(int x) {
             this.x = x;
         }
 
         /**
-         * Sets the y value of this solution.
-         *
-         * @param y the new y value
-         */
+ *
+ * Sets the y value of this solution.
+ *
+ * @param y the new y value
+ */
         public void setY(int y) {
             this.y = y;
         }
@@ -210,34 +222,37 @@ public final class LinearDiophantineEquationsSolver {
     }
 
     /**
-     * Represents a linear Diophantine equation of the form ax + by = c.
-     *
-     * @param a the coefficient of x
-     * @param b the coefficient of y
-     * @param c the constant term
-     */
+ *
+ * Represents a linear Diophantine equation of the form ax + by = c.
+ *
+ * @param a the coefficient of x
+ * @param b the coefficient of y
+ * @param c the constant term
+ */
     public record Equation(int a, int b, int c) {
     }
 
     /**
-     * A wrapper class that holds both the GCD and the solution coefficients
-     * from the Extended Euclidean Algorithm.
-     * <p>
-     * This class is used internally to pass results between recursive calls
-     * of the GCD computation.
-     * </p>
-     */
+ *
+ * A wrapper class that holds both the GCD and the solution coefficients
+ * from the Extended Euclidean Algorithm.
+ * <p>
+ * This class is used internally to pass results between recursive calls
+ * of the GCD computation.
+ * </p>
+ */
     public static final class GcdSolutionWrapper {
 
         private int gcd;
         private Solution solution;
 
         /**
-         * Constructs a GcdSolutionWrapper with the given GCD and solution.
-         *
-         * @param gcd      the greatest common divisor
-         * @param solution the solution coefficients
-         */
+ *
+ * Constructs a GcdSolutionWrapper with the given GCD and solution.
+ *
+ * @param gcd      the greatest common divisor
+ * @param solution the solution coefficients
+ */
         public GcdSolutionWrapper(int gcd, Solution solution) {
             this.gcd = gcd;
             this.solution = solution;
@@ -256,37 +271,41 @@ public final class LinearDiophantineEquationsSolver {
         }
 
         /**
-         * Gets the GCD value.
-         *
-         * @return the GCD
-         */
+ *
+ * Gets the GCD value.
+ *
+ * @return the GCD
+ */
         public int getGcd() {
             return gcd;
         }
 
         /**
-         * Sets the GCD value.
-         *
-         * @param gcd the new GCD value
-         */
+ *
+ * Sets the GCD value.
+ *
+ * @param gcd the new GCD value
+ */
         public void setGcd(int gcd) {
             this.gcd = gcd;
         }
 
         /**
-         * Gets the solution coefficients.
-         *
-         * @return the solution
-         */
+ *
+ * Gets the solution coefficients.
+ *
+ * @return the solution
+ */
         public Solution getSolution() {
             return solution;
         }
 
         /**
-         * Sets the solution coefficients.
-         *
-         * @param solution the new solution
-         */
+ *
+ * Sets the solution coefficients.
+ *
+ * @param solution the new solution
+ */
         public void setSolution(Solution solution) {
             this.solution = solution;
         }

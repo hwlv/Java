@@ -1,6 +1,7 @@
 package com.thealgorithms.matrix;
 
 /**
+ *
  * This class implements an algorithm for solving a system of equations of the form Ax=b using gaussian elimination and back substitution.
  *
  * @link <a href="https://en.wikipedia.org/wiki/Gaussian_elimination">Gaussian Elimination Wiki</a>
@@ -11,14 +12,15 @@ public final class SolveSystem {
     }
 
     /**
-     * Problem: Given a matrix A and vector b, solve the linear system Ax = b for the vector x.\
-     * <p>
-     * <b>This OVERWRITES the input matrix to save on memory</b>
-     *
-     * @param matrix    - a square matrix of doubles
-     * @param constants - an array of constant
-     * @return solutions
-     */
+ *
+ * Problem: Given a matrix A and vector b, solve the linear system Ax = b for the vector x.\
+ * <p>
+ * <b>This OVERWRITES the input matrix to save on memory</b>
+ *
+ * @param matrix    - a square matrix of doubles
+ * @param constants - an array of constant
+ * @return solutions
+ */
     public static double[] solveSystem(double[][] matrix, double[] constants) {
         final double tol = 0.00000001; // tolerance for round off
         for (int k = 0; k < matrix.length - 1; k++) {

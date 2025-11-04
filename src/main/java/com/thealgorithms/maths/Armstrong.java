@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * This class checks whether a given number is an Armstrong number or not.
  * An Armstrong number is a number that is equal to the sum of its own digits,
  * each raised to the power of the number of digits.
@@ -15,11 +16,12 @@ package com.thealgorithms.maths;
 public class Armstrong {
 
     /**
-     * Checks whether a given number is an Armstrong number or not.
-     *
-     * @param number the number to check
-     * @return {@code true} if the given number is an Armstrong number, {@code false} otherwise
-     */
+ *
+ * Checks whether a given number is an Armstrong number or not.
+ *
+ * @param number the number to check
+ * @return {@code true} if the given number is an Armstrong number, {@code false} otherwise
+ */
     public boolean isArmstrong(int number) {
         if (number < 0) {
             return false; // Negative numbers cannot be Armstrong numbers

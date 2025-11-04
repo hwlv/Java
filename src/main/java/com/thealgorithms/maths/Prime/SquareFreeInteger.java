@@ -1,15 +1,17 @@
 package com.thealgorithms.maths.Prime;
 /*
- * Java program for Square free integer
- * This class has a function which checks
- * if an integer has repeated prime factors
- * and will return false if the number has repeated prime factors.
- * true otherwise
- * Wikipedia: https://en.wikipedia.org/wiki/Square-free_integer
- *
- * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
- *
- * */
+ * *
+ * * Java program for Square free integer
+ * * This class has a function which checks
+ * * if an integer has repeated prime factors
+ * * and will return false if the number has repeated prime factors.
+ * * true otherwise
+ * * Wikipedia: https://en.wikipedia.org/wiki/Square-free_integer
+ * *
+ * * Author: Akshay Dubey (https://github.com/itsAkshayDubey)
+ * *
+ * * *
+ */
 
 import java.util.HashSet;
 import java.util.List;
@@ -18,13 +20,14 @@ public final class SquareFreeInteger {
     private SquareFreeInteger() {
     }
     /**
-     * This method returns whether an integer is square free
-     *
-     * @param number Integer value which is to be checked
-     * @return false when number has repeated prime factors
-     *         true when number has non repeated prime factors
-     * @throws IllegalArgumentException when number is negative or zero
-     */
+ *
+ * This method returns whether an integer is square free
+ *
+ * @param number Integer value which is to be checked
+ * @return false when number has repeated prime factors
+ * true when number has non repeated prime factors
+ * @throws IllegalArgumentException when number is negative or zero
+ */
     public static boolean isSquareFreeInteger(int number) {
 
         if (number <= 0) {

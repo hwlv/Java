@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * Utility class for checking if a number is a Krishnamurthy number.
  *
  * <p>
@@ -31,7 +32,7 @@ package com.thealgorithms.maths;
  * </pre>
  *
  * @see <a href="https://en.wikipedia.org/wiki/Factorion">Factorion
- *      (Wikipedia)</a>
+ * (Wikipedia)</a>
  */
 public final class KrishnamurthyNumber {
 
@@ -42,16 +43,17 @@ public final class KrishnamurthyNumber {
     }
 
     /**
-     * Checks if a number is a Krishnamurthy number.
-     *
-     * <p>
-     * A number is a Krishnamurthy number if the sum of the factorials of its digits
-     * equals the number itself.
-     * </p>
-     *
-     * @param n the number to check
-     * @return true if the number is a Krishnamurthy number, false otherwise
-     */
+ *
+ * Checks if a number is a Krishnamurthy number.
+ *
+ * <p>
+ * A number is a Krishnamurthy number if the sum of the factorials of its digits
+ * equals the number itself.
+ * </p>
+ *
+ * @param n the number to check
+ * @return true if the number is a Krishnamurthy number, false otherwise
+ */
     public static boolean isKrishnamurthy(int n) {
         if (n <= 0) {
             return false;

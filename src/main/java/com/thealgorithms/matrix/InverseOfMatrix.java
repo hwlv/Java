@@ -1,6 +1,7 @@
 package com.thealgorithms.matrix;
 
 /**
+ *
  * This class provides methods to compute the inverse of a square matrix
  * using Gaussian elimination. For more details, refer to:
  * https://en.wikipedia.org/wiki/Invertible_matrix
@@ -46,9 +47,11 @@ public final class InverseOfMatrix {
         return x;
     }
     /**
-     * Method to carry out the partial-pivoting Gaussian
-     * elimination.  Here index[] stores pivoting order.
-     **/
+ *
+ * Method to carry out the partial-pivoting Gaussian
+ * elimination.  Here index[] stores pivoting order.
+ *
+ */
     private static void gaussian(double[][] a, int[] index) {
         int n = index.length;
         double[] c = new double[n];

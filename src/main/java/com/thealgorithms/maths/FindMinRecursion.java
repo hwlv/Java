@@ -6,13 +6,14 @@ public final class FindMinRecursion {
     }
 
     /**
-     * Get min of an array using divide and conquer algorithm
-     *
-     * @param array contains elements
-     * @param low the index of the first element
-     * @param high the index of the last element
-     * @return min of {@code array}
-     */
+ *
+ * Get min of an array using divide and conquer algorithm
+ *
+ * @param array contains elements
+ * @param low the index of the first element
+ * @param high the index of the last element
+ * @return min of {@code array}
+ */
 
     public static int min(final int[] array, final int low, final int high) {
         if (array.length == 0) {
@@ -31,11 +32,12 @@ public final class FindMinRecursion {
     }
 
     /**
-     * Get min of an array using recursion algorithm
-     *
-     * @param array contains elements
-     * @return min value of {@code array}
-     */
+ *
+ * Get min of an array using recursion algorithm
+ *
+ * @param array contains elements
+ * @return min value of {@code array}
+ */
     public static int min(final int[] array) {
         return min(array, 0, array.length - 1);
     }

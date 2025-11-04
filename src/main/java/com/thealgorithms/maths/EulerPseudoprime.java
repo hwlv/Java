@@ -4,11 +4,12 @@ import java.math.BigInteger;
 import java.util.Random;
 
 /**
+ *
  * The {@code EulerPseudoprime} class implements the Euler primality test.
  *
  * It is based on Euler’s criterion:
  * For an odd prime number {@code n} and any integer {@code a} coprime to {@code n}:
- *   a^((n-1)/2) ≡ (a/n) (mod n)
+ * a^((n-1)/2) ≡ (a/n) (mod n)
  * where (a/n) is the Jacobi symbol.
  *
  * This algorithm is a stronger probabilistic test than Fermat’s test.
@@ -24,13 +25,14 @@ public final class EulerPseudoprime {
     private static final Random RANDOM = new Random(1);
 
     /**
-     * Performs the Euler primality test for a given number.
-     *
-     * @param n     number to test (must be > 2 and odd)
-     * @param trials number of random bases to test
-     * @return {@code true} if {@code n} passes all Euler tests (probably prime),
-     *         {@code false} if composite.
-     */
+ *
+ * Performs the Euler primality test for a given number.
+ *
+ * @param n     number to test (must be > 2 and odd)
+ * @param trials number of random bases to test
+ * @return {@code true} if {@code n} passes all Euler tests (probably prime),
+ * {@code false} if composite.
+ */
     public static boolean isProbablePrime(BigInteger n, int trials) {
         if (n.compareTo(BigInteger.TWO) < 0) {
             return false;
@@ -61,9 +63,10 @@ public final class EulerPseudoprime {
     }
 
     /**
-     * Computes the Jacobi symbol (a/n).
-     * Assumes n is positive and odd.
-     */
+ *
+ * Computes the Jacobi symbol (a/n).
+ * Assumes n is positive and odd.
+ */
     public static int jacobiSymbol(BigInteger a, BigInteger n) {
         if (n.signum() <= 0 || n.mod(BigInteger.TWO).equals(BigInteger.ZERO)) {
             throw new IllegalArgumentException("n must be positive and odd.");
@@ -96,8 +99,9 @@ public final class EulerPseudoprime {
     }
 
     /**
-     * Generates a random BigInteger between {@code min} and {@code max}, inclusive.
-     */
+ *
+ * Generates a random BigInteger between {@code min} and {@code max}, inclusive.
+ */
     private static BigInteger uniformRandom(BigInteger min, BigInteger max) {
         BigInteger result;
         do {

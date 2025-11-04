@@ -4,12 +4,13 @@ public final class PalindromeNumber {
     private PalindromeNumber() {
     }
     /**
-     * Check if {@code n} is palindrome number or not
-     *
-     * @param number the number
-     * @return {@code true} if {@code n} is palindrome number, otherwise
-     * {@code false}
-     */
+ *
+ * Check if {@code n} is palindrome number or not
+ *
+ * @param number the number
+ * @return {@code true} if {@code n} is palindrome number, otherwise
+ * {@code false}
+ */
     public static boolean isPalindrome(int number) {
         if (number < 0) {
             throw new IllegalArgumentException("Input parameter must not be negative!");

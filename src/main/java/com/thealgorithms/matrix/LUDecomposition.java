@@ -1,6 +1,7 @@
 package com.thealgorithms.matrix;
 
 /**
+ *
  * LU Decomposition algorithm
  * --------------------------
  * Decomposes a square matrix a into a product of two matrices:
@@ -18,8 +19,9 @@ public final class LUDecomposition {
     }
 
     /**
-     * A helper class to store both l and u matrices
-     */
+ *
+ * A helper class to store both l and u matrices
+ */
     public static class LU {
         double[][] l;
         double[][] u;
@@ -31,11 +33,12 @@ public final class LUDecomposition {
     }
 
     /**
-     * Performs LU Decomposition on a square matrix a
-     *
-     * @param a input square matrix
-     * @return LU object containing l and u matrices
-     */
+ *
+ * Performs LU Decomposition on a square matrix a
+ *
+ * @param a input square matrix
+ * @return LU object containing l and u matrices
+ */
     public static LU decompose(double[][] a) {
         int n = a.length;
         double[][] l = new double[n][n];
@@ -69,10 +72,11 @@ public final class LUDecomposition {
     }
 
     /**
-     * Utility function to print a matrix
-     *
-     * @param m matrix to print
-     */
+ *
+ * Utility function to print a matrix
+ *
+ * @param m matrix to print
+ */
     public static void printMatrix(double[][] m) {
         for (double[] row : m) {
             System.out.print("[");

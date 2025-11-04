@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * Calculate Catalan Numbers
  */
 public final class CatalanNumbers {
@@ -8,11 +9,12 @@ public final class CatalanNumbers {
     }
 
     /**
-     * Calculate the nth Catalan number using a recursive formula.
-     *
-     * @param n the index of the Catalan number to compute
-     * @return the nth Catalan number
-     */
+ *
+ * Calculate the nth Catalan number using a recursive formula.
+ *
+ * @param n the index of the Catalan number to compute
+ * @return the nth Catalan number
+ */
     public static long catalan(final int n) {
         if (n < 0) {
             throw new IllegalArgumentException("Index must be non-negative");
@@ -21,11 +23,12 @@ public final class CatalanNumbers {
     }
 
     /**
-     * Calculate the factorial of a number.
-     *
-     * @param n the number to compute the factorial for
-     * @return the factorial of n
-     */
+ *
+ * Calculate the factorial of a number.
+ *
+ * @param n the number to compute the factorial for
+ * @return the factorial of n
+ */
     private static long factorial(final int n) {
         if (n == 0 || n == 1) {
             return 1;

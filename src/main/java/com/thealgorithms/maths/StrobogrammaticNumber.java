@@ -4,6 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
+ *
  * A strobogrammatic number is a number that remains the same when rotated 180 degrees.
  * In other words, the number looks the same when rotated upside down.
  * Examples of strobogrammatic numbers are "69", "88", "818", and "101".
@@ -11,10 +12,11 @@ import java.util.Map;
  */
 public class StrobogrammaticNumber {
     /**
-     * Check if a number is strobogrammatic
-     * @param number the number to be checked
-     * @return true if the number is strobogrammatic, false otherwise
-     */
+ *
+ * Check if a number is strobogrammatic
+ * @param number the number to be checked
+ * @return true if the number is strobogrammatic, false otherwise
+ */
     public boolean isStrobogrammatic(String number) {
         Map<Character, Character> strobogrammaticMap = new HashMap<>();
         strobogrammaticMap.put('0', '0');

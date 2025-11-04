@@ -1,17 +1,20 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * @author <a href="https://github.com/skmodi649">Suraj Kumar Modi</a>
  * You are given a number n. You need to find the digital root of n.
  * DigitalRoot of a number is the recursive sum of its digits until we get a single digit number.
  *
  * Test Case 1:
+ * 测试用例 1:
  * Input:
  * n = 1
  * Output:  1
  * Explanation: Digital root of 1 is 1
  *
  * Test Case 2:
+ * 测试用例 2:
  * Input:
  * n = 99999
  * Output: 9
@@ -49,9 +52,10 @@ final class DigitalRoot {
     }
 
     /**
-     * Time Complexity: O((Number of Digits)^2) Auxiliary Space Complexity:
-     * O(Number of Digits) Constraints: 1 <= n <= 10^7
-     */
+ *
+ * Time Complexity: O((Number of Digits)^2) Auxiliary Space Complexity:
+ * O(Number of Digits) Constraints: 1 <= n <= 10^7
+ */
 
     // This function is used for finding the sum of the digits of number
     public static int single(int n) {

@@ -24,13 +24,14 @@ public final class ParseInteger {
     }
 
     /**
-     * Parse a string to integer
-     *
-     * @param s the string
-     * @return the integer value represented by the argument in decimal.
-     * @throws NumberFormatException if the {@code string} does not contain a
-     *                               parsable integer.
-     */
+ *
+ * Parse a string to integer
+ *
+ * @param s the string
+ * @return the integer value represented by the argument in decimal.
+ * @throws NumberFormatException if the {@code string} does not contain a
+ * parsable integer.
+ */
     public static int parseInt(final String s) {
         checkInput(s);
 

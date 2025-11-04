@@ -1,9 +1,11 @@
 package com.thealgorithms.maths.Prime;
 
 /*
- * Authors:
- * (1) Aitor Fidalgo Sánchez (https://github.com/aitorfi)
- * (2) Akshay Dubey (https://github.com/itsAkshayDubey)
+ * *
+ * * Authors:
+ * * (1) Aitor Fidalgo Sánchez (https://github.com/aitorfi)
+ * * (2) Akshay Dubey (https://github.com/itsAkshayDubey)
+ * *
  */
 
 import java.util.ArrayList;

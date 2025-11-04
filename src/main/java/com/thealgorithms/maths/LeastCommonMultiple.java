@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * Is a common mathematics concept to find the smallest value number
  * that can be divide using either number without having the remainder.
  * https://maticschool.blogspot.com/2013/11/find-least-common-multiple-lcm.html
@@ -11,12 +12,13 @@ public final class LeastCommonMultiple {
     }
 
     /**
-     * Finds the least common multiple of two numbers.
-     *
-     * @param num1 The first number.
-     * @param num2 The second number.
-     * @return The least common multiple of num1 and num2.
-     */
+ *
+ * Finds the least common multiple of two numbers.
+ *
+ * @param num1 The first number.
+ * @param num2 The second number.
+ * @return The least common multiple of num1 and num2.
+ */
     public static int lcm(int num1, int num2) {
         int high;
         int num3;

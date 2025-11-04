@@ -3,6 +3,7 @@ package com.thealgorithms.matrix;
 /**
  *
  *
+ *
  * <h1>Find the Transpose of Matrix!</h1>
  *
  * Simply take input from the user and print the matrix before the transpose and
@@ -21,13 +22,14 @@ public final class MatrixTranspose {
     }
 
     /**
-     * Calculate the transpose of the given matrix.
-     *
-     * @param matrix The matrix to be transposed
-     * @throws IllegalArgumentException if the matrix is empty
-     * @throws NullPointerException     if the matrix is null
-     * @return The transposed matrix
-     */
+ *
+ * Calculate the transpose of the given matrix.
+ *
+ * @param matrix The matrix to be transposed
+ * @throws IllegalArgumentException if the matrix is empty
+ * @throws NullPointerException     if the matrix is null
+ * @return The transposed matrix
+ */
     public static int[][] transpose(int[][] matrix) {
         if (matrix == null || matrix.length == 0) {
             throw new IllegalArgumentException("Matrix is empty");

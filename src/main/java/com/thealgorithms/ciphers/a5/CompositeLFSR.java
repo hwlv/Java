@@ -6,6 +6,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 /**
+ *
  * The CompositeLFSR class represents a composite implementation of
  * Linear Feedback Shift Registers (LFSRs) for cryptographic purposes.
  *
@@ -21,18 +22,19 @@ public abstract class CompositeLFSR implements BaseLFSR {
     protected final List<LFSR> registers = new ArrayList<>();
 
     /**
-     * Performs a clocking operation on the composite LFSR.
-     *
-     * <p>
-     * This method determines the majority bit across all registers and
-     * clocks each register based on its clock bit. If a register's
-     * clock bit matches the majority bit, it is clocked (shifted).
-     * The method also computes and returns the XOR of the last bits
-     * of all registers.
-     * </p>
-     *
-     * @return the XOR value of the last bits of all registers.
-     */
+ *
+ * Performs a clocking operation on the composite LFSR.
+ *
+ * <p>
+ * This method determines the majority bit across all registers and
+ * clocks each register based on its clock bit. If a register's
+ * clock bit matches the majority bit, it is clocked (shifted).
+ * The method also computes and returns the XOR of the last bits
+ * of all registers.
+ * </p>
+ *
+ * @return the XOR value of the last bits of all registers.
+ */
     @Override
     public boolean clock() {
         boolean majorityBit = getMajorityBit();
@@ -47,17 +49,18 @@ public abstract class CompositeLFSR implements BaseLFSR {
     }
 
     /**
-     * Calculates the majority bit among all registers.
-     *
-     * <p>
-     * This private method counts the number of true and false clock bits
-     * across all LFSR registers. It returns true if the count of true
-     * bits is greater than or equal to the count of false bits; otherwise,
-     * it returns false.
-     * </p>
-     *
-     * @return true if the majority clock bits are true; false otherwise.
-     */
+ *
+ * Calculates the majority bit among all registers.
+ *
+ * <p>
+ * This private method counts the number of true and false clock bits
+ * across all LFSR registers. It returns true if the count of true
+ * bits is greater than or equal to the count of false bits; otherwise,
+ * it returns false.
+ * </p>
+ *
+ * @return true if the majority clock bits are true; false otherwise.
+ */
     private boolean getMajorityBit() {
         Map<Boolean, Integer> bitCount = new TreeMap<>();
         bitCount.put(Boolean.FALSE, 0);

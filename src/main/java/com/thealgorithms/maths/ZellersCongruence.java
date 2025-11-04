@@ -5,6 +5,7 @@ import java.time.LocalDate;
 import java.util.Objects;
 
 /**
+ *
  * A utility class for calculating the day of the week for a given date using Zeller's Congruence.
  *
  * <p>Zeller's Congruence is an algorithm devised by Christian Zeller in the 19th century to calculate
@@ -24,16 +25,17 @@ public final class ZellersCongruence {
     }
 
     /**
-     * Calculates the day of the week for a given date using Zeller's Congruence.
-     *
-     * <p>The algorithm works for both Julian and Gregorian calendar dates. The input date must be
-     * in the format "MM-DD-YYYY" or "MM/DD/YYYY".
-     *
-     * @param input the date in the format "MM-DD-YYYY" or "MM/DD/YYYY"
-     * @return a string indicating the day of the week for the given date
-     * @throws IllegalArgumentException if the input format is invalid, the date is invalid,
-     *                                  or the year is out of range
-     */
+ *
+ * Calculates the day of the week for a given date using Zeller's Congruence.
+ *
+ * <p>The algorithm works for both Julian and Gregorian calendar dates. The input date must be
+ * in the format "MM-DD-YYYY" or "MM/DD/YYYY".
+ *
+ * @param input the date in the format "MM-DD-YYYY" or "MM/DD/YYYY"
+ * @return a string indicating the day of the week for the given date
+ * @throws IllegalArgumentException if the input format is invalid, the date is invalid,
+ * or the year is out of range
+ */
     public static String calculateDay(String input) {
         if (input == null || input.length() != 10) {
             throw new IllegalArgumentException("Input date must be 10 characters long in the format MM-DD-YYYY or MM/DD/YYYY.");
@@ -72,15 +74,16 @@ public final class ZellersCongruence {
     }
 
     /**
-     * Parses a part of the date string and validates its range.
-     *
-     * @param part  the substring to parse
-     * @param min   the minimum valid value
-     * @param max   the maximum valid value
-     * @param error the error message to throw if validation fails
-     * @return the parsed integer value
-     * @throws IllegalArgumentException if the part is not a valid number or is out of range
-     */
+ *
+ * Parses a part of the date string and validates its range.
+ *
+ * @param part  the substring to parse
+ * @param min   the minimum valid value
+ * @param max   the maximum valid value
+ * @param error the error message to throw if validation fails
+ * @return the parsed integer value
+ * @throws IllegalArgumentException if the part is not a valid number or is out of range
+ */
     private static int parsePart(String part, int min, int max, String error) {
         try {
             int value = Integer.parseInt(part);
@@ -94,11 +97,12 @@ public final class ZellersCongruence {
     }
 
     /**
-     * Validates the separator character in the date string.
-     *
-     * @param sep the separator character
-     * @throws IllegalArgumentException if the separator is not '-' or '/'
-     */
+ *
+ * Validates the separator character in the date string.
+ *
+ * @param sep the separator character
+ * @throws IllegalArgumentException if the separator is not '-' or '/'
+ */
     private static void validateSeparator(char sep) {
         if (sep != '-' && sep != '/') {
             throw new IllegalArgumentException("Date separator must be '-' or '/'.");

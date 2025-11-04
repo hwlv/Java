@@ -1,6 +1,7 @@
 package com.thealgorithms.maths;
 
 /**
+ *
  * Utility class for calculating Leonardo Numbers.
  * <p>
  * Leonardo numbers are a sequence of numbers defined by the recurrence:
@@ -13,7 +14,7 @@ package com.thealgorithms.maths;
  * implementation for calculating Leonardo numbers.
  *
  * @see <a href="https://en.wikipedia.org/wiki/Leonardo_number">Leonardo Number
- *      - Wikipedia</a>
+ * - Wikipedia</a>
  * @see <a href="https://oeis.org/A001595">OEIS A001595</a>
  */
 public final class LeonardoNumber {
@@ -21,19 +22,21 @@ public final class LeonardoNumber {
     }
 
     /**
-     * Calculates the nth Leonardo Number using recursion.
-     * <p>
-     * Time Complexity: O(2^n) - exponential due to repeated calculations
-     * Space Complexity: O(n) - due to recursion stack
-     * <p>
-     * Note: This method is not recommended for large values of n due to exponential
-     * time complexity.
-     * Consider using {@link #leonardoNumberIterative(int)} for better performance.
-     *
-     * @param n the index of the Leonardo Number to calculate (must be non-negative)
-     * @return the nth Leonardo Number
-     * @throws IllegalArgumentException if n is negative
-     */
+ *
+ * Calculates the nth Leonardo Number using recursion.
+ * <p>
+ * Time Complexity: O(2^n) - exponential due to repeated calculations
+ * Space Complexity: O(n) - due to recursion stack
+ * <p>
+ * Note: This method is not recommended for large values of n due to exponential
+ * time complexity.
+ * 时间复杂度.
+ * Consider using {@link #leonardoNumberIterative(int)} for better performance.
+ *
+ * @param n the index of the Leonardo Number to calculate (must be non-negative)
+ * @return the nth Leonardo Number
+ * @throws IllegalArgumentException if n is negative
+ */
     public static int leonardoNumber(int n) {
         if (n < 0) {
             throw new IllegalArgumentException("Input must be non-negative. Received: " + n);
@@ -45,18 +48,19 @@ public final class LeonardoNumber {
     }
 
     /**
-     * Calculates the nth Leonardo Number using an iterative approach.
-     * <p>
-     * This method provides better performance than the recursive version for large
-     * values of n.
-     * <p>
-     * Time Complexity: O(n)
-     * Space Complexity: O(1)
-     *
-     * @param n the index of the Leonardo Number to calculate (must be non-negative)
-     * @return the nth Leonardo Number
-     * @throws IllegalArgumentException if n is negative
-     */
+ *
+ * Calculates the nth Leonardo Number using an iterative approach.
+ * <p>
+ * This method provides better performance than the recursive version for large
+ * values of n.
+ * <p>
+ * Time Complexity: O(n)
+ * Space Complexity: O(1)
+ *
+ * @param n the index of the Leonardo Number to calculate (must be non-negative)
+ * @return the nth Leonardo Number
+ * @throws IllegalArgumentException if n is negative
+ */
     public static int leonardoNumberIterative(int n) {
         if (n < 0) {
             throw new IllegalArgumentException("Input must be non-negative. Received: " + n);

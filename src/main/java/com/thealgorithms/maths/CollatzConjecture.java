@@ -4,16 +4,18 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
+ *
  * <a href="https://en.wikipedia.org/wiki/Collatz_conjecture">...</a>
  */
 public class CollatzConjecture {
 
     /**
-     * Calculate the next number of the sequence.
-     *
-     * @param n current number of the sequence
-     * @return next number of the sequence
-     */
+ *
+ * Calculate the next number of the sequence.
+ *
+ * @param n current number of the sequence
+ * @return next number of the sequence
+ */
     public int nextNumber(final int n) {
         if (n % 2 == 0) {
             return n / 2;
@@ -22,11 +24,12 @@ public class CollatzConjecture {
     }
 
     /**
-     * Calculate the Collatz sequence of any natural number.
-     *
-     * @param firstNumber starting number of the sequence
-     * @return sequence of the Collatz Conjecture
-     */
+ *
+ * Calculate the Collatz sequence of any natural number.
+ *
+ * @param firstNumber starting number of the sequence
+ * @return sequence of the Collatz Conjecture
+ */
     public List<Integer> collatzConjecture(int firstNumber) {
         if (firstNumber < 1) {
             throw new IllegalArgumentException("Must be a natural number");

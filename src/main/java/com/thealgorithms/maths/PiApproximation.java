@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.Random;
 
 /**
+ *
  * Implementation to calculate an estimate of the number π (Pi).
  *
  * We take a random point P with coordinates (x, y) such that 0 ≤ x ≤ 1 and 0 ≤ y ≤ 1.
@@ -21,9 +22,10 @@ public final class PiApproximation {
     }
 
     /**
-     * Structure representing a point with coordinates (x, y)
-     * where 0 ≤ x ≤ 1 and 0 ≤ y ≤ 1.
-     */
+ *
+ * Structure representing a point with coordinates (x, y)
+ * where 0 ≤ x ≤ 1 and 0 ≤ y ≤ 1.
+ */
     static class Point {
         double x;
         double y;
@@ -35,12 +37,13 @@ public final class PiApproximation {
     }
 
     /**
-     * This function uses the points in a given list (drawn at random)
-     * to return an approximation of the number π.
-     *
-     * @param pts List of points where each point contains x and y coordinates
-     * @return An estimate of the number π
-     */
+ *
+ * This function uses the points in a given list (drawn at random)
+ * to return an approximation of the number π.
+ *
+ * @param pts List of points where each point contains x and y coordinates
+ * @return An estimate of the number π
+ */
     public static double approximatePi(List<Point> pts) {
         double count = 0; // Points in circle
 
@@ -54,11 +57,12 @@ public final class PiApproximation {
     }
 
     /**
-     * Generates random points for testing the Pi approximation.
-     *
-     * @param numPoints Number of random points to generate
-     * @return List of random points
-     */
+ *
+ * Generates random points for testing the Pi approximation.
+ *
+ * @param numPoints Number of random points to generate
+ * @return List of random points
+ */
     public static List<Point> generateRandomPoints(int numPoints) {
         List<Point> points = new ArrayList<>();
         Random rand = new Random();

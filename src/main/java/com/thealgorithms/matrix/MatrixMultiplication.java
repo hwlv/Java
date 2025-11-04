@@ -1,6 +1,7 @@
 package com.thealgorithms.matrix;
 
 /**
+ *
  * This class provides a method to perform matrix multiplication.
  *
  * <p>Matrix multiplication takes two 2D arrays (matrices) as input and
@@ -26,13 +27,14 @@ public final class MatrixMultiplication {
     }
 
     /**
-     * Multiplies two matrices.
-     *
-     * @param matrixA the first matrix rowsA x colsA
-     * @param matrixB the second matrix rowsB x colsB
-     * @return the product of the two matrices rowsA x colsB
-     * @throws IllegalArgumentException if the matrices cannot be multiplied
-     */
+ *
+ * Multiplies two matrices.
+ *
+ * @param matrixA the first matrix rowsA x colsA
+ * @param matrixB the second matrix rowsB x colsB
+ * @return the product of the two matrices rowsA x colsB
+ * @throws IllegalArgumentException if the matrices cannot be multiplied
+ */
     public static double[][] multiply(double[][] matrixA, double[][] matrixB) {
         // Check the input matrices are not null
         if (matrixA == null || matrixB == null) {
